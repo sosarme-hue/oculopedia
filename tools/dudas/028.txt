@@ -1,0 +1,42 @@
+Encargo 028 — Datos no verificados o verificados solo parcialmente (búsqueda web limitada: 4 consultas; no abrí textos completos de PubMed ni de las guías)
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology: se cita la 9.ª ed. (Salmon, Elsevier, 2020) y nombres de capítulo aproximados; no he comprobado si hay una 10.ª edición vigente.
+- EyeWiki: se enlaza a la portada (https://eyewiki.aao.org/), no a la URL concreta de cada artículo.
+- No hay datos poblacionales de España ni del Reino Unido para ninguna de las cuatro enfermedades; las fichas lo dicen o lo omiten.
+
+60 RETINOPATÍA HIPERTENSIVA
+- Verificado en búsqueda: OMS, Global report on hypertension (23-9-2025): 1.400 millones con hipertensión en 2024, ~1 de cada 5 controlados. La URL citada es la nota de prensa de la OMS, no el PDF del informe.
+- Di@bet.es (Menéndez E et al., Rev Esp Cardiol 2016;69:572-8): prevalencia 42,6 % en ≥18 años; de memoria (cifra, autores y páginas sin verificar).
+- Wong TY, Mitchell P, NEJM 2004;351:2310-7 (prevalencia 2-17 % en no diabéticos; clasificación simplificada): de memoria. Algunos textos dan 2-15 %.
+- Keith-Wagener-Barker, Am J Med Sci 1939;197:332-43; Wong TY et al., Lancet 2001;358:1134-40 (ARIC, riesgo de ictus 2-3 veces): de memoria.
+- Guías ESH 2023 (Mancia G et al., J Hypertens 2023;41:1874-2071) y ESC 2024 (McEvoy JW et al., Eur Heart J 2024;45:3912-4018): referencias de memoria. Las recomendaciones atribuidas (fondo de ojo en HTA grado 2-3, diabetes y emergencias; objetivo sistólico 120-129 mmHg; bajar la PAM no más de un 20-25 % en las primeras horas) son las que recuerdo, sin comprobar el texto.
+- NICE NG136 (2019, actualizada 2023; derivación el mismo día con PA ≥180/120 y hemorragia retiniana o papiledema): de memoria; año de la última actualización sin comprobar.
+
+61 SÍNDROME DE ISQUEMIA OCULAR
+- Ningún dato verificado con búsqueda; todo de memoria a partir de la literatura clásica:
+  - Incidencia ~7,5 por millón y año (Sturrock y Mueller, Br J Ophthalmol 1984;68:716-23).
+  - Edad media ~65 años, razón hombre:mujer 2:1, bilateralidad ~20 % (Mendrinos E et al., Surv Ophthalmol 2010;55:2-34).
+  - Pérdida visual en ~90 %, dolor en ~40 %, rubeosis en ~2/3, estenosis ≥90 %: cifras clásicas (Brown y Magargal, Int Ophthalmol 1988;11:239-51), sin revalidar.
+  - Mortalidad a 5 años ~40 %, sobre todo cardiaca (Sivalingam A et al., Int Ophthalmol 1991;15:15-20).
+  - «Más de la mitad de los ojos acaban con visión muy baja» y la escasa eficacia de la panfotocoagulación: expresados de forma prudente, sin cifra exacta verificada.
+- NASCET (NEJM 1991;325:445-53) y guía ESVS 2023 (Naylor R et al., Eur J Vasc Endovasc Surg 2023;65:7-111; revascularización en estenosis sintomática 50-99 %): de memoria.
+- Terelak-Borys B et al., Med Sci Monit 2012;18:RA138-44: de memoria.
+- «No se recomienda el cribado de estenosis carotídea en población asintomática»: posición general (USPSTF, ESVS) sin comprobar la redacción concreta.
+
+62 RETINOPATÍA POR HIDROXICLOROQUINA
+- Verificado en búsqueda: Melles RB, Jorge AM, Marmor MF et al., Ann Intern Med 2023 (3.325 pacientes; 2,5 % a 10 años y 8,6 % a 15 años; 2,7 %/11,4 %/21,6 % según dosis; moderada-grave 1,1/2,4/5,9 %). Volumen y páginas (176(2):166-73) de memoria.
+- Verificado en búsqueda: revisión AAO 2025 (Ophthalmology, noviembre de 2025): dosis ≤5 mg/kg peso real, máximo 400 mg/día en obesidad grave, SD-OCT y autofluorescencia de campo amplio como pruebas principales, campimetría y ERG multifocal como confirmatorias, buscar ambos patrones. NO verifiqué autores, volumen ni páginas (se cita sin ellos), ni si la revisión 2025 cambia los plazos de inicio del cribado (exploración basal y cribado anual a partir de los 5 años proceden de la versión de 2016).
+- Marmor MF et al., Ophthalmology 2016;123:1386-94; Melles y Marmor, JAMA Ophthalmol 2014;132:1453-60 (7,5 %; <2 % a 10 años; ~20 % a 20 años); Melles y Marmor, Ophthalmology 2015;122:110-6 (patrón pericentral en asiáticos): de memoria.
+- RCOphth 2020 (Yusuf IH, Foot B, Lotery AJ, Eye 2021;35:1532-7): referencia y plazos (cribado tras 5 años; tras 1 año con factores de riesgo) de memoria.
+- Declaración conjunta ACR/AAD/RDS/AAO 2020 (Rosenbaum JT et al., Arthritis Rheumatol 2021;73:908-11) y EULAR LES 2023 (Fanouriakis A et al., Ann Rheum Dis 2024;83:15-29): de memoria.
+- Cloroquina ≤2,3 mg/kg/día y tamoxifeno como factor de riesgo «varias veces»: de memoria (AAO 2016).
+
+63 DESPRENDIMIENTO DE VÍTREO POSTERIOR
+- Verificado en búsqueda: PPP de la AAO «Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration», edición 2024 publicada en Ophthalmology 2025;132(4):P163-P196 (doi 10.1016/j.ophtha.2024.12.023). Autores (Kim SJ, Bailey ST, Flaxel CJ…) tomados de un registro de catálogo; orden de autores no comprobado. No pude leer su contenido: la recomendación de adaptar el seguimiento al riesgo y dar información escrita procede de la edición de 2019.
+- Hollands H et al., JAMA 2009;302:2243-9 (14 % de desgarros en DVP agudo); Coffee RE et al., Am J Ophthalmol 2007;144:409-13 (~3 % desgarros tardíos): de memoria.
+- Prevalencia por edad («rara antes de 40-50, mayoría en >70-80»): expresada de forma general; no di cifras por décadas porque no pude confirmar la fuente (Foos 1972 / Hayreh y Jonas 2004).
+- Uchino E et al., Arch Ophthalmol 2001;119:1475-9; Johnson MW, Am J Ophthalmol 2010;149:371-82; Hayreh SS, Jonas JB, Ophthalmologica 2004;218:333-43: de memoria.
+- Shah CP, Heier JS, JAMA Ophthalmol 2017;135:918-23 (vitreólisis YAG frente a simulación): de memoria; no doy las cifras de mejoría.
+- Asociación con la menopausia: mencionada de forma prudente («algunos estudios»), sin fuente concreta.
+- College of Optometrists, CMG «Posterior vitreous detachment»: se enlaza a la página general de CMG; URL concreta no comprobada.

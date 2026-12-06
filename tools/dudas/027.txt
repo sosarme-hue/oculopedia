@@ -1,0 +1,48 @@
+Encargo 027 — Datos no verificados o verificados solo en parte (6 búsquedas web; no abrí los textos completos de los artículos)
+
+GENERAL (las cuatro fichas)
+- Verificado en búsqueda: AAO Retinal Vein Occlusions PPP 2025 (Ophthalmology 2025;132(4):P303-P343, PMID 39918523) y AAO Retinal and Ophthalmic Artery Occlusions PPP 2025 (PMID 39918522; volumen y páginas no vistos, se cita sin ellos). Un resumen secundario (Healio) habla de una actualización en 2026 de la PPP de oclusiones venosas: no comprobado.
+- No encontré una PPP de retinopatía diabética de la AAO posterior a 2019; se cita como «edición vigente» sin año.
+- EURETINA: guía de EMD 2017 (Ophthalmologica 2017;237:185-222) y de oclusión venosa 2019 (Ophthalmologica 2019;242:123-62): citadas de memoria, sin comprobar si hay actualizaciones.
+- Royal College of Ophthalmologists, Retinal Vein Occlusion Guidelines (2022): año de memoria; URL a la página general del RCOphth.
+- SERV (Sociedad Española de Retina y Vítreo), guías de EMD y de oclusiones venosas: citadas como «edición vigente», sin año ni URL concreta.
+- NICE: se citan de forma genérica las technology appraisals de EMD y de oclusión venosa (ranibizumab, aflibercept, faricimab, dexametasona, fluocinolona), sin números de TA porque no los comprobé.
+- Faricimab: autorización de la Comisión Europea para edema macular por oclusión venosa en julio de 2024 (verificado en búsqueda; Healio, 1-8-2024). La FDA lo aprobó en octubre de 2023 (no se menciona en las fichas).
+- No hay registros nacionales de España ni del Reino Unido para ninguna de las cuatro enfermedades; las fichas lo dicen.
+- Ningún DOI salvo el de Song 2019 (verificado).
+
+56 EDEMA MACULAR DIABÉTICO
+- Verificado en búsqueda: Teo ZL et al., Ophthalmology 2021;128(11):1580-91 (RD 22,27 %, RD que amenaza la visión 6,17 %, EMCS 4,07 %; 18,83 millones con EMCS en 2020 y 28,61 millones en 2045).
+- Romero-Aroca P et al. (Reus), aumento de RD y EMD en España: la noticia secundaria lo sitúa en Br J Ophthalmol 2016; título exacto, volumen y páginas no verificados.
+- No encontré una cifra actual y fiable de prevalencia de EMD en España (una revisión de 2008 daba 1,4-7,9 %; no la cito). Existe un metaanálisis de 2022 en Healthcare (MDPI) sobre epidemiología de la RD en España que no pude leer.
+- WESDR (Klein R et al., Ophthalmology 1995;102:7-16): «alrededor de una de cada cinco personas con diabetes tipo 1 desarrolló edema macular en 10 años», de memoria.
+- Resultados de ensayos de memoria (dirección de los resultados segura; cifras redondeadas): Protocol I 2010, RISE/RIDE 2012, VIVID/VISTA 2014, Protocol T 2015 (y su seguimiento a 2 años), Protocol V 2019, YOSEMITE/RHINE (Lancet 2022;399:741-55), PHOTON (Lancet 2024;403:1153-63), MEAD (Ophthalmology 2014;121:1904-14), FAME 2011-2012, ETDRS informe 1 (1985; «reduce a la mitad la pérdida moderada de visión»). Volúmenes y páginas de memoria.
+- di@bet.es 13,8 % y Liew G et al., BMJ Open 2014: de memoria (coinciden con la ficha 140 ya publicada).
+- Inglaterra: ampliación del intervalo de cribado a 2 años en personas de bajo riesgo (NHS DESP): de memoria, sin fecha exacta.
+- SUSTAIN-6 (empeoramiento de la RD con semaglutida) y asociación de glitazonas con edema macular: de memoria.
+
+57 OCLUSIÓN DE LA VENA CENTRAL DE LA RETINA
+- Verificado en búsqueda: Song P et al., J Glob Health 2019;9(1):010427 (28,06 millones; 0,77 % / 0,64 % / 0,13 %; incidencia a 5 años 0,86 %; HTA OR 2,82).
+- CVOS 1997 (un tercio de las no isquémicas se convierte en isquémica en 3 años; >10 áreas de disco) y CVOS M 1995 (rejilla sin beneficio visual): de memoria.
+- «Glaucoma de los 100 días» y «dos de cada tres casos son no isquémicos»: conocimiento clínico general, sin fuente concreta verificada.
+- CRUISE (~15 letras), COPERNICUS/GALILEO (~17-18 letras), SCORE2 (JAMA 2017;317:2072-87), LEAVO (JAMA Ophthalmol 2019;137:1256-64), GENEVA 2010, SCORE informe 5 (2009): cifras y referencias de memoria.
+- BALATON/COMINO: autores (Tadayoni R, Paris LP, Danzig CJ et al.), revista Ophthalmology 2024: de memoria; volumen y páginas no incluidos. Diseño y no inferioridad a 24 semanas verificados en búsqueda (ClinicalTrials.gov, Healio).
+- Recomendaciones del estudio general (no trombofilia sistemática en mayores): según las guías del RCOphth y la AAO tal y como las recuerdo; no releídas.
+
+58 OCLUSIÓN DE RAMA VENOSA RETINIANA
+- Verificado: Song 2019 (ver arriba).
+- Rogers S et al., Ophthalmology 2010;117:313-9 (16,4 millones; 4,42 y 0,80 por 1.000): de memoria (Song 2019 menciona la estimación previa de 16,4 millones, lo que lo respalda en parte).
+- BVOS 1984 (rejilla; AV 20/40 o peor) y BVOS 1986 (láser sectorial reduce a la mitad la hemorragia vítrea): de memoria.
+- BRAVO (~18 frente a ~7 letras), VIBRANT (52,7 % frente a 26,7 % con ≥15 letras; en la ficha «más de la mitad» y «cerca de una cuarta parte»), SCORE informe 6 (2009): de memoria.
+- «Más de 5 diámetros de disco» como umbral de isquemia en la rama y predominio del cuadrante temporal superior: conocimiento clínico general.
+
+59 OCLUSIÓN DE LA ARTERIA CENTRAL DE LA RETINA
+- Verificado en búsqueda: ensayo TenCRAOS (N Engl J Med 2026, PMID 41604638): tenecteplasa IV ≤4,5 h frente a aspirina, sin mejor recuperación visual a 30 días, más efectos adversos y una hemorragia intracraneal mortal. No vi la lista de autores (se cita como «TenCRAOS Investigators»), ni volumen ni páginas.
+- Verificado: metaanálisis de datos individuales en Stroke 2025 (PMID 40832714), 783 pacientes, mejores resultados cuanto antes la trombólisis. Autores no vistos; se cita por título.
+- No encontré resultados de otros ensayos con alteplasa (THEIA, REVISION); no se mencionan por nombre.
+- Incidencia «1-2 por 100.000 y año»: rango general de memoria (estudios poblacionales de Corea, EE. UU., etc.), sin cita concreta. La estimación de «varios centenares a un millar de casos anuales» en España y Reino Unido es un cálculo propio aproximado a partir de ese rango, y así se indica.
+- Arteritis en torno al 5 % de las OACR (series de Hayreh); infartos cerebrales silentes en «alrededor de una de cada cinco» personas en RM: de memoria.
+- Hayreh 2004 (Exp Eye Res 2004;78:723-36; tolerancia de ~97 min y daño masivo a ~240 min): de memoria.
+- Schrag M et al., JAMA Neurol 2015;72:1148-54 (no cito sus porcentajes en la ficha); Fraser SG, Adams W, Cochrane 2009 CD001989; Schumacher M et al. (EAGLE), Ophthalmology 2010;117:1367-75; Mac Grory B et al., Stroke 2021;52:e282-e294; Hayreh y Zimmerman, Am J Ophthalmol 2005;140:376-91; Biousse V et al., Ophthalmology 2018;125:1597-607: citados de memoria.
+- Proporción de personas con arteria ciliorretiniana: no doy cifra porque no la pude comprobar.
+- «En muchos hospitales de España se valora junto con el código ictus» y «en el Reino Unido se deriva cada vez más a servicios de ictus/AIT»: práctica general, no documentada con una fuente concreta.

@@ -1,0 +1,55 @@
+Encargo 021 — Datos no verificados o verificados solo parcialmente (búsqueda web limitada: 6 consultas; no abrí los textos completos de los artículos)
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology: se cita la 9.ª ed. (Salmon, Elsevier, 2020); no he comprobado si hay una edición posterior.
+- EGS 6.ª ed.: verificado en búsqueda que existe y su referencia (Br J Ophthalmol 2025;109 Suppl 1:1-212, PMID 41026937). No leí el texto: lo que se le atribuye (SLT como alternativa de primera línea, ~6 campos visuales en 2 años, definiciones de cierre angular con ≥180°) procede de ediciones anteriores y conocimiento general; confirmar que se mantiene en la 6.ª.
+- AAO PPP: Gedde SJ et al., POAG PPP Ophthalmology 2021;128:P71-P150 y Primary Angle-Closure Disease PPP Ophthalmology 2021;128:P30-P70: citados de memoria (páginas sin verificar).
+- NICE NG81 (2017, actualizada en 2022, SLT de primera línea): de memoria. La cifra «~2 % de los mayores de 40 con glaucoma crónico de ángulo abierto, casi 10 % en mayores de 75» procede del contexto de NG81, de memoria.
+- Derecho a revisión ocular gratuita del NHS en Inglaterra para mayores de 40 con familiar de primer grado con glaucoma; obligación de comunicar a la DVLA el glaucoma en ambos ojos: de memoria.
+- URL de EyeWiki: se enlaza a la portada (eyewiki.aao.org), no a la página concreta.
+- Fichas inglesas: no hay datos poblacionales propios del Reino Unido salvo la cifra de NICE.
+
+32 COMPLICACIONES DE LAS LENTES INTRAOCULARES
+- Verificado en búsqueda: Pueringer, Hodge, Erie, Am J Ophthalmol 2011 (Olmsted, 14.471 cirugías; riesgo acumulado 0,1/0,1/0,2/0,7/1,7 % a 5/10/15/20/25 años; pseudoexfoliación y laxitud zonular). Páginas 618-23 no verificadas. Rango 0,1-3 % de luxación tardía: de un registro de ClinicalTrials (Graz).
+- Osher RH, J Cataract Refract Surg 2008;34:1699-707 (disfotopsia negativa ~15 % inicial, ~3 % persistente): de memoria.
+- ESCRS Endophthalmitis Study Group, J Cataract Refract Surg 2007;33:978-88 (cefuroxima intracameral, reducción ~5 veces): de memoria.
+- Shen JF et al., Ophthalmology 2020;127:1234-58 (informe AAO, técnicas de fijación sin superioridad clara): de memoria; volumen y páginas sin verificar.
+- Olson RJ et al., Cataract in the Adult Eye PPP, Ophthalmology 2022;129:P1-P126: de memoria.
+- «Unos 30° de rotación anulan la corrección tórica»: regla clásica (≈3,3 % por grado), sin fuente concreta.
+- Frecuencia actual de endoftalmitis en Europa «1 por varios miles»: expresado de forma prudente, sin cifra verificada.
+- Meta OMS 2030 (+30 puntos porcentuales en cobertura eficaz de cirugía de catarata): de memoria (aprobada por la Asamblea Mundial de la Salud en 2021).
+
+33 GLAUCOMA: VISIÓN GENERAL
+- Tham YC et al., Ophthalmology 2014;121:2081-90 (3,54 %; 64,3 M en 2013, 76,0 M en 2020, 111,8 M en 2040): de memoria; cifras muy citadas, no revalidadas.
+- Segovia: verificado en búsqueda (Antón A et al., J Glaucoma 2004;13:371-6; 569 personas de 40-79 años; GPAA 2,1 %, HTO 1,7 %).
+- OMS, Informe mundial sobre la visión 2019: 7,7 millones con discapacidad visual por glaucoma: de memoria.
+- GBD/VLEG Lancet Glob Health 2021;9:e144-60: glaucoma segunda causa de ceguera en ≥50 años, ~3,6 millones de ciegos en 2020: de memoria.
+- «Aproximadamente la mitad sin diagnosticar» en países ricos: dato clásico de estudios de población, sin fuente única citada.
+- Wolfs RC et al., Arch Ophthalmol 1998;116:1640-5 (riesgo ~9 veces en hermanos, Rotterdam): de memoria.
+- EMGT (45 % frente a 62 %; ~10 % menos de riesgo por mmHg): de memoria (Heijl 2002; el dato por mmHg es de Leske 2003, no citado aparte).
+- Jonas JB et al., Lancet 2017;390:2183-93: de memoria.
+- Rango de PIO normal 10-21 mmHg y criterios de derivación (≥30 mmHg preferente; 22-29 normal): convenciones clínicas, no extraídas de una guía concreta española.
+
+34 GLAUCOMA PRIMARIO DE ÁNGULO ABIERTO
+- Verificado en búsqueda: OHTS a 20 años (Kass MA et al., JAMA Ophthalmol 2021;139:558-66; incidencia acumulada 45,6 % global, 49,3 % observación, 41,9 % tratamiento). LiGHT a 6 años (Gazzard G et al., Ophthalmology 2023;130:139-51; 69,8 % sin gotas; progresión 19,6 % frente a 26,8 %).
+- LiGHT a 3 años (Lancet 2019;393:1505-16; 718 personas; 74 % sin gotas): de memoria.
+- Tham 2014 para GPAA (3,05 %; 44 M en 2013, 53 M en 2020, ~80 M en 2040; África ~4,2 %): de memoria.
+- Tielsch JM et al., JAMA 1991;266:369-74 (4-5 veces más en personas negras): de memoria.
+- UKGTS (Garway-Heath, Lancet 2015;385:1295-304; latanoprost redujo a menos de la mitad el deterioro a 2 años, HR ~0,44): de memoria.
+- OHTS 2002 (9,5 % frente a 4,4 % a 5 años; Arch Ophthalmol 2002;120:701-13): de memoria.
+- TAGS (King AJ et al., BMJ 2021;373:n1014; trabeculectomía primaria con PIO más baja y calidad de vida similar a 2 años): de memoria.
+- «Cada 40 micras menos de grosor corneal aumenta claramente el riesgo» (OHTS): formulación prudente; la cifra exacta del cociente de riesgo no se cita.
+- Riesgo de glaucoma con miopía «aproximadamente doble»: metaanálisis (Marcus 2011) no citado; de memoria.
+- Clasificación de Hodapp-Parrish-Anderson (−6 / −12 dB): de memoria.
+- «Un tercio o más de los GPAA en algunas poblaciones europeas y una mayoría en Japón tienen presión normal»: dato general (Tajimi, Baltimore, Rotterdam), sin fuente citada.
+
+35 CIERRE ANGULAR PRIMARIO
+- Verificado en búsqueda: ZAP (889 personas de 50-70 años; a 6 años 2,1 % frente a 4,0 %); seguimiento a 14 años (Yuan Y et al., Ophthalmology 2023;130:786-94; progresión baja también sin tratamiento). El NNT «unas 50» lo he calculado yo a partir de esas cifras (1/0,019); el artículo puede dar otra cifra.
+- He M et al., Lancet 2019;393:1609-18: volumen y páginas de memoria.
+- Tham 2014 para GCAP (0,50 %; Asia ~1,1 %; ~20 M en 2013, >30 M en 2040; ~3/4 en Asia): de memoria.
+- EAGLE (Azuara-Blanco, Lancet 2016;388:1389-97; 419 participantes; mejor calidad de vida, PIO más baja, coste-efectivo a 3 años): de memoria.
+- ANA-LIDA (Baskaran M et al., Ophthalmology 2022;129:147-58): de memoria; referencia completa sin verificar.
+- Foster PJ et al., Br J Ophthalmol 2002;86:238-42 (clasificación ISGEO): de memoria.
+- Sun X et al., Prog Retin Eye Res 2017;57:26-45: de memoria.
+- Pandit RJ, Taylor R, Diabet Med 2000;17:693-9 (riesgo muy bajo de cierre agudo tras dilatación con tropicamida): de memoria; en el texto no se da cifra.
+- Ausencia de estudios de población españoles o británicos recientes con gonioscopia: no lo he comprobado de forma exhaustiva.

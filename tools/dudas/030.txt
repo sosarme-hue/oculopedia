@@ -1,0 +1,41 @@
+Encargo 030 — Datos no verificados o verificados solo parcialmente (6 búsquedas web; solo vi resúmenes y fichas de resultados, no los textos completos)
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology: se cita la 9.ª ed. (Salmon, Elsevier, 2020). No he comprobado si hay una 10.ª edición vigente.
+- AAO PPP «Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration»: verificada la referencia (Kim SJ et al., Ophthalmology 2025;132(4):P163-P196, doi:10.1016/j.ophtha.2024.12.023), pero no leí su contenido; las recomendaciones atribuidas (no tratar empalizada asintomática, 20-30 % de empalizada en DR regmatógeno) proceden de ediciones previas y de conocimiento general.
+- URL de EyeWiki (X-Linked Retinoschisis, Degenerative Retinoschisis, Endophthalmitis): supuestas por el patrón del sitio, no comprobadas.
+- College of Optometrists CMG: se enlaza a la página general de CMG; URL concreta de cada guía no comprobada.
+
+68 RETINOSQUISIS
+- Verificado en búsqueda: Copenhagen City Eye Study (Buch, Vinding, Nielsen, Ophthalmology 2007;114:751-5): prevalencia 3,9 % (60-80 años), sin asociación con sexo ni edad, cuadrante inferotemporal más afectado, un único DR sintomático progresivo tras cirugía de catarata a los 14 años.
+- Verificado en búsqueda: LIGHTHOUSE/ATSN-201 (NCT05878860): fase pivotal iniciada en 2026 (primer paciente junio 2026), ~76 pacientes desde los 6 años, resultados previstos 1.er semestre 2028; cierre de esquisis foveal en 4/6 ojos tratados frente a 0/3 controles en datos intermedios (no cito estas cifras). 30.000-35.000 varones afectados EE. UU.+UE (cifra de notas de prensa de la empresa).
+- Prevalencia de XLRS 1/5.000-1/25.000: cifra clásica de revisiones, de memoria.
+- Byer NE, Ophthalmology 1986;93:1127-37; Molday RS et al., Prog Retin Eye Res 2012;31:195-212; Sikkink SK et al., J Med Genet 2007;44:225-32: citados de memoria (volumen y páginas sin verificar).
+- Agudeza visual típica 0,2-0,5, ERG electronegativo, efecto de inhibidores de la anhidrasa carbónica (pequeño e inconstante): conocimiento general sin fuente concreta verificada.
+- No hay datos poblacionales de España ni del Reino Unido.
+
+69 DEGENERACIÓN EN EMPALIZADA
+- Prevalencia 6-10 %, bilateralidad en un tercio a la mitad, 20-30 % de los DR regmatógenos: cifras clásicas (Byer 1979; Straatsma), de memoria. El estudio de autopsia de Straatsma se menciona sin año ni referencia porque no pude confirmar la cita.
+- Byer NE, Ophthalmology 1989;96:1396-1402 («más de 400 personas, seguimiento medio de unos diez años, DR en menos del 1 %»): de memoria; cifras exactas no verificadas.
+- Byer NE, Surv Ophthalmol 1979;23:213-48; Wilkinson CP, Cochrane 2014 CD003170 (sin ensayos clínicos); Mitry D et al., Br J Ophthalmol 2010;94:678-84 (incidencia de DR 6-18/100.000/año); Holden BA et al., Ophthalmology 2016;123:1036-42 (casi la mitad de la población miope en 2050): de memoria.
+- Cicatriz del láser firme en unas dos semanas: conocimiento general.
+
+70 ENDOFTALMITIS
+- Verificado en búsqueda: ensayo ESCRS 0,33 % frente a 0,07 % con cefuroxima intracameral (≈5 veces); resumen de las guías ESCRS: 0,3-1,2 % antes y 0,014-0,08 % después de la cefuroxima intracameral (Francia, España, Sudáfrica, registro sueco). Documento ESCRS «2018 updated» en escrs.org (URL vista en la búsqueda). No encontré una actualización de 2024.
+- Verificado en búsqueda: García-Sáenz MC et al., Arch Soc Esp Oftalmol 2010;85(8):263-7 (Hospital Fundación Alcorcón, 11 años, 0,48 % antes frente a 0,056 % después, RR 0,12, reducción casi 9 veces). No vi el título exacto del artículo, por eso se cita con descripción entre paréntesis.
+- ESCRS 2007: «más de 16.000 pacientes en nueve países» (en la ficha española, «incluido España»): de memoria. Autores de la guía ESCRS (Barry, Cordovés, Gardner): de memoria.
+- EVS (Arch Ophthalmol 1995;113:1479-96): 420 pacientes, 33 % frente a 11 % de AV ≥20/40 con vitrectomía inmediata en percepción de luz, ~53 % con AV ≥20/40 global, ~1 de cada 7 con visión muy baja, ~1/4 con poco dolor: de memoria.
+- Incidencia tras inyección intravítrea («1 cada varios miles»): expresada de forma deliberadamente vaga; no verificada.
+- Cultivos positivos en ~2/3: de memoria.
+- Speaker & Menikoff, Ophthalmology 1991;98:1769-75; Pappas PG et al. (IDSA candidiasis 2016), Clin Infect Dis 2016;62:e1-50; Witkin AJ et al. (HORV), Ophthalmology 2017;124:583-95: de memoria.
+- Afirmación del Reino Unido (RCOphth anima a auditar las tasas de endoftalmitis): general, sin documento concreto citado.
+
+71 UVEÍTIS: VISIÓN GENERAL
+- Verificado en búsqueda: UveCAM (García-Aparicio et al., Ophthalmic Epidemiol 2021): 389 casos, prevalencia 58,7 (IC 95 % 53,0-64,9), edad media 47 años, 57,8 % mujeres, predominio anterior; idiopática la más prevalente en adultos y autoinmune en niños. La unidad «por 100.000 habitantes» la deduzco (el resumen no la mostraba). No cito volumen ni páginas.
+- Incidencia 17-52/100.000/año y prevalencia 38-714/100.000 (Tsirouki et al., Ocul Immunol Inflamm 2018;26:2-16): de memoria.
+- ~10 % de la ceguera en países occidentales (Suttorp-Schulten & Rothova, Br J Ophthalmol 1996;80:844-8): de memoria.
+- Jabs DA et al., SUN 2005 (Am J Ophthalmol 2005;140:509-16) y criterios SUN 2021 (Am J Ophthalmol 2021;228:96-105, 25 uveítis): de memoria (volumen y páginas de 2021 sin verificar).
+- VISUAL I (NEJM 2016;375:932-43), VISUAL II (Lancet 2016;388:1183-92), SYCAMORE (NEJM 2017;376:1637-46), FAST (JAMA 2019;322:936-45), POINT (Ophthalmology 2019;126:283-95), MUST 7 años (JAMA 2017;317:1993-2005): de memoria.
+- Adalimumab como único biológico con indicación en uveítis en la UE: de memoria (ficha técnica EMA no consultada en esta sesión).
+- NICE TA460 (adalimumab y dexametasona en uveítis no infecciosa, 2017): de memoria; URL supuesta. No cito la TA pediátrica porque no recuerdo su número con seguridad.
+- «Un tercio o más idiopáticas», proporción de cada tipo anatómico, cirugía de catarata tras ≥3 meses sin inflamación: conocimiento general.

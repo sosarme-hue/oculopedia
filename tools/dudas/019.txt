@@ -1,0 +1,43 @@
+Encargo 019 — Datos no verificados o verificados solo parcialmente (8 búsquedas web, 2 por ficha; no abrí los artículos completos, solo resúmenes de búsqueda)
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology: se cita la 9.ª ed. (Salmon, Elsevier, 2020). No he comprobado si hay una 10.ª edición vigente.
+- AAO BCCS y PPP citados como «edición vigente» (Pediatric Eye Evaluations PPP sin año); Cataract in the Adult Eye PPP citado como Ophthalmology 2022;129:P1-P126 y Dry Eye Syndrome PPP como Ophthalmology 2019;126:P286-P334, de memoria.
+- Extensión: cuerpo sin fuentes entre 2.448 y 2.496 palabras en las ES (check.py cuenta 2.674-2.748 con fuentes). Enlaces internos limitados a 17-18 por ficha.
+
+24 PENFIGOIDE OCULAR DE MEMBRANAS MUCOSAS
+- Verificado en búsqueda: Radford CF et al., Eye 2012 (BOSU): 0,8/millón/año, 61 % de las conjuntivitis cicatriciales; 0,2/millón SJS/NET y 0,2/millón otras causas; posible infraestimación. Volumen y páginas (26:1199-208) y lista de autores, de memoria.
+- Verificado: guía europea S3 de la EADV, Part II (Rashid H et al.), JEADV 2021;35:1926-48, doi 10.1111/jdv.17395. La Part I se cita sin páginas. No vi las recomendaciones oculares concretas (fármacos, escalones): la tabla de tratamiento escalonado se basa en el consenso de 2002 y en conocimiento general.
+- Incidencias de ~1/millón en Francia y Alemania (1,13 y 0,87 por millón en revisiones): fuente secundaria; atribución exacta de los estudios originales no comprobada.
+- Edad media 65-70 años, ligero predominio femenino, HLA-DQB1*03:01, asociación anti-laminina 332 con cáncer, positividad de la IFD en «la mitad o dos tercios» de los casos solo oculares: conocimiento general, sin fuente concreta verificada.
+- Williams GP et al., Eye 2011;25:1207-18; Ong HS et al., Ophthalmology 2018;125:496-504; Foster CS, Trans Am Ophthalmol Soc 1986;84:527-663; Mondino BJ, Brown SI, Ophthalmology 1981;88:95-100; Chan LS et al., Arch Dermatol 2002;138:370-9: citados de memoria (volúmenes y páginas sin verificar).
+- URL de EyeWiki «Ocular_Mucous_Membrane_Pemphigoid»: supuesta por el patrón, no comprobada.
+
+25 SÍNDROME DE SJÖGREN Y EL OJO
+- Verificado en búsqueda: EPISER2016 (Narváez J et al., Sci Rep 2020): 4.916 adultos, 78 municipios, Sjögren primario 0,25 % (IC 95 % 0,15-0,43), total 0,33 % (0,21-0,53), ~125.000 casos, ~la mitad sin diagnóstico previo. Número de artículo (10:10627) y orden de autores, de memoria.
+- Verificado: ianalumab, designación Breakthrough Therapy de la FDA (nota de Novartis, 16 de enero de 2026), ensayos NEPTUNUS-1 y -2. No encontré aprobación FDA/EMA hasta marzo de 2026 aprox.; la ficha dice «no consta su aprobación en Europa ni en España» (no comprobado para los meses posteriores a marzo de 2026).
+- Criterios ACR/EULAR 2016 (puntuación, umbrales, exclusiones): de memoria; Shiboski CH et al., Ann Rheum Dis 2017;76:9-16.
+- Relación mujer/hombre 9:1, manifestaciones extraglandulares en un tercio a la mitad, riesgo de linfoma ~5 % de por vida y factores predictores: conocimiento general sin fuente concreta verificada.
+- Término «enfermedad de Sjögren» preferido desde 2023: de memoria.
+- Ramos-Casals M et al., Ann Rheum Dis 2020;79:3-18 (EULAR); Gottenberg JE et al., JAMA 2014;312:249-58 (JOQUER); Bowman SJ et al., Arthritis Rheumatol 2017;69:1440-50 (TRACTISS); Devauchelle-Pensec V et al., Ann Intern Med 2014;160:233-42 (TEARS); Mariette X, Criswell LA, NEJM 2018;378:931-9; Price EJ et al., Rheumatology 2017;56(10) (guía BSR, sin páginas): todos de memoria.
+- No cito ninguna guía de la Sociedad Española de Reumatología concreta (enlace genérico a ser.es).
+
+26 CATARATA RELACIONADA CON LA EDAD
+- Verificado en búsqueda: VLEG/GBD 2020 (Lancet Glob Health 2021): >15 millones de ciegos por catarata ≥50 años (~45 % de 33,6 millones) y ~79 millones con DV moderada-grave (algunas fuentes dan 78). Volumen y páginas (9:e144-60), de memoria.
+- España: «unos 400.000 operaciones al año» procede de una página de la Comunidad de Madrid (sin fecha clara) y «536.254 procedimientos sobre cristalino y cataratas en el SNS en 2017» de Statista (no vi la fuente primaria del Ministerio). En la ficha se redactan de forma prudente y no se citan en Fuentes. No encontré una cifra oficial actualizada.
+- Reino Unido: «varios cientos de miles de operaciones al año» (ficha EN) sin cifra verificada.
+- Meta OMS/AMA 2021 de +30 puntos porcentuales en cobertura eficaz de cirugía de catarata para 2030: de memoria.
+- NICE NG77 (2017): «no restringir por agudeza visual» y mismos criterios para el segundo ojo, de memoria.
+- Rotura de cápsula posterior «1-2 %» en auditorías NOD; resultados visuales «0,5 (6/12) o mejor en la gran mayoría»; endoftalmitis «<1/1.000» con cefuroxima y reducción «unas cinco veces» (estudio ESCRS 2007, J Cataract Refract Surg 33:978-88): de memoria.
+- FACT (Day AC et al., Lancet 2020;395:212-24), Cochrane antioxidantes (Mathew MC et al., 2012, CD004567), AREDS2 informe 4 (JAMA Ophthalmol 2013;131:843-50), Asbell PA et al., Lancet 2005;365:599-609: de memoria.
+- Requisito de conducción en España (AV binocular ≥0,5, RD 818/2009, anexo IV) y DVLA (6/12 binocular más campo visual): de memoria; URL de la guía DVLA supuesta.
+- Asociación de la cirugía con menos caídas, fracturas de cadera y accidentes: estudios observacionales no citados de forma concreta.
+
+27 CATARATA CONGÉNITA E INFANTIL
+- Verificado en búsqueda: incidencia 2,49/10.000 en el primer año (Rahi; la búsqueda la atribuía a su tesis de 1998). La cita en IOVS 2001;42:1444-8 (Rahi y Dezateux) y el dato «algo mayor hasta los 15 años» son de memoria.
+- Verificado: metaanálisis Wu et al., Sci Rep 2016 (PMID 27334676), prevalencia 4,24/10.000. Número de artículo 6:28564, de memoria.
+- Verificado: IATS 10 años, glaucoma 22 % y glaucoma + sospecha 40 %, sin diferencias entre grupos (Freedman SF et al., JAMA Ophthalmol 2021); páginas (139:165-73) y título exacto, de memoria. Lambert SR et al., JAMA Ophthalmol 2020;138(4):365-72 (título verificado); resultado «agudeza visual similar» a 10,5 años, de memoria (no lo vi en la búsqueda).
+- IATS 4,5 años (Lambert SR et al., JAMA Ophthalmol 2014;132:676-82), Solebo AL et al., Br J Ophthalmol 2015;99:1471-6 (IoLunder2), Birch EE, Stager DR, IOVS 1996;37:1532-8: de memoria.
+- Momentos óptimos de cirugía (4-6 semanas unilateral, 8-10 semanas bilateral), no implantar LIO por debajo de 6-7 meses, nistagmo a los 2-3 meses, mitad unilaterales/mitad bilaterales (eliminado): conocimiento general.
+- PrevInfad (reflejo rojo en recién nacido y revisiones del primer año) y NIPE (72 horas y 6-8 semanas): de memoria; URL de NIPE supuesta.
+- Afirmación de que el síndrome de rubéola congénita es hoy excepcional en España: conocimiento general, sin cifra.

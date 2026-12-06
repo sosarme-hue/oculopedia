@@ -1,0 +1,43 @@
+Encargo 020 — Datos no verificados o verificados solo parcialmente (búsqueda web limitada: 4 consultas; no abrí PubMed ni los textos originales)
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology: se cita la 9.ª ed. (Salmon, Elsevier, 2020). No he comprobado si hay una edición posterior vigente.
+- AAO Cataract in the Adult Eye PPP: citado como Miller KM et al., Ophthalmology 2022;129:P1-P126 (de memoria); la URL de la AAO («cataract-in-adult-eye-ppp-2021-in-press») no está comprobada.
+- EyeWiki (Traumatic Cataract, Steroid-Induced Cataract, Ectopia Lentis, Posterior Capsular Opacification): URL supuestas por el patrón habitual, no comprobadas.
+- NICE NG77 (2017): citada como referencia general de catarata; no he comprobado si se ha actualizado ni si trata la opacificación capsular.
+- No hay cifras poblacionales españolas ni británicas para ninguna de las cuatro enfermedades; las fichas lo dicen.
+
+28 CATARATA TRAUMÁTICA
+- Négrel y Thylefors, Ophthalmic Epidemiol 1998;5:143-69 (55 millones de lesiones/año, ~200.000 globos abiertos, 1,6 millones de ciegos, ~19 millones con ceguera o baja visión unilateral): de memoria.
+- Kuhn F et al., Ophthalmology 1996;103:240-3 (BETT) y Kuhn F et al., Ophthalmol Clin North Am 2002;15:163-5 (OTS): de memoria.
+- Zhang Y et al., Br J Ophthalmol 2010;94:111-4 (4.795 ojos, rotura del cristalino no fue factor de riesgo): visto en la búsqueda (título y revista), autores completos y páginas de memoria.
+- Ahmed Y et al., Eye 2012;26:212-7 (revisión de endoftalmitis tras globo abierto): la búsqueda mostró el artículo de Eye, pero año, volumen y páginas son de memoria.
+- Afirmación de que la catarata traumática es causa importante de ceguera unilateral infantil en países de ingresos bajos: conocimiento general, sin fuente concreta.
+- RCOphth «Ophthalmic Services Guidance: Emergency eye care»: título y existencia no comprobados; se enlaza a la página general del RCOphth.
+- Norma EN 166 de protección ocular: conocimiento general.
+
+29 CATARATA POR FÁRMACOS Y OTRAS CAUSAS SECUNDARIAS
+- Verificado en búsqueda: RD 1029/2022, de 20 de diciembre (BOE-A-2022-21682), transpone la Directiva 2013/59/Euratom; límite en cristalino de 100 mSv en cinco años consecutivos con máximo de 50 mSv en un año; aplicación efectiva desde el 22 de junio de 2024 (según presentación del CSN; no leí el articulado del BOE). La URL del BOE está construida con el identificador, no abierta.
+- Cumming RG et al., NEJM 1997;337:8-14 (Blue Mountains, corticoides inhalados): de memoria.
+- MEAD (Boyer DS et al., Ophthalmology 2014;121:1904-14): cifras de «cerca de dos tercios frente a una quinta parte» con catarata a 3 años en ojos fáquicos, de memoria (recuerdo ~68 % frente a ~20 %).
+- ICRP Publication 118 (2012), umbral ~0,5 Gy: de memoria.
+- Reino Unido: Ionising Radiations Regulations 2017 con límite anual de 20 mSv para el cristalino: de memoria; URL del HSE no comprobada.
+- «La mayoría de los mayores de 50 años desarrollan catarata nuclear en los dos años siguientes a una vitrectomía»: dato clásico de series, sin fuente concreta citada.
+- Recomendación de tener la uveítis inactiva unos tres meses antes de la cirugía: práctica habitual, sin fuente concreta.
+- Asociaciones de catarata con fenotiazinas, amiodarona, mióticos, busulfán, estatinas y alopurinol: conocimiento de libro de texto, sin fuente concreta.
+
+30 SUBLUXACIÓN Y LUXACIÓN DEL CRISTALINO
+- Verificado en búsqueda: Fuchs J, Rosenberg T, Acta Ophthalmol Scand 1998;76(1):20-6 (396 casos, 6,4/100.000, diagnóstico en el 69 %; Marfan 68,2 %, ectopia del cristalino y de la pupila 21,2 %, ectopia simple 8,0 %).
+- Verificado en búsqueda: serie danesa de 72 pacientes operados con Marfan en el 47,2 % (J Cataract Refract Surg, 2022); el primer autor (Rasul) y el año vienen de los resultados de búsqueda; no tengo volumen ni páginas.
+- Prevalencia del síndrome de Marfan (1/5.000-10.000) y «más de la mitad con ectopia del cristalino»: cifras clásicas de memoria.
+- Loeys BL et al., J Med Genet 2010;47:476-85 (criterios de Gante revisados); Morris AA et al., J Inherit Metab Dis 2017;40:49-74 (guía de homocistinuria por déficit de CBS); Yamane S et al., Ophthalmology 2017;124:1136-42: de memoria.
+- Inclusión de la homocistinuria en el cribado neonatal: redactado de forma genérica («donde esté incluido») porque no comprobé qué comunidades autónomas la incluyen.
+- Genes de Weill-Marchesani (ADAMTS10, FBN1) y de ectopia simple (ADAMTSL4): de memoria.
+
+31 OPACIFICACIÓN DE LA CÁPSULA POSTERIOR
+- Verificado en búsqueda: Ursell PG et al., Eye 2018 (estudio británico de vida real, ≥65 años, siete centros; capsulotomía YAG a 3 años del 2,4 % con AcrySof, 4,4 % con otras hidrófobas y 10,9 % con hidrófilas). Volumen y páginas (32:1579-89) y la lista de autores de memoria.
+- Schaumberg DA et al., Ophthalmology 1998;105:1213-21 (11,8 %, 20,7 % y 28,4 % a 1, 3 y 5 años): de memoria.
+- Findl O et al., Cochrane 2010 CD003738 (borde cuadrado reduce la opacificación): de memoria.
+- Plager DA et al., Am J Ophthalmol 2014;158:892-8 (IATS, reintervenciones por opacidades del eje visual más frecuentes con lente): de memoria.
+- Factores de mayor riesgo de desprendimiento de retina tras YAG (miopía, juventud, sexo masculino): conocimiento general, sin fuente concreta.
+- Ficha inglesa: «en el Reino Unido muchos optometristas comunitarios derivan directamente para capsulotomía YAG»: práctica habitual, sin fuente concreta.

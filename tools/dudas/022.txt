@@ -1,0 +1,46 @@
+Encargo 022 — Datos no verificados o verificados solo parcialmente (búsqueda web limitada: 4 consultas)
+
+GENERAL (las cuatro fichas)
+- Verificado: EGS Terminology and Guidelines for Glaucoma, 6.ª ed., Br J Ophthalmol 2025;109(Suppl 1):1-212 (Pazos M, Traverso CE, Viswanathan A, et al.; doi 10.1136/bjophthalmol-2025-egsguidelines). No he leído el texto completo: las afirmaciones sobre su contenido (clasificación del cierre angular, NTG como parte del espectro del GPAA, glaucoma pseudoexfoliativo como secundario de ángulo abierto) se basan en ediciones previas y no se han cotejado con la 6.ª.
+- AAO PPP 2020 (publicados en Ophthalmology 2021;128): Primary Angle-Closure Disease P30-P70, POAG P71-P150, POAG Suspect P151-P192; páginas citadas de memoria. Primer autor «Gedde SJ» supuesto para los tres.
+- NICE NG81 «2017, actualizada en 2022»: de memoria (incluida la recomendación de SLT de primera línea en HTO y GCAA y el umbral de derivación/tratamiento de 24 mmHg).
+- Kanski's Clinical Ophthalmology 9.ª ed. (2020): no he comprobado si hay una edición posterior.
+- URL de EyeWiki (Acute_Angle_Closure_Glaucoma, Normal_Tension_Glaucoma, Pseudoexfoliation_Glaucoma) supuestas por el patrón, no abiertas.
+- Tham YC et al., Ophthalmology 2014;121:2081-90: 64,3 M (2013) y 111,8 M (2040) de memoria; cifras de GPAC (unos 20 M en 2013, >30 M en 2040; >3/4 en Asia) de memoria y redondeadas.
+
+36 GLAUCOMA AGUDO DE ÁNGULO CERRADO
+- Incidencia europea «2-4 por 100.000/año»: basada en resúmenes de búsqueda (series de Croacia 2,9 y 4,1/100.000; un artículo de BJO que cita 3-4/100.000; estudio escocés 2011-2012 «en línea con datos europeos», sin cifra vista). La mención de Finlandia es de memoria.
+- Seah SK et al., Arch Ophthalmol 1997;115:1436-40 (12,2/100.000 en ≥30 años, Singapur): de memoria.
+- EAGLE (Azuara-Blanco, Lancet 2016;388:1389-97; 419 participantes ≥50 años, PIO ≥30 o GPAC): de memoria.
+- ZAP (He M, Lancet 2019;393:1609-18; 889 participantes 50-70 años; ~8 vs ~4 por 1.000 ojos-año): de memoria; cifras redondeadas.
+- «40-80 % de ojos adelfos con crisis sin tratamiento», «1 de cada 10 ciegos y la mitad con glaucoma crónico tras la crisis» (series asiáticas), riesgo de crisis por dilatación «1 por varios miles» y predominio femenino 2-3 veces: conocimiento clásico sin fuente concreta comprobada.
+- Sun X et al., Prog Retin Eye Res 2017;57:26-45: de memoria.
+- Frase en la versión inglesa sobre datos del Reino Unido («similares a otros datos europeos»): apoyada solo en el resumen del estudio escocés.
+
+37 HIPERTENSIÓN OCULAR
+- Verificado: OHTS a 20 años (Kass MA, JAMA Ophthalmol 2021, doi 10.1001/jamaophthalmol.2021.0341): 45,6 % (49,3 % observación, 41,9 % medicación), pérdida de campo 25,2 %, terciles 31,7/47,6/59,8 %, 55,2 % en afroamericanos frente a 42,7 %; 1.636 participantes. Volumen y páginas (139:558-66) de memoria.
+- OHTS 2002 (Arch Ophthalmol 120:701-13): 9,5 % frente a 4,4 % a 5 años y reducción media de PIO 22,5 %: de memoria.
+- «El OHTS mostró que retrasar el tratamiento no empeoraba de forma relevante la visión de la mayoría» y «a los 20 años solo una pequeña proporción tenía pérdida visual»: interpretación prudente de los resultados de la fase 2 y a 20 años; no he comprobado las cifras de discapacidad visual.
+- EGPS (Miglior, Ophthalmology 2005;112:366-75) y calculadora OHTS-EGPS (Ophthalmology 2007;114:10-9): de memoria. Umbral de grosor corneal «unas 555 micras»: de memoria.
+- Prevalencia de HTO 4-10 % en >40 años (AAO PPP): de memoria.
+- LiGHT (Gazzard, Lancet 2019;393:1505-16; 718 participantes; 74,2 % sin colirios a 3 años): de memoria.
+- «Hasta un tercio de la población eleva la presión con corticoides»: clásico (Armaly/Becker), sin fuente concreta citada.
+- No hay datos poblacionales españoles específicos de HTO; la ficha lo dice.
+
+38 GLAUCOMA DE TENSIÓN NORMAL
+- CNTGS (Am J Ophthalmol 1998;126:487-97 y 498-505): 12 % frente a 35 % de progresión con reducción del 30 %: de memoria.
+- Anderson DR et al., Ophthalmology 2001;108:247-53 (historia natural, ~50 % progresa en 5 años) y Drance S et al., Am J Ophthalmol 2001;131:699-708 (factores: sexo femenino, migraña, hemorragias del disco): de memoria.
+- LoGTS (Krupin, Am J Ophthalmol 2011;151:671-81): menos progresión con brimonidina que timolol (9,1 % frente a 39,2 %, cifras no puestas en la ficha): de memoria.
+- Tajimi (Iwase, Ophthalmology 2004;111:1641-8): 3,9 % de GPAA y >90 % con PIO ≤21: de memoria.
+- Segovia (Antón A et al., J Glaucoma 2004;13:371-6): prevalencia 2,1 % de GPAA en 40-79 años: de memoria.
+- «Entre un tercio y la mitad de los GPAA recién detectados en Europa/Norteamérica con PIO <22 mmHg»: estimación de varios estudios de población recordada, sin fuente concreta.
+- Killer HE, Pircher A, Eye 2018;32:924-30: de memoria.
+- Genes OPTN y TBK1, asociación con apnea del sueño, hipotensión nocturna y presión del LCR: conocimiento general sin fuente concreta comprobada.
+- Ensayos en curso de nicotinamida en glaucoma: sé que existen, no he comprobado nombres ni resultados (la ficha no da detalles).
+
+39 GLAUCOMA PSEUDOEXFOLIATIVO
+- Verificado: Salnés (Viso E, Rodríguez-Ares MT, Gude F, Ophthalmic Epidemiol 2010): 6,5 % (IC 4,9-8,1) en ≥40 años, 619 participantes, 8,0 % hombres y 5,4 % mujeres (no significativo), sin casos de 40 a 60 años, más glaucoma con PXF. Volumen y páginas (17:118-24) de memoria. Navarra (residencias, 2003): prevalencia menor, sin cifra.
+- Thorleifsson G, Science 2007;317:1397-400 (LOXL1); Ritch R, Schlötzer-Schrehardt U, Surv Ophthalmol 2001;45:265-315; Schlötzer-Schrehardt U, Naumann GO, Am J Ophthalmol 2006;141:921-37; Leske MC (EMGT), Arch Ophthalmol 2003;121:48-56 (PXF como factor que duplica el riesgo de progresión): de memoria.
+- «Decenas de millones de personas en el mundo», reparto geográfico (alta en Escandinavia, Mediterráneo, Oriente Medio; baja en población africana, china y japonesa), CACNA1A, asociaciones con café/folato y con enfermedad cardiovascular: conocimiento general sin fuente concreta comprobada.
+- No he incluido cifras de conversión del síndrome a glaucoma (se dice «varias veces mayor») por no poder comprobarlas.
+- He evitado afirmar que LiGHT incluyera glaucoma pseudoexfoliativo (no lo pude comprobar).

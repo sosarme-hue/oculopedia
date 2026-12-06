@@ -1,0 +1,47 @@
+Encargo 025 — Datos no verificados o verificados solo parcialmente (búsqueda web limitada: 6 consultas; no abrí los artículos completos)
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology: se cita la 10.ª ed. (Salmon, Elsevier, 2024), igual que otras fichas del proyecto; no he comprobado el año exacto de esa edición.
+- AAO Preferred Practice Patterns de retina (Idiopathic Macular Hole PPP y Idiopathic Epiretinal Membrane and Vitreomacular Traction PPP, Flaxel CJ et al., Ophthalmology 2020;127(2):P184-P222 y P145-P183): citados de memoria; no comprobé si hay una edición posterior a la de 2019 ni las páginas exactas. Se enlaza a la página general de PPP de la AAO.
+- URL de EyeWiki (Macular_Hole, Epiretinal_Membrane, Central_Serous_Chorioretinopathy, Cystoid_Macular_Edema): supuestas por el patrón habitual, no abiertas.
+- No hay datos poblacionales españoles ni británicos de incidencia o prevalencia para ninguna de las cuatro enfermedades; las fichas lo dicen. La estimación de 3.500-4.000 agujeros maculares nuevos al año en España es un cálculo propio (8/100.000 x ~49 millones), señalado como orientativo.
+- Se recortaron los enlaces internos a 18 por ficha (límite de la guía).
+
+48 AGUJERO MACULAR
+- Verificado en búsqueda: PIMS (Pasu S et al., JAMA Ophthalmol 2020, doi 10.1001/jamaophthalmol.2020.0987; agujeros ≥400 µm, cara abajo ≥8 h/día durante 5 días frente a cara al frente). No vi las tasas de cierre del artículo; el texto solo dice que la postura boca abajo aumentó el cierre. Volumen y páginas (138(5):525-31) de memoria.
+- Verificado en búsqueda: retirada de la autorización de Jetrea (ocriplasmina) en la UE el 30 de agosto de 2023, a petición de Inceptua AB, por motivos comerciales (EMA).
+- McCannel CA et al., Ophthalmology 2009;116:1366-9 (≈7,8-8 por 100.000/año, más en mujeres): de memoria.
+- Prevalencia «1 a 3 por 1.000» (Baltimore, Beaver Dam, Blue Mountains) y afectación del otro ojo ≈10 %: de memoria, expresado de forma aproximada.
+- Resolución espontánea de la tracción/estadio 1 «en alrededor de la mitad»: cifra clásica aproximada, sin fuente concreta verificada.
+- Gass 1995 (Am J Ophthalmol 119:752-9), Duker 2013 (Ophthalmology 120:2611-9), Kelly y Wendel 1991 (Arch Ophthalmol 109:654-9), FILMS (Lois N, IOVS 2011;52:1586-92), Michalewska 2010 (Ophthalmology 117:2018-25), MIVI-TRUST (Stalmans P, NEJM 2012;367:606-15; cierre ~40 % frente a ~11 %): de memoria.
+- Steel DH et al., Eye 2021;35:316-25 (cohorte BEAVRS) y la afirmación de que el cierre baja por encima de ~500 µm: de memoria; referencia y punto de corte sin verificar (expresado de forma prudente).
+- Vitreólisis neumática «resultados modestos» (protocolo AG de la DRCR Retina Network): no citado como fuente; afirmación genérica.
+
+49 MEMBRANA EPIRRETINIANA
+- Xiao W et al., BMJ Open 2017;7:e014644 (prevalencia agrupada ≈9,1 %; celofán ≈6,5 %, fibrosis ≈2,6 %): de memoria; subcifras sin verificar.
+- Klein R et al., Trans Am Ophthalmol Soc 1994 (Beaver Dam 11,8 %) y Mitchell P et al., Ophthalmology 1997 (Blue Mountains 7 %): de memoria.
+- Bilateralidad 20-30 % y mejoría visual en «siete u ocho de cada diez», ganancia media de 2-3 líneas: rangos clásicos de las series, sin fuente concreta verificada.
+- Govetto A et al., Am J Ophthalmol 2017;175:99-113 y Fung AT et al., Clin Exp Ophthalmol 2021;49:289-308: de memoria (la segunda, con dudas sobre volumen y páginas).
+- Verificado en búsqueda: riesgo relativo 5,60 de edema macular tras catarata con membrana epirretiniana previa (Chu CJ et al., Ophthalmology 2016;123(2):316-23).
+- Ficha inglesa: «the College of Optometrists publishes Clinical Management Guidelines that cover this condition» — no comprobé que exista una CMG específica de membrana epirretiniana.
+
+50 CORIORRETINOPATÍA SEROSA CENTRAL
+- Verificado en búsqueda: guía de Feenstra HMA et al., Prog Retin Eye Res 2024, vol. 101 (observación 3-4 meses en la aguda; PDT a media dosis/fluencia de elección en la crónica; escasez de verteporfina). El número de artículo 101236 es de memoria.
+- Verificado en búsqueda: SPECTRA, van Rijssen TJ et al., Am J Ophthalmol 2022;233:101-10, doi 10.1016/j.ajo.2021.06.020. No vi las cifras primarias; el texto dice solo que la PDT fue claramente superior a la eplerenona.
+- Kitzmann AS et al., Ophthalmology 2008;115:169-73 (9,9/100.000 hombres; 1,7/100.000 mujeres): de memoria.
+- PLACE (van Dijk EHC et al., Ophthalmology 2018;125:1547-55; 67,2 % frente a 28,8 %) y VICI (Lotery A et al., Lancet 2020;395:294-303): de memoria.
+- Chhablani J et al., Ophthalmol Retina 2020;4(11):1043-6 (clasificación simple/compleja): de memoria; revista y páginas sin verificar.
+- Haimovici R et al., Ophthalmology 2004;111:244-9 y van Rijssen TJ et al., Prog Retin Eye Res 2019;73:100770: de memoria.
+- Proporción hombre/mujer ≈6:1, recidivas «un tercio a la mitad», asociaciones con apnea del sueño, H. pylori, CFH/ARMS2: conocimiento general sin fuente concreta verificada.
+- Uso de la verteporfina fuera de ficha técnica en España y Reino Unido: deducido de sus indicaciones autorizadas (DMAE, neovascularización miópica); no comprobé la ficha técnica en CIMA (el enlace va a la página general de CIMA).
+
+51 EDEMA MACULAR QUÍSTICO
+- Verificado en búsqueda: Chu CJ et al., Ophthalmology 2016;123(2):316-23 (81.984 ojos, 8 centros británicos, 1,17 % sin factores de riesgo; RR 5,60 con membrana epirretiniana; análogos de prostaglandinas sin aumento de riesgo demostrado).
+- Verificado en búsqueda: MERIT, Acharya NR et al., Ophthalmology 2023;130(9):914-23 (reducción del grosor central a las 12 semanas 35 % dexametasona, 22 % ranibizumab, 11 % metotrexato).
+- POINT (Thorne JE et al., Ophthalmology 2019;126:283-95): de memoria; el texto da solo el resultado cualitativo.
+- ESCRS PREMED informes 1 y 2 (Wielders LHP et al., J Cataract Refract Surg 2018;44:429-39 y 836-47): de memoria.
+- Lardenoye CW et al., Ophthalmology 2006;113:1446-9 (edema macular en ~un tercio de las uveítis): de memoria.
+- Cochrane de Sivaprasad S et al. 2012 (CD004239): de memoria.
+- Edema angiográfico del 20-30 % tras catarata y aparición a las 4-12 semanas: rangos clásicos sin fuente concreta verificada.
+- Recomendación de OCT a los 3-4 meses de iniciar fingolimod: basada en la ficha técnica que recuerdo, no comprobada en CIMA.
+- AAO Cataract in the Adult Eye PPP: citado sin año ni volumen.

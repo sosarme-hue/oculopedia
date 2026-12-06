@@ -1,0 +1,43 @@
+Encargo 029 — Datos no verificados o verificados solo parcialmente (6 búsquedas web; no abrí textos completos)
+
+GENERAL (las cuatro fichas)
+- AAO PPP «Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration»: la edición 2025 (Kim SJ et al., Ophthalmology 2025;132(4):P163-P196) solo aparece en un registro de catálogo de biblioteca; no he visto el texto. Las recomendaciones de la tabla de indicaciones de tratamiento y los intervalos de revisión (1-2 semanas y 4-6 semanas) proceden de la edición 2019/2020 (Flaxel, Ophthalmology 2020;127:P146-P181), que recuerdo de memoria; no he comprobado si cambiaron en 2025.
+- AAO PPP Diabetic Retinopathy: cito la edición 2019 (Flaxel CJ et al., Ophthalmology 2020;127:P66-P145). No he comprobado si hay una actualización 2024-2025 (es probable); si existe, sustituirla.
+- Kanski's Clinical Ophthalmology: 9.ª ed. (Salmon, Elsevier, 2020). No comprobado si hay 10.ª edición.
+- EyeWiki y College of Optometrists (Clinical Management Guidelines): enlazo las páginas generales; URL concretas de cada artículo/guía no comprobadas.
+- Di@bet.es (Soriguer F et al., Diabetologia 2012;55:88-93; ~13,8 % de diabetes en adultos): de memoria.
+- Teo ZL et al., Ophthalmology 2021;128:1580-91 (103,12 millones con RD y 28,54 millones con RD que amenaza la visión en 2020): de memoria.
+
+64 DESGARRO DE RETINA
+- Verificado en búsqueda: Hollands 2009 (JAMA 302:2243-9): 14 % (IC 12-16 %), LR+ 10 de la hemorragia vítrea, LR− 0,23 de la ausencia de pigmento vítreo, LR 5,0 de la disminución subjetiva de visión (no lo usé).
+- Uhr JH et al., Ophthalmology 2020;127:516-22 (desgarros diferidos tras DVP agudo): referencia y conclusión («una pequeña minoría») de memoria; no doy cifra.
+- Davis MD, Arch Ophthalmol 1974;92:183-94 y Byer NE, Ophthalmology 1994;101:1503-13: de memoria. «Alrededor de un tercio o más» de desgarros en herradura sintomáticos no tratados que progresan: cifra clásica (Davis ~35 %), no verificada en el original.
+- Protocolo de crioterapia de Cambridge en el síndrome de Stickler: de memoria, sin cita.
+- Meyer-Schwickerath y la fotocoagulación en los años cincuenta: conocimiento general.
+
+65 DESPRENDIMIENTO DE RETINA REGMATÓGENO
+- Verificado en búsqueda: PIVOT (Hillier RJ et al., Ophthalmology 2019;126:531-9, doi 10.1016/j.ophtha.2018.11.014): mejor AV y menos metamorfopsia vertical al año con retinopexia neumática; éxito primario 80,8 % vs 93,2 % (este dato procede de una página agregadora, no del artículo original). No di las letras ETDRS. Nº de pacientes (176): de memoria.
+- Verificado en búsqueda: Irigoyen et al., J Clin Med 2022;11(15):4551 (doi 10.3390/jcm11154551), 570 ojos 2017-2020, hospital terciario español. No conozco la inicial del primer autor (cito «Irigoyen, et al.») ni la cifra de incidencia que da.
+- No hay incidencia nacional española (lo confirma la búsqueda). Existe una carta de Sevillano Torrado et al. (Eye, 2022) sobre el noroeste de España que no cito porque no vi la cifra.
+- Mitry D et al., Br J Ophthalmol 2010;94:678-84 (6,3-17,9/100.000): de memoria.
+- Van de Put MAJ et al., Ophthalmology 2013;120:616-22 (18,2/100.000; pico de 52,5/100.000 a los 55-59 años): las cifras aparecieron en la búsqueda atribuidas a «[3]» de otro artículo; la atribución a Van de Put es mía (probable, no confirmada).
+- Heimann H et al., SPR Study, Ophthalmology 2007;114:2142-54 (681 pacientes; fáquicos mejor con cerclaje, pseudofáquicos más éxito anatómico con vitrectomía): de memoria.
+- Hatef E et al., Cochrane 2015 CD008350: de memoria.
+- Kuhn F, Aylward B, Ophthalmic Res 2014;51:15-31: de memoria.
+- Éxito primario 85-90 %, final >95 %, VRP 5-10 %, riesgo en el ojo contralateral ~10 %, tiempos de reabsorción de SF6 (~2 semanas) y C3F8 (~6-8 semanas): cifras de libros de texto, sin fuente concreta verificada.
+- «La incidencia está aumentando en Europa» y «algo más frecuente en hombres»: conocimiento general, sin fuente concreta verificada.
+- Mejores resultados si la mácula desprendida se opera «en los primeros días»: expresado de forma prudente; no cito estudio concreto.
+
+66 DESPRENDIMIENTO DE RETINA TRACCIONAL Y EXUDATIVO
+- Morris B, Foot B, Mulvihill A, Eye 2010;24:1797-801 (Coats en Reino Unido, ~0,09/100.000): referencia y cifra de memoria.
+- DRVS report 2 (Arch Ophthalmol 1985;103:1644-52), Smith JM y Steel DH (Cochrane 2015 CD008214), Arevalo JF et al. (Br J Ophthalmol 2008;92:213-6, «crunch»), ICROP3 (Chiang MF et al., Ophthalmology 2021;128:e51-e68) y Shields JA et al. (Am J Ophthalmol 2001;131:572-83): de memoria; volúmenes y páginas sin verificar.
+- DCCT y UKPDS citados en el texto sin referencia completa.
+- NHS Diabetic Eye Screening Programme desde los 12 años (versión inglesa): de memoria.
+- Tabla de tratamientos del exudativo (ventanas esclerales en efusión uveal, etc.): conocimiento de libro de texto.
+
+67 HEMORRAGIA VÍTREA
+- Verificado en búsqueda: Protocolo AB (Antoszyk AN et al., JAMA 2020;324:2383-95): 205 ojos, 39 centros; 59,3 vs 63,0 letras a 24 semanas, diferencia ajustada −5,0 (IC −10,2 a 0,3; p = 0,06); 2 años 73,7 vs 71,0; cruce en ~un tercio de cada grupo.
+- Spraul CW, Grossniklaus HE, Surv Ophthalmol 1997;42:3-39 (incidencia ~7/100.000/año; distribución de causas): de memoria. El rango «entre un tercio y la mitad» para la RDP es aproximado.
+- Protocolo N (JAMA Ophthalmol 2013;131:283-93): de memoria; no doy cifras.
+- McCarron MO et al., J Neurol Neurosurg Psychiatry 2004;75:491-3 (Terson ~13 % en HSA): de memoria.
+- Recomendación de elevar la cabeza 30-45° y de repetir la ecografía cada 1-2 semanas: práctica habitual de libros de texto, sin fuente concreta verificada.

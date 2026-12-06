@@ -1,0 +1,44 @@
+Encargo 023 — Datos no verificados o verificados solo parcialmente (5 búsquedas web; no abrí PubMed ni los textos completos)
+
+GENERAL (las cuatro fichas)
+- Verificado en búsqueda: EGS Terminology and Guidelines for Glaucoma, 6.ª ed., Br J Ophthalmol 2025;109(Suppl 1):1-212 (Pazos M y EGS Task Force; PMID 41026937). Se enlaza a la web general de la EGS, no al PDF concreto.
+- Kanski's Clinical Ophthalmology: se cita la 9.ª ed. (Salmon, Elsevier, 2020); no he comprobado si hay una edición posterior.
+- Gedde SJ et al., POAG PPP, Ophthalmology 2021;128:P71-P150; Flaxel CJ et al., Diabetic Retinopathy PPP, Ophthalmology 2020;127:P66-P145: citados de memoria.
+- NICE NG81 «2017, actualizada en 2022»: de memoria.
+- Tham YC et al., Ophthalmology 2014;121:2081-90 (76 millones en 2020; 111,8 millones en 2040) y GBD 2019/VLEG, Lancet Glob Health 2021;9:e144-60 (3,6 millones de personas ciegas por glaucoma en 2020): de memoria.
+- URL de EyeWiki: solo se enlaza la portada (eyewiki.aao.org) salvo «Neovascular_Glaucoma», cuya URL exacta no comprobé.
+
+40 GLAUCOMA PIGMENTARIO
+- Verificado en búsqueda: Siddiqui et al. 2003, Am J Ophthalmol (Olmsted County, 113 pacientes; 10 % a 5 años y 15 % a 15 años; PIO > 21 mmHg principal factor de riesgo). Volumen y páginas (135:794-9) de memoria.
+- Verificado en búsqueda: cohorte latinoamericana con conversión del 37,5 % tras 50,7 meses de media. El año (2016) y el país (México) los deduzco del resultado de búsqueda; no vi autores ni revista, por eso no figura en Fuentes.
+- «1-1,5 % de los glaucomas en países occidentales»: cifra clásica de libros de texto, sin fuente concreta verificada.
+- Rara en personas de origen africano y asiático oriental; mayor conversión en varones; miopía típica de −3 a −6 D: conocimiento general.
+- Campbell DG, Arch Ophthalmol 1979;97:1667-72; Michelessi M et al., Cochrane 2016 CD005655; Scott A et al., Br J Ophthalmol 2011;95:1117-20; Okafor K et al., Curr Opin Ophthalmol 2017;28:154-60: de memoria (volúmenes y páginas sin verificar).
+- Variantes del gen PMEL en dispersión pigmentaria: de memoria (Lahola-Chomiak et al., 2019), no citado en Fuentes.
+
+41 GLAUCOMA NEOVASCULAR
+- Verificado en búsqueda: la revisión Cochrane vigente es Rittiphairoj T, Roberti G, Michelessi M, 2023, CD007920.pub4. NO pude leer sus conclusiones; la frase «pruebas escasas y de baja certeza, sin beneficio claro a largo plazo» está formulada de forma prudente a partir de versiones previas y debe comprobarse.
+- «En Europa los anti-VEGF se usan en general fuera de indicación para el GNV»: no verificado en la EMA ni en CIMA (sé que el aflibercept tiene indicación en Japón, no lo menciono).
+- CVOS: «alrededor del 16 % de neovascularización del iris o del ángulo» (Arch Ophthalmol 1997;115:486-91) y CVOS N report (Ophthalmology 1995;102:1434-44): de memoria.
+- Reparto «un tercio retinopatía diabética, un tercio oclusión de vena central, resto isquemia ocular y otras»: cifra clásica de revisiones (Brown GC 1984 y otras), no verificada.
+- Soriguer F et al., Diabetologia 2012;55:88-93 (13,8 %); Teo ZL et al., Ophthalmology 2021;128:1580-91 (22 %, 103 millones): de memoria.
+- Havens SJ, Gulati V, Dev Ophthalmol 2016;55:196-204; Hayreh SS, Prog Retin Eye Res 2007;26:470-85; Christakis PG et al. (AVB 5 años), Ophthalmology 2016;123:2093-102: de memoria.
+- Ficha inglesa: guía de oclusión venosa de la RCOphth «2022» (enlace a la web general) y cribado bienal en personas de bajo riesgo en el programa inglés «desde 2023-24»: no verificados.
+
+42 GLAUCOMA CONGÉNITO
+- Verificado en búsqueda: Campos-Mollo et al., Mol Vis 2009 (CYP1B1 en 13 de 38 casos índice españoles, 34,2 %; incidencia occidental 1:5.000-1:10.000). Volumen y páginas (15:417-31) y primer autor de memoria.
+- Verificado en búsqueda: Zagora SL et al. 2015 (éxito de la cirugía del ángulo 92 % a 2 años y 75 % a 10 años). Revista y páginas (Am J Ophthalmol 2015;159:788-96) de memoria.
+- Thau A et al., Curr Opin Ophthalmol 2018;29:385-94 (clasificación CGRN): la búsqueda no lo encontró; citado de memoria.
+- Estudio BIG Eye (Papadopoulos M et al., IOVS 2007;48:4100-6) e incidencia británica de 1 por 18.500: de memoria.
+- Incidencia de 1 por 2.500 en Arabia Saudí: de memoria, sin fuente concreta en Fuentes.
+- Bilateralidad en dos tercios y predominio masculino: cifras clásicas de libros de texto.
+- Libro de consenso WGA 2013 (Weinreb, Grajewski, Papadopoulos, Grigg, Freedman, Kugler): de memoria.
+- Genes LTBP2 y TEK: de memoria.
+- URL de PrevInfad: portada general.
+
+43 GLAUCOMA INDUCIDO POR CORTICOIDES
+- Porcentajes de respondedores (5 % intensos, 30-35 % moderados; mayoría de pacientes con GPAA): cifras clásicas de Armaly 1963 y Becker 1965, no revalidadas; referencias (Arch Ophthalmol 1963;70:482-91; Invest Ophthalmol 1965;4:198-205) de memoria.
+- MEAD «alrededor de un tercio necesitó colirios hipotensores» (Boyer DS et al., Ophthalmology 2014;121:1904-14) y FAME «cirugía de glaucoma en torno al 5 % a 3 años con 0,19 mg» (Campochiaro PA et al., Ophthalmology 2012;119:2125-32): de memoria.
+- Garbe E et al., JAMA 1997;277:722-7; Ohji M et al., Am J Ophthalmol 1991;112:450-4; Kersey JP, Broadway DC, Eye 2006;20:407-16; Roberti G et al., Surv Ophthalmol 2020;65:458-72: de memoria.
+- Plazos (subida a las 2-6 semanas; normalización en 1-4 semanas tras retirar el colirio) y umbrales de derivación (25-30 mmHg): práctica clínica habitual, sin fuente concreta.
+- Eficacia de la trabeculoplastia selectiva: solo series de casos, de memoria.
