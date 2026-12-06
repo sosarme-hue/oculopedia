@@ -908,3 +908,21 @@ details.box p{font-size:14.5px;color:var(--mute);margin:0;padding-bottom:16px}
 .ompband .obtn.mpgo{background:transparent;border:1px solid #f0b77e;color:#f0b77e}
 .ompband .obtn.mpfree{background:#f0b77e;border:1px solid #f0b77e;color:#1d3a5c;font-weight:700}
 @media (max-width:640px){.ompband{padding:22px 18px}}
+/* Portada: corte del ojo animado */
+.och .ofig.oeye{grid-template-columns:1fr;grid-template-rows:auto auto;background:#132233}
+.och .oeye-svg{width:100%;height:auto;display:block;padding:14px 10px 0}
+.oeye-svg text{font:600 12.5px var(--sans);fill:#dbe6f2}
+.oeye-svg .el{stroke:#7f97b0;stroke-width:1}.oeye-svg .ed{fill:#f0b77e}
+.oeye-svg .esclera{fill:#e9eef3}.oeye-svg .ecoroid{fill:#8a3b34}.oeye-svg .eretina{fill:#d9785b}
+.oeye-svg .ecornea{fill:none;stroke:#bfe1f5;stroke-width:5;stroke-linecap:round}
+.oeye-svg .eiris{stroke:#5a8fc2;stroke-width:7;stroke-linecap:round}
+.oeye-svg .elens{fill:rgba(220,236,250,.55);stroke:#cfe3f4;stroke-width:1.5}
+.oeye-svg .enerve{fill:#e3c79a}.oeye-svg .emacula{fill:#a8432f}
+.oeye-svg .erays path{fill:none;stroke:#ffe28a;stroke-width:2;stroke-dasharray:6 8;animation:oeray 1.6s linear infinite;opacity:.9}
+.oeye-svg .efocus{fill:#fff3b0;animation:oefocus 1.6s ease-in-out infinite}
+.oeye-svg .esignal{stroke:#ffe28a;stroke-width:3;stroke-dasharray:4 10;animation:oeray 1s linear infinite}
+.oeye-svg .eiris{animation:oepup 6s ease-in-out infinite;transform-origin:148px 213px}
+@keyframes oeray{to{stroke-dashoffset:-28}}
+@keyframes oefocus{0%,100%{r:3;opacity:.6}50%{r:7;opacity:1}}
+@keyframes oepup{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.08)}}
+@media (prefers-reduced-motion:reduce){.oeye-svg *{animation:none!important}}

@@ -160,13 +160,36 @@ def home(lang, g, allsec):
              ("Ojo rojo", "Red eye", "sintomas/ojo-rojo")]
     chips_h = "".join(f'<a href="{href(ref)}">{E(L(a, b))}</a>' for a, b, ref in chips)
     helm = href("personajes/hermann-von-helmholtz")
-    fig = ""
-    if g["has_img"]("helmholtz"):
-        fig = (f'<figure class="ofig"><img src="{r}assets/img/helmholtz.jpg" width="1049" height="1300" alt="{E(L("Retrato de Hermann von Helmholtz, pintado por Franz von Lenbach en 1894", "Portrait of Hermann von Helmholtz painted by Franz von Lenbach in 1894"))}" fetchpriority="high" decoding="async">'
-               f'<figcaption><span class="eyebrow">{L("Historia de la visión · 1894", "History of vision · 1894")}</span><strong>{L("La ciencia de aprender a mirar.", "The science of learning to see.")}</strong>'
-               f'<p>{L("Hermann von Helmholtz, retratado por Franz von Lenbach en 1894. Inventó el oftalmoscopio en 1851 y unió medicina, física y estudio de la visión.", "Hermann von Helmholtz, painted by Franz von Lenbach in 1894. He invented the ophthalmoscope in 1851 and brought together medicine, physics and the study of vision.")}</p>'
-               f'<p><a href="{helm}">{L("Leer su biografía →", "Read his biography →")}</a></p>'
-               f'<a href="https://commons.wikimedia.org/wiki/File:Hermann_von_Helmholtz_1894.jpg" target="_blank" rel="noopener">Wikimedia Commons · {L("Dominio público", "Public domain")}</a></figcaption></figure>')
+    anat = href("ojo-y-vision/anatomia-del-ojo")
+    EYE_LBL = [  # (x_texto, y_texto, x_punto, y_punto, ES, EN, ancla)
+        (18, 70, 132, 168, "Córnea", "Cornea", "start"),
+        (18, 352, 150, 262, "Iris y pupila", "Iris and pupil", "start"),
+        (150, 36, 186, 168, "Cristalino", "Lens", "middle"),
+        (300, 36, 300, 120, "Humor vítreo", "Vitreous humour", "middle"),
+        (592, 70, 380, 104, "Retina", "Retina", "end"),
+        (592, 140, 424, 210, "Mácula (fóvea)", "Macula (fovea)", "end"),
+        (592, 290, 500, 230, "Nervio óptico", "Optic nerve", "end"),
+        (290, 400, 300, 352, "Esclera y coroides", "Sclera and choroid", "middle")]
+    lbl = "".join(f'<line x1="{xt}" y1="{yt - 5 if yt > yp else yt + 5}" x2="{xp}" y2="{yp}" class="el"/><circle cx="{xp}" cy="{yp}" r="3" class="ed"/><text x="{xt}" y="{yt}" text-anchor="{an}">{E(L(es_, en_))}</text>'
+                  for xt, yt, xp, yp, es_, en_, an in EYE_LBL)
+    eye_svg = ('<svg class="oeye-svg" viewBox="0 0 600 420" role="img" aria-labelledby="oeye-t oeye-d"><title id="oeye-t">' + E(L("Corte del ojo humano", "Cross-section of the human eye")) + '</title>'
+               '<desc id="oeye-d">' + E(L("La luz atraviesa la córnea, la pupila y el cristalino y se enfoca en la mácula de la retina; el nervio óptico lleva la señal al cerebro.", "Light passes through the cornea, pupil and lens and is focused on the macula of the retina; the optic nerve carries the signal to the brain.")) + '</desc>'
+               '<defs><radialGradient id="oeg" cx="45%" cy="45%" r="60%"><stop offset="0" stop-color="#22364d"/><stop offset="1" stop-color="#172636"/></radialGradient></defs>'
+               '<rect x="440" y="196" width="130" height="34" rx="6" class="enerve"/>'
+               '<circle cx="290" cy="213" r="158" class="esclera"/><circle cx="290" cy="213" r="150" class="ecoroid"/><circle cx="290" cy="213" r="144" class="eretina"/>'
+               '<circle cx="290" cy="213" r="140" fill="url(#oeg)"/>'
+               '<path d="M152 150 Q96 213 152 276" class="ecornea"/>'
+               '<path d="M148 154 L148 192 M148 234 L148 272" class="eiris"/>'
+               '<ellipse cx="184" cy="213" rx="20" ry="46" class="elens"/>'
+               '<circle cx="428" cy="213" r="7" class="emacula"/>'
+               '<g class="erays"><path d="M0 178 L118 178 L184 196 L428 213"/><path d="M0 248 L118 248 L184 230 L428 213"/><path d="M0 213 L428 213"/></g>'
+               '<circle cx="428" cy="213" r="4" class="efocus"/>'
+               '<path d="M462 213 L566 213" class="esignal"/>'
+               + lbl + '</svg>')
+    fig = (f'<figure class="ofig oeye">{eye_svg}'
+           f'<figcaption><span class="eyebrow">{L("Anatomía del ojo humano", "Anatomy of the human eye")}</span><strong>{L("Cómo enfoca el ojo la luz.", "How the eye focuses light.")}</strong>'
+           f'<p>{L("La córnea y el cristalino enfocan la luz sobre la mácula; la retina la convierte en señales y el nervio óptico las lleva al cerebro.", "The cornea and lens focus light onto the macula; the retina turns it into signals and the optic nerve carries them to the brain.")}</p>'
+           f'<p><a href="{anat}">{L("Ver la anatomía del ojo →", "Explore the anatomy of the eye →")}</a></p></figcaption></figure>')
     stats = [(str(n_enf), L("enfermedades y problemas oculares", "eye conditions")), (str(n_opt), L("temas propios de optometría", "dedicated optometry topics")),
              (f"{n_pru} + {n_tra}", L("pruebas y tratamientos", "tests and treatments")), (str(n_all), L("temas, en español y en inglés", "topics, in Spanish and English"))]
     stats_h = "".join(f'<div><b>{E(a)}</b><span>{E(b)}</span></div>' for a, b in stats)
