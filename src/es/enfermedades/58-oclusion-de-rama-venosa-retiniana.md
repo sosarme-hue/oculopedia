@@ -116,7 +116,7 @@ El **médico de familia** valora la agudeza visual, explora el fondo de ojo o re
 | Situación | Derivación |
 |---|---|
 | Pérdida de visión brusca en un ojo | **Urgente, el mismo día** |
-| Lluvia de moscas volantes, nube oscura o cortina | **Urgente, el mismo día** (hemorragia vítrea o desprendimiento) |
+| Lluvia de moscas volantes, nube oscura o cortina | **Inmediata, sin esperar** (hemorragia vítrea o desprendimiento) |
 | Hemorragias sectoriales en una retinografía con buena visión | **Preferente** (en días o pocas semanas) |
 | Persona con oclusión venosa | Estudio y control del riesgo cardiovascular en primaria |
 

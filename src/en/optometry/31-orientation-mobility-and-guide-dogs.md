@@ -114,7 +114,7 @@ It is often the GP or practice nurse who first notices that a person has stopped
 4. Provide information on **ONCE** (in Spain) or on certification and local services (in the UK), or on other low vision services.
 5. Look for and treat **depression**, and ask about the visual hallucinations of [Charles Bonnet syndrome](../../enfermedades/sindrome-de-charles-bonnet/), which are common and rarely mentioned.
 
-**Warning signs**: go to eye casualty or A&E the same day if vision drops suddenly, a shadow or curtain appears, you notice many new floaters with flashes, a red painful eye with blurred vision, or sudden double vision. A new deterioration is not "just the usual". See [eye emergencies](../../urgencias/urgencias-oculares-cuando-ir-ya/).
+**Warning signs**: go to eye casualty or A&E immediately if vision drops suddenly, a shadow or curtain appears, you notice many new floaters with flashes, a red painful eye with blurred vision, or sudden double vision. A new deterioration is not "just the usual". See [eye emergencies](../../urgencias/urgencias-oculares-cuando-ir-ya/).
 
 ## Myths and facts
 

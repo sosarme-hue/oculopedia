@@ -51,7 +51,7 @@ No es lo mismo graduarse que revisarse los ojos. Una revisión completa incluye 
 
 **Señales de alarma**
 
-No esperes a la revisión, y acude **el mismo día** a urgencias, si notas pérdida brusca de visión, una cortina o sombra, muchas moscas volantes nuevas con destellos, ojo rojo con dolor intenso y visión borrosa, visión doble súbita o una quemadura química (lava antes con agua abundante). Más en [urgencias oculares: cuándo ir ya](../../urgencias/urgencias-oculares-cuando-ir-ya/).
+No esperes a la revisión, y acude **de inmediato** a urgencias, si notas pérdida brusca de visión, una cortina o sombra, muchas moscas volantes nuevas con destellos, ojo rojo con dolor intenso y visión borrosa, visión doble súbita o una quemadura química (lava antes con agua abundante). Más en [urgencias oculares: cuándo ir ya](../../urgencias/urgencias-oculares-cuando-ir-ya/).
 
 ## Mitos frecuentes
 

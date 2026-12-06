@@ -14,7 +14,7 @@ rel: enfermedades/glaucoma-primario-de-angulo-abierto, enfermedades/hipertension
 - **Cuánto afecta:** Su frecuencia aumenta mucho con la edad y varía entre países. En España, el estudio de O Salnés (Galicia) lo encontró en el **6,5 % de los mayores de 40 años**, sin casos antes de los 60 (*Ophthalmic Epidemiol*, 2010). Es muy frecuente en los países nórdicos y mediterráneos.
 - **Síntomas o cómo se detecta:** **No da síntomas** hasta que el glaucoma está avanzado. Lo ve el oftalmólogo con la lámpara de hendidura, sobre todo tras **dilatar la pupila**.
 - **Tratamiento y seguimiento:** Colirios hipotensores, **trabeculoplastia láser** (responde bien) o cirugía. La presión sube y fluctúa más que en el glaucoma habitual y progresa más deprisa, por lo que los controles son más frecuentes. La **cirugía de catarata** tiene más riesgo y debe planificarse.
-- **Cuándo consultar o ir a urgencias:** Revisiones periódicas si te lo han diagnosticado. El mismo día si hay **ojo rojo con dolor intenso y visión borrosa** o **pérdida brusca de visión**, también años después de operarse de catarata.
+- **Cuándo consultar o ir a urgencias:** Revisiones periódicas si te lo han diagnosticado. De inmediato si hay **ojo rojo con dolor intenso y visión borrosa** o **pérdida brusca de visión**, también años después de operarse de catarata.
 
 ## Qué es
 
@@ -101,7 +101,7 @@ La **[trabeculoplastia láser selectiva](../../tratamientos/trabeculoplastia-las
 | Situación | Derivación |
 |---|---|
 | Ojo rojo con dolor intenso, visión borrosa y halos | **Urgente, el mismo día** |
-| Pérdida brusca de visión o visión doble súbita, sobre todo en una persona operada de catarata hace años | **Urgente, el mismo día** (posible luxación de la lente) |
+| Pérdida brusca de visión o visión doble súbita, sobre todo en una persona operada de catarata hace años | **Inmediata, sin esperar** (posible luxación de la lente) |
 | Persona con pseudoexfoliación diagnosticada que ha dejado de acudir a sus controles | **Preferente**: reprogramar la revisión |
 | Mayor de 60 años con catarata, presión elevada en la óptica o familiares con glaucoma | **Normal** |
 
@@ -127,7 +127,7 @@ No hay forma conocida de prevenir el síndrome. Lo que sí está en nuestra mano
 
 ## Señales de alarma
 
-**Señales de alarma**: ojo rojo con **dolor intenso** y **visión borrosa**; **pérdida brusca de visión**; visión doble o visión muy borrosa de golpe **años después de una cirugía de catarata** (posible desplazamiento de la lente). Acude a **urgencias el mismo día** o llama al **112**.
+**Señales de alarma**: ojo rojo con **dolor intenso** y **visión borrosa**; **pérdida brusca de visión**; visión doble o visión muy borrosa de golpe **años después de una cirugía de catarata** (posible desplazamiento de la lente). Acude a **urgencias de inmediato** o llama al **112**.
 
 ## Mitos y realidades
 

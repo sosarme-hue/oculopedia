@@ -48,7 +48,7 @@ Como el otro ojo **compensa**, muchas personas no notan la distorsión hasta que
 | **Agujero macular** | Distorsión con **hueco** o línea rota en el centro | Mujeres de 60-70 años | **Preferente** (cirugía) |
 | **Tracción vitreomacular** | Distorsión progresiva | Más de 50 años | Preferente |
 | **Neovascularización miópica** | Distorsión y mancha brusca | **Miopía alta**, 30-60 años | **Urgente: en días** |
-| **Desprendimiento de retina** que alcanza la mácula | Sombra en la periferia que avanza y luego distorsión central | Moscas y destellos previos | **Urgencia el mismo día** |
+| **Desprendimiento de retina** que alcanza la mácula | Sombra en la periferia que avanza y luego distorsión central | Moscas y destellos previos | **Urgencia de inmediato** |
 | Distrofias maculares, toxicidad por fármacos | Distorsión lenta, a menudo en ambos ojos | Jóvenes con antecedentes familiares; hidroxicloroquina durante años | Consulta normal o preferente |
 | **Córnea irregular** (queratocono, cicatrices) | Imágenes deformadas o múltiples, mejoran con agujero estenopeico | Jóvenes, cambios frecuentes de graduación | Consulta normal |
 | **Gafas nuevas** (sobre todo progresivas o con mucho astigmatismo) | Suelo inclinado, objetos curvos en los laterales | Gafas recién estrenadas | Adaptación en días; si no, revisar |
@@ -58,7 +58,7 @@ El llamado **«síndrome de Alicia en el País de las Maravillas»**, con episod
 
 ## Signos de alarma
 
-**Acude a urgencias**: ve **el mismo día** si la distorsión se acompaña de una **sombra o cortina** que avanza desde la periferia, **muchas moscas volantes y destellos nuevos**, o una **pérdida brusca de visión** (ver [pérdida súbita de visión](../perdida-subita-de-vision/)).
+**Acude a urgencias**: ve **de inmediato** si la distorsión se acompaña de una **sombra o cortina** que avanza desde la periferia, **muchas moscas volantes y destellos nuevos**, o una **pérdida brusca de visión** (ver [pérdida súbita de visión](../perdida-subita-de-vision/)).
 
 **Señales de alarma**: pide valoración por **oftalmología en pocos días** (no esperes semanas) si notas una distorsión **nueva** o que **empeora**, o una **mancha oscura central**, sobre todo si tienes **más de 50 años**, **DMAE** en el otro ojo o en revisión, o **miopía alta**. En la DMAE húmeda, cada semana cuenta: la visión que se pierde por una hemorragia o una cicatriz en la mácula **no suele recuperarse**.
 
@@ -84,7 +84,7 @@ En las personas con DMAE seca de alto riesgo existen también dispositivos de **
 
 | Situación | Dónde y cuándo |
 |---|---|
-| Distorsión con sombra periférica, muchas moscas y destellos o pérdida brusca de visión | **Urgencias de oftalmología, el mismo día** |
+| Distorsión con sombra periférica, muchas moscas y destellos o pérdida brusca de visión | **Urgencias de oftalmología, de inmediato** |
 | Distorsión o mancha central **nueva** en mayores de 50 años, DMAE conocida o miopía alta | **Oftalmología, en pocos días** (circuito rápido de DMAE si existe) |
 | Distorsión en una persona con diabetes o tras una oclusión venosa | **Oftalmología, preferente** |
 | Distorsión en un hombre joven que toma corticoides | **Oftalmología, preferente**; revisar el corticoide con su médico |

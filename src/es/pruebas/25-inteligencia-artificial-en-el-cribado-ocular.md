@@ -63,7 +63,7 @@ No hay preparación especial: lleva tus gafas y tu informe de diabetes. Notarás
 | **Retinopatía que amenaza la visión** (si el sistema la distingue) | Posible retinopatía proliferativa o edema macular | Derivación **preferente** |
 | **Imagen no valorable** | Pupila pequeña, catarata, parpadeo, mala técnica | Repetir con dilatación o derivar para exploración |
 
-Un resultado negativo **no** sirve si tienes síntomas: ante una pérdida brusca de visión, una cortina o sombra o muchas moscas volantes nuevas con destellos, acude a **urgencias el mismo día**.
+Un resultado negativo **no** sirve si tienes síntomas: ante una pérdida brusca de visión, una cortina o sombra o muchas moscas volantes nuevas con destellos, acude a **urgencias de inmediato**.
 
 ## Precisión: lo que dicen los estudios
 

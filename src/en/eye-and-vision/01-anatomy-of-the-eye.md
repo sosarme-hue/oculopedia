@@ -13,7 +13,7 @@ rel: ojo-y-vision/como-vemos-de-la-luz-al-cerebro, ojo-y-vision/la-cornea-y-la-s
 - **What it is:** The eye is an almost spherical organ about **24 mm long** in adults, made of **three layers** (an outer fibrous coat: sclera and cornea; a middle vascular coat: the uvea; an inner neural coat: the retina) enclosing three transparent media (aqueous humour, lens and vitreous). It is protected and moved by the **adnexa**: the orbit, eyelids, lacrimal apparatus and six extraocular muscles.
 - **Why it matters:** Each structure has its own diseases. According to the Vision Loss Expert Group (*Lancet Global Health*, 2021), in 2020 there were **43.3 million blind people** in the world and **295 million** with moderate or severe visual impairment; cataract (the lens), refractive errors (the length and curvatures of the eye), glaucoma (the optic nerve), macular degeneration and diabetic retinopathy (the retina) account for most of it.
 - **What the guidelines recommend:** Regular eye examinations according to age and risk (American Academy of Ophthalmology; WHO 2019), because many diseases of the inner layers cause no pain and no symptoms until they are advanced.
-- **When to get help:** For persistent blurred vision, a red eye that does not settle or recurring discomfort; **the same day** for sudden loss of vision, a shadow or curtain, many new floaters with flashes, a red eye with severe pain, sudden double vision, or a blow or chemical burn to the eye.
+- **When to get help:** For persistent blurred vision, a red eye that does not settle or recurring discomfort; **immediately** for sudden loss of vision, a shadow or curtain, many new floaters with flashes, a red eye with severe pain, sudden double vision, or a blow or chemical burn to the eye.
 
 ## The eye at a glance
 
@@ -94,7 +94,7 @@ The axons of the retinal **ganglion cells** (about **1-1.2 million**) converge o
 
 **The GP and the practice or community nurse** assess the red eye, measure visual acuity, stain the cornea with fluorescein, look at the fundus, carry out diabetic eye screening with retinal photography (in the UK, through the NHS Diabetic Eye Screening Programme) and refer. **The optometrist** measures the refraction, fits glasses and contact lenses, assesses binocular vision and spots signs that need referral. **The ophthalmologist** diagnoses and treats, medically and surgically, diseases of all these structures. More in [who does what](../oftalmologia-optometria-y-atencion-primaria-quien-hace-que/).
 
-**Act immediately** and seek same-day care (eye casualty or A&E) if you notice sudden loss of vision, a spreading shadow or curtain, many new floaters with flashes, a red eye with severe pain and blurred vision, sudden double vision, a newly dilated pupil with headache, a hard blow, a wound or a chemical burn (in that case, first rinse with plenty of water). More in [eye emergencies: when to go now](../../urgencias/urgencias-oculares-cuando-ir-ya/).
+**Act immediately** and seek immediate care (eye casualty or A&E) if you notice sudden loss of vision, a spreading shadow or curtain, many new floaters with flashes, a red eye with severe pain and blurred vision, sudden double vision, a newly dilated pupil with headache, a hard blow, a wound or a chemical burn (in that case, first rinse with plenty of water). More in [eye emergencies: when to go now](../../urgencias/urgencias-oculares-cuando-ir-ya/).
 
 ## Myths and facts
 

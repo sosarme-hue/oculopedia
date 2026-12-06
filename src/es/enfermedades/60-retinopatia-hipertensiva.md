@@ -109,7 +109,7 @@ En atención primaria se diagnostica y controla la gran mayoría de la hipertens
 | Situación | Actitud |
 |---|---|
 | Presión ≥ 180/120 mmHg con visión borrosa, cefalea intensa, dolor torácico, disnea, focalidad neurológica, o fondo de ojo con hemorragias, exudados o edema de papila | **Urgencias hospitalarias el mismo día** (112 si hay síntomas graves) |
-| Pérdida brusca de visión en un ojo en una persona hipertensa | **Urgente, el mismo día** al oftalmólogo |
+| Pérdida brusca de visión en un ojo en una persona hipertensa | **Inmediata, sin esperar** al oftalmólogo |
 | Hemorragias o exudados en la retinografía sin síntomas y con presión no extrema | **Preferente** al oftalmólogo; revisar y ajustar la presión cuanto antes |
 | Solo estrechamiento arteriolar o cruces | Control de factores de riesgo en atención primaria; no suele hacer falta derivar |
 | Hipertensión en persona joven, resistente o con retinopatía grave | Estudio de hipertensión secundaria (medicina interna, nefrología) |
@@ -120,7 +120,7 @@ En atención primaria se diagnostica y controla la gran mayoría de la hipertens
 
 - No bajar la presión de golpe por tu cuenta (por ejemplo, con dosis extra de medicación) si está muy alta: busca atención médica.
 - No dejar la medicación antihipertensiva porque «ya no da síntomas».
-- No atribuir una pérdida brusca de visión a «la tensión» sin que la valore un oftalmólogo el mismo día.
+- No atribuir una pérdida brusca de visión a «la tensión» sin que la valore un oftalmólogo de inmediato.
 
 ## Prevención
 
@@ -135,7 +135,7 @@ En atención primaria se diagnostica y controla la gran mayoría de la hipertens
 - Las lesiones **exudativas** se resuelven al controlar la presión, aunque pueden dejar cicatrices maculares o atrofia del nervio óptico con pérdida de visión permanente.
 - La investigación actual usa la **inteligencia artificial** para estimar el riesgo cardiovascular a partir de retinografías (ver [oculómica](../../novedades/oculomica-la-retina-como-ventana-a-la-salud/)); es prometedor, pero todavía no sustituye a la evaluación clínica.
 
-**Señales de alarma**: presión muy alta con **visión borrosa** o pérdida de visión, **dolor de cabeza intenso**, **confusión**, **dolor en el pecho**, **falta de aire**, pérdida de fuerza o del habla, o una **pérdida brusca de visión** en un ojo. Acude a urgencias el mismo día o llama al **112**.
+**Señales de alarma**: presión muy alta con **visión borrosa** o pérdida de visión, **dolor de cabeza intenso**, **confusión**, **dolor en el pecho**, **falta de aire**, pérdida de fuerza o del habla, o una **pérdida brusca de visión** en un ojo. Acude a urgencias de inmediato o llama al **112**.
 
 ## Mitos y realidades
 

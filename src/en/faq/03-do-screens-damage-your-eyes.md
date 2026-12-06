@@ -14,7 +14,7 @@ rel: optometria/fatiga-visual-digital, optometria/miopia-infantil-y-su-control, 
 - **In children:** too much close work (screens included) and, above all, **too little time outdoors** are linked to more **myopia**, and high myopia does carry long-term risks.
 - **Blue light from screens:** there is no evidence that it harms the retina; blue-light filtering glasses have shown no benefit (Cochrane, 2023).
 - **What to do:** frequent breaks, the right distance and lighting, conscious blinking, up-to-date glasses and, in childhood, at least two hours a day outdoors.
-- **When to get help:** if symptoms persist despite breaks, if a child holds screens very close or squints, or with any sudden loss of vision (same-day eye casualty or A&E).
+- **When to get help:** if symptoms persist despite breaks, if a child holds screens very close or squints, or with any sudden loss of vision (immediate eye casualty or A&E).
 
 ## What screens do: digital eye strain
 
@@ -57,7 +57,7 @@ Screens emit far less blue energy than sunlight. There is **no evidence** that t
 
 ## Who assesses it
 
-The **optometrist** checks the prescription, focusing and binocular vision; the **GP** assesses a persistently red or dry eye; the **ophthalmologist** manages high myopia or any sign of eye disease. Seek help **the same day** (eye casualty or A&E) for a sudden loss of vision, a curtain or shadow, or severe pain with a red eye. In the UK, employers must provide eye tests for regular display screen users on request.
+The **optometrist** checks the prescription, focusing and binocular vision; the **GP** assesses a persistently red or dry eye; the **ophthalmologist** manages high myopia or any sign of eye disease. Seek help **immediately** (eye casualty or A&E) for a sudden loss of vision, a curtain or shadow, or severe pain with a red eye. In the UK, employers must provide eye tests for regular display screen users on request.
 
 ## Sources
 

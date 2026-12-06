@@ -131,7 +131,7 @@ El seguimiento es estrecho al principio (semanas) y después de por vida, porque
 
 ## Señales de alarma
 
-**Acude a urgencias**: ve **el mismo día** si tienes un **ojo rojo con dolor intenso**, **visión borrosa o halos**, **dolor de cabeza con náuseas o vómitos** o una **pérdida brusca de visión**, sobre todo si tienes diabetes o has tenido una trombosis en la retina. En España, si hay además síntomas de ictus (debilidad, dificultad para hablar), llama al **112**.
+**Acude a urgencias**: ve **de inmediato** si tienes un **ojo rojo con dolor intenso**, **visión borrosa o halos**, **dolor de cabeza con náuseas o vómitos** o una **pérdida brusca de visión**, sobre todo si tienes diabetes o has tenido una trombosis en la retina. En España, si hay además síntomas de ictus (debilidad, dificultad para hablar), llama al **112**.
 
 ## Mitos y realidades
 

@@ -14,7 +14,7 @@ rel: pruebas/tomografia-de-coherencia-optica, tratamientos/vitrectomia, enfermed
 - **How common it is:** Common in older people: a meta-analysis of population studies (Xiao and colleagues, *BMJ Open*, 2017) estimated a prevalence of about **9%**, and most cases are mild. It increases with age and affects both eyes in one in four or five people.
 - **Symptoms or how it is found:** It often causes no symptoms and is found at a routine check. If it progresses, it causes **distorted vision** (wavy lines), blurred central vision and sometimes objects looking a different size with each eye. It is confirmed with **[OCT](../../pruebas/tomografia-de-coherencia-optica/)**.
 - **Treatment and follow-up:** If symptoms are mild, monitoring is enough: most membranes stay stable for years. If it interferes with daily life, it is removed by **[vitrectomy](../../tratamientos/vitrectomia/)** and membrane peeling; vision improves in most cases, although some distortion often remains.
-- **When to get help:** Book an eye appointment if you notice that straight lines look wavy or the vision in one eye becomes blurred. Go to eye casualty **the same day** if vision is lost suddenly, if many new floaters with flashes appear or a **curtain or shadow**.
+- **When to get help:** Book an eye appointment if you notice that straight lines look wavy or the vision in one eye becomes blurred. Go to eye casualty **immediately** if vision is lost suddenly, if many new floaters with flashes appear or a **curtain or shadow**.
 
 ## What it is
 
@@ -137,7 +137,7 @@ In primary care, the acuity of each eye is measured, the patient is asked about 
 
 | Situation | Referral |
 |---|---|
-| Sudden loss of vision, curtain or shadow, many new floaters with flashes | **Emergency, same day** |
+| Sudden loss of vision, curtain or shadow, many new floaters with flashes | **Emergency, immediately** |
 | After vitrectomy: severe pain, very red eye, worsening vision | **Emergency, same day** |
 | Troublesome metamorphopsia or progressive loss of vision | **Urgent or routine**, depending on speed and impact |
 | Asymptomatic cellophane membrane on a retinal photograph | **Routine**, or follow-up at the usual check |
@@ -159,7 +159,7 @@ There is no way to prevent an idiopathic membrane. It helps to treat retinal tea
 
 The outlook is **good**: most membranes do not progress or progress very slowly, and surgery, when indicated, improves vision in most people. Membranes under observation are checked with OCT every 6-12 months, or sooner if symptoms change. After surgery recovery is gradual and the eye may need cataract surgery. If vision remains reduced, [low vision](../../optometria/baja-vision-evaluacion-funcional/) aids can help.
 
-**Warning signs**: go to eye casualty or A&E **the same day** if you lose vision suddenly, see a **curtain or shadow**, notice many **new floaters with flashes** or, after surgery, have **severe pain**, a very red eye or worsening vision.
+**Warning signs**: go to eye casualty or A&E **immediately** if you lose vision suddenly, see a **curtain or shadow**, notice many **new floaters with flashes** or, after surgery, have **severe pain**, a very red eye or worsening vision.
 
 ## Myths and facts
 

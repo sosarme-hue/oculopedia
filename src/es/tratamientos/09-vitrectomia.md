@@ -111,7 +111,7 @@ En el agujero macular y en algunos desprendimientos se pide mantener una **postu
 - No frotar el ojo, protector nocturno, evitar agua de piscina y esfuerzos intensos las primeras semanas.
 - La recuperación visual es lenta: semanas con gas, meses en la mácula. La graduación puede cambiar y conviene esperar a que se estabilice para cambiar de gafas.
 
-**Acude a urgencias el mismo día** si tras la vitrectomía tienes **dolor intenso** que no cede con analgésicos habituales, **náuseas o vómitos con dolor ocular**, **visión que empeora** en lugar de mejorar, **ojo cada vez más rojo con secreción**, o si, una vez reabsorbido el gas, notas **una cortina o sombra**, destellos o muchas moscas volantes nuevas. Ver [complicaciones urgentes tras cirugía ocular](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
+**Acude a urgencias de inmediato** si tras la vitrectomía tienes **dolor intenso** que no cede con analgésicos habituales, **náuseas o vómitos con dolor ocular**, **visión que empeora** en lugar de mejorar, **ojo cada vez más rojo con secreción**, o si, una vez reabsorbido el gas, notas **una cortina o sombra**, destellos o muchas moscas volantes nuevas. Ver [complicaciones urgentes tras cirugía ocular](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
 
 ## Errores frecuentes
 

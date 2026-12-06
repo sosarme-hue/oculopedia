@@ -14,7 +14,7 @@ rel: enfermedades/glaucoma-primario-de-angulo-abierto, enfermedades/hipertension
 - **How common it is:** Its frequency rises steeply with age and varies between countries. In Spain, the O Salnés study (Galicia) found it in **6.5% of people over 40**, with no cases before 60 (*Ophthalmic Epidemiol*, 2010). It is very common in Nordic and Mediterranean countries.
 - **Symptoms or how it is found:** **No symptoms** until glaucoma is advanced. The ophthalmologist sees it at the slit lamp, especially after **dilating the pupil**.
 - **Treatment and follow-up:** Pressure-lowering drops, **laser trabeculoplasty** (which works well) or surgery. Pressure rises and fluctuates more than in common glaucoma and progresses faster, so check-ups are more frequent. **Cataract surgery** carries more risk and must be planned.
-- **When to get help:** Regular check-ups if you have been diagnosed. The same day for a **red eye with severe pain and blurred vision** or **sudden loss of vision**, including years after cataract surgery.
+- **When to get help:** Regular check-ups if you have been diagnosed. Immediately for a **red eye with severe pain and blurred vision** or **sudden loss of vision**, including years after cataract surgery.
 
 ## What it is
 
@@ -102,7 +102,7 @@ The aim is the same as in any glaucoma: **lower the pressure** to a level that h
 | Situation | Referral |
 |---|---|
 | Red eye with severe pain, blurred vision and haloes | **Emergency, same day** |
-| Sudden loss of vision or sudden double vision, especially in someone who had cataract surgery years ago | **Emergency, same day** (possible lens dislocation) |
+| Sudden loss of vision or sudden double vision, especially in someone who had cataract surgery years ago | **Emergency, immediately** (possible lens dislocation) |
 | Person with known pseudoexfoliation who has stopped attending check-ups | **Urgent**: rebook the review |
 | Person over 60 with cataract, raised pressure at the optometrist or relatives with glaucoma | **Routine** |
 
@@ -128,7 +128,7 @@ There is no known way to prevent the syndrome. What we can do:
 
 ## Warning signs
 
-**Warning signs**: a red eye with **severe pain** and **blurred vision**; **sudden loss of vision**; sudden double vision or very blurred vision **years after cataract surgery** (possible lens displacement). Seek **same-day emergency care** or call **112 in Europe, or your local emergency number**.
+**Warning signs**: a red eye with **severe pain** and **blurred vision**; **sudden loss of vision**; sudden double vision or very blurred vision **years after cataract surgery** (possible lens displacement). Seek **immediate emergency care** or call **112 in Europe, or your local emergency number**.
 
 ## Myths and facts
 

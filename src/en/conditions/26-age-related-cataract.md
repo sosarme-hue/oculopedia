@@ -14,7 +14,7 @@ rel: tratamientos/cirugia-de-catarata, tratamientos/lentes-intraoculares, pregun
 - **How common it is:** It is the **leading cause of blindness** worldwide: according to the Vision Loss Expert Group (*Lancet Global Health*, 2021), in 2020 more than **15 million** people aged 50 or over were blind from cataract (about 45% of global blindness) and some **79 million** had moderate or severe vision impairment from it. Spain performs **hundreds of thousands of cataract operations a year**, and it is among the most common operations in the NHS.
 - **Symptoms or how it is found:** Blurred vision "like looking through a dirty window", **glare** from sunlight or headlights, haloes, washed-out colours, frequent changes in glasses and sometimes better near vision without glasses. It is diagnosed by measuring **visual acuity** and examining the eye with a **slit lamp** after dilating the pupil.
 - **Treatment and follow-up:** No drops or tablets can cure it. At first new glasses may be enough; when vision limits daily life, the treatment is **surgery** (phacoemulsification with an **intraocular lens** implant), done as a day case under local anaesthetic, with improved vision in the vast majority of patients.
-- **When to get help:** See your optometrist or GP if your vision is getting worse, you are dazzled when driving or you need new glasses often. Cataract does **not** cause sudden loss of vision or pain: if these happen, seek care **the same day**, because they point to another condition.
+- **When to get help:** See your optometrist or GP if your vision is getting worse, you are dazzled when driving or you need new glasses often. Cataract does **not** cause sudden loss of vision or pain: if these happen, seek care **immediately**, because they point to another condition.
 
 ## What it is
 
@@ -147,7 +147,7 @@ It cannot be avoided entirely, but it can be delayed: **do not smoke**, protect 
 
 Without surgery, cataract progresses and can lead to blindness, although at very different rates. After surgery, the visual outlook is excellent if the retina and optic nerve are healthy. Cataract **does not grow back**, but the capsule can cloud and is treated with laser. Observational studies link surgery with **fewer falls, hip fractures and road traffic crashes** and better quality of life.
 
-**Warning signs**: seek care **the same day** (eye casualty or A&E) if you have **sudden loss of vision**, **severe eye pain**, a red eye with haloes, nausea or vomiting or if, after cataract surgery, you notice **increasing pain, worsening vision, a curtain or shadow, or many new floaters with flashes**. In an emergency, call 112 in Europe, or your local emergency number.
+**Warning signs**: seek care **immediately** (eye casualty or A&E) if you have **sudden loss of vision**, **severe eye pain**, a red eye with haloes, nausea or vomiting or if, after cataract surgery, you notice **increasing pain, worsening vision, a curtain or shadow, or many new floaters with flashes**. In an emergency, call 112 in Europe, or your local emergency number.
 
 ## Myths and facts
 

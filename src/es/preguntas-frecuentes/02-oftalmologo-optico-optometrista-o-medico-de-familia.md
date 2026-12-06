@@ -38,14 +38,14 @@ Más detalle en [oftalmología, optometría y atención primaria: quién hace qu
 | Diabetes | Médico y enfermera de familia ([retinografía](../../pruebas/retinografia-y-cribado-de-retinopatia-diabetica/)) | Si la retinografía muestra retinopatía relevante |
 | Niño que no ve bien o tuerce un ojo | Pediatría | Siempre que se sospeche estrabismo o ambliopía |
 | Moscas volantes nuevas con destellos | Urgencias o oftalmólogo el mismo día | Siempre, para descartar un [desgarro de retina](../../enfermedades/desgarro-de-retina/) |
-| Pérdida brusca de visión, cortina o sombra | Urgencias | Siempre, el mismo día |
-| Golpe fuerte, herida o quemadura química | Urgencias (lavar antes con agua si es química) | Siempre, el mismo día |
+| Pérdida brusca de visión, cortina o sombra | Urgencias | Siempre, de inmediato |
+| Golpe fuerte, herida o quemadura química | Urgencias (lavar antes con agua si es química) | Siempre, de inmediato |
 
 En la sanidad pública española, el oftalmólogo se ve normalmente **con derivación** del médico de familia o del pediatra, salvo en urgencias. Las ópticas son establecimientos sanitarios y el óptico-optometrista puede recomendarte que pidas cita con tu médico o con el oftalmólogo si detecta algo anómalo, como una [presión intraocular](../../pruebas/tonometria-y-presion-intraocular/) alta o un fondo de ojo dudoso. Los criterios habituales están en [criterios de derivación en atención primaria](../../guias/oftalmologia-en-atencion-primaria-criterios-de-derivacion/).
 
 **Acude a urgencias**
 
-El mismo día, sin pasar por la óptica ni esperar cita, si tienes: pérdida brusca de visión, cortina o sombra, muchas moscas volantes nuevas con destellos, ojo rojo con dolor intenso y visión borrosa, visión doble súbita, una pupila nueva dilatada con dolor de cabeza, un traumatismo penetrante o una quemadura química. Llama al **112** si hace falta. Ver [urgencias oculares: cuándo ir ya](../../urgencias/urgencias-oculares-cuando-ir-ya/).
+De inmediato, sin pasar por la óptica ni esperar cita, si tienes: pérdida brusca de visión, cortina o sombra, muchas moscas volantes nuevas con destellos, ojo rojo con dolor intenso y visión borrosa, visión doble súbita, una pupila nueva dilatada con dolor de cabeza, un traumatismo penetrante o una quemadura química. Llama al **112** si hace falta. Ver [urgencias oculares: cuándo ir ya](../../urgencias/urgencias-oculares-cuando-ir-ya/).
 
 ## Qué no hacer
 

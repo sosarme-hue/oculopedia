@@ -91,7 +91,7 @@ Practically none: it is a photograph with visible light and a flash, without con
 - **[Optometrist](../../optometria/optometria-en-atencion-primaria-y-derivacion-al-oftalmologo/)**: in some programmes takes or grades photographs (common in the UK) and, in routine eye tests, should ask about diabetes and refer if lesions are seen.
 - **Ophthalmologist**: confirms, treats and sets follow-up.
 
-**Warning signs**: do not wait for your next screen if you notice **sudden loss of vision**, a **shower of spots or blobs** (possible vitreous haemorrhage), a **shadow or curtain** or distorted vision: seek help **the same day**.
+**Warning signs**: do not wait for your next screen if you notice **sudden loss of vision**, a **shower of spots or blobs** (possible vitreous haemorrhage), a **shadow or curtain** or distorted vision: seek help **immediately**.
 
 ## Questions to ask
 

@@ -114,7 +114,7 @@ En el centro de salud, en la ambulancia o en el lugar de trabajo, lo primero es 
 
 | Nivel | Criterios |
 |---|---|
-| **Urgente (el mismo día) a oftalmología** | Toda quemadura por álcali o ácido fuerte; defecto epitelial; limbo blanco o córnea turbia; baja visión; dolor intenso; partículas no retiradas; niño |
+| **Inmediata (sin esperar) a oftalmología** | Toda quemadura por álcali o ácido fuerte; defecto epitelial; limbo blanco o córnea turbia; baja visión; dolor intenso; partículas no retiradas; niño |
 | **112 / traslado inmediato** | Quemadura extensa de cara o cuerpo, afectación respiratoria, intoxicación |
 | **Control en atención primaria** | Irritante leve (por ejemplo, gel hidroalcohólico o jabón) con pH normal tras lavar, sin defecto epitelial y visión normal, con revisión en 24 horas |
 

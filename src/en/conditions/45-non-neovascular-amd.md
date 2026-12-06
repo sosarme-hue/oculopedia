@@ -121,7 +121,7 @@ GPs often come across dry AMD on a **diabetic eye screening photograph** or in a
 | Situation | Referral |
 |---|---|
 | **Recent** distortion or central smudge in one eye | **Rapid (within days)**: rule out wet AMD |
-| Sudden loss of vision | **Urgent, same day** |
+| Sudden loss of vision | **Immediate, do not wait** |
 | Large drusen or pigment changes on a photograph, no new symptoms | **Routine**, for staging and advice on supplements |
 | A few small drusen in someone over 55 | No specific referral; usual eye checks |
 | Stable low vision that limits daily life | Low vision service or optometrist |

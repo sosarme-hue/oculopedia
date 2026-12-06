@@ -83,7 +83,7 @@ Pilocarpine **tablets** are used for **xerostomia** after head and neck radiothe
 | **Worsening of angle closure** | In some predisposed eyes, especially with high strengths |
 | **General effects** | Rare with drops used correctly: sweating, salivation, nausea, diarrhoea, **slow heart rate**, **bronchospasm**. More likely with overuse or if swallowed |
 
-**Warning signs**: if you notice **flashes of light, many new floaters or a shadow or curtain** over part of your vision while using pilocarpine, seek **same-day emergency eye care**: it may be a [retinal detachment](../../enfermedades/desprendimiento-de-retina-regmatogeno/).
+**Warning signs**: if you notice **flashes of light, many new floaters or a shadow or curtain** over part of your vision while using pilocarpine, seek **immediate emergency eye care**: it may be a [retinal detachment](../../enfermedades/desprendimiento-de-retina-regmatogeno/).
 
 ## Contraindications and precautions
 
@@ -108,7 +108,7 @@ Pilocarpine **tablets** are used for **xerostomia** after head and neck radiothe
 | Situation | Referral |
 |---|---|
 | Painful red eye with blurred vision, haloes and nausea | **Urgent, same day** |
-| Flashes, new floaters or a curtain in someone using pilocarpine | **Urgent, same day** |
+| Flashes, new floaters or a curtain in someone using pilocarpine | **Immediate, do not wait** |
 | Newly dilated pupil with headache, ptosis or double vision | **Urgent, same day** (hospital A&E) |
 | Narrow angle found by an optometrist, no symptoms | Soon |
 | Persistent brow ache or dim vision with the drops | Routine, to review treatment |

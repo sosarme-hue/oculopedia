@@ -67,7 +67,7 @@ La regla de Gonin («**encontrar todas las roturas y cerrarlas todas**») sigue 
 
 Su nombre lo llevan la **Medalla Gonin**, que concede el Consejo Internacional de Oftalmología (ICO) y que se considera una de las máximas distinciones de la especialidad, y el **Club Jules Gonin**, una sociedad internacional de especialistas en retina.
 
-Para el público, el legado práctico es una lección de tiempo: un desprendimiento tratado **antes de que afecte a la mácula** suele conservar buena visión. Por eso, la aparición brusca de [muchas moscas volantes nuevas con destellos](../../sintomas/moscas-volantes-y-destellos/) o de una **cortina o sombra** en el campo visual es motivo de consulta **el mismo día** (ver [pérdida brusca de visión: actuación inmediata](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/)). En atención primaria no se puede descartar un desgarro sin dilatar la pupila: ante estos síntomas se deriva a oftalmología de forma urgente.
+Para el público, el legado práctico es una lección de tiempo: un desprendimiento tratado **antes de que afecte a la mácula** suele conservar buena visión. Por eso, la aparición brusca de [muchas moscas volantes nuevas con destellos](../../sintomas/moscas-volantes-y-destellos/) o de una **cortina o sombra** en el campo visual es motivo de consulta **de inmediato** (ver [pérdida brusca de visión: actuación inmediata](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/)). En atención primaria no se puede descartar un desgarro sin dilatar la pupila: ante estos síntomas se deriva a oftalmología de forma urgente.
 
 ## Fuentes
 

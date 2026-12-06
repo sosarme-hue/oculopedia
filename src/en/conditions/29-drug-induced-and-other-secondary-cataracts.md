@@ -163,7 +163,7 @@ People on long-term steroids, intravitreal implants, or with uveitis or diabetes
 
 ## Warning signs
 
-**Warning signs**: go to eye casualty or A&E **the same day** if you notice **sudden loss of vision**, **severe pain with a red eye and blurred vision**, a **curtain or shadow**, or many new floaters with flashes. If you have just had surgery, seek help the same day for increasing pain, redness or loss of vision (see [urgent complications after eye surgery](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/)).
+**Warning signs**: go to eye casualty or A&E **immediately** if you notice **sudden loss of vision**, **severe pain with a red eye and blurred vision**, a **curtain or shadow**, or many new floaters with flashes. If you have just had surgery, seek help immediately for increasing pain, redness or loss of vision (see [urgent complications after eye surgery](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/)).
 
 ## Myths and facts
 

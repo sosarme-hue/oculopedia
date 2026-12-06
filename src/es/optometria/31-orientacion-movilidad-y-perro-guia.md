@@ -114,7 +114,7 @@ A menudo es el médico o la enfermera de familia quien primero nota que la perso
 4. Informar sobre la **ONCE** si cumple criterios y, si no, sobre los servicios de baja visión disponibles.
 5. Detectar y tratar la **depresión** y valorar la presencia de alucinaciones visuales del [síndrome de Charles Bonnet](../../enfermedades/sindrome-de-charles-bonnet/), frecuentes y poco consultadas.
 
-**Señales de alarma**: acude a urgencias el mismo día si la visión baja de forma brusca, aparece una sombra o cortina, muchas moscas volantes nuevas con destellos, un ojo rojo y doloroso con visión borrosa o visión doble de repente. Un empeoramiento nuevo no es «lo de siempre». Consulta la guía de [urgencias oculares](../../urgencias/urgencias-oculares-cuando-ir-ya/).
+**Señales de alarma**: acude a urgencias de inmediato si la visión baja de forma brusca, aparece una sombra o cortina, muchas moscas volantes nuevas con destellos, un ojo rojo y doloroso con visión borrosa o visión doble de repente. Un empeoramiento nuevo no es «lo de siempre». Consulta la guía de [urgencias oculares](../../urgencias/urgencias-oculares-cuando-ir-ya/).
 
 ## Mitos y realidades
 

@@ -65,7 +65,7 @@ In 2019 an international working group of the Cornea Society (Deng and colleague
 - **Light sensitivity** and **watering**.
 - **Blurred vision** that gradually worsens as the cloudy tissue advances towards the centre.
 
-**Warning signs**: severe pain with sudden loss of vision, a white spot on the cornea or fluid leaking from the eye may indicate an infected ulcer or perforation: go to eye casualty **the same day**. After any chemical gets into the eye, **rinse first, then go to A&E**.
+**Warning signs**: severe pain with sudden loss of vision, a white spot on the cornea or fluid leaking from the eye may indicate an infected ulcer or perforation: go to eye casualty **immediately**. After any chemical gets into the eye, **rinse first, then go to A&E**.
 
 ## Diagnosis
 
@@ -141,7 +141,7 @@ In primary care the key role is to **act on a chemical injury** (immediate and c
 | Situation | Referral |
 |---|---|
 | Chemical or thermal eye injury | **Urgent**: irrigate first and send to eye casualty; call 112 (or your local emergency number) if extensive |
-| Non-healing epithelial defect, ulcer, severe pain or sudden loss of vision | **Urgent, same day** |
+| Non-healing epithelial defect, ulcer, severe pain or sudden loss of vision | **Immediate, do not wait** |
 | Chronic red eye with vessels invading the cornea, or worsening vision in a contact lens wearer | **Soon**, to ophthalmology (cornea) |
 | Aniridia, Stevens-Johnson syndrome or pemphigoid with eye symptoms | **Soon**, to an ocular surface unit |
 

@@ -14,7 +14,7 @@ rel: enfermedades/subluxacion-y-luxacion-del-cristalino, enfermedades/desprendim
 - **Cuánto afecta:** Se suele estimar en **1 de cada 5.000 a 10.000 personas**; los registros nacionales dan cifras algo menores (en torno a 5-6,5 por 100.000). En las series clínicas, **la mitad o más** de los pacientes tiene ectopia del cristalino.
 - **Síntomas o cómo se detecta:** Visión borrosa o que fluctúa, **miopía alta** o astigmatismo que cambia, visión doble con un solo ojo, temblor del iris (iridodonesis). Se ve en la **lámpara de hendidura con la pupila dilatada**.
 - **Tratamiento y seguimiento:** Gafas o lentes de contacto bien ajustadas, tratamiento del **ojo vago** en niños y, si la visión no mejora o hay complicaciones, **cirugía** para extraer el cristalino. Revisión oftalmológica al menos anual de por vida, además del control cardiológico.
-- **Cuándo consultar o ir a urgencias:** Ve a urgencias **el mismo día** si notas **destellos, muchas moscas volantes nuevas o una cortina** en la visión (desprendimiento de retina), o **dolor intenso con ojo rojo y visión borrosa** (el cristalino puede haberse ido hacia delante y subir la presión).
+- **Cuándo consultar o ir a urgencias:** Ve a urgencias **de inmediato** si notas **destellos, muchas moscas volantes nuevas o una cortina** en la visión (desprendimiento de retina), o **dolor intenso con ojo rojo y visión borrosa** (el cristalino puede haberse ido hacia delante y subir la presión).
 
 ## Qué es
 
@@ -135,7 +135,7 @@ El médico de familia suele **reunir las piezas** (adolescente alto y delgado, p
 
 | Situación | Derivación |
 |---|---|
-| Destellos, moscas volantes nuevas, cortina o sombra | **Urgente (el mismo día)** a oftalmología |
+| Destellos, moscas volantes nuevas, cortina o sombra | **Inmediata (sin esperar)** a oftalmología |
 | Ojo rojo con dolor intenso, visión borrosa, náuseas, o cristalino visible delante del iris | **Urgente (el mismo día)** |
 | Traumatismo ocular en una persona con Marfan | **Urgente (el mismo día)** |
 | Sospecha de ectopia del cristalino, diplopía monocular o graduación que cambia | **Preferente** (semanas) a oftalmología |
@@ -162,7 +162,7 @@ No se puede prevenir la enfermedad, pero sí muchas de sus consecuencias:
 - **Revisión oftalmológica** al menos **anual** de por vida y más frecuente en niños, tras la cirugía o si hay complicaciones; incluye refracción, presión intraocular y fondo de ojo dilatado.
 - El **pronóstico visual** suele ser bueno si se corrige bien la refracción y se previene la ambliopía; las pérdidas graves se deben sobre todo al **desprendimiento de retina**, al glaucoma y a la ambliopía no tratada.
 
-**Señales de alarma**: acude a urgencias **el mismo día** si tienes **destellos**, **muchas moscas volantes nuevas**, una **sombra o cortina**, una **pérdida brusca de visión**, o **dolor ocular intenso con ojo rojo y visión borrosa**. Llama al **112** si notas **dolor intenso en el pecho o la espalda**, desmayo o falta de aire: puede ser una disección aórtica.
+**Señales de alarma**: acude a urgencias **de inmediato** si tienes **destellos**, **muchas moscas volantes nuevas**, una **sombra o cortina**, una **pérdida brusca de visión**, o **dolor ocular intenso con ojo rojo y visión borrosa**. Llama al **112** si notas **dolor intenso en el pecho o la espalda**, desmayo o falta de aire: puede ser una disección aórtica.
 
 ## Mitos y realidades
 

@@ -14,7 +14,7 @@ rel: enfermedades/oclusion-de-rama-venosa-retiniana, enfermedades/glaucoma-neova
 - **How common it is:** According to the meta-analysis by Song and colleagues (*Journal of Global Health*, 2019), in 2015 the worldwide prevalence of central vein occlusion among people aged 30 to 89 was **0.13%**, within a total of **28 million** people with some form of retinal vein occlusion.
 - **Symptoms or how it is found:** **Painless blurred vision** in one eye, often on waking, of variable severity. The fundus shows haemorrhages in all four quadrants; **OCT** measures the oedema and **angiography** assesses ischaemia.
 - **Treatment and follow-up:** Control of **blood pressure**, diabetes, lipids and eye pressure. For macular oedema, **intravitreal anti-VEGF injections** (or a steroid implant). If abnormal vessels appear, **panretinal laser** to prevent **neovascular glaucoma**. Frequent check-ups for at least the first year.
-- **When to get help:** With **sudden loss of vision in one eye**, even if painless, seek care **the same day**. If **severe eye pain and redness** develop later, it may be neovascular glaucoma: go to eye casualty or A&E.
+- **When to get help:** With **sudden loss of vision in one eye**, even if painless, seek care **immediately**. If **severe eye pain and redness** develop later, it may be neovascular glaucoma: go to eye casualty or A&E.
 
 ## What it is
 
@@ -148,7 +148,7 @@ The best predictor of final vision is **vision at the start**: in the CVOS, most
 - People with vein occlusion have **increased cardiovascular risk**; follow-up in primary care is part of the treatment.
 - If one eye is left with poor vision, the other usually compensates; if vision in both eyes is limited, [low vision](../../optometria/baja-vision-evaluacion-funcional/) services help. Ask your ophthalmologist about the visual standards for driving (in the UK, the DVLA rules).
 
-**Act immediately**: seek help **the same day** if you notice **sudden loss of vision** in one eye, even if painless, and also if, after an occlusion, the eye becomes **red, painful and blurrier**, or you have nausea and haloes (raised pressure). Call 112 (in Europe, or your local emergency number) if vision loss comes with weakness on one side of the body, difficulty speaking or a drooping mouth. More information in [sudden loss of vision: what to do now](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/).
+**Act immediately**: seek help **immediately** if you notice **sudden loss of vision** in one eye, even if painless, and also if, after an occlusion, the eye becomes **red, painful and blurrier**, or you have nausea and haloes (raised pressure). Call 112 (in Europe, or your local emergency number) if vision loss comes with weakness on one side of the body, difficulty speaking or a drooping mouth. More information in [sudden loss of vision: what to do now](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/).
 
 ## Myths and facts
 

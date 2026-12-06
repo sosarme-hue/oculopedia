@@ -14,7 +14,7 @@ rel: ojo-y-vision/vision-del-color, pruebas/test-de-vision-del-color, ojo-y-visi
 - **How common it is:** About **8% of men** and **0.4-0.5% of women** of European descent have a congenital red-green deficiency; rates are lower in other populations (Birch, *J Opt Soc Am A*, 2012).
 - **Symptoms or how it is found:** Confusing reds, greens, browns and oranges, or some shades of pink and grey. Many people do not know until they take a dot-plate test (Ishihara) at school, at the optometrist or at a work medical.
 - **Treatment and follow-up:** Congenital colour blindness has no approved treatment; tinted glasses change perception but do not make colour vision normal. Acquired forms are treated according to their cause. What matters is knowing, adapting and making informed choices about studies and careers.
-- **When to get help:** See an optometrist or doctor if you notice a recent change in how you see colours, especially in one eye. Go to eye casualty or A&E the same day if it comes with sudden loss of vision or pain on moving the eye.
+- **When to get help:** See an optometrist or doctor if you notice a recent change in how you see colours, especially in one eye. Go to eye casualty or A&E immediately if it comes with sudden loss of vision or pain on moving the eye.
 
 ## What it is
 
@@ -127,7 +127,7 @@ The paediatrician, GP or school nurse can show **Ishihara plates** if there is s
 
 | Situation | Referral |
 |---|---|
-| Colour change with sudden loss of vision or pain on moving the eye | **Same-day emergency** |
+| Colour change with sudden loss of vision or pain on moving the eye | **Immediate emergency** |
 | Recent change in colour vision, especially in one eye | **Soon** (days) to ophthalmology |
 | On ethambutol or hydroxychloroquine with a colour change | **Soon** to ophthalmology, without stopping the medicine on your own |
 | Woman or girl with a defect, or a tritan defect | **Routine** to ophthalmology: rule out acquired cause or dystrophy |
@@ -153,7 +153,7 @@ Congenital colour blindness cannot be prevented. It is worth:
 
 Congenital colour blindness **does not get worse** with age or cause blindness, and needs no specific reviews beyond routine eye checks for age. People with colour blindness may later develop other eye diseases that further alter colours, so it helps if their optometrist or ophthalmologist knows the baseline diagnosis. Acquired forms depend on the cause: many improve when the medicine is stopped or the cataract removed; those due to optic neuropathies may leave lasting effects.
 
-**Warning signs**: go to eye casualty or A&E the same day if the change in colours comes with **sudden loss of vision**, **pain on moving the eye**, **double vision** or a **severe headache** with neurological symptoms. In an emergency call 112 in Europe, or your local emergency number.
+**Warning signs**: go to eye casualty or A&E immediately if the change in colours comes with **sudden loss of vision**, **pain on moving the eye**, **double vision** or a **severe headache** with neurological symptoms. In an emergency call 112 in Europe, or your local emergency number.
 
 ## Myths and facts
 

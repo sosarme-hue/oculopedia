@@ -46,7 +46,7 @@ Describirlo bien orienta mucho:
 | **Sinusitis aguda** | Dolor facial y frontal, congestión, empeora al agacharse | Puede extenderse a la órbita ([celulitis orbitaria](../../enfermedades/celulitis-orbitaria/)) | Urgente si hay párpado hinchado y doloroso, ojo que no se mueve o fiebre |
 | **Cefalea en racimos** | Dolor brutal alrededor de un ojo, 15-180 min, con lagrimeo, ojo rojo, congestión nasal, párpado caído y pupila pequeña | Simula un problema ocular | Valoración neurológica preferente |
 | **Abuso de analgésicos** | Cefalea casi diaria en quien toma analgésicos más de 10-15 días al mes | Ninguna | Programada |
-| **Arteritis de células gigantes** | Mayor de 50 años; dolor en la sien, cuero cabelludo sensible, dolor al masticar, cansancio, fiebre | Pérdida brusca de visión por neuropatía óptica isquémica, a veces bilateral; visión doble | **Urgencia el mismo día** |
+| **Arteritis de células gigantes** | Mayor de 50 años; dolor en la sien, cuero cabelludo sensible, dolor al masticar, cansancio, fiebre | Pérdida brusca de visión por neuropatía óptica isquémica, a veces bilateral; visión doble | **Urgencia de inmediato** |
 | **Glaucoma agudo de ángulo cerrado** | Dolor ocular y frontal intenso, náuseas y vómitos, visión borrosa con halos | Ojo rojo, córnea turbia, pupila media fija, ojo duro | **Urgencia el mismo día** |
 | **Hipertensión intracraneal idiopática** y otras causas de papiledema | Cefalea progresiva, peor al tumbarse, acúfeno pulsátil, oscurecimientos visuales de segundos | Papiledema, visión doble (VI par), pérdida de campo | Preferente-urgente; urgente si pierde visión |
 | **Neuritis óptica** | Adulto joven; dolor al mover el ojo; visión borrosa y colores apagados en un ojo | Defecto pupilar aferente | Urgente (días) |

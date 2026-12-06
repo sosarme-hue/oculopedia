@@ -105,7 +105,7 @@ En los puntos de atención continuada y en las urgencias generales, el objetivo 
 | Situación | Derivación |
 |---|---|
 | Sospecha de globo abierto, cuerpo extraño intraocular o pérdida grave de visión | **Urgente: 112 o traslado inmediato** a urgencias de oftalmología |
-| Quemadura química, hifema, fractura orbitaria | **Urgente (el mismo día)** |
+| Quemadura química, hifema, fractura orbitaria | **Inmediata (sin esperar)** |
 | Quemadura de párpados con afectación de la córnea | **Urgente (el mismo día)** |
 | Restos superficiales con buena visión tras el lavado | Valoración oftalmológica el mismo día o en 24 h |
 | Quemadura leve de la piel sin síntomas oculares | Atención primaria, vigilando la visión |

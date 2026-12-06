@@ -14,7 +14,7 @@ rel: enfermedades/arteritis-de-celulas-gigantes-y-el-ojo, sintomas/perdida-subit
 - **How common it is:** It is the commonest acute optic neuropathy after the age of 50: between **2.3 and 10.2 cases per 100,000 people aged 50 or over per year** in US population studies (Johnson and Arnold, 1994; Hattenhauer and colleagues, 1997).
 - **Symptoms or how it is found:** **Sudden, painless loss of vision in one eye**, often noticed on waking, frequently affecting the **lower or upper half** of the visual field. On examination the optic nerve head is **swollen**.
 - **Treatment and follow-up:** For the non-arteritic form there is **no treatment of proven benefit**; vascular risk factors, sleep apnoea and implicated medicines are addressed. The arteritic form needs **high-dose steroids straight away**.
-- **When to get help:** **Any sudden loss of vision needs same-day assessment**. If, in someone over 50, it comes with a new headache, pain in the jaw when chewing, a tender scalp or feeling generally unwell, go to A&E or eye casualty **without delay**.
+- **When to get help:** **Any sudden loss of vision needs immediate assessment**. If, in someone over 50, it comes with a new headache, pain in the jaw when chewing, a tender scalp or feeling generally unwell, go to A&E or eye casualty **without delay**.
 
 ## What it is
 
@@ -63,7 +63,7 @@ In NAION, the most widely accepted theory is that, in a disc with little space (
 - In some cases vision **worsens over days or weeks** (progressive form) before stabilising.
 - In the **arteritic form** the loss is usually **very severe** (sometimes only hand movements or light are seen) and may be preceded by episodes of **transient blurring or loss of vision** (amaurosis fugax) or double vision. It comes with a **new headache**, jaw pain on chewing, a tender scalp, tiredness, weight loss, fever or pain in the shoulders and hips.
 
-**Act immediately**: **sudden loss of vision**, even if partial and painless, must be assessed **the same day**. If you are over 50 and also have a new headache, pain when chewing or feel generally unwell, tell A&E that you are worried about **temporal arteritis**: treatment cannot wait. Call 112 in Europe, or your local emergency number, if you cannot get there safely.
+**Act immediately**: **sudden loss of vision**, even if partial and painless, must be assessed **immediately**. If you are over 50 and also have a new headache, pain when chewing or feel generally unwell, tell A&E that you are worried about **temporal arteritis**: treatment cannot wait. Call 112 in Europe, or your local emergency number, if you cannot get there safely.
 
 ## Diagnosis
 
@@ -124,7 +124,7 @@ In general practice it is possible to **measure visual acuity** with a chart and
 
 | Situation | Action |
 |---|---|
-| Sudden loss of vision in one eye, with or without pain | **Urgent (same day)** to eye casualty |
+| Sudden loss of vision in one eye, with or without pain | **Immediate (do not wait)** to eye casualty |
 | Visual loss + over 50 + new headache, jaw claudication, tender scalp, polymyalgia or raised ESR/CRP | **Urgent (same day)**; consider starting steroids according to the local pathway and alert ophthalmology and rheumatology |
 | Person with established NAION | Primary care follow-up of **vascular risk factors**, screening for **sleep apnoea**, medication review |
 | New visual loss in the **other eye** | **Urgent (same day)** |
@@ -132,7 +132,7 @@ In general practice it is possible to **measure visual acuity** with a chart and
 
 See also the guide to [referral criteria in ophthalmology](../../guias/oftalmologia-en-atencion-primaria-criterios-de-derivacion/).
 
-**The role of the optometrist**: may see someone who comes in "because their sight is worse", thinking they need new glasses, or find a swollen disc at a routine check. Faced with sudden loss, a field defect or disc swelling, they should **refer the same day**, not change the prescription. Later, they help with optical aids and lighting. See [optometry and referral to the ophthalmologist](../../optometria/optometria-en-atencion-primaria-y-derivacion-al-oftalmologo/).
+**The role of the optometrist**: may see someone who comes in "because their sight is worse", thinking they need new glasses, or find a swollen disc at a routine check. Faced with sudden loss, a field defect or disc swelling, they should **refer immediately**, not change the prescription. Later, they help with optical aids and lighting. See [optometry and referral to the ophthalmologist](../../optometria/optometria-en-atencion-primaria-y-derivacion-al-oftalmologo/).
 
 **The role of nursing**: education on and control of risk factors, support with CPAP and stopping smoking, and teaching the warning symptoms.
 
@@ -155,7 +155,7 @@ There is no sure way to prevent NAION, but the risk can be reduced, especially i
 
 ## Warning signs
 
-**Warning signs**: sudden loss of vision in the other eye; progressive worsening of vision after diagnosis; a new headache, pain on chewing, tender scalp, fever or weight loss in people over 50; double vision; episodes of transient loss of vision. All need assessment **the same day**.
+**Warning signs**: sudden loss of vision in the other eye; progressive worsening of vision after diagnosis; a new headache, pain on chewing, tender scalp, fever or weight loss in people over 50; double vision; episodes of transient loss of vision. All need assessment **immediately**.
 
 ## Myths and facts
 

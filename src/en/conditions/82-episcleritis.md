@@ -149,7 +149,7 @@ In the UK, many areas have **minor eye conditions services** run by community op
 - Episcleritis **rarely progresses to scleritis**; if severe pain appears or the colour changes, it must be reassessed.
 - People with several episodes benefit from an ophthalmic assessment and, if there are general symptoms, investigation for systemic disease.
 
-**Warning signs**: be seen **the same day** if a red eye comes with **severe or deep pain** (especially if it wakes you), **blurred vision**, **marked light sensitivity**, a **purplish** colour of the white of the eye, or if it followed a **blow**, a **chemical injury** or **contact lens** wear. Go to eye casualty or A&E, or call 112 in Europe, or your local emergency number, for a chemical injury or a penetrating injury.
+**Warning signs**: be seen **immediately** if a red eye comes with **severe or deep pain** (especially if it wakes you), **blurred vision**, **marked light sensitivity**, a **purplish** colour of the white of the eye, or if it followed a **blow**, a **chemical injury** or **contact lens** wear. Go to eye casualty or A&E, or call 112 in Europe, or your local emergency number, for a chemical injury or a penetrating injury.
 
 ## Myths and facts
 

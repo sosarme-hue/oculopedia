@@ -111,7 +111,7 @@ For macular holes and some detachments you may be asked to keep a **position** (
 - No eye rubbing, a shield at night, no swimming pools and no strenuous exertion for the first weeks.
 - Visual recovery is slow: weeks with gas, months for the macula. The prescription may change, and it is best to wait until it stabilises before getting new glasses.
 
-**Act immediately** and seek same-day care at eye casualty or A&E if after vitrectomy you have **severe pain** not relieved by ordinary painkillers, **nausea or vomiting with eye pain**, **vision that is getting worse** instead of better, **an increasingly red eye with discharge**, or if, after the gas has gone, you notice **a curtain or shadow**, flashes or many new floaters. See [urgent complications after eye surgery](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
+**Act immediately** and seek immediate care at eye casualty or A&E if after vitrectomy you have **severe pain** not relieved by ordinary painkillers, **nausea or vomiting with eye pain**, **vision that is getting worse** instead of better, **an increasingly red eye with discharge**, or if, after the gas has gone, you notice **a curtain or shadow**, flashes or many new floaters. See [urgent complications after eye surgery](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
 
 ## Common mistakes
 
@@ -130,7 +130,7 @@ For macular holes and some detachments you may be asked to keep a **position** (
 
 ## Primary care and who does what
 
-- **GP and practice nurse**: recognise the symptoms of retinal detachment and refer **the same day**; manage diabetes and blood pressure before and after surgery; review anticoagulants and record intraocular gas (and the expected date it will clear) in the notes so that nitrous oxide is avoided.
+- **GP and practice nurse**: recognise the symptoms of retinal detachment and refer **immediately**; manage diabetes and blood pressure before and after surgery; review anticoagulants and record intraocular gas (and the expected date it will clear) in the notes so that nitrous oxide is avoided.
 - **Optometrist**: picks up warning symptoms and signs, refers, and updates the prescription once it stabilises; advises on [low vision](../../optometria/baja-vision-evaluacion-funcional/) if there is lasting damage.
 - **Vitreoretinal ophthalmologist**: decides on and performs the surgery and follow-up.
 

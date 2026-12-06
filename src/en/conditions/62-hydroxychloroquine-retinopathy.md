@@ -115,7 +115,7 @@ The GP often **renews the prescription** for hydroxychloroquine and may be the f
 | Starting treatment | Check the **dose against real body weight** and kidney function; request the **baseline** eye examination |
 | More than 5 years of treatment (or earlier with risk factors) | Make sure **annual screening** with OCT is happening |
 | Visual symptoms (reading difficulty, scotomas, altered colours) | **Soon** (priority) referral to ophthalmology |
-| Sudden loss of vision, severe eye pain, red eye with blurred vision | **Urgent, same day** (rarely due to hydroxychloroquine, but needs assessment) |
+| Sudden loss of vision, severe eye pain, red eye with blurred vision | **Immediate, do not wait** (rarely due to hydroxychloroquine, but needs assessment) |
 | Starting tamoxifen or worsening kidney function | Inform the prescriber and bring screening forward |
 
 **Optometrists** may detect reading difficulty that does not improve with spectacles and ask about medication; if they have OCT they can flag changes, but the diagnosis is made by the ophthalmologist. **Nurses** help with education about screening, recording weight and keeping track of appointments.
@@ -137,7 +137,7 @@ The GP often **renews the prescription** for hydroxychloroquine and may be the f
 
 At appropriate doses the risk in the first 10 years is **low** and most people will never develop toxicity. If it is detected at a mild stage and the drug is stopped, vision is usually preserved. At severe stages, loss may progress and affect reading and independence. Annual review allows timely decisions.
 
-**Warning signs**: new difficulty reading, spots or gaps near the centre of vision, or changes in colours while taking hydroxychloroquine: book an eye appointment **soon**. **Sudden loss of vision**, **a red eye with severe pain** or **a curtain over your vision** need A&E or eye casualty **the same day**.
+**Warning signs**: new difficulty reading, spots or gaps near the centre of vision, or changes in colours while taking hydroxychloroquine: book an eye appointment **soon**. **Sudden loss of vision**, **a red eye with severe pain** or **a curtain over your vision** need A&E or eye casualty **immediately**.
 
 ## Myths and facts
 

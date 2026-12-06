@@ -14,7 +14,7 @@ rel: enfermedades/retinopatia-por-hidroxicloroquina, enfermedades/glaucoma-induc
 - **Cuánto afecta:** Depende del fármaco. Por ejemplo, con **hidroxicloroquina** la toxicidad retiniana aparece en torno al **7,5 %** de los usuarios de larga duración y llega a cerca del 20 % tras 20 años (Melles y Marmor, *JAMA Ophthalmology*, 2014); la **amiodarona** produce depósitos en la córnea en la gran mayoría de los pacientes; y en 2025 la Agencia Europea de Medicamentos concluyó que la **semaglutida** puede causar una neuropatía óptica isquémica en **hasta 1 de cada 10.000** personas tratadas.
 - **Síntomas o cómo se detecta:** Visión borrosa, halos, deslumbramiento, cambios en la visión de los colores, ojo rojo doloroso, pérdida de campo visual o pérdida brusca de visión. Algunos daños **no dan síntomas** hasta que son avanzados, por eso ciertos fármacos exigen **revisiones programadas**.
 - **Tratamiento y seguimiento:** Conocer los riesgos, hacer los **controles recomendados**, avisar al oftalmólogo de la medicación que tomas y, si aparece toxicidad, decidir con el médico que la prescribió si se ajusta o se retira el fármaco. Nunca lo dejes por tu cuenta.
-- **Cuándo consultar o ir a urgencias:** Ve a urgencias **el mismo día** si, tras empezar un fármaco, notas **dolor ocular intenso con visión borrosa, halos y náuseas**, una **pérdida brusca de visión** o un **ojo rojo doloroso**.
+- **Cuándo consultar o ir a urgencias:** Ve a urgencias **de inmediato** si, tras empezar un fármaco, notas **dolor ocular intenso con visión borrosa, halos y náuseas**, una **pérdida brusca de visión** o un **ojo rojo doloroso**.
 
 ## Qué es
 
@@ -140,7 +140,7 @@ El médico y la enfermera de familia conocen toda la medicación de la persona, 
 | Situación | Derivación |
 |---|---|
 | Dolor ocular intenso, halos, náuseas y visión borrosa tras iniciar un fármaco | **Urgente, el mismo día** |
-| Pérdida brusca de visión de un ojo (por ejemplo, con semaglutida) | **Urgente, el mismo día** |
+| Pérdida brusca de visión de un ojo (por ejemplo, con semaglutida) | **Inmediata, sin esperar** |
 | Visión borrosa o de colores alterada con etambutol o linezolid | **Urgente o preferente** según la intensidad; avisar al prescriptor |
 | Inicio de hidroxicloroquina, vigabatrina, pentosano, etambutol o fingolimod | Revisión oftalmológica **programada** según el protocolo |
 | Tratamiento prolongado con corticoides y visión borrosa | **Preferente** (presión y cristalino) |
@@ -166,7 +166,7 @@ El **óptico-optometrista** puede detectar cambios en la graduación (miopizaci�
 
 Muchos efectos son **reversibles** al retirar el fármaco (ojo seco, cierre angular por topiramato, edema macular por fingolimod, depósitos corneales). Otros son **permanentes**: la retinopatía por hidroxicloroquina puede incluso progresar tras suspenderla, y la pérdida de campo por vigabatrina no se recupera. De ahí la importancia del cribado antes de que haya síntomas.
 
-**Señales de alarma**: acude a urgencias el mismo día si, tras empezar un medicamento, tienes **dolor ocular intenso con visión borrosa, halos de colores, náuseas o vómitos**, una **pérdida brusca de visión** o un **ojo rojo y doloroso con sensibilidad a la luz**. Ante una intoxicación, llama al **Servicio de Información Toxicológica (91 562 04 20)** o al **112**.
+**Señales de alarma**: acude a urgencias de inmediato si, tras empezar un medicamento, tienes **dolor ocular intenso con visión borrosa, halos de colores, náuseas o vómitos**, una **pérdida brusca de visión** o un **ojo rojo y doloroso con sensibilidad a la luz**. Ante una intoxicación, llama al **Servicio de Información Toxicológica (91 562 04 20)** o al **112**.
 
 ## Mitos y realidades
 

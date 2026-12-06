@@ -146,7 +146,7 @@ Some people have a **cilioretinal artery**, a branch of choroidal origin that su
 
 | Situation | Priority |
 |---|---|
-| Sudden loss of vision, curtain or shadow, many new floaters with flashes | **Urgent, same day** |
+| Sudden loss of vision, curtain or shadow, many new floaters with flashes | **Immediate, do not wait** |
 | Recent distortion or central smudge | **Soon (within days)**: it may be wet AMD |
 | Retinopathy found at screening | Depending on grade, from soon to routine |
 | Slow loss of vision with no other symptoms | Routine, after ruling out a change in prescription |

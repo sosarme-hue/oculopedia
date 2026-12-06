@@ -14,7 +14,7 @@ rel: ojo-y-vision/vision-del-color, pruebas/test-de-vision-del-color, ojo-y-visi
 - **Cuánto afecta:** Alrededor del **8 % de los hombres** y del **0,4-0,5 % de las mujeres** de origen europeo tienen una alteración congénita rojo-verde; la cifra es menor en otras poblaciones (Birch, *J Opt Soc Am A*, 2012).
 - **Síntomas o cómo se detecta:** Confundir rojos, verdes, marrones y naranjas, o ciertos tonos de rosa y gris. Muchas personas no lo saben hasta que se les hace un test de láminas (Ishihara) en la escuela, la óptica o un reconocimiento médico.
 - **Tratamiento y seguimiento:** El daltonismo congénito no tiene tratamiento aprobado; las gafas con filtros cambian la percepción, pero no normalizan la visión del color. Las formas adquiridas se tratan según su causa. Lo importante es saberlo, adaptarse y orientar bien la elección de estudios y profesión.
-- **Cuándo consultar o ir a urgencias:** Consulta si notas un cambio reciente en cómo ves los colores, sobre todo si afecta a un solo ojo. Ve a urgencias el mismo día si se acompaña de pérdida brusca de visión o dolor al mover el ojo.
+- **Cuándo consultar o ir a urgencias:** Consulta si notas un cambio reciente en cómo ves los colores, sobre todo si afecta a un solo ojo. Ve a urgencias de inmediato si se acompaña de pérdida brusca de visión o dolor al mover el ojo.
 
 ## Qué es
 
@@ -127,7 +127,7 @@ El pediatra o el médico de familia pueden pasar unas **láminas de Ishihara** s
 
 | Situación | Derivación |
 |---|---|
-| Alteración del color con pérdida brusca de visión o dolor al mover el ojo | **Urgente el mismo día** |
+| Alteración del color con pérdida brusca de visión o dolor al mover el ojo | **Inmediata, sin esperar** |
 | Cambio reciente en la visión de los colores, sobre todo en un solo ojo | **Preferente** (días) a oftalmología |
 | Tratamiento con etambutol o hidroxicloroquina con alteración del color | **Preferente** a oftalmología, sin retirar el fármaco por cuenta propia |
 | Mujer o niña con alteración, o alteración tritán | **Normal** a oftalmología: descartar causa adquirida o distrofia |
@@ -153,7 +153,7 @@ El daltonismo congénito no se puede prevenir. Sí conviene:
 
 El daltonismo congénito **no empeora** con la edad ni causa ceguera, y no necesita revisiones específicas más allá de las revisiones visuales recomendadas para la edad. Las personas con daltonismo pueden desarrollar más adelante otras enfermedades oculares que alteren aún más los colores, por lo que conviene que su óptico-optometrista u oftalmólogo conozca el diagnóstico de partida. Las formas adquiridas dependen de la causa: muchas mejoran al retirar el fármaco u operar la catarata; las debidas a neuropatías ópticas pueden dejar secuelas.
 
-**Señales de alarma**: acude a urgencias el mismo día si el cambio en los colores se acompaña de **pérdida brusca de visión**, **dolor al mover el ojo**, **visión doble** o **dolor de cabeza intenso** con alteraciones neurológicas.
+**Señales de alarma**: acude a urgencias de inmediato si el cambio en los colores se acompaña de **pérdida brusca de visión**, **dolor al mover el ojo**, **visión doble** o **dolor de cabeza intenso** con alteraciones neurológicas.
 
 ## Mitos y realidades
 

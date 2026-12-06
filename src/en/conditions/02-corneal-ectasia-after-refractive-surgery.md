@@ -14,7 +14,7 @@ rel: tratamientos/cirugia-refractiva-lasik-prk-y-smile, enfermedades/queratocono
 - **How common it is:** Rare. A systematic review (Moshirfar and colleagues, *Ophthalmology and Therapy*, 2021) estimated about 90 cases per 100,000 eyes after LASIK, 20 after PRK and 11 after SMILE in eyes without pre-existing risk factors.
 - **Symptoms or how it is found:** After a good initial result, vision worsens again, with returning myopia and irregular astigmatism; it is confirmed by comparing corneal tomography with the pre-operative scans.
 - **Treatment and follow-up:** Cross-linking to halt it, rigid or scleral contact lenses to see well and, in advanced cases, intracorneal rings or a corneal transplant. Follow-up is lifelong.
-- **When to get help:** See a professional if, months or years after surgery, your vision becomes blurred again or your prescription changes. Seek same-day care for severe pain, a red eye and sudden loss of vision.
+- **When to get help:** See a professional if, months or years after surgery, your vision becomes blurred again or your prescription changes. Seek immediate care for severe pain, a red eye and sudden loss of vision.
 
 ## What it is
 
@@ -110,7 +110,7 @@ GPs, practice nurses and optometrists often see people who had surgery years ago
 
 | Situation | Referral |
 |---|---|
-| Operated eye with severe pain, red eye, photophobia or sudden loss of vision | **Urgent (same day)**, eye casualty |
+| Operated eye with severe pain, red eye, photophobia or sudden loss of vision | **Immediate (do not wait)**, eye casualty |
 | Gradual loss of vision or increasing myopia and astigmatism after refractive surgery | **Soon** (weeks) |
 | Small, stable change in prescription without irregular astigmatism | Routine, for assessment |
 
@@ -151,7 +151,7 @@ See also [can I have laser surgery to stop wearing glasses?](../../preguntas-fre
 | **Optometrist** | Detection at sight tests, fitting rigid or scleral lenses, teaching lens wear and hygiene |
 | **GP and practice nurse** | Asking about previous surgery, detecting loss of vision, treating allergy, referring and supporting the patient |
 
-**Warning signs**: seek **same-day** care if after eye surgery you have **severe pain, a red eye, photophobia or sudden loss of vision**. Book an appointment soon if your **vision becomes blurred again** or haloes around lights increase months or years after surgery.
+**Warning signs**: seek **immediate** care if after eye surgery you have **severe pain, a red eye, photophobia or sudden loss of vision**. Book an appointment soon if your **vision becomes blurred again** or haloes around lights increase months or years after surgery.
 
 ## Myths and facts
 

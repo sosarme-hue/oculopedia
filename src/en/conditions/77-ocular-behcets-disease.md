@@ -139,7 +139,7 @@ The GP may **suspect Behçet's** in a young person with **recurrent mouth ulcers
 |---|---|
 | Person with Behçet's and blurred vision, new floaters, red eye or a shadow in vision | **Urgent (same day)** |
 | Red eye with hypopyon, pain and light sensitivity | **Urgent (same day)** |
-| Sudden loss of vision, severe headache with double or blurred vision | **Urgent (same day)**; consider neuro-Behçet's or cerebral venous thrombosis |
+| Sudden loss of vision, severe headache with double or blurred vision | **Immediate (do not wait)**; consider neuro-Behçet's or cerebral venous thrombosis |
 | Suspected Behçet's without eye symptoms | **Soon**, to rheumatology or general medicine, plus a baseline eye assessment |
 | Known, stable Behçet's | **Regular** eye reviews as planned by the uveitis service |
 
@@ -165,7 +165,7 @@ The disease itself cannot be prevented, but **eye damage** can be limited: early
 - The disease tends to **burn out over the years**, and many people can reduce treatment after a long flare-free period, always gradually and by agreement.
 - With early, adequate treatment most people today keep **useful vision**, although young men with panuveitis still have a more guarded outlook.
 
-**Act immediately**: if you have Behçet's and notice **sudden loss of vision**, a **shadow or curtain**, **many new floaters**, a **red eye with severe pain and blurred vision**, or a **severe headache with double vision**, go the same day (eye casualty or A&E). In an emergency call 112 in Europe, or your local emergency number.
+**Act immediately**: if you have Behçet's and notice **sudden loss of vision**, a **shadow or curtain**, **many new floaters**, a **red eye with severe pain and blurred vision**, or a **severe headache with double vision**, go immediately (eye casualty or A&E). In an emergency call 112 in Europe, or your local emergency number.
 
 ## Myths and facts
 

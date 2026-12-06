@@ -13,7 +13,7 @@ rel: ojo-y-vision/anatomia-del-ojo, ojo-y-vision/la-retina-y-la-macula, ojo-y-vi
 - **Qué es:** Ver consiste en **enfocar** la luz sobre la retina (córnea y cristalino), **transformarla** en señales eléctricas (conos y bastones), **procesarla** ya en la propia retina y **enviarla** por el nervio óptico al cerebro, donde decenas de áreas reconocen formas, colores, movimiento y profundidad. Vemos, en realidad, con el cerebro.
 - **Por qué importa:** Cada etapa puede fallar de forma distinta: un error de enfoque se corrige con gafas; una enfermedad de la retina, del nervio óptico o del cerebro no. Los errores refractivos sin corregir son la primera causa de discapacidad visual moderada o grave en el mundo (Vision Loss Expert Group, *Lancet Global Health*, 2021).
 - **Qué recomiendan las guías:** Medir la agudeza visual de cada ojo por separado y revisar la vista periódicamente según la edad; ante una pérdida de visión que no mejora con gafas o con el agujero estenopeico, buscar una causa en la retina, el nervio o el cerebro.
-- **Cuándo consultar:** Si ves borroso de forma persistente o te cuesta adaptarte a la oscuridad; **el mismo día** ante una pérdida brusca de visión o de una parte del campo visual, visión doble repentina o destellos con muchas moscas volantes nuevas.
+- **Cuándo consultar:** Si ves borroso de forma persistente o te cuesta adaptarte a la oscuridad; **de inmediato** ante una pérdida brusca de visión o de una parte del campo visual, visión doble repentina o destellos con muchas moscas volantes nuevas.
 
 ## Primer tiempo: el ojo como cámara
 
@@ -111,7 +111,7 @@ Al pasar de un lugar soleado a uno oscuro, al principio no vemos casi nada: los 
 
 **En atención primaria**, la agudeza visual con y sin agujero estenopeico, los reflejos pupilares, el campo por confrontación y el fondo de ojo permiten orientar en qué eslabón está el problema. **El óptico-optometrista** resuelve los problemas de enfoque y detecta los que no mejoran con la refracción, que deben ir al **oftalmólogo**.
 
-**Acude a urgencias** el mismo día si pierdes de golpe la visión de un ojo (aunque se recupere en minutos), si notas que te falta la mitad del campo visual, si aparece una sombra o cortina, si ves de repente muchas moscas volantes con destellos o si tienes visión doble brusca. Una pérdida visual transitoria puede ser el aviso de un ictus. Más en [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/).
+**Acude a urgencias** de inmediato si pierdes de golpe la visión de un ojo (aunque se recupere en minutos), si notas que te falta la mitad del campo visual, si aparece una sombra o cortina, si ves de repente muchas moscas volantes con destellos o si tienes visión doble brusca. Una pérdida visual transitoria puede ser el aviso de un ictus. Más en [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/).
 
 ## Mitos y realidades
 

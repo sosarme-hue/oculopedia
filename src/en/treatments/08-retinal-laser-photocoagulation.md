@@ -109,7 +109,7 @@ Therapeutic clinic laser is safe in expert hands, but **laser pointers** and rec
 - **More laser may be needed over the years**: diabetes continues, and control of glucose, blood pressure and lipids remains essential.
 - After barrier laser for a tear, full adhesion takes about **2 weeks**; strenuous activity may be discouraged during that time.
 
-**Act immediately** and seek same-day care at eye casualty or A&E if, after laser or at any other time, you notice **a curtain or shadow** spreading across your vision, **a shower of new floaters with flashes**, a **sudden loss of vision** or a red, very painful eye with blurred vision. See [sudden loss of vision](../../sintomas/perdida-subita-de-vision/).
+**Act immediately** and seek immediate care at eye casualty or A&E if, after laser or at any other time, you notice **a curtain or shadow** spreading across your vision, **a shower of new floaters with flashes**, a **sudden loss of vision** or a red, very painful eye with blurred vision. See [sudden loss of vision](../../sintomas/perdida-subita-de-vision/).
 
 ## Common mistakes
 

@@ -111,7 +111,7 @@ The GP identifies the lesion in good light, measures [visual acuity](../../prueb
 
 | Situation | Referral |
 |---|---|
-| Red eye with **severe pain, sudden loss of vision** or corneal ulcer | **Urgent (same day)** |
+| Red eye with **severe pain, sudden loss of vision** or corneal ulcer | **Immediate (do not wait)** |
 | **Atypical** lesion: pigmented, gelatinous, with large tufted vessels, on the temporal side without a nasal pterygium, fast-growing or in an immunosuppressed person | **Soon** (to rule out neoplasia) |
 | Pterygium **approaching the pupil**, reducing vision or causing astigmatism | **Routine**, prioritised according to vision |
 | Small, stable pterygium with mild symptoms | Monitoring in primary care and by the optometrist; **routine** referral if the person wants to discuss surgery |
@@ -133,7 +133,7 @@ A pterygium grows **slowly** and many stay stable for years. It is worth checkin
 
 ## Warning signs
 
-**Warning signs**: see a professional soon if the lesion **changes colour** (brown or black), **grows quickly**, looks **gelatinous or pearly white**, **bleeds** or appears on the temple side without a nasal one. Go **the same day** to eye casualty or A&E if you have **severe pain, sudden loss of vision** or a white spot on the cornea.
+**Warning signs**: see a professional soon if the lesion **changes colour** (brown or black), **grows quickly**, looks **gelatinous or pearly white**, **bleeds** or appears on the temple side without a nasal one. Go **immediately** to eye casualty or A&E if you have **severe pain, sudden loss of vision** or a white spot on the cornea.
 
 ## Myths and facts
 

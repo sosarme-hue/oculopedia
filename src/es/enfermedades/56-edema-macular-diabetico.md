@@ -14,7 +14,7 @@ rel: enfermedades/retinopatia-diabetica, pruebas/tomografia-de-coherencia-optica
 - **Cuánto afecta:** Según el metaanálisis de Teo y colaboradores (*Ophthalmology*, 2021), alrededor del **4 %** de las personas con diabetes tiene un edema macular clínicamente significativo: unos **18,8 millones** de adultos en el mundo en 2020, con previsión de **28,6 millones en 2045**.
 - **Síntomas o cómo se detecta:** Al principio puede **no dar síntomas**. Después aparece visión borrosa de cerca y de lejos, líneas torcidas o colores apagados. Se detecta en el **cribado con retinografía** y se confirma con **tomografía de coherencia óptica (OCT)**.
 - **Tratamiento y seguimiento:** Control de la glucosa, la tensión arterial y los lípidos. Si afecta al centro de la mácula y baja la visión: **inyecciones intravítreas de anti-VEGF** como primera opción; **implantes de corticoide** y **láser** en casos seleccionados. Requiere revisiones frecuentes durante años.
-- **Cuándo consultar o ir a urgencias:** Pide cita preferente si notas visión borrosa o deformada que no mejora. Ve a urgencias **el mismo día** si pierdes visión de forma brusca, ves una cortina o sombra, aparecen muchas moscas volantes nuevas o tienes el ojo rojo y muy doloroso tras una inyección.
+- **Cuándo consultar o ir a urgencias:** Pide cita preferente si notas visión borrosa o deformada que no mejora. Ve a urgencias **de inmediato** si pierdes visión de forma brusca, ves una cortina o sombra, aparecen muchas moscas volantes nuevas o tienes el ojo rojo y muy doloroso tras una inyección.
 
 ## Qué es
 
@@ -131,7 +131,7 @@ El **médico y la enfermera de familia** controlan la diabetes y los factores de
 
 | Situación | Derivación |
 |---|---|
-| Pérdida brusca de visión, cortina, muchas moscas volantes nuevas, ojo rojo y doloroso tras inyección | **Urgente, el mismo día** |
+| Pérdida brusca de visión, cortina, muchas moscas volantes nuevas, ojo rojo y doloroso tras inyección | **Inmediata, sin esperar** |
 | Edema macular sospechado en retinografía o visión borrosa no corregible en persona con diabetes | **Preferente** (en pocas semanas, según el protocolo local) |
 | Retinopatía no proliferativa grave o proliferativa | **Preferente o urgente** según hemorragia |
 | Retinopatía leve sin edema | Seguimiento en el programa de cribado |

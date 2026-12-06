@@ -120,7 +120,7 @@ Contraindicaciones habituales: ángulo cerrado o con sinequias extensas, glaucom
 - **Enfermería oftalmológica**: enseña a [poner bien los colirios](../../farmacos/colirios-como-ponerlos-bien/), resuelve dudas y vigila la herida.
 - **Oftalmólogo**: indica, opera y sigue la enfermedad toda la vida.
 
-**Acude a urgencias** el mismo día si, tras una cirugía de glaucoma, notas **dolor intenso, ojo muy rojo, bajada brusca de la visión, secreción o náuseas con dolor ocular**: pueden indicar una infección, una subida aguda de la presión o un sangrado importante.
+**Acude a urgencias** de inmediato si, tras una cirugía de glaucoma, notas **dolor intenso, ojo muy rojo, bajada brusca de la visión, secreción o náuseas con dolor ocular**: pueden indicar una infección, una subida aguda de la presión o un sangrado importante.
 
 ## Situación en España
 

@@ -67,7 +67,7 @@ At work, Spain's **Royal Decree 486/1997** (annex IV) sets minimum lighting leve
 
 ## Who assesses it
 
-The **optometrist** checks your reading prescription and low-vision aids; the **GP** looks for risk factors and refers; the **ophthalmologist** diagnoses and treats cataract and retinal disease. Seek help **the same day** (eye casualty or A&E) if you suddenly lose vision, see a curtain or shadow, or notice many new [floaters and flashes](../../sintomas/moscas-volantes-y-destellos/).
+The **optometrist** checks your reading prescription and low-vision aids; the **GP** looks for risk factors and refers; the **ophthalmologist** diagnoses and treats cataract and retinal disease. Seek help **immediately** (eye casualty or A&E) if you suddenly lose vision, see a curtain or shadow, or notice many new [floaters and flashes](../../sintomas/moscas-volantes-y-destellos/).
 
 ## Sources
 

@@ -157,7 +157,7 @@ The GP is often the first to see a red eye. They should:
 |---|---|
 | Red eye with pain, photophobia and blurred vision | **Urgent (same day)** |
 | Known uveitis with a new flare | **Urgent (same day or within 24 hours)**, according to the agreed pathway |
-| Sudden loss of vision, many new floaters, hypopyon | **Urgent (same day)** |
+| Sudden loss of vision, many new floaters, hypopyon | **Immediate (do not wait)** |
 | Child with JIA not under eye screening | **Soon** (screening according to risk) |
 | Person on steroid drops reporting blurred vision or headache | **Soon** (possible pressure rise) |
 
@@ -185,7 +185,7 @@ The GP is often the first to see a red eye. They should:
 - The biggest threat to sight is **complications**: macular oedema, glaucoma, cataract, macular scarring and, in children, amblyopia.
 - With current treatments, many people keep useful vision and a normal working life; if vision is reduced, [low vision services](../../optometria/baja-vision-evaluacion-funcional/) offer support.
 
-**Warning signs**: go to A&E or eye casualty **the same day** if you have a **red eye with pain and photophobia** and worse vision, a **sudden loss of vision**, **many new floaters**, a **shadow** in your vision or a **severe headache with vomiting** while using steroid drops. See [painful red eye with loss of vision](../../urgencias/ojo-rojo-doloroso-con-perdida-de-vision/).
+**Warning signs**: go to A&E or eye casualty **immediately** if you have a **red eye with pain and photophobia** and worse vision, a **sudden loss of vision**, **many new floaters**, a **shadow** in your vision or a **severe headache with vomiting** while using steroid drops. See [painful red eye with loss of vision](../../urgencias/ojo-rojo-doloroso-con-perdida-de-vision/).
 
 ## Myths and facts
 

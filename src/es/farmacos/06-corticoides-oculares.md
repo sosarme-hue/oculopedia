@@ -104,7 +104,7 @@ No solo los colirios: los corticoides **inhalados, nasales, cutáneos en los pá
 - **Óptico-optometrista**: en sus revisiones puede detectar una presión elevada o una catarata incipiente en usuarios de corticoides y derivar; pregunta por la medicación.
 - **Enfermería y farmacia**: enseñan a agitar la suspensión, a instilar bien, a respetar el calendario de retirada y a no reutilizar frascos sobrantes.
 
-**Acude a urgencias el mismo día** si, durante un tratamiento con corticoides, aparece **dolor ocular intenso**, **visión borrosa** brusca, **halos de colores** alrededor de las luces con dolor de cabeza y náuseas, o una mancha blanca en la córnea. Si hay pérdida brusca de visión, llama al **112**.
+**Acude a urgencias de inmediato** si, durante un tratamiento con corticoides, aparece **dolor ocular intenso**, **visión borrosa** brusca, **halos de colores** alrededor de las luces con dolor de cabeza y náuseas, o una mancha blanca en la córnea. Si hay pérdida brusca de visión, llama al **112**.
 
 ## Alternativas
 

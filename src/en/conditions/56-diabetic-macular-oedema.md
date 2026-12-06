@@ -14,7 +14,7 @@ rel: enfermedades/retinopatia-diabetica, pruebas/tomografia-de-coherencia-optica
 - **How common it is:** According to the meta-analysis by Teo and colleagues (*Ophthalmology*, 2021), about **4%** of people with diabetes have clinically significant macular oedema: some **18.8 million** adults worldwide in 2020, projected to reach **28.6 million by 2045**.
 - **Symptoms or how it is found:** At first it may cause **no symptoms**. Later there is blurred vision for near and distance, bent lines or washed-out colours. It is picked up by **retinal photography screening** and confirmed with **optical coherence tomography (OCT)**.
 - **Treatment and follow-up:** Control of blood glucose, blood pressure and lipids. If the centre of the macula is involved and vision drops: **intravitreal anti-VEGF injections** as first choice; **steroid implants** and **laser** in selected cases. Frequent check-ups for years.
-- **When to get help:** Book an early appointment if you notice blurred or distorted vision that does not improve. Go to eye casualty or A&E **the same day** if you suddenly lose vision, see a curtain or shadow, notice a shower of new floaters, or have an increasingly red, painful eye after an injection.
+- **When to get help:** Book an early appointment if you notice blurred or distorted vision that does not improve. Go to eye casualty or A&E **immediately** if you suddenly lose vision, see a curtain or shadow, notice a shower of new floaters, or have an increasingly red, painful eye after an injection.
 
 ## What it is
 
@@ -131,7 +131,7 @@ The **GP and practice nurse** manage diabetes and risk factors, organise **retin
 
 | Situation | Referral |
 |---|---|
-| Sudden vision loss, curtain, shower of new floaters, red painful eye after an injection | **Urgent, same day** |
+| Sudden vision loss, curtain, shower of new floaters, red painful eye after an injection | **Immediate, do not wait** |
 | Suspected macular oedema on screening or uncorrectable blurred vision in a person with diabetes | **Soon** (within a few weeks, according to local protocol) |
 | Severe non-proliferative or proliferative retinopathy | **Soon or urgent** depending on haemorrhage |
 | Mild retinopathy without oedema | Follow-up in the screening programme |

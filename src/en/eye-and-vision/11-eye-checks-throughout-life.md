@@ -13,7 +13,7 @@ rel: preguntas-frecuentes/cada-cuanto-hay-que-revisarse-la-vista, ojo-y-vision/c
 - **What it is:** An approximate timetable of **sight tests and eye health examinations** according to age and risk factors: the newborn red reflex, amblyopia screening in pre-school children, prescription checks at school age and, from 40 onwards, a search for silent diseases such as glaucoma.
 - **Why it matters:** According to the **WHO World report on vision (2019)**, at least **2.2 billion** people have a vision problem, and in at least **1 billion** of them it could have been prevented or has not yet been addressed; the leading causes (uncorrected refractive error and cataract) are picked up at an eye check. Conditions such as [glaucoma](../../enfermedades/glaucoma-primario-de-angulo-abierto/) and [diabetic retinopathy](../../enfermedades/retinopatia-diabetica/) cause no symptoms until they are advanced.
 - **What the guidelines recommend:** For adults without risk factors, the American Academy of Ophthalmology (AAO) suggests a baseline comprehensive examination at **40**, then every **2-4 years** until 54, every **1-3 years** from 55 to 64 and every **1-2 years** from 65. People with **diabetes** need retinal screening from diagnosis (type 2 diabetes) and regularly thereafter; those with **close relatives with glaucoma** need more frequent checks. In the UK the NHS advises a sight test usually **every 2 years**.
-- **When to get help:** Do not wait for your next check if you have persistent blurred vision, wavy lines, eye pain or new difficulty reading or driving. **The same day** for sudden loss of vision, a curtain or shadow, a shower of new floaters with flashes, a red eye with severe pain and blurred vision, or sudden double vision.
+- **When to get help:** Do not wait for your next check if you have persistent blurred vision, wavy lines, eye pain or new difficulty reading or driving. **Immediately** for sudden loss of vision, a curtain or shadow, a shower of new floaters with flashes, a red eye with severe pain and blurred vision, or sudden double vision.
 
 ## Why have a check if you can see well
 
@@ -113,7 +113,7 @@ Dilating drops leave vision blurred and light-sensitive for a few hours: **do no
 
 | Finding | Referral |
 |---|---|
-| Sudden loss of vision, curtain, shower of new floaters with flashes, painful red eye with blurred vision, chemical burn | **Urgent, same day** (eye casualty) |
+| Sudden loss of vision, curtain, shower of new floaters with flashes, painful red eye with blurred vision, chemical burn | **Immediate, do not wait** (eye casualty) |
 | Proliferative diabetic retinopathy or macular oedema at screening | **Soon** (days to a few weeks, depending on the programme) |
 | Raised eye pressure, suspicious optic disc, field defect | Soon or routine depending on severity |
 | Recent distortion or central blind spot | Soon (possible neovascular AMD; in the UK, rapid-access referral) |
@@ -122,7 +122,7 @@ Dilating drops leave vision blurred and light-sensitive for a few hours: **do no
 
 **What not to do**: do not skip diabetic eye screening because "I can see fine"; do not use ready-made reading glasses as an indefinite substitute for an eye test; do not postpone a child's eye check because the child "doesn't complain".
 
-**Warning signs**: for sudden loss of vision, a shadow or curtain, flashes with a shower of new floaters, severe eye pain with a red eye and blurred vision, sudden double vision or a newly dilated pupil with headache, go to eye casualty or A&E **the same day**, or call **112 in Europe, or your local emergency number** (999 in the UK).
+**Warning signs**: for sudden loss of vision, a shadow or curtain, flashes with a shower of new floaters, severe eye pain with a red eye and blurred vision, sudden double vision or a newly dilated pupil with headache, go to eye casualty or A&E **immediately**, or call **112 in Europe, or your local emergency number** (999 in the UK).
 
 ## Myths and facts
 

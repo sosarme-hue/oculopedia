@@ -14,7 +14,7 @@ rel: pruebas/electrorretinograma-y-potenciales-evocados-visuales, pruebas/prueba
 - **Cuánto afecta:** Alrededor de **1 de cada 4.000 personas** en el mundo; en España se estima entre 1/3.000 y 1/7.000. En el mayor estudio genético español (6.089 personas, *Scientific Reports*, 2021), la retinosis pigmentaria fue el diagnóstico del 55,6 % de las familias con distrofias hereditarias de retina.
 - **Síntomas o cómo se detecta:** **Mala visión nocturna** desde la infancia o la juventud, tropiezos por **pérdida del campo visual periférico** (visión «en túnel»), deslumbramiento y, tarde, pérdida de agudeza visual. Se confirma con fondo de ojo, electrorretinograma, OCT, campimetría y estudio genético.
 - **Tratamiento y seguimiento:** **Terapia génica** (voretigén neparvovec) solo para la forma por mutaciones en ambas copias de *RPE65*; para el resto, tratamiento del edema macular y de la catarata, rehabilitación de baja visión, consejo genético y ensayos clínicos. Revisión oftalmológica anual o según evolución.
-- **Cuándo consultar o ir a urgencias:** Consulta si ves mal de noche o tropiezas con objetos a los lados. Ve a urgencias el mismo día ante una **pérdida brusca de visión**, una **cortina** o **muchos destellos y moscas nuevos**, u **ojo rojo con dolor**.
+- **Cuándo consultar o ir a urgencias:** Consulta si ves mal de noche o tropiezas con objetos a los lados. Ve a urgencias de inmediato ante una **pérdida brusca de visión**, una **cortina** o **muchos destellos y moscas nuevos**, u **ojo rojo con dolor**.
 
 ## Qué es
 
@@ -132,7 +132,7 @@ El médico de familia o el pediatra suele escuchar la queja de «no veo de noche
 
 | Situación | Derivación |
 |---|---|
-| Pérdida brusca de visión, cortina, destellos con muchas moscas nuevas, ojo rojo doloroso | **Urgente, el mismo día** |
+| Pérdida brusca de visión, cortina, destellos con muchas moscas nuevas, ojo rojo doloroso | **Inmediata, sin esperar** |
 | Empeoramiento rápido de la visión en una persona con retinosis conocida | **Preferente** (edema macular, catarata, otra causa) |
 | Ceguera nocturna o tropiezos sin diagnóstico, en niño o adulto | **Preferente** a oftalmología (unidad de retina o de distrofias) |
 | Diagnóstico confirmado, seguimiento | **Normal**, anual; derivar a consejo genético y baja visión |
@@ -156,7 +156,7 @@ La evolución es **lenta y muy variable**: muchas personas mantienen una buena a
 
 **Conducción**: en España, el Reglamento General de Conductores (anexo IV) exige un **campo visual** binocular mínimo además de la agudeza visual; en la retinosis pigmentaria el campo suele ser lo que limita. La conducción nocturna suele ser la primera en desaconsejarse. Consulta [visión y conducción](../../ojo-y-vision/vision-y-conduccion/).
 
-**Señales de alarma**: acude a urgencias **el mismo día** si notas una **pérdida brusca de visión**, una **sombra o cortina**, **muchas moscas volantes nuevas con destellos**, o un **ojo rojo con dolor**: no son propios de la evolución lenta de la enfermedad y pueden indicar un desprendimiento de retina, una inflamación o un glaucoma agudo.
+**Señales de alarma**: acude a urgencias **de inmediato** si notas una **pérdida brusca de visión**, una **sombra o cortina**, **muchas moscas volantes nuevas con destellos**, o un **ojo rojo con dolor**: no son propios de la evolución lenta de la enfermedad y pueden indicar un desprendimiento de retina, una inflamación o un glaucoma agudo.
 
 ## Mitos y realidades
 

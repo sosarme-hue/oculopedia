@@ -14,7 +14,7 @@ rel: enfermedades/sindrome-de-charles-bonnet, enfermedades/catarata-relacionada-
 - **How common it is:** The WHO estimates **57 million** people with dementia worldwide (2021) and more than **8.5 million** with Parkinson's disease (2019). In Spain, the Spanish Society of Neurology estimates more than **800,000** people with Alzheimer's disease and about **200,000** with Parkinson's. The 2024 *Lancet* Commission attributes around **2%** of dementia cases to untreated vision loss.
 - **Symptoms or how it is found:** Difficulty reading, finding objects, judging distances or going down stairs; double vision for near; dry or irritated eyes; difficulty opening the eyelids; seeing people or animals that are not there. It is assessed with a **full, adapted eye examination** and, if needed, a neurological assessment.
 - **Treatment and follow-up:** The right glasses, **cataract surgery** when indicated, artificial tears, prisms for some types of double vision, good lighting and contrast, a medication review and low-vision support. Eye checks **at least every one to two years**.
-- **When to get help:** Seek help **the same day** for **sudden loss of vision**, **sudden double vision**, a **red, painful eye** or a **sudden change in behaviour with hallucinations** (it may be delirium caused by an infection or a medicine).
+- **When to get help:** Seek help **immediately** for **sudden loss of vision**, **sudden double vision**, a **red, painful eye** or a **sudden change in behaviour with hallucinations** (it may be delirium caused by an infection or a medicine).
 
 ## What it is
 
@@ -102,7 +102,7 @@ The primary care team knows the person and their family: they can check **visual
 
 | Situation | Referral |
 |---|---|
-| Sudden loss of vision, sudden double vision, red and painful eye | **Urgent (same day)** |
+| Sudden loss of vision, sudden double vision, red and painful eye | **Immediate (do not wait)** |
 | Hallucinations with sudden-onset confusion | **Urgent** medical assessment (delirium) |
 | Cataract limiting daily life, suspected glaucoma or AMD | **Soon** to ophthalmology |
 | Visual complaints with normal eyes (suspected posterior cortical atrophy) | **Soon** to neurology |
@@ -126,7 +126,7 @@ The primary care team knows the person and their family: they can check **visual
 
 Dementia and Parkinson's disease progress, but **quality of life improves** when the person sees as well as possible. An eye check **every one to two years** is advisable, and sooner if vision changes or hallucinations, falls or new reading difficulties appear. Driving should be assessed jointly: visual acuity may be adequate while visual attention and judgement of distance are not; in the UK, the DVLA must be told about these diagnoses.
 
-**Warning signs**: seek help **the same day** for **sudden loss of vision**, **sudden double vision**, a **red, painful eye** or **sudden confusion with hallucinations**. Call **112 (in Europe, or your local emergency number; 999 in the UK)** if there is **weakness on one side of the body, difficulty speaking or a drooping mouth**: it could be a stroke (see [stroke and vision](../ictus-y-vision/)).
+**Warning signs**: seek help **immediately** for **sudden loss of vision**, **sudden double vision**, a **red, painful eye** or **sudden confusion with hallucinations**. Call **112 (in Europe, or your local emergency number; 999 in the UK)** if there is **weakness on one side of the body, difficulty speaking or a drooping mouth**: it could be a stroke (see [stroke and vision](../ictus-y-vision/)).
 
 ## Myths and facts
 

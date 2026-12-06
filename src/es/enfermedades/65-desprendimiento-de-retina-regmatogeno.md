@@ -14,7 +14,7 @@ rel: enfermedades/desgarro-de-retina, tratamientos/cirugia-del-desprendimiento-d
 - **Cuánto afecta:** Entre unos **6 y 18 casos por 100.000 habitantes al año** según el país (revisión sistemática de Mitry, *Br J Ophthalmol*, 2010; 18,2 por 100.000 en Países Bajos, Van de Put, *Ophthalmology*, 2013). Es más frecuente entre los 50 y los 70 años, en personas miopes y tras la cirugía de catarata.
 - **Síntomas o cómo se detecta:** Destellos y moscas volantes nuevas, seguidos de una **sombra o cortina** que avanza desde un lado y, si se afecta la mácula, pérdida de la visión central. Se confirma con el fondo de ojo dilatado y, si no se ve bien, con ecografía.
 - **Tratamiento y seguimiento:** **Cirugía** urgente: retinopexia neumática (gas), cerclaje escleral o vitrectomía. Con una operación se repara alrededor del 85-90 % de los casos, y más del 95 % al final.
-- **Cuándo consultar o ir a urgencias:** **El mismo día**, sin esperar, ante una sombra o cortina, pérdida brusca de visión o destellos con muchas moscas volantes nuevas.
+- **Cuándo consultar o ir a urgencias:** **De inmediato**, sin esperar, ante una sombra o cortina, pérdida brusca de visión o destellos con muchas moscas volantes nuevas.
 
 ## Qué es
 
@@ -65,7 +65,7 @@ Varios estudios europeos sugieren que la incidencia **está aumentando**, por el
 
 No duele y el ojo no se pone rojo, por lo que a veces se retrasa la consulta. Algunos jóvenes con desprendimientos inferiores lentos no notan nada durante meses.
 
-**Acude a urgencias**: una **sombra o cortina** en la visión, una **pérdida brusca de visión** o destellos con **muchas moscas volantes nuevas** requieren valoración por un oftalmólogo **el mismo día**. Ve a un hospital con oftalmología de guardia o llama al **112** si no sabes adónde acudir. Más información en [pérdida brusca de visión: actuación inmediata](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/).
+**Acude a urgencias**: una **sombra o cortina** en la visión, una **pérdida brusca de visión** o destellos con **muchas moscas volantes nuevas** requieren valoración por un oftalmólogo **de inmediato**. Ve a un hospital con oftalmología de guardia o llama al **112** si no sabes adónde acudir. Más información en [pérdida brusca de visión: actuación inmediata](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/).
 
 ## Diagnóstico
 
@@ -145,7 +145,7 @@ El papel del médico de familia, del servicio de urgencias y del óptico-optomet
 
 | Situación | Derivación |
 |---|---|
-| Sombra, cortina o defecto de campo, con o sin pérdida de visión | **Urgente, el mismo día** (hospital con oftalmología de guardia) |
+| Sombra, cortina o defecto de campo, con o sin pérdida de visión | **Inmediata, sin esperar** (hospital con oftalmología de guardia) |
 | Destellos y moscas volantes nuevas, con o sin otros síntomas | **Urgente, el mismo día o en 24 horas** según el circuito local |
 | Persona operada de desprendimiento con dolor intenso, náuseas o pérdida de visión | **Urgente, el mismo día** (posible subida de presión o infección) |
 | Persona operada que necesita una anestesia general | Avisar al anestesista si hay gas en el ojo |

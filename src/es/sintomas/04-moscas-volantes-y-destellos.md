@@ -1,6 +1,6 @@
 ---
 title: Moscas volantes y destellos
-desc: Las moscas volantes y los destellos suelen deberse a cambios normales del vítreo con la edad, pero cuando aparecen de golpe pueden anunciar un desgarro o un desprendimiento de retina. Qué significan, cuándo ir el mismo día, qué se explora y quién lo valora.
+desc: Las moscas volantes y los destellos suelen deberse a cambios normales del vítreo con la edad, pero cuando aparecen de golpe pueden anunciar un desgarro o un desprendimiento de retina. Qué significan, cuándo ir de inmediato, qué se explora y quién lo valora.
 img: sintom-moscas-volantes-y-destellos
 img_alt: Ilustración de pequeñas manchas y filamentos flotando sobre un cielo claro
 img_pie: Las moscas volantes se ven mejor sobre fondos claros y se mueven con la mirada.
@@ -48,7 +48,7 @@ Al describir los síntomas ayuda decir:
 | Opacidades vítreas por la edad o la miopía | Moscas antiguas, estables, sin destellos | Miopía, más de 40-50 años | Benigna |
 | Desprendimiento de vítreo posterior sin desgarro | Mosca grande o anillo de golpe, destellos laterales | 50-70 años, miopía, tras cirugía de catarata | Benigno, pero **requiere fondo de ojo** para descartar desgarro |
 | Desgarro de retina | Como el anterior, a menudo con lluvia de puntos | Sangre o pigmento en el vítreo | **Urgente**: se trata con láser o crioterapia |
-| Desprendimiento de retina | Sombra o cortina que avanza, visión borrosa | Precedido de moscas y destellos | **Urgente el mismo día**: cirugía |
+| Desprendimiento de retina | Sombra o cortina que avanza, visión borrosa | Precedido de moscas y destellos | **Inmediata, sin esperar**: cirugía |
 | Hemorragia vítrea | Humo, puntos o telarañas oscuras, visión reducida | Diabetes con [retinopatía proliferativa](../../enfermedades/retinopatia-diabetica-proliferativa/), oclusiones venosas, DVP | Urgente |
 | Aura de migraña | Luces en zigzag o centelleantes, ambos ojos, 5-60 minutos | Antecedentes, a veces cefalea después | Benigna si es típica; consultar la primera vez |
 | [Uveítis intermedia](../../enfermedades/uveitis-intermedia/) o posterior | Moscas en ambos ojos, visión borrosa, a veces ojo rojo | Personas jóvenes, enfermedades inflamatorias | Preferente |
@@ -59,7 +59,7 @@ Los destellos que se perciben **en ambos ojos a la vez**, en forma de **zigzag**
 
 ## Signos de alarma
 
-**Acude a urgencias**: ve a urgencias de oftalmología **el mismo día** si notas **muchas moscas volantes nuevas de golpe**, una **lluvia de puntos negros u hollín**, **destellos** nuevos (sobre todo si se repiten), una **sombra, cortina o velo** que tapa parte de la visión y avanza, o **pérdida de visión**. Si además tienes miopía alta, te operaron de catarata o te has dado un golpe en el ojo, la urgencia es mayor. No esperes al lunes: el desprendimiento de retina que todavía no ha alcanzado la mácula tiene mejor pronóstico si se opera pronto.
+**Acude a urgencias**: ve a urgencias de oftalmología **de inmediato** si notas **muchas moscas volantes nuevas de golpe**, una **lluvia de puntos negros u hollín**, **destellos** nuevos (sobre todo si se repiten), una **sombra, cortina o velo** que tapa parte de la visión y avanza, o **pérdida de visión**. Si además tienes miopía alta, te operaron de catarata o te has dado un golpe en el ojo, la urgencia es mayor. No esperes al lunes: el desprendimiento de retina que todavía no ha alcanzado la mácula tiene mejor pronóstico si se opera pronto.
 
 **Importante**: si en la primera visita no te encontraron un desgarro, **vuelve enseguida** si los síntomas cambian: más moscas, nuevos destellos, sombra o visión borrosa. Muchas guías, como el patrón de práctica de la Academia Americana de Oftalmología (2025) y las del College of Optometrists, recomiendan dar estas instrucciones por escrito y, en algunos casos, una segunda revisión en unas semanas.
 
@@ -86,7 +86,7 @@ Ver [desprendimiento de vítreo posterior](../../enfermedades/desprendimiento-de
 
 | Situación | Dónde y cuándo |
 |---|---|
-| Moscas nuevas con sombra, cortina o pérdida de visión | **Urgencias de oftalmología, el mismo día** |
+| Moscas nuevas con sombra, cortina o pérdida de visión | **Urgencias de oftalmología, de inmediato** |
 | Moscas nuevas o destellos nuevos, sin sombra | **Oftalmología en 24 horas** como máximo, con fondo de ojo dilatado |
 | Cambios en los síntomas tras una primera exploración normal | **Volver el mismo día** |
 | Moscas antiguas, estables, ya exploradas | **Revisión normal**; no hace falta urgencia |

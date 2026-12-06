@@ -93,7 +93,7 @@ In primary care, applying the report means **asking about vision** (including ne
 - Measuring **effective coverage** requires population surveys that few countries carry out regularly.
 - The targets date from 2021 and the report from 2019: check **WHO updates** on progress monitoring.
 
-**Important:** no report replaces an eye examination. Sudden loss of vision, a curtain or shadow, or a red eye with severe pain needs assessment **the same day**; see [eye emergencies](../../urgencias/urgencias-oculares-cuando-ir-ya/). In an emergency, call **112** in Europe, or your local emergency number.
+**Important:** no report replaces an eye examination. Sudden loss of vision, a curtain or shadow, or a red eye with severe pain needs assessment **immediately**; see [eye emergencies](../../urgencias/urgencias-oculares-cuando-ir-ya/). In an emergency, call **112** in Europe, or your local emergency number.
 
 ## Sources
 

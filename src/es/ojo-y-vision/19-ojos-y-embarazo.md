@@ -112,7 +112,7 @@ Es una duda muy frecuente. **No hay pruebas de que el parto vaginal ni los pujos
 | Situación | A dónde |
 |---|---|
 | Síntomas visuales con tensión alta, cefalea o hinchazón brusca | **Urgencias obstétricas, el mismo día** |
-| Pérdida brusca de visión, cortina, destellos con moscas nuevas, visión doble súbita | **Urgencias, el mismo día** |
+| Pérdida brusca de visión, cortina, destellos con moscas nuevas, visión doble súbita | **Urgencias, de inmediato** |
 | Diabetes previa sin exploración de retina en el embarazo | Preferente (cribado) |
 | Tratamiento crónico de glaucoma o uveítis | Consulta programada con el oftalmólogo al conocer el embarazo |
 | Leve cambio de graduación, molestias con lentillas | Óptico-optometrista o consulta normal |

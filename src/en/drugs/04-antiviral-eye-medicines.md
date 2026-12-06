@@ -123,7 +123,7 @@ The **Zoster Eye Disease Study (ZEDS)** (Cohen and colleagues, *JAMA Ophthalmolo
 - **Optometrist**: detects signs of keratitis in contact lens wearers or at routine checks and **refers**; does not treat. In the UK, some independent prescribing optometrists manage selected cases within local pathways.
 - **Nurses and pharmacists**: teach how to apply the gel, hand hygiene and adherence to prophylaxis, and watch for side effects.
 
-**Act immediately** and seek same-day care (eye casualty or A&E) if you have a red eye with **pain**, **light sensitivity** or **blurred vision**, a shingles rash affecting the tip of the nose or the eyelid, or **loss of vision** or many new **floaters** if you are immunocompromised. For sudden loss of vision, call **112 in Europe, or your local emergency number**.
+**Act immediately** and seek immediate care (eye casualty or A&E) if you have a red eye with **pain**, **light sensitivity** or **blurred vision**, a shingles rash affecting the tip of the nose or the eyelid, or **loss of vision** or many new **floaters** if you are immunocompromised. For sudden loss of vision, call **112 in Europe, or your local emergency number**.
 
 ## Alternatives and supportive measures
 

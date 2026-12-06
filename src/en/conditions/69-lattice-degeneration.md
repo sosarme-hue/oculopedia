@@ -14,7 +14,7 @@ rel: enfermedades/desgarro-de-retina, enfermedades/desprendimiento-de-retina-reg
 - **How common it is:** It is present in about **6-10% of the general population** and is more common in **short-sighted (myopic)** people; it is found in around **20-30% of eyes with rhegmatogenous retinal detachment** (AAO Preferred Practice Pattern 2025).
 - **Symptoms or how it is found:** **It causes no symptoms.** It is found on a dilated fundus examination, often at a routine check or when floaters are being assessed.
 - **Treatment and follow-up:** Most cases are **not treated**, only monitored, with education about warning symptoms. Preventive **laser** is reserved for selected cases (symptomatic tears, a previous detachment in the other eye and some high-risk situations).
-- **When to get help:** Seek care **the same day** if you notice **flashes of light**, **many new floaters** or a **shadow or curtain** across your vision.
+- **When to get help:** Seek care **immediately** if you notice **flashes of light**, **many new floaters** or a **shadow or curtain** across your vision.
 
 ## What it is
 
@@ -130,7 +130,7 @@ The GP cannot see lattice (it is in the far periphery), but plays a key role in 
 
 | Situation | Referral |
 |---|---|
-| Shadow or curtain, loss of visual field or acuity | **Urgent (same day)** |
+| Shadow or curtain, loss of visual field or acuity | **Immediate (do not wait)** |
 | New flashes and floaters of recent onset | **Urgent (same day or within 24 hours)**, according to local pathways |
 | Long-standing unchanged floaters, no flashes | **Routine**, for fundus examination |
 | High myopia, Stickler syndrome or previous detachment in the other eye, no symptoms | **Routine**, with reviews as the ophthalmologist advises |
@@ -160,7 +160,7 @@ The GP cannot see lattice (it is in the far periphery), but plays a key role in 
 - After a tear treated with laser, a review in the following weeks checks the scar and looks for new breaks.
 - If a detachment occurs, the visual outcome depends mainly on whether the **macula** was involved and how long it had been detached.
 
-**Warning signs**: go to A&E or eye casualty **the same day** if you notice **new flashes of light**, a **shower of floaters**, a **shadow or curtain** spreading across your vision or a **sudden loss of vision**. See [sudden loss of vision: immediate action](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/).
+**Warning signs**: go to A&E or eye casualty **immediately** if you notice **new flashes of light**, a **shower of floaters**, a **shadow or curtain** spreading across your vision or a **sudden loss of vision**. See [sudden loss of vision: immediate action](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/).
 
 ## Myths and facts
 

@@ -163,7 +163,7 @@ Quien toma corticoides de forma prolongada, recibe implantes intravítreos o tie
 
 ## Señales de alarma
 
-**Señales de alarma**: acude a urgencias **el mismo día** si notas una **pérdida brusca de visión**, **dolor intenso con ojo rojo y visión borrosa**, una **cortina o sombra**, o muchas moscas volantes nuevas con destellos. Si estás recién operado, consulta ese mismo día ante dolor creciente, enrojecimiento o pérdida de visión (ver [complicaciones urgentes tras cirugía ocular](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/)).
+**Señales de alarma**: acude a urgencias **de inmediato** si notas una **pérdida brusca de visión**, **dolor intenso con ojo rojo y visión borrosa**, una **cortina o sombra**, o muchas moscas volantes nuevas con destellos. Si estás recién operado, consulta ese mismo día ante dolor creciente, enrojecimiento o pérdida de visión (ver [complicaciones urgentes tras cirugía ocular](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/)).
 
 ## Mitos y realidades
 

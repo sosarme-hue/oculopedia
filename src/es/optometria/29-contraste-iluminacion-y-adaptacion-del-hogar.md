@@ -114,7 +114,7 @@ Las caídas son una de las consecuencias más graves de la pérdida visual en pe
 
 ## Señales de alarma
 
-**Acude a urgencias** si la visión baja de forma brusca, aparece una **sombra o cortina**, **muchas moscas volantes nuevas con destellos**, un **ojo rojo con dolor intenso** o **líneas torcidas nuevas** (ver [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/)). Tras una caída con golpe en la cabeza o en el ojo, consulta también el mismo día.
+**Acude a urgencias** si la visión baja de forma brusca, aparece una **sombra o cortina**, **muchas moscas volantes nuevas con destellos**, un **ojo rojo con dolor intenso** o **líneas torcidas nuevas** (ver [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/)). Tras una caída con golpe en la cabeza o en el ojo, consulta también de inmediato.
 
 ## Mitos y realidades
 

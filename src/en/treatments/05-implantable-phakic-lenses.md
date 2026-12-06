@@ -116,7 +116,7 @@ Shallow anterior chamber, low endothelial count or endothelial dystrophy (for ex
 ## What happens in primary care
 
 - Explain that this option exists for high prescriptions and refer to ophthalmology if the person wishes (it is not publicly funded in Spain or on the NHS).
-- Recognise and **refer the same day** a painful red eye with blurred vision, sudden loss of vision or symptoms of retinal detachment in someone with a phakic lens.
+- Recognise and **refer immediately** a painful red eye with blurred vision, sudden loss of vision or symptoms of retinal detachment in someone with a phakic lens.
 - The **optometrist** can identify candidates, check prescription stability, fit glasses if a residual prescription remains and remind people about their check-ups.
 
 ## Alternatives

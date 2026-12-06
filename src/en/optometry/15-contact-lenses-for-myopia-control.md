@@ -100,7 +100,7 @@ Other possible problems: dryness, redness, halos or slightly less sharp vision (
 | Situation | Priority |
 |---|---|
 | Red painful eye, photophobia, corneal infiltrate or ulcer in a lens wearer | **Urgent, same day** |
-| Sudden loss of vision, flashes or a curtain in a myopic child or teenager | **Urgent, same day** |
+| Sudden loss of vision, flashes or a curtain in a myopic child or teenager | **Immediate, do not wait** |
 | Very early-onset myopia (before 5-6 years) or very high myopia, or associated signs (squint, nystagmus, syndromes) | Soon, to paediatric ophthalmology |
 | Myopia progressing despite treatment | Routine, to review strategy |
 | Minor discomfort, difficult adaptation | The optometrist who fitted the lens |

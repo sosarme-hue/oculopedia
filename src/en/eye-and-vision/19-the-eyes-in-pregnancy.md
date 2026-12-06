@@ -112,7 +112,7 @@ This is a very common worry. **There is no evidence that vaginal birth or pushin
 | Situation | Where to go |
 |---|---|
 | Visual symptoms with high blood pressure, headache or sudden swelling | **Maternity assessment unit, same day** |
-| Sudden loss of vision, curtain, flashes with new floaters, sudden double vision | **A&E or eye casualty, same day** |
+| Sudden loss of vision, curtain, flashes with new floaters, sudden double vision | **A&E or eye casualty, immediately** |
 | Pre-existing diabetes with no retinal assessment in pregnancy | Soon (screening) |
 | Long-term treatment for glaucoma or uveitis | Planned appointment with the ophthalmologist once pregnancy is known |
 | Small change in prescription, contact lens discomfort | Optometrist or routine appointment |

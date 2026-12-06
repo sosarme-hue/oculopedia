@@ -14,7 +14,7 @@ rel: enfermedades/desprendimiento-de-retina-regmatogeno, enfermedades/degeneraci
 - **Cuánto afecta:** La forma degenerativa se encontró en el **3,9 %** de las personas de 60 a 80 años en el Copenhagen City Eye Study (Buch, *Ophthalmology*, 2007). La forma ligada al X es rara: se estima en torno a **1 de cada 5.000 a 25.000 varones**.
 - **Síntomas o cómo se detecta:** La degenerativa suele descubrirse por casualidad en un fondo de ojo; la juvenil da **mala visión en la infancia** que no mejora del todo con gafas. Se confirma con fondo de ojo dilatado, OCT y, en la juvenil, estudio genético.
 - **Tratamiento y seguimiento:** La degenerativa casi nunca necesita tratamiento, solo vigilancia; se opera si progresa a desprendimiento de retina. En la juvenil se usan gafas, ayudas de baja visión, a veces colirios inhibidores de la anhidrasa carbónica y cirugía para las complicaciones; hay **terapias génicas en ensayo**.
-- **Cuándo consultar o ir a urgencias:** Ve el mismo día si notas **una sombra o cortina**, **muchas moscas volantes nuevas con destellos** o una pérdida brusca de visión: pueden indicar un desprendimiento de retina.
+- **Cuándo consultar o ir a urgencias:** Ve de inmediato si notas **una sombra o cortina**, **muchas moscas volantes nuevas con destellos** o una pérdida brusca de visión: pueden indicar un desprendimiento de retina.
 
 ## Qué es
 
@@ -124,7 +124,7 @@ El médico de familia no diagnostica la retinosquisis periférica (requiere dila
 
 | Situación | Derivación |
 |---|---|
-| Sombra o cortina, pérdida brusca de visión, muchas moscas volantes nuevas con destellos | **Urgente (el mismo día)** |
+| Sombra o cortina, pérdida brusca de visión, muchas moscas volantes nuevas con destellos | **Inmediata (sin esperar)** |
 | Retinosquisis conocida con síntomas nuevos o empeoramiento de la visión | **Urgente o preferente** según los síntomas |
 | Niño con agudeza visual reducida que no se corrige con gafas | **Preferente** |
 | Varón con antecedentes familiares de retinosquisis ligada al X | **Normal**, para exploración y consejo genético |
@@ -151,7 +151,7 @@ El médico de familia no diagnostica la retinosquisis periférica (requiere dila
 - **Degenerativa:** pronóstico **excelente**. La mayoría nunca pierde visión por esta causa. Suele bastar con una revisión anual o cada uno o dos años, con fondo de ojo y fotografías o OCT, y antes si aparecen síntomas. Tras una [cirugía de catarata](../../tratamientos/cirugia-de-catarata/) conviene estar atentos a los síntomas.
 - **Ligada al X:** la visión central suele mantenerse **moderadamente reducida** durante la infancia y la juventud, con empeoramiento lento en la edad adulta por atrofia macular. Las complicaciones (hemorragia vítrea, desprendimiento) aparecen en una minoría, pero pueden ser graves. Muchas personas conducen o no según los [requisitos visuales vigentes](../../guias/agudeza-visual-minima-para-conducir-en-espana/), estudian y trabajan con normalidad con las adaptaciones adecuadas.
 
-**Señales de alarma**: acude a urgencias **el mismo día** si notas una **sombra o cortina** que avanza en el campo visual, **muchas moscas volantes nuevas con destellos**, una **pérdida brusca de visión** o, en un niño con retinosquisis, un golpe en el ojo seguido de visión borrosa. Ver [urgencias oculares: cuándo ir ya](../../urgencias/urgencias-oculares-cuando-ir-ya/).
+**Señales de alarma**: acude a urgencias **de inmediato** si notas una **sombra o cortina** que avanza en el campo visual, **muchas moscas volantes nuevas con destellos**, una **pérdida brusca de visión** o, en un niño con retinosquisis, un golpe en el ojo seguido de visión borrosa. Ver [urgencias oculares: cuándo ir ya](../../urgencias/urgencias-oculares-cuando-ir-ya/).
 
 ## Mitos y realidades
 

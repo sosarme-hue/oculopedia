@@ -108,7 +108,7 @@ During treatment, doctors watch for **infections**, reactions at the injection s
 
 The **GP** spots infections early, reviews vaccinations (flu, pneumococcus, COVID-19, shingles with the non-live vaccine), helps with stopping smoking and monitors blood sugar, blood pressure and the effects of steroids. **Nurses** in the day unit or the practice teach self-injection technique and how to keep pens refrigerated. The **optometrist** can pick up a loss of vision, new double vision or a change in prescription and refer.
 
-**Act immediately** and go to A&E or eye casualty the same day if, while on one of these treatments, you develop a high fever and feel unwell, or a sudden loss of vision, severe eye pain with a red eye, new double vision or washed-out colour vision (which may signal optic nerve compression in thyroid eye disease). Call 112 in Europe, or your local emergency number.
+**Act immediately** and go to A&E or eye casualty immediately if, while on one of these treatments, you develop a high fever and feel unwell, or a sudden loss of vision, severe eye pain with a red eye, new double vision or washed-out colour vision (which may signal optic nerve compression in thyroid eye disease). Call 112 in Europe, or your local emergency number.
 
 ## Sources
 

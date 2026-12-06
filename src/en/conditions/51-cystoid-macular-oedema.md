@@ -129,7 +129,7 @@ GPs and practice nurses often see people who have had cataract surgery. **Vision
 | Situation | Referral |
 |---|---|
 | After surgery: pain, very red eye, rapidly falling vision, pus in the anterior chamber | **Emergency, same day** (rule out endophthalmitis; see [urgent complications after eye surgery](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/)) |
-| Sudden loss of vision, curtain or shadow, many floaters with flashes | **Emergency, same day** |
+| Sudden loss of vision, curtain or shadow, many floaters with flashes | **Emergency, immediately** |
 | Vision worsening weeks after cataract surgery, without pain | **Urgent** (days to 1-2 weeks) to their ophthalmologist |
 | Known uveitis with new loss of vision | **Urgent or emergency**, depending on severity |
 | Starting fingolimod or another S1P modulator | **Scheduled review** with OCT according to local protocol |
@@ -147,7 +147,7 @@ See [ophthalmology in primary care: referral criteria](../../guias/oftalmologia-
 
 The outlook depends on the cause. **Post-cataract oedema** usually has a **good prognosis**: most cases resolve within months with or without treatment, although a minority become chronic or recur. **Uveitic** oedema and oedema due to **vein occlusion** tend to recur and need repeated treatment and long-term follow-up. Follow-up is with visual acuity and OCT. If vision loss remains, a low vision assessment helps make the most of remaining sight.
 
-**Warning signs**: go to eye casualty or A&E **the same day** if after eye surgery you develop **severe pain, a very red eye and rapidly falling vision**, or if at any time you lose vision suddenly or see a **curtain or shadow** or many **floaters with flashes**.
+**Warning signs**: go to eye casualty or A&E **immediately** if after eye surgery you develop **severe pain, a very red eye and rapidly falling vision**, or if at any time you lose vision suddenly or see a **curtain or shadow** or many **floaters with flashes**.
 
 ## Myths and facts
 

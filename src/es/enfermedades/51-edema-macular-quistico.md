@@ -129,7 +129,7 @@ El médico de familia y la enfermera atienden a menudo a personas operadas de ca
 | Situación | Derivación |
 |---|---|
 | Tras cirugía: dolor, ojo muy rojo, pérdida rápida de visión, pus en la cámara anterior | **Urgente, el mismo día** (descartar endoftalmitis; ver [complicaciones urgentes tras cirugía ocular](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/)) |
-| Pérdida brusca de visión, cortina o sombra, muchas moscas con destellos | **Urgente, el mismo día** |
+| Pérdida brusca de visión, cortina o sombra, muchas moscas con destellos | **Inmediata, sin esperar** |
 | Visión que empeora semanas después de una catarata, sin dolor | **Preferente** (días a 1-2 semanas) a su oftalmólogo |
 | Uveítis conocida con nueva pérdida de visión | **Preferente o urgente**, según la intensidad |
 | Inicio de fingolimod u otro modulador S1P | **Revisión programada** con OCT según el protocolo del servicio |
@@ -147,7 +147,7 @@ Ver [oftalmología en atención primaria: criterios de derivación](../../guias/
 
 El pronóstico depende de la causa. El **edema tras catarata** suele tener **buen pronóstico**: la mayoría se resuelve en meses con o sin tratamiento, aunque una minoría se hace crónico o recidiva. El edema **uveítico** y el de las **oclusiones venosas** tienden a recurrir y requieren tratamientos repetidos y seguimiento prolongado. El seguimiento se hace con agudeza visual y OCT. Si queda pérdida de visión, la evaluación de baja visión ayuda a aprovechar la visión restante.
 
-**Señales de alarma**: acude a urgencias **el mismo día** si tras una operación de ojos aparecen **dolor intenso, ojo muy rojo y pérdida rápida de visión**, o si en cualquier momento pierdes visión de forma brusca, ves una **cortina o sombra** o muchas **moscas volantes con destellos**.
+**Señales de alarma**: acude a urgencias **de inmediato** si tras una operación de ojos aparecen **dolor intenso, ojo muy rojo y pérdida rápida de visión**, o si en cualquier momento pierdes visión de forma brusca, ves una **cortina o sombra** o muchas **moscas volantes con destellos**.
 
 ## Mitos y realidades
 

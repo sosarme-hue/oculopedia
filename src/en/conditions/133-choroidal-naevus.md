@@ -122,7 +122,7 @@ The total guides management: **0**, common naevus; **1**, low-risk naevus; **2**
 
 | Situation | Priority |
 |---|---|
-| Pigmented spot with a shadow or curtain, sudden loss of vision or detachment | **Urgent (same day)** |
+| Pigmented spot with a shadow or curtain, sudden loss of vision or detachment | **Immediate (do not wait)** |
 | Apparent thickness, fluid, orange pigment, mushroom shape or documented growth (MOLES ≥ 2) | **Soon** to ocular oncology (within a few weeks) |
 | New naevus without previous images, over 5 mm or with symptoms | **Soon or routine** to ophthalmology, depending on appearance |
 | Flat, small naevus with drusen and no risk factors (MOLES 0-1) | **No urgent referral needed**: photograph and monitor (first review at 6 months, then yearly or as advised) |
@@ -144,7 +144,7 @@ A naevus cannot be prevented. What you can do:
 - New **fluid, orange pigment or growth** calls for reassessment by ocular oncology.
 - The visual outlook is **excellent**, except for submacular naevi with fluid or neovascularisation.
 
-**Warning signs**: go to **eye casualty the same day** if you notice a **shadow or curtain** in your vision, **sudden loss of vision**, many **new floaters with flashes** or sudden **distortion** of images (see [sudden loss of vision](../../sintomas/perdida-subita-de-vision/) and [floaters and flashes](../../sintomas/moscas-volantes-y-destellos/)).
+**Warning signs**: go to **eye casualty immediately** if you notice a **shadow or curtain** in your vision, **sudden loss of vision**, many **new floaters with flashes** or sudden **distortion** of images (see [sudden loss of vision](../../sintomas/perdida-subita-de-vision/) and [floaters and flashes](../../sintomas/moscas-volantes-y-destellos/)).
 
 ## Myths and facts
 

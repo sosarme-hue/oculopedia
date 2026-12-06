@@ -130,7 +130,7 @@ En España el Sistema Nacional de Salud no financia, con carácter general, las 
 
 ## Qué se hace en atención primaria y cuándo derivar
 
-El médico y la enfermera de familia comprueban si la mala visión con gafas mejora con el agujero estenopeico y derivan al óptico-optometrista si es así. Derivan al oftalmólogo cuando la visión no mejora con corrección, cuando la graduación cambia deprisa (diabetes, catarata) o cuando aparece visión doble persistente. **Visión doble brusca, pérdida súbita de visión o una cortina** son motivo de **urgencias el mismo día**.
+El médico y la enfermera de familia comprueban si la mala visión con gafas mejora con el agujero estenopeico y derivan al óptico-optometrista si es así. Derivan al oftalmólogo cuando la visión no mejora con corrección, cuando la graduación cambia deprisa (diabetes, catarata) o cuando aparece visión doble persistente. **Visión doble brusca, pérdida súbita de visión o una cortina** son motivo de **urgencias de inmediato**.
 
 ## Mitos y realidades
 

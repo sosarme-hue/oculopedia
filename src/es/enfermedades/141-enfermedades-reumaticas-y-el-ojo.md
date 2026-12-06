@@ -14,7 +14,7 @@ rel: enfermedades/uveitis-anterior-y-hla-b27, enfermedades/escleritis, enfermeda
 - **Cuánto afecta:** Es frecuente. Por ejemplo, alrededor de **1 de cada 3** personas con espondilitis anquilosante tiene algún episodio de uveítis (Zeboulon y colaboradores, *Annals of the Rheumatic Diseases*, 2008), y la retinopatía por hidroxicloroquina aparece en torno al **7,5 %** de quienes la toman más de 5 años (Melles y Marmor, *JAMA Ophthalmology*, 2014).
 - **Síntomas o cómo se detecta:** Depende de la parte afectada: **ojo seco y arenilla**, **ojo rojo y doloroso con fotofobia** (uveítis anterior), **dolor profundo que despierta por la noche** (escleritis), o **ninguno** (uveítis de la artritis juvenil, toxicidad por hidroxicloroquina), por lo que se necesitan **revisiones programadas**.
 - **Tratamiento y seguimiento:** Colirios (lubricantes, corticoides, midriáticos) pautados por el oftalmólogo, tratamiento de fondo de la enfermedad (inmunosupresores, fármacos biológicos) y **trabajo conjunto** entre reumatología y oftalmología.
-- **Cuándo consultar o ir a urgencias:** Ve **el mismo día** si tienes **ojo rojo con dolor y visión borrosa o fotofobia**, **dolor ocular intenso** que no te deja dormir, **pérdida brusca de visión** o, con más de 50 años, **dolor de cabeza nuevo con visión borrosa o doble**.
+- **Cuándo consultar o ir a urgencias:** Ve **de inmediato** si tienes **ojo rojo con dolor y visión borrosa o fotofobia**, **dolor ocular intenso** que no te deja dormir, **pérdida brusca de visión** o, con más de 50 años, **dolor de cabeza nuevo con visión borrosa o doble**.
 
 ## Qué es
 
@@ -114,7 +114,7 @@ El médico y la enfermera de familia ven muchos ojos rojos, controlan a paciente
 
 | Situación | Derivación |
 |---|---|
-| Ojo rojo con dolor, fotofobia o visión borrosa; dolor ocular intenso; pérdida brusca de visión; sospecha de arteritis de células gigantes con síntomas visuales; adelgazamiento corneal | **Urgente (el mismo día)** |
+| Ojo rojo con dolor, fotofobia o visión borrosa; dolor ocular intenso; pérdida brusca de visión; sospecha de arteritis de células gigantes con síntomas visuales; adelgazamiento corneal | **Inmediata (sin esperar)** |
 | Niño con artritis idiopática juvenil sin revisión oftalmológica programada; uveítis recurrente sin estudio reumatológico; ojo seco grave | **Preferente** |
 | Revisión de hidroxicloroquina tras 5 años de uso (o antes con riesgo); ojo seco leve o moderado | **Normal** |
 

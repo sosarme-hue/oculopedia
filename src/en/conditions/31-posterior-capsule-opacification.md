@@ -101,7 +101,7 @@ They are uncommon and almost always mild, but worth knowing:
 - Mild **inflammation**.
 - **Marks on the implant** (pitting), usually with no effect on vision.
 - **[Macular oedema](../edema-macular-quistico/)**.
-- **Retinal detachment**: a small but real risk, higher in short-sighted, younger and male patients. That is why warning symptoms after laser need same-day assessment.
+- **Retinal detachment**: a small but real risk, higher in short-sighted, younger and male patients. That is why warning symptoms after laser need immediate assessment.
 - **Displacement of the implant**, rare, mainly with some plate-haptic designs.
 
 ### Prevention during surgery
@@ -114,7 +114,7 @@ GPs often see people who say "I had my cataract done and my sight is going again
 
 | Situation | Referral |
 |---|---|
-| **Sudden** loss of vision, curtain or shadow, new floaters with flashes, painful red eye after surgery or laser | **Urgent (same day)** |
+| **Sudden** loss of vision, curtain or shadow, new floaters with flashes, painful red eye after surgery or laser | **Immediate (do not wait)** |
 | Blurred vision in the first weeks after surgery | **Soon**, to the operating unit (rule out macular oedema or inflammation) |
 | Vision getting slowly worse months or years after surgery | **Routine** |
 | Child who has had cataract surgery with worse vision, squint or abnormal red reflex | **Soon** (risk of [amblyopia](../ambliopia-u-ojo-vago/)) |
@@ -135,7 +135,7 @@ The outlook is **excellent**: after laser, vision returns to what it was after s
 
 ## Warning signs
 
-**Act immediately**: go to eye casualty or A&E the same day if after cataract surgery or YAG laser you notice **sudden loss of vision**, a **curtain or shadow**, **many new floaters with flashes** (see [floaters and flashes](../../sintomas/moscas-volantes-y-destellos/)) or **severe pain with a red eye**. More information in [urgent complications after eye surgery](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
+**Act immediately**: go to eye casualty or A&E immediately if after cataract surgery or YAG laser you notice **sudden loss of vision**, a **curtain or shadow**, **many new floaters with flashes** (see [floaters and flashes](../../sintomas/moscas-volantes-y-destellos/)) or **severe pain with a red eye**. More information in [urgent complications after eye surgery](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
 
 ## Myths and facts
 

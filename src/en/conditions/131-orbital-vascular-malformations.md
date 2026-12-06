@@ -151,7 +151,7 @@ They cannot be prevented, because they are developmental errors. Their **complic
 - **Cavernous venous malformation** has a **very good outlook**: if fully removed, recurrence is rare; if monitored, most people keep good vision.
 - **Lymphatic** and venous malformations tend to **come back** and may need several treatments over a lifetime; they require long-term follow-up, with monitoring of vision and of amblyopia in childhood.
 
-**Warning signs**: go to **eye casualty or A&E the same day** if you suddenly develop a **painful bulging eye**, **loss of vision**, **sudden double vision**, **bruised swelling** of the eyelids without an injury (especially in a child with a known malformation), **vomiting and severe pain**, or a very red eye with a pulsation. If there is loss of vision or the person is very unwell, call **112 (in Europe, or your local emergency number)**. See [sudden loss of vision](../../sintomas/perdida-subita-de-vision/) and [sudden-onset double vision](../../urgencias/vision-doble-de-comienzo-subito/).
+**Warning signs**: go to **eye casualty or A&E immediately** if you suddenly develop a **painful bulging eye**, **loss of vision**, **sudden double vision**, **bruised swelling** of the eyelids without an injury (especially in a child with a known malformation), **vomiting and severe pain**, or a very red eye with a pulsation. If there is loss of vision or the person is very unwell, call **112 (in Europe, or your local emergency number)**. See [sudden loss of vision](../../sintomas/perdida-subita-de-vision/) and [sudden-onset double vision](../../urgencias/vision-doble-de-comienzo-subito/).
 
 ## Myths and facts
 

@@ -100,7 +100,7 @@ Otras molestias: sequedad, enrojecimiento, halos o visión algo menos nítida (s
 | Situación | Prioridad |
 |---|---|
 | Ojo rojo doloroso, fotofobia, infiltrado o úlcera corneal en un portador de lentes | **Urgente, el mismo día** |
-| Pérdida brusca de visión, destellos o cortina en un niño o adolescente miope | **Urgente, el mismo día** |
+| Pérdida brusca de visión, destellos o cortina en un niño o adolescente miope | **Inmediata, sin esperar** |
 | Miopía de inicio muy precoz (antes de los 5-6 años) o muy alta, o asociada a otros signos (estrabismo, nistagmo, síndromes) | Preferente a oftalmología pediátrica |
 | Miopía que progresa a pesar del tratamiento | Normal, para revisar estrategia |
 | Molestias leves, adaptación difícil | Óptico-optometrista que adaptó la lente |

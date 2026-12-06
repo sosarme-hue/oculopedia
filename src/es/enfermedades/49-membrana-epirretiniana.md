@@ -14,7 +14,7 @@ rel: pruebas/tomografia-de-coherencia-optica, tratamientos/vitrectomia, enfermed
 - **Cuánto afecta:** Es frecuente en mayores: un metaanálisis de estudios poblacionales (Xiao y colaboradores, *BMJ Open*, 2017) estimó una prevalencia de alrededor del **9 %**, y la mayoría de los casos son leves. Aumenta con la edad y es bilateral en una de cada cuatro o cinco personas.
 - **Síntomas o cómo se detecta:** Muchas veces no da síntomas y se descubre en una revisión. Si progresa, produce **visión deformada** (líneas onduladas), visión central borrosa y, a veces, que las cosas se vean de distinto tamaño con cada ojo. Se confirma con una **[OCT](../../pruebas/tomografia-de-coherencia-optica/)**.
 - **Tratamiento y seguimiento:** Si los síntomas son leves, basta con vigilar: la mayoría se mantiene estable durante años. Si molesta en la vida diaria, se retira con una **[vitrectomía](../../tratamientos/vitrectomia/)** y pelado de la membrana; la visión mejora en la mayoría de los casos, aunque a menudo queda algo de deformación.
-- **Cuándo consultar o ir a urgencias:** Pide cita con el oftalmólogo si notas que las líneas rectas se ondulan o la visión de un ojo se emborrona. Ve a urgencias **el mismo día** si la pérdida de visión es brusca, si aparecen muchas moscas volantes nuevas con destellos o una **cortina o sombra**.
+- **Cuándo consultar o ir a urgencias:** Pide cita con el oftalmólogo si notas que las líneas rectas se ondulan o la visión de un ojo se emborrona. Ve a urgencias **de inmediato** si la pérdida de visión es brusca, si aparecen muchas moscas volantes nuevas con destellos o una **cortina o sombra**.
 
 ## Qué es
 
@@ -137,7 +137,7 @@ En atención primaria se mide la agudeza de cada ojo, se pregunta por la deforma
 
 | Situación | Derivación |
 |---|---|
-| Pérdida brusca de visión, cortina o sombra, muchas moscas nuevas con destellos | **Urgente, el mismo día** |
+| Pérdida brusca de visión, cortina o sombra, muchas moscas nuevas con destellos | **Inmediata, sin esperar** |
 | Tras vitrectomía: dolor intenso, ojo muy rojo, visión que empeora | **Urgente, el mismo día** |
 | Metamorfopsia o pérdida de visión progresiva que molesta | **Preferente o normal**, según la rapidez y la repercusión |
 | Membrana en celofán asintomática en retinografía | **Normal**, o seguimiento en la revisión habitual |
@@ -159,7 +159,7 @@ No hay forma de prevenir la membrana idiopática. Ayuda tratar a tiempo los desg
 
 El pronóstico es **bueno**: la mayoría de las membranas no progresan o lo hacen muy despacio, y la cirugía, cuando se indica, mejora la visión en la mayoría. Las membranas en observación se revisan con OCT cada 6-12 meses o antes si cambian los síntomas. Tras la cirugía la recuperación es gradual y el ojo puede necesitar una cirugía de catarata. Si la visión queda reducida, las ayudas de [baja visión](../../optometria/baja-vision-evaluacion-funcional/) pueden ser útiles.
 
-**Señales de alarma**: acude a urgencias **el mismo día** si pierdes visión de forma brusca, ves una **cortina o sombra**, aparecen muchas **moscas volantes nuevas con destellos** o, tras la cirugía, tienes **dolor intenso**, el ojo muy rojo o la visión empeora.
+**Señales de alarma**: acude a urgencias **de inmediato** si pierdes visión de forma brusca, ves una **cortina o sombra**, aparecen muchas **moscas volantes nuevas con destellos** o, tras la cirugía, tienes **dolor intenso**, el ojo muy rojo o la visión empeora.
 
 ## Mitos y realidades
 

@@ -108,7 +108,7 @@ Durante el tratamiento se vigilan las **infecciones**, las reacciones en el luga
 
 El **médico de familia** detecta las infecciones a tiempo, revisa las vacunas (gripe, neumococo, COVID-19, herpes zóster con vacuna inactivada), ayuda a dejar de fumar y controla la glucosa, la tensión y los efectos de los corticoides. La **enfermería** de hospital de día o de atención primaria enseña la técnica de autoinyección y la conservación en frío de las plumas. El **óptico-optometrista** puede detectar una pérdida de visión, una diplopía nueva o un cambio de graduación y derivar.
 
-**Acude a urgencias** el mismo día si con uno de estos tratamientos aparece fiebre alta con malestar, o bien una pérdida brusca de visión, dolor ocular intenso con ojo rojo, una visión doble nueva o una pérdida de visión de colores (puede indicar compresión del nervio óptico en la orbitopatía tiroidea). En España, el **112**.
+**Acude a urgencias** de inmediato si con uno de estos tratamientos aparece fiebre alta con malestar, o bien una pérdida brusca de visión, dolor ocular intenso con ojo rojo, una visión doble nueva o una pérdida de visión de colores (puede indicar compresión del nervio óptico en la orbitopatía tiroidea). En España, el **112**.
 
 ## Fuentes
 

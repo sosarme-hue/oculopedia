@@ -80,7 +80,7 @@ Some societies and the SEO itself offer leaflets and plain-language pages. They 
 
 - Subspecialty guidelines help you know **what will happen** after referral and which **timescales** are reasonable.
 - Practical referral criteria are summarised in [eye care in primary care: referral criteria](../oftalmologia-en-atencion-primaria-criterios-de-derivacion/) and [optometry in primary care and referral](../../optometria/optometria-en-atencion-primaria-y-derivacion-al-oftalmologo/).
-- Emergencies do not wait for any guideline: sudden loss of vision, a curtain or shadow, a painful red eye with blurred vision or a chemical burn need eye casualty or A&E **the same day** (see [eye emergencies: when to go now](../../urgencias/urgencias-oculares-cuando-ir-ya/)).
+- Emergencies do not wait for any guideline: sudden loss of vision, a curtain or shadow, a painful red eye with blurred vision or a chemical burn need eye casualty or A&E **immediately** (see [eye emergencies: when to go now](../../urgencias/urgencias-oculares-cuando-ir-ya/)).
 
 ### If you are a trainee
 

@@ -156,7 +156,7 @@ Ver también los [criterios de derivación en oftalmología](../../guias/oftalmo
 - Tras un trasplante por herpes, el riesgo de recurrencia y rechazo es alto, por lo que se mantiene la profilaxis antiviral.
 - La mayoría de las personas conserva una buena visión con tratamiento adecuado y prevención de recaídas.
 
-**Señales de alarma**: acude **el mismo día** si reaparece el ojo rojo con visión borrosa, si aumenta el dolor o la fotofobia durante el tratamiento, si ves una **mancha blanca** en la córnea o si notas **pérdida brusca de visión**. Ver [ojo rojo doloroso con pérdida de visión](../../urgencias/ojo-rojo-doloroso-con-perdida-de-vision/).
+**Señales de alarma**: acude **de inmediato** si reaparece el ojo rojo con visión borrosa, si aumenta el dolor o la fotofobia durante el tratamiento, si ves una **mancha blanca** en la córnea o si notas **pérdida brusca de visión**. Ver [ojo rojo doloroso con pérdida de visión](../../urgencias/ojo-rojo-doloroso-con-perdida-de-vision/).
 
 ## Mitos y realidades
 

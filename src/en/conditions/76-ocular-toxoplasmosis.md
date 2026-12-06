@@ -171,7 +171,7 @@ Ocular toxoplasmosis is diagnosed and treated by ophthalmology, but the GP is of
 - **Final vision** depends mainly on **location**: a peripheral focus leaves a scar with no visual consequences, whereas a macular or juxtapapillary one can cause permanent loss.
 - **Recurrences** are common, mostly in the first year; each new focus adds a scar.
 
-**Warning signs**: seek help **the same day** if you notice a **sudden loss of vision**, a **shadow or curtain** in your field of vision, **many new floaters with flashes**, or a **red eye with severe pain and blurred vision**. If you are pregnant or immunosuppressed and develop floaters or blurred vision, do not wait. In an emergency call 112 in Europe, or your local emergency number.
+**Warning signs**: seek help **immediately** if you notice a **sudden loss of vision**, a **shadow or curtain** in your field of vision, **many new floaters with flashes**, or a **red eye with severe pain and blurred vision**. If you are pregnant or immunosuppressed and develop floaters or blurred vision, do not wait. In an emergency call 112 in Europe, or your local emergency number.
 
 ## Myths and facts
 

@@ -14,7 +14,7 @@ rel: pruebas/tomografia-de-coherencia-optica, tratamientos/vitrectomia, enfermed
 - **How common it is:** Uncommon: in Olmsted County (Minnesota, USA) about **8 new cases per 100,000 people per year** were estimated (McCannel and colleagues, *Ophthalmology*, 2009), two to three times more often in women, peaking between 60 and 75 years of age. Around **10%** of people eventually develop a hole in the other eye too.
 - **Symptoms or how it is found:** Blurred or **distorted** central vision (straight lines look bent or "pinched" towards the centre) and, in later stages, a **blank patch** in the centre of the vision of one eye. It is confirmed with **[optical coherence tomography (OCT)](../../pruebas/tomografia-de-coherencia-optica/)**.
 - **Treatment and follow-up:** **[Vitrectomy](../../tratamientos/vitrectomia/)** with peeling of the internal limiting membrane and a gas bubble closes more than **90%** of small and medium holes; vision usually improves over the following months. A **cataract** almost always develops afterwards in the operated eye.
-- **When to get help:** Ask for a prompt (urgent-routine) eye appointment if you notice distortion or a central blank patch in one eye. Go to eye casualty **the same day** if vision is lost suddenly, if many new floaters with flashes appear or a **curtain or shadow**, or if after surgery there is severe pain, a very red eye or rapid worsening.
+- **When to get help:** Ask for a prompt (urgent-routine) eye appointment if you notice distortion or a central blank patch in one eye. Go to eye casualty **immediately** if vision is lost suddenly, if many new floaters with flashes appear or a **curtain or shadow**, or if after surgery there is severe pain, a very red eye or rapid worsening.
 
 ## What it is
 
@@ -126,7 +126,7 @@ In primary care, and in UK community optometry, a hole can be suspected: measuri
 
 | Situation | Referral |
 |---|---|
-| Sudden loss of vision, many new floaters with flashes, curtain or shadow | **Emergency, same day** |
+| Sudden loss of vision, many new floaters with flashes, curtain or shadow | **Emergency, immediately** |
 | After vitrectomy: severe pain, very red eye, rapidly worsening vision, nausea | **Emergency, same day** (see [urgent complications after eye surgery](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/)) |
 | Distortion or central blank patch of days or weeks in one eye | **Urgent** (within a few weeks): the outcome is better with early surgery |
 | Incidental vitreomacular traction on OCT without symptoms | Routine, follow-up by ophthalmology |
@@ -151,7 +151,7 @@ There is no known way to prevent an idiopathic hole. These help:
 
 After surgery, OCT checks are done in the first weeks and after a few months. **Visual recovery is slow**: it can take up to a year, and many people still notice slight residual distortion. The operated eye may later need cataract surgery. If the hole does not close, a second operation can be considered. **Driving** depends on the acuity of the better eye and on the visual field; see [vision and driving](../../ojo-y-vision/vision-y-conduccion/) (in the UK, the DVLA standards apply).
 
-**Warning signs**: go to eye casualty or A&E **the same day** if you lose vision suddenly, see a **curtain or shadow** spreading, notice many **new floaters with flashes** or, after surgery, have **severe pain**, nausea, a very red eye or vision that is getting worse instead of better.
+**Warning signs**: go to eye casualty or A&E **immediately** if you lose vision suddenly, see a **curtain or shadow** spreading, notice many **new floaters with flashes** or, after surgery, have **severe pain**, nausea, a very red eye or vision that is getting worse instead of better.
 
 ## Myths and facts
 

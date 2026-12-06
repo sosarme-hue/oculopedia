@@ -14,7 +14,7 @@ rel: tratamientos/lentes-intraoculares, tratamientos/cirugia-de-catarata, enferm
 - **How common it is:** Uncommon. In a population study from Olmsted County (Minnesota, USA) covering more than 14,000 operations (Pueringer and colleagues, *Am J Ophthalmol*, 2011), the cumulative risk of late lens dislocation was **0.1% at 10 years and 1.7% at 25 years**.
 - **Symptoms or how it is found:** Blurred or double vision in an operated eye, halos or a dark arc at the edge of vision, glare, a red and painful eye, or vision that deteriorates months or years after surgery that went well. An ophthalmologist confirms it with the slit lamp and, if needed, OCT or biometry.
 - **Treatment and follow-up:** Many minor problems settle with glasses or with time (neuroadaptation). Significant ones need the lens to be repositioned, fixated or **exchanged**, often with a vitrectomy.
-- **When to get help:** **The same day** if after surgery you develop severe pain, a very red eye, sudden loss of vision, a curtain or shadow, or a shower of new floaters with flashes. Book a prompt appointment if you notice double vision in one eye, a lens that seems to "wobble" or vision that is slowly getting worse.
+- **When to get help:** **Immediately** if after surgery you develop severe pain, a very red eye, sudden loss of vision, a curtain or shadow, or a shower of new floaters with flashes. Book a prompt appointment if you notice double vision in one eye, a lens that seems to "wobble" or vision that is slowly getting worse.
 
 ## What it is
 
@@ -59,7 +59,7 @@ They depend on the problem, but the most common are:
 - **Recurrent red eye, pain, light sensitivity and misty vision**: chronic inflammation or UGH syndrome, sometimes with small bleeds inside the eye (hyphaema) and raised pressure.
 - **Sudden loss of vision** years after surgery: the lens has dropped into the vitreous; if there are flashes and a curtain, suspect retinal detachment.
 
-**Warning signs**: go to eye casualty or A&E **the same day** if, after recent or past cataract surgery, you have **severe pain, a very red eye and worsening vision** (possible endophthalmitis or very high pressure), **sudden loss of vision**, a **spreading curtain or shadow**, or **a shower of new floaters with flashes**. Do not wait for your scheduled review.
+**Warning signs**: go to eye casualty or A&E **immediately** if, after recent or past cataract surgery, you have **severe pain, a very red eye and worsening vision** (possible endophthalmitis or very high pressure), **sudden loss of vision**, a **spreading curtain or shadow**, or **a shower of new floaters with flashes**. Do not wait for your scheduled review.
 
 ## Diagnosis
 
@@ -126,7 +126,7 @@ In general practice:
 | Situation | Referral |
 |---|---|
 | Severe pain, red eye and loss of vision in an operated eye (especially within the first 6 weeks) | **Emergency, same day** (suspected endophthalmitis) |
-| Sudden loss of vision, curtain or shadow, flashes with many new floaters | **Emergency, same day** |
+| Sudden loss of vision, curtain or shadow, flashes with many new floaters | **Emergency, immediately** |
 | Recurrent red, painful eye with misty vision in an eye with an implant | **Urgent** (possible UGH syndrome or uveitis) |
 | Double vision in one eye, a "wobbling" lens, persistent shadow | **Urgent** |
 | Gradually blurred vision months or years later, tolerable halos | **Routine** (optometrist or ophthalmologist; capsule opacification is most likely) |

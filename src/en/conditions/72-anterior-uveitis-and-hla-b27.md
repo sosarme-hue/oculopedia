@@ -176,7 +176,7 @@ You cannot avoid carrying HLA-B27, but you can limit the damage:
 - **Recurrences** are common with HLA-B27, with wide variation between people.
 - The outlook is worse if attacks are frequent, treated late or complicated by **macular oedema**, **glaucoma** or **cataract**; forms that become chronic or affect both eyes need closer follow-up.
 
-**Warning signs**: go to eye casualty or A&E **the same day** if you have a **red eye with pain and photophobia** and your vision is worse, if you notice **sudden loss of vision**, **many new floaters** or a **shadow** in your vision, or if **severe headache, haloes or blurred vision** appear while using steroid drops. See [painful red eye with loss of vision](../../urgencias/ojo-rojo-doloroso-con-perdida-de-vision/).
+**Warning signs**: go to eye casualty or A&E **immediately** if you have a **red eye with pain and photophobia** and your vision is worse, if you notice **sudden loss of vision**, **many new floaters** or a **shadow** in your vision, or if **severe headache, haloes or blurred vision** appear while using steroid drops. See [painful red eye with loss of vision](../../urgencias/ojo-rojo-doloroso-con-perdida-de-vision/).
 
 ## Myths and facts
 

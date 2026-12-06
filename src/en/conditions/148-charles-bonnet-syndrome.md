@@ -14,7 +14,7 @@ rel: enfermedades/degeneracion-macular-asociada-a-la-edad, enfermedades/demencia
 - **How common it is:** A 2022 systematic review estimated that about **1 in 5 people with low vision** have it (19.7%); another, from 2020, found it in **15.8%** of people with AMD, with higher figures in visual rehabilitation centres. It is widely underdiagnosed because many people **do not mention it** for fear of being thought mad.
 - **Symptoms or how it is found:** Geometric patterns (grids, brickwork, lace), faces, people in period costume, animals, flowers, buildings or landscapes, often very sharp and in colour, **silent**, coming and going on their own. It is diagnosed through a careful conversation and an eye examination and, if there is doubt, a neurological assessment.
 - **Treatment and follow-up:** **Explaining** what it is and that it is not dementia (what helps most), treating the eye cause where possible, visual rehabilitation, changes in lighting and simple techniques such as **moving the eyes from side to side**. Medicines are kept for rare, very distressing cases.
-- **When to get help:** See your GP or optometrist soon if you start seeing things that are not there. Seek help **the same day** if they come with **sudden loss of vision**, **confusion**, **fever**, **severe headache**, **weakness** or difficulty speaking, or if you believe they are real.
+- **When to get help:** See your GP or optometrist soon if you start seeing things that are not there. Seek help **immediately** if they come with **sudden loss of vision**, **confusion**, **fever**, **severe headache**, **weakness** or difficulty speaking, or if you believe they are real.
 
 ## What it is
 

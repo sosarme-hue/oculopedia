@@ -152,7 +152,7 @@ No se pueden prevenir, porque son errores del desarrollo. Sí se pueden **preven
 - La **malformación venosa cavernosa** tiene **muy buen pronóstico**: si se extirpa entera, la recidiva es rara; si se vigila, la mayoría conserva buena visión.
 - Las **malformaciones linfáticas** y venosas tienden a **reaparecer** y a necesitar varios tratamientos a lo largo de la vida; requieren seguimiento a largo plazo, con vigilancia de la visión y de la ambliopía en la infancia.
 
-**Señales de alarma**: acude a **urgencias el mismo día** si aparece de forma brusca un **ojo saliente y doloroso**, **pérdida de visión**, **visión doble brusca**, un **hematoma o hinchazón amoratada** de los párpados sin golpe previo (sobre todo en un niño con una malformación conocida), **vómitos y dolor intenso** o un ojo muy rojo con latido. Si hay pérdida de visión o mal estado general, llama al **112**. Ver [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/) y [visión doble de comienzo súbito](../../urgencias/vision-doble-de-comienzo-subito/).
+**Señales de alarma**: acude a **urgencias de inmediato** si aparece de forma brusca un **ojo saliente y doloroso**, **pérdida de visión**, **visión doble brusca**, un **hematoma o hinchazón amoratada** de los párpados sin golpe previo (sobre todo en un niño con una malformación conocida), **vómitos y dolor intenso** o un ojo muy rojo con latido. Si hay pérdida de visión o mal estado general, llama al **112**. Ver [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/) y [visión doble de comienzo súbito](../../urgencias/vision-doble-de-comienzo-subito/).
 
 ## Mitos y realidades
 

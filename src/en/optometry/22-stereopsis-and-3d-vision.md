@@ -118,7 +118,7 @@ In **paediatrics and child health nursing**, child health checks include the red
 
 | Situation | Referral |
 |---|---|
-| Sudden double vision, sudden loss of vision in one eye, neurological symptoms | **Urgent (same day)** |
+| Sudden double vision, sudden loss of vision in one eye, neurological symptoms | **Immediate (do not wait)** |
 | Child with an eye turn, or an asymmetric or absent red reflex | **Soon**, to paediatric ophthalmology (a white reflex is urgent: see [white pupil](../../sintomas/pupila-blanca/)) |
 | Child who fails a stereo or visual acuity test at screening | **Routine to soon**, depending on age and result |
 | Adult with persistent symptoms with 3D or virtual reality | Optometrist (binocular vision assessment) |

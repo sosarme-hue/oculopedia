@@ -14,7 +14,7 @@ rel: enfermedades/uveitis-posterior-y-panuveitis, enfermedades/uveitis-vision-ge
 - **Cuánto afecta:** Es raro: en Columbia Británica (Canadá) se ha estimado una incidencia de unos **0,047 casos por 100.000 habitantes y año**, con tendencia a aumentar (revisión de Sobolewska y colaboradores, *Cancers*, 2021). Suele aparecer **a partir de los 50-60 años**. Entre el **50 y el 90 %** de las personas con linfoma vitreorretiniano primario acaban teniendo afectación cerebral.
 - **Síntomas o cómo se detecta:** **Moscas volantes** y **visión borrosa** sin dolor ni ojo rojo, a menudo en los dos ojos. El oftalmólogo ve células en el vítreo («como una uveítis») y a veces manchas amarillentas bajo la retina. El diagnóstico se confirma con una **vitrectomía diagnóstica** (citología, marcadores y estudio genético).
 - **Tratamiento y seguimiento:** **Inyecciones intravítreas** de quimioterapia (metotrexato) o de anticuerpos (rituximab), **radioterapia** ocular y, si hay enfermedad cerebral o sistémica, **quimioterapia** por hematología u oncología. Requiere vigilancia de por vida con resonancia cerebral.
-- **Cuándo consultar o ir a urgencias:** Consulta de forma preferente si a partir de los 50 años notas moscas volantes y visión borrosa que no ceden, sobre todo si te han diagnosticado una «uveítis» que no mejora con corticoides. Ve a urgencias **el mismo día** si hay pérdida brusca de visión, una cortina en el campo visual o síntomas neurológicos (confusión, debilidad, cambios de conducta, convulsiones).
+- **Cuándo consultar o ir a urgencias:** Consulta de forma preferente si a partir de los 50 años notas moscas volantes y visión borrosa que no ceden, sobre todo si te han diagnosticado una «uveítis» que no mejora con corticoides. Ve a urgencias **de inmediato** si hay pérdida brusca de visión, una cortina en el campo visual o síntomas neurológicos (confusión, debilidad, cambios de conducta, convulsiones).
 
 ## Qué es
 
@@ -138,7 +138,7 @@ El médico de familia no lo diagnostica, pero puede **sospecharlo** (persona may
 
 | Situación | Derivación |
 |---|---|
-| Pérdida brusca de visión, cortina en el campo visual o síntomas neurológicos nuevos (confusión, debilidad, convulsiones) | **Urgencias, el mismo día** |
+| Pérdida brusca de visión, cortina en el campo visual o síntomas neurológicos nuevos (confusión, debilidad, convulsiones) | **Urgencias, de inmediato** |
 | Persona mayor de 50 años con moscas volantes y visión borrosa persistentes sin causa clara | **Preferente** a oftalmología |
 | «Uveítis» que no responde o recae al retirar los corticoides | **Preferente** a la unidad de uveítis u oncología ocular (desde oftalmología) |
 | Persona con linfoma cerebral o sistémico conocido que nota síntomas visuales | **Preferente** a oftalmología, avisando a su hematólogo |
@@ -155,7 +155,7 @@ No hay prevención conocida. Mejora el pronóstico el **diagnóstico precoz**: s
 - **Pronóstico vital**: depende sobre todo de la **afectación cerebral**, la edad y el estado general; las supervivencias publicadas varían mucho y conviene comentarlas con el equipo.
 - **Seguimiento**: revisiones oftalmológicas frecuentes con OCT, **resonancia magnética cerebral periódica** y control hematológico, durante años. Cualquier síntoma neurológico nuevo debe consultarse sin demora.
 
-**Señales de alarma**: acude a urgencias **el mismo día** si notas una **pérdida brusca de visión**, una **sombra o cortina** que avanza en el campo visual, **muchas moscas volantes nuevas con destellos** (véase [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/)), o síntomas como **confusión, cambios de conducta, debilidad de un lado del cuerpo, dificultad para hablar o convulsiones** (en este caso, llama al **112**).
+**Señales de alarma**: acude a urgencias **de inmediato** si notas una **pérdida brusca de visión**, una **sombra o cortina** que avanza en el campo visual, **muchas moscas volantes nuevas con destellos** (véase [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/)), o síntomas como **confusión, cambios de conducta, debilidad de un lado del cuerpo, dificultad para hablar o convulsiones** (en este caso, llama al **112**).
 
 ## Mitos y realidades
 

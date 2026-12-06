@@ -62,7 +62,7 @@ Poor night vision takes several forms, and telling them apart helps a great deal
 
 **Warning signs**: seek advice soon if your night vision **worsens over weeks**, if you notice you **cannot see things to the side** or bump into objects, if relatives have retinitis pigmentosa or night blindness, if a **child** is unusually frightened of the dark or stumbles at dusk, or if poor night vision comes with **very dry eyes**, chronic diarrhoea, weight loss or after **obesity surgery**.
 
-**Act immediately**: go the same day if, as well as seeing poorly at night, you have a **sudden loss of vision**, a **shadow or curtain**, a **red, very painful eye** with blurred vision, or **coloured haloes with headache and vomiting**, which may indicate [acute angle-closure glaucoma](../../enfermedades/glaucoma-agudo-de-angulo-cerrado/). In an emergency call **112 in Europe, or your local emergency number** (999 in the UK).
+**Act immediately**: go immediately if, as well as seeing poorly at night, you have a **sudden loss of vision**, a **shadow or curtain**, a **red, very painful eye** with blurred vision, or **coloured haloes with headache and vomiting**, which may indicate [acute angle-closure glaucoma](../../enfermedades/glaucoma-agudo-de-angulo-cerrado/). In an emergency call **112 in Europe, or your local emergency number** (999 in the UK).
 
 ## What the professional will ask and examine
 
@@ -87,7 +87,7 @@ Poor night vision takes several forms, and telling them apart helps a great deal
 
 | Situation | Where and when |
 |---|---|
-| Poor night vision with sudden loss of vision, curtain or painful red eye | **Eye casualty, the same day** |
+| Poor night vision with sudden loss of vision, curtain or painful red eye | **Eye casualty, immediately** |
 | Suspected vitamin A deficiency (bariatric surgery, malabsorption) with severe dry eye | **Soon**: GP and ophthalmology within days |
 | Loss of side vision, family history, children | **Urgent referral** to ophthalmology |
 | Progressive glare and blur in older people | Optometrist and, if not improved by correction, **routine** ophthalmology |

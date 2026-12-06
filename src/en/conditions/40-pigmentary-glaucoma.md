@@ -14,7 +14,7 @@ rel: enfermedades/glaucoma-vision-general, enfermedades/hipertension-ocular, pru
 - **How common it is:** It is uncommon, but typical of **young adults (20-45 years) with myopia**. In the Olmsted County population study (Siddiqui and colleagues, *Am J Ophthalmol*, 2003), about **10%** of people with pigment dispersion developed glaucoma by 5 years and **15%** by 15 years.
 - **Symptoms or how it is found:** Usually **no symptoms** until late; sometimes blurred vision or **haloes** after strenuous exercise. It is picked up at an eye test when pigment is seen on the cornea and in the angle, or the pressure is high.
 - **Treatment and follow-up:** Pressure-lowering drops, **laser trabeculoplasty** (used cautiously) and surgery if needed. Lifelong monitoring, because the pressure can swing widely.
-- **When to get help:** See an ophthalmologist if you have been told you have pigment in the eye, or if you are short-sighted with a family history of glaucoma. Go **the same day** if you have severe eye pain, very blurred vision with haloes or sudden loss of vision.
+- **When to get help:** See an ophthalmologist if you have been told you have pigment in the eye, or if you are short-sighted with a family history of glaucoma. Go **immediately** if you have severe eye pain, very blurred vision with haloes or sudden loss of vision.
 
 ## What it is
 
@@ -134,7 +134,7 @@ The outlook is **good if it is caught early**. Because it starts young, the pers
 
 ## Warning signs
 
-**Warning signs**: go **the same day** to eye casualty or A&E if you have **severe eye pain**, **very blurred vision with coloured haloes** that does not clear within an hour or two, a **red eye with nausea or vomiting**, **sudden loss of vision** or a **curtain or shadow** across your vision (short-sighted eyes have a higher risk of retinal detachment). Get checked soon if you notice you are bumping into things on one side.
+**Warning signs**: go **immediately** to eye casualty or A&E if you have **severe eye pain**, **very blurred vision with coloured haloes** that does not clear within an hour or two, a **red eye with nausea or vomiting**, **sudden loss of vision** or a **curtain or shadow** across your vision (short-sighted eyes have a higher risk of retinal detachment). Get checked soon if you notice you are bumping into things on one side.
 
 ## Myths and facts
 

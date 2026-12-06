@@ -13,7 +13,7 @@ rel: pruebas/campimetria, ojo-y-vision/el-nervio-optico-y-la-via-visual, enferme
 - **What it is:** The **visual field** is the whole area of space that one eye (or both) can see while the gaze is fixed on a single point. With both eyes it spans about **180 degrees horizontally**; the centre provides detail and the periphery picks up movement and helps us find our way around.
 - **Why it matters:** Many serious conditions ([glaucoma](../../enfermedades/glaucoma-primario-de-angulo-abierto/), optic nerve disease, pituitary tumours or stroke) **steal visual field painlessly and without the person noticing**, because the brain "fills in" the gaps and the other eye compensates. The WHO counts a field narrowed to less than 10 degrees around the point of fixation as blindness, even when visual acuity is good.
 - **What the guidelines recommend:** Measuring it with **automated perimetry** when glaucoma or neurological disease is suspected, repeating the test to confirm defects and to assess progression (European Glaucoma Society, 6th edition; NICE NG81), and checking it to obtain and renew a driving licence (in Spain, the General Driver Regulations, annex IV; in the UK, the DVLA standards).
-- **When to get help:** If you bump into things on one side, catch door frames, fail to see cars coming from the side or "lose" words when reading. **The same day** if a **shadow, curtain or patch** suddenly appears in your vision, or if you abruptly lose half of your field (this may be a [retinal detachment](../../enfermedades/desprendimiento-de-retina-regmatogeno/) or a stroke: call **112 in Europe, or your local emergency number**; 999 in the UK).
+- **When to get help:** If you bump into things on one side, catch door frames, fail to see cars coming from the side or "lose" words when reading. **Immediately** if a **shadow, curtain or patch** suddenly appears in your vision, or if you abruptly lose half of your field (this may be a [retinal detachment](../../enfermedades/desprendimiento-de-retina-regmatogeno/) or a stroke: call **112 in Europe, or your local emergency number**; 999 in the UK).
 
 ## What the visual field is
 
@@ -116,7 +116,7 @@ In general practice, the clinician asks about symptoms, measures visual acuity, 
 
 | Situation | Referral |
 |---|---|
-| Sudden field loss, curtain or shadow, with or without flashes | **Urgent, same day** (eye casualty) |
+| Sudden field loss, curtain or shadow, with or without flashes | **Immediate, do not wait** (eye casualty) |
 | Sudden hemianopia or quadrantanopia, with or without other neurological symptoms | **112/999, A&E**: possible stroke |
 | Bitemporal hemianopia, a defect with optic disc swelling or with progressive headache | **Urgent or soon**, depending on context (ophthalmology/neurology) |
 | Defect consistent with glaucoma, suspicious disc or raised pressure | **Soon/routine** depending on severity |
@@ -124,7 +124,7 @@ In general practice, the clinician asks about symptoms, measures visual acuity, 
 
 **What not to do**: do not put a complaint of bumping into things down to "age" or "glasses" without checking; do not assume a field is normal just because confrontation is normal; do not let a person with a known defect drive without an assessment.
 
-**Warning signs**: a shadow or curtain that spreads, sudden loss of half of the field, a central patch of sudden onset, a field defect with pain on eye movement ([optic neuritis](../../enfermedades/neuritis-optica/)), or with severe headache, jaw pain on chewing or fever in people over 50 (possible giant cell arteritis). These need assessment **the same day**.
+**Warning signs**: a shadow or curtain that spreads, sudden loss of half of the field, a central patch of sudden onset, a field defect with pain on eye movement ([optic neuritis](../../enfermedades/neuritis-optica/)), or with severe headache, jaw pain on chewing or fever in people over 50 (possible giant cell arteritis). These need assessment **immediately**.
 
 ## Myths and facts
 

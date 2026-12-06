@@ -14,7 +14,7 @@ rel: ojo-y-vision/el-nervio-optico-y-la-via-visual, ojo-y-vision/el-desarrollo-d
 - **How common it is:** It is the leading cause of visual impairment in children in high-income countries (Solebo and colleagues, *Arch Dis Child*, 2017). In mainstream primary schools in England, about 1 in 30 children had at least one brain-related vision problem (Williams and colleagues, *Dev Med Child Neurol*, 2021).
 - **Symptoms or how it is found:** Vision that varies from moment to moment, difficulty finding things among many others, recognising faces or going down stairs, a preference for moving or brightly coloured objects and for looking at lights. It is suspected in children born preterm or with brain injury and diagnosed by ophthalmic, neurological and functional assessment.
 - **Treatment and follow-up:** No medicine cures it; care is based on adapting the environment, planned visual activities, educational support and treating any eye problems. Many children improve over time.
-- **When to get help:** Seek advice if a baby is not fixing on faces by 2-3 months, or if a child with a neurological history "sometimes sees and sometimes doesn't". Go to A&E the same day for sudden loss of vision, a newly dilated pupil with headache, or sudden double vision.
+- **When to get help:** Seek advice if a baby is not fixing on faces by 2-3 months, or if a child with a neurological history "sometimes sees and sometimes doesn't". Go to A&E immediately for sudden loss of vision, a newly dilated pupil with headache, or sudden double vision.
 
 ## What it is
 
@@ -125,7 +125,7 @@ Paediatricians, GPs, health visitors and nurses check fixing and following at ch
 
 | Situation | Referral |
 |---|---|
-| Sudden loss of vision, newly dilated pupil with headache or sudden double vision | **Same-day emergency** |
+| Sudden loss of vision, newly dilated pupil with headache or sudden double vision | **Immediate emergency** |
 | Baby not fixing or following at 2-3 months, or nystagmus | **Soon** to paediatric ophthalmology |
 | Child with brain injury, prematurity or cerebral palsy without a visual assessment | **Routine-soon** to paediatric ophthalmology |
 | School-age child with functional visual difficulties and a normal eye examination | **Routine**, coordinated with paediatric neurology and education teams |

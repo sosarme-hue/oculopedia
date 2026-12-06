@@ -14,7 +14,7 @@ rel: enfermedades/desprendimiento-de-retina-regmatogeno, enfermedades/degeneraci
 - **How common it is:** The degenerative form was found in **3.9%** of people aged 60 to 80 in the Copenhagen City Eye Study (Buch, *Ophthalmology*, 2007). The X-linked form is rare: roughly **1 in 5,000 to 25,000 males**.
 - **Symptoms or how it is found:** The degenerative form is usually found by chance during a fundus examination; the juvenile form causes **reduced vision in childhood** that glasses do not fully correct. It is confirmed with a dilated fundus examination, OCT and, in the juvenile form, genetic testing.
 - **Treatment and follow-up:** The degenerative form almost never needs treatment, only monitoring; surgery is needed if it progresses to retinal detachment. In the juvenile form, glasses, low vision aids, sometimes carbonic anhydrase inhibitor drops, and surgery for complications are used; **gene therapies are in trials**.
-- **When to get help:** Seek care the same day if you notice **a shadow or curtain**, **many new floaters with flashes** or a sudden loss of vision: these may signal a retinal detachment.
+- **When to get help:** Seek care immediately if you notice **a shadow or curtain**, **many new floaters with flashes** or a sudden loss of vision: these may signal a retinal detachment.
 
 ## What it is
 
@@ -124,7 +124,7 @@ The GP does not diagnose peripheral retinoschisis (it needs dilation and special
 
 | Situation | Referral |
 |---|---|
-| Shadow or curtain, sudden loss of vision, many new floaters with flashes | **Urgent (same day)** |
+| Shadow or curtain, sudden loss of vision, many new floaters with flashes | **Immediate (do not wait)** |
 | Known retinoschisis with new symptoms or worsening vision | **Urgent or soon**, depending on symptoms |
 | Child with reduced acuity not corrected by glasses | **Soon** |
 | Male with a family history of X-linked retinoschisis | **Routine**, for examination and genetic counselling |
@@ -151,7 +151,7 @@ The GP does not diagnose peripheral retinoschisis (it needs dilation and special
 - **Degenerative:** **excellent** outlook. Most people never lose vision from it. An examination every one to two years, with fundus examination and photographs or OCT, is usually enough, and sooner if symptoms appear. After [cataract surgery](../../tratamientos/cirugia-de-catarata/) it is worth being alert to symptoms.
 - **X-linked:** central vision usually stays **moderately reduced** through childhood and early adulthood, with slow decline in adulthood due to macular atrophy. Complications (vitreous haemorrhage, detachment) affect a minority but can be serious. Whether someone can drive depends on the [legal visual standards](../../guias/agudeza-visual-minima-para-conducir-en-espana/) (in the UK, the DVLA standards); with the right adaptations, most people study and work normally.
 
-**Warning signs**: go to A&E or eye casualty **the same day** if you notice a **shadow or curtain** spreading across your vision, **many new floaters with flashes**, a **sudden loss of vision** or, in a child with retinoschisis, a blow to the eye followed by blurred vision. See [eye emergencies: when to go now](../../urgencias/urgencias-oculares-cuando-ir-ya/).
+**Warning signs**: go to A&E or eye casualty **immediately** if you notice a **shadow or curtain** spreading across your vision, **many new floaters with flashes**, a **sudden loss of vision** or, in a child with retinoschisis, a blow to the eye followed by blurred vision. See [eye emergencies: when to go now](../../urgencias/urgencias-oculares-cuando-ir-ya/).
 
 ## Myths and facts
 

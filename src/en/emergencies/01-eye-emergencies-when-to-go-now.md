@@ -13,7 +13,7 @@ rel: sintomas/perdida-subita-de-vision, sintomas/ojo-rojo, urgencias/quemadura-q
 - **What it is:** An eye emergency is any eye problem in which waiting hours or days may cost sight: sudden loss of vision, a red eye with severe pain, chemicals in the eye, wounds and heavy blows, sudden double vision, or a newly dilated pupil with headache.
 - **What to do now:** If a chemical has got into the eye, **rinse it with plenty of water for at least 15-20 minutes** before anything else. If an object is stuck in the eye or there is a wound, **do not touch or press on the eye**; shield it with a plastic cup or a rigid eye shield and go to A&E.
 - **What not to do:** Do not rub the eye, do not use eye drops you have at home (especially anaesthetic or steroid drops), do not try to pull out embedded objects and do not drive if your vision is poor.
-- **When to go to A&E or call 112:** The same day for any of the signs above. Call **112 in Europe, or your local emergency number** (999 in the UK) for an extensive chemical burn, a serious injury to the face or head, or loss of vision with weakness, difficulty speaking or a drooping mouth (possible stroke).
+- **When to go to A&E or call 112:** Immediately for any of the signs above. Call **112 in Europe, or your local emergency number** (999 in the UK) for an extensive chemical burn, a serious injury to the face or head, or loss of vision with weakness, difficulty speaking or a drooping mouth (possible stroke).
 
 ## What to do now
 
@@ -21,7 +21,7 @@ Before reading anything else, if you are facing an emergency:
 
 1. **Chemical in the eye** (bleach, ammonia, lime, cement, drain cleaner): rinse immediately with tap water or under the shower, holding the eyelids open, for **at least 15-20 minutes**, and keep rinsing on the way to A&E. Take the container with you. More detail in [chemical eye injury](../quemadura-quimica-ocular/).
 2. **Embedded object, wound or suspected "burst" eye**: do not remove it or press on it. Cover the eye with a rigid shield (a cut-down plastic cup will do), do not eat or drink in case surgery is needed, and go to A&E or call 112. See [penetrating eye injury](../herida-perforante-del-ojo/).
-3. **Sudden loss of vision** in one or both eyes, even if painless or already recovered: emergency care **the same day**; if other neurological symptoms are present, call **112** (it may be a stroke). See [sudden vision loss](../perdida-brusca-de-vision-actuacion-inmediata/).
+3. **Sudden loss of vision** in one or both eyes, even if painless or already recovered: emergency care **immediately**; if other neurological symptoms are present, call **112** (it may be a stroke). See [sudden vision loss](../perdida-brusca-de-vision-actuacion-inmediata/).
 4. **Red eye with severe pain, blurred vision, haloes or vomiting**: emergency care the same day. See [painful red eye with loss of vision](../ojo-rojo-doloroso-con-perdida-de-vision/).
 5. **Heavy blow to the eye** with blurred vision, blood inside the eye, double vision or severe pain: go to A&E. See [blunt eye injury](../traumatismo-ocular-contuso/).
 6. **A speck or particle that will not wash out**, especially if you were hammering or grinding metal: same-day assessment. See [foreign body in the eye](../cuerpo-extrano-en-el-ojo/).
@@ -33,7 +33,7 @@ Some structures of the eye tolerate time badly: the retina deprived of blood flo
 | Level | Time frame | Examples |
 |---|---|---|
 | **Immediate (minutes)** | Before reaching hospital | Chemical burn (rinse), penetrating injury (shield and transfer) |
-| **Urgent (same day, hours)** | Emergency care within hours | Sudden loss of vision, acute glaucoma, keratitis in a contact lens wearer, retinal detachment, endophthalmitis, sudden diplopia |
+| **Urgent (immediately, hours)** | Emergency care within hours | Sudden loss of vision, acute glaucoma, keratitis in a contact lens wearer, retinal detachment, endophthalmitis, sudden diplopia |
 | **Soon (days)** | Ophthalmology appointment within a few days | Mild flare of known uveitis, abrasion not improving after 48 hours |
 | **Routine** | Weeks | Cataract, glasses prescription, dry eye |
 
@@ -127,7 +127,7 @@ GPs and practice nurses are often the first point of contact. In general practic
 | Referral level | Criteria |
 |---|---|
 | **112 / immediate transfer** | Extensive chemical burn (after starting irrigation), serious facial injury, visual loss with focal neurological signs |
-| **Urgent (same day)** | Sudden loss of vision; red eye with severe pain and reduced vision; suspected acute glaucoma; wound or suspected open globe; hyphaema; embedded foreign body or injury while hammering metal; corneal lesion in a contact lens wearer; sudden diplopia; dilated pupil with headache; orbital cellulitis; post-operative complication; suspected arteritis |
+| **Immediate (do not wait)** | Sudden loss of vision; red eye with severe pain and reduced vision; suspected acute glaucoma; wound or suspected open globe; hyphaema; embedded foreign body or injury while hammering metal; corneal lesion in a contact lens wearer; sudden diplopia; dilated pupil with headache; orbital cellulitis; post-operative complication; suspected arteritis |
 | **Soon (days)** | Abrasion not improving after 48 hours; mild known uveitis; blunt injury with normal vision (fundus check) |
 | **Routine** | Gradual loss of vision, dry eye, eyelid problems without acute inflammation |
 
@@ -150,7 +150,7 @@ The outcome depends above all on **the cause and on time**: a chemical burn rins
 
 ## Warning signs
 
-**Warning signs**: sudden loss of vision, a curtain or shadow, many new floaters with flashes, a red eye with severe pain and blurred vision, a chemical burn, a penetrating injury, sudden diplopia or a newly dilated pupil with headache. For any of them, seek emergency care **the same day**; if there are neurological symptoms or a serious injury, call **112 in Europe, or your local emergency number**. For poisoning or questions about a product, Spain's **Servicio de Información Toxicológica** answers on **+34 91 562 04 20**; in the UK, call NHS 111.
+**Warning signs**: sudden loss of vision, a curtain or shadow, many new floaters with flashes, a red eye with severe pain and blurred vision, a chemical burn, a penetrating injury, sudden diplopia or a newly dilated pupil with headache. For any of them, seek emergency care **immediately**; if there are neurological symptoms or a serious injury, call **112 in Europe, or your local emergency number**. For poisoning or questions about a product, Spain's **Servicio de Información Toxicológica** answers on **+34 91 562 04 20**; in the UK, call NHS 111.
 
 ## Myths and facts
 

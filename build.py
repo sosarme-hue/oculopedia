@@ -109,6 +109,10 @@ T = {
                disclaimer="Educational information with sources. It does not diagnose, does not measure your prescription and does not replace an eye examination by your ophthalmologist, optometrist or GP. For sudden loss of vision, a curtain or shadow, many new floaters with flashes, a red eye with severe pain, a chemical injury or a wound to the eye, go to A&E or eye casualty or call emergency services.",
                posts="Latest posts", allposts="All posts", locale="en_GB"),
 }
+A11Y_PANEL = {
+    "es": '<strong>Lectura accesible</strong><div class="a11yc" role="group" aria-label="Tamaño del texto"><button type="button" data-a11y="fs-">A−</button><span class="a11yv" aria-live="polite">100 %</span><button type="button" data-a11y="fs+">A+</button></div><button type="button" data-a11y="hc" aria-pressed="false">Alto contraste</button><button type="button" data-a11y="rm" aria-pressed="false">Detener animaciones</button><button type="button" data-a11y="reset">Restablecer</button><span class="a11yn">Se guarda en este navegador para todas las páginas. También puedes ampliar con Ctrl/Cmd y +.</span>',
+    "en": '<strong>Accessible reading</strong><div class="a11yc" role="group" aria-label="Text size"><button type="button" data-a11y="fs-">A−</button><span class="a11yv" aria-live="polite">100 %</span><button type="button" data-a11y="fs+">A+</button></div><button type="button" data-a11y="hc" aria-pressed="false">High contrast</button><button type="button" data-a11y="rm" aria-pressed="false">Stop animations</button><button type="button" data-a11y="reset">Reset</button><span class="a11yn">Saved in this browser for every page. You can also zoom with Ctrl/Cmd and +.</span>',
+}
 NETWORK = [("Medpedia", "https://medpedia.net"), ("Pediatripedia", "https://pediatripedia.com"), ("Gynecolopedia", "https://gynecolopedia.com"), ("Medicapedia", "https://medicapedia.org"), ("Farmacos.ai", "https://farmacos.ai"), ("Oncolopedia", "https://oncolopedia.com"), ("Hormonapedia", "https://hormonapedia.com"), ("Geneticapedia", "https://geneticapedia.com"), ("Uronephropedia", "https://uronephropedia.com"), ("Epidemiopedia", "https://epidemiopedia.com"), ("Microbiolopedia", "https://microbiolopedia.com"), ("Rheumatopedia", "https://rheumatopedia.com"), ("Gastroenteropedia", "https://gastroenteropedia.com"), ("Pulmonopedia", "https://pulmonopedia.com"), ("Cardiolopedia", "https://cardiolopedia.com"), ("Neurolopedia", "https://neurolopedia.com"),
            ("Psycholopedia", "https://psycholopedia.com"), ("Enfermeria.si", "https://enfermeria.si"), ("Dermatolopedia", "https://dermatolopedia.org"), ("Atención Primaria", "https://atencionprimaria.org"), ("Enciclopedias.si", "https://enciclopedias.si")]
 MONTHS = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
@@ -289,6 +293,7 @@ def page(lang, path, title, desc, body, *, ldtype="WebPage", extra_ld=None, full
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<script>try{{var A=JSON.parse(localStorage.getItem("ocu-a11y")||"{{}}"),H=document.documentElement;if(A.fs)H.classList.add("a-fs"+A.fs);if(A.hc)H.classList.add("a-hc");if(A.rm)H.classList.add("a-rm");}}catch(e){{}}</script>
 <title>{esc(ft)}</title>
 <meta name="description" content="{esc(desc)}">{noindex}
 {canon}
@@ -307,8 +312,10 @@ def page(lang, path, title, desc, body, *, ldtype="WebPage", extra_ld=None, full
   <a class="brand" href="{base}" aria-label="{NAME}"><span class="sym" aria-hidden="true"><img src="{r}assets/favicon.svg" alt="" width="26" height="26" style="display:block"></span>{NAME}</a>
   <button class="burger" type="button" aria-expanded="false" aria-controls="menu">{t['menu']}</button>
   <nav class="menu" id="menu" aria-label="{t['sec']}">{nav(lang, r)}</nav>
+  <button class="a11yb" type="button" aria-expanded="false" aria-controls="a11yp" title="{'Lectura accesible' if lang == 'es' else 'Accessible reading'}"><span aria-hidden="true">Aa</span> <span class="a11yt">{'Lectura accesible' if lang == 'es' else 'Accessible reading'}</span></button>
   <a class="lang" href="{other_href}" hreflang="{t['otherlang']}" lang="{t['otherlang']}" aria-label="{lang_title}" title="{lang_title}">{t['other']}</a>
-</div></header>
+</div>
+<div class="a11yp" id="a11yp" hidden><div class="wrap">{A11Y_PANEL[lang]}</div></div></header>
 
 <main id="main">
 {body}
@@ -721,9 +728,14 @@ def article_page(lang, sec, item, siblings, search, allitems):
         rev_html = f'{t["rev"]}: {who}' + (f', <time datetime="{rv["date"]}">{fdate(rv["date"], lang)}</time>' if rv["date"] else "")
     else:
         rev_html = t["rev_pending"]
+    if sec[0] in ("optometria", "optometry"):
+        lead_note = ('<p class="scope-note"><strong>Competencias según el país.</strong> Las funciones profesionales que se describen corresponden sobre todo al sistema español y cambian de un país a otro: óptica-optometría, ortóptica y oftalmología no tienen las mismas competencias en todas partes.</p>' if lang == "es" else
+                     '<p class="scope-note"><strong>Scope varies by country.</strong> The professional roles described here mainly reflect the Spanish system and differ from country to country: optometrists, orthoptists, opticians and ophthalmologists do not have the same scope of practice everywhere. Check the rules where you live.</p>')
+    else:
+        lead_note = ""
     byline = (f'<p class="byline"><a href="{base}{PROJECT[lang][0][0]}/">{t["by"]}</a> · {t["upd"]}: <time datetime="{upd}">{fdate(upd, lang)}</time></p>'
               f'<p class="byline revision">{rev_html}</p>')
-    body = f"""<header class="phead wrap">{crumbs}<span class="eyebrow">{esc(sec[1])}</span><h1>{esc(item['title'])}</h1><p class="lead">{esc(item['desc'])}</p>{byline}</header>
+    body = f"""<header class="phead wrap">{crumbs}<span class="eyebrow">{esc(sec[1])}</span><h1>{esc(item['title'])}</h1><p class="lead">{esc(item['desc'])}</p>{byline}{lead_note}</header>
 <div class="wrap article{' has-ficha' if ficha else ''}"><article class="prose">{disc}{hero}{toc(body_html, lang)}{body_html}<p class="meta">{t['err']} <a href="mailto:{MAIL}">{MAIL}</a></p></article>
 <aside class="aside">{ficha}{related(item, allitems, lang, base)}{red_box}<div class="box"><h4>{t['more']}: {esc(sec[1])}</h4><ul>{sib}</ul></div></aside></div>"""
     body = body.replace("@@R@@", r)

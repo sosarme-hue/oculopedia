@@ -13,7 +13,7 @@ rel: guias/oftalmologia-en-atencion-primaria-criterios-de-derivacion, optometria
 - **What it is:** **Primary eye care** is a person's first contact with care for their eyes. It involves the **optometrist** (refraction, detecting signs of disease), the **GP and practice nurse** (red eye, screening, general medical conditions) and, when needed, the **ophthalmologist**, to whom people are referred with a priority: **emergency** (same day), **urgent** (days to a few weeks) or **routine**.
 - **Why it matters:** Many blinding conditions, such as [glaucoma](../../enfermedades/glaucoma-primario-de-angulo-abierto/) and [diabetic retinopathy](../../enfermedades/retinopatia-diabetica/), cause no symptoms at first and are found at a routine check. At the same time, ophthalmology clinics are among the busiest in public health systems. Good detection and **referral with the right priority** prevent sight loss and unnecessary appointments.
 - **What the guidelines recommend:** NICE (glaucoma, NG81) and the College of Optometrists advise repeating borderline measurements before referral (referral refinement) and sending complete referral letters; the WHO (*World report on vision*, 2019) calls for **integrated, people-centred eye care** built on primary care.
-- **When to get help:** For a sight test, see an optometrist or your GP. **The same day**, go to eye casualty or A&E for sudden loss of vision, a curtain or shadow, flashes with many new floaters, a red eye with severe pain and blurred vision, a chemical injury, eye trauma or sudden double vision.
+- **When to get help:** For a sight test, see an optometrist or your GP. **Immediately**, go to eye casualty or A&E for sudden loss of vision, a curtain or shadow, flashes with many new floaters, a red eye with severe pain and blurred vision, a chemical injury, eye trauma or sudden double vision.
 
 ## The eye on the front line
 
@@ -43,7 +43,7 @@ The table summarises criteria widely shared in referral guidance (College of Opt
 
 | Priority | Findings | Action |
 |---|---|---|
-| **Emergency, same day** | Sudden loss of vision; a curtain or shadow, flashes with many new floaters (suspected [retinal detachment](../../enfermedades/desprendimiento-de-retina-regmatogeno/)); red eye with severe pain, blurred vision, haloes or nausea (acute angle closure); corneal ulcer in a contact lens wearer; chemical injury; penetrating trauma; papilloedema; sudden double vision or a dilated pupil with headache; symptoms of giant cell arteritis (jaw pain on chewing, headache, vision loss) in people over 50 | Send to eye casualty, or call 112 in Europe or your local emergency number as appropriate; do not wait for an appointment |
+| **Emergency, immediately** | Sudden loss of vision; a curtain or shadow, flashes with many new floaters (suspected [retinal detachment](../../enfermedades/desprendimiento-de-retina-regmatogeno/)); red eye with severe pain, blurred vision, haloes or nausea (acute angle closure); corneal ulcer in a contact lens wearer; chemical injury; penetrating trauma; papilloedema; sudden double vision or a dilated pupil with headache; symptoms of giant cell arteritis (jaw pain on chewing, headache, vision loss) in people over 50 | Send to eye casualty, or call 112 in Europe or your local emergency number as appropriate; do not wait for an appointment |
 | **Urgent (days to a few weeks)** | Recent distortion or loss of central vision with suspected neovascular AMD (within days); proliferative diabetic retinopathy or macular oedema; very high intraocular pressure without acute symptoms; suspicious pigmented lesion; narrow angles; uveitis; new-onset squint or suspected amblyopia in a child | Referral with a letter and marked priority; tell the person which symptoms mean they should go sooner |
 | **Routine** | Cataract limiting daily life; suspected chronic glaucoma or ocular hypertension confirmed on repeat measurement; drusen without signs of activity; progressing pterygium; vision not correctable with glasses and no other warning signs | Routine referral; continue monitoring meanwhile |
 | **No referral** | Refractive error, presbyopia, mild dry eye, mild blepharitis, long-standing unchanged floaters | Treatment or advice at the optometrist's or GP surgery |
@@ -119,7 +119,7 @@ Some people benefit from regular checks that include more than a prescription up
 | "If the optician refers me, it must be serious" | Many referrals are to confirm or exclude a problem; the priority shows how urgent it is |
 | "I've been referred, but I can wait until I have symptoms" | A referral for suspected glaucoma or maculopathy should not be ignored even if you notice nothing |
 
-**Warning signs**: sudden loss of vision, a shadow or curtain, flashes with many new floaters, a red eye with severe pain and blurred vision, sudden double vision or a newly dilated pupil with headache need assessment **the same day**. More in [eye emergencies: when to go now](../../urgencias/urgencias-oculares-cuando-ir-ya/).
+**Warning signs**: sudden loss of vision, a shadow or curtain, flashes with many new floaters, a red eye with severe pain and blurred vision, sudden double vision or a newly dilated pupil with headache need assessment **immediately**. More in [eye emergencies: when to go now](../../urgencias/urgencias-oculares-cuando-ir-ya/).
 
 ## Questions to ask
 

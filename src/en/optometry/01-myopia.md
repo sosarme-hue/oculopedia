@@ -13,7 +13,7 @@ rel: optometria/miopia-infantil-y-su-control, enfermedades/miopia-magna-y-maculo
 - **What it is:** A refractive error in which the image of distant objects is focused **in front of the retina**, almost always because the eyeball is **longer** than normal. Distance vision is blurred and near vision is clear. It is measured in minus dioptres.
 - **Why it matters:** It is the most common visual problem: it affects about **a third of the world's population** and could reach half by 2050 (Holden and colleagues, *Ophthalmology*, 2016). Uncorrected myopia is one of the leading causes of avoidable visual impairment, and high myopia multiplies the risk of [myopic maculopathy](../../enfermedades/miopia-magna-y-maculopatia-miopica/), [retinal detachment](../../enfermedades/desprendimiento-de-retina-regmatogeno/), glaucoma and cataract.
 - **What the guidelines recommend:** Full correction with glasses, contact lenses or refractive surgery; in children, monitoring and slowing progression ([myopia in children and myopia control](../miopia-infantil-y-su-control/)), with more time outdoors; and, in high myopia, regular retinal checks.
-- **When to get help:** If distant objects look blurred, you squint or night driving is difficult; **the same day** if you suddenly notice **many new floaters, flashing lights or a shadow or curtain**, or see **wavy lines** or a central smudge.
+- **When to get help:** If distant objects look blurred, you squint or night driving is difficult; **immediately** if you suddenly notice **many new floaters, flashing lights or a shadow or curtain**, or see **wavy lines** or a central smudge.
 
 ## What it is
 

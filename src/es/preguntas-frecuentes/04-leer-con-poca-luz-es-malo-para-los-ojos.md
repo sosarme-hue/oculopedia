@@ -67,7 +67,7 @@ En el trabajo, el **Real Decreto 486/1997** (anexo IV) fija en España niveles m
 
 ## Quién lo valora
 
-El **óptico-optometrista** revisa la graduación de cerca y las ayudas de baja visión; el **médico de familia** detecta factores de riesgo y deriva; el **oftalmólogo** diagnostica y trata la catarata y las enfermedades de la retina. Acude **el mismo día** a urgencias si pierdes visión de golpe, ves una cortina o sombra, o aparecen muchas [moscas volantes y destellos](../../sintomas/moscas-volantes-y-destellos/) nuevos.
+El **óptico-optometrista** revisa la graduación de cerca y las ayudas de baja visión; el **médico de familia** detecta factores de riesgo y deriva; el **oftalmólogo** diagnostica y trata la catarata y las enfermedades de la retina. Acude **de inmediato** a urgencias si pierdes visión de golpe, ves una cortina o sombra, o aparecen muchas [moscas volantes y destellos](../../sintomas/moscas-volantes-y-destellos/) nuevos.
 
 ## Fuentes
 

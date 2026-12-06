@@ -14,7 +14,7 @@ rel: enfermedades/nistagmo, pruebas/electrorretinograma-y-potenciales-evocados-v
 - **How common it is:** A systematic review (*Invest Ophthalmol Vis Sci*, 2023) estimated an average of **1 in 12,000 people** in Europe (range 1 in 10,000 to 1 in 15,000) for oculocutaneous albinism, with much higher figures in sub-Saharan Africa; X-linked ocular albinism affects 1 in 50,000-60,000 males.
 - **Symptoms or how it is found:** **Nystagmus** (involuntary eye movement) in the first months, **marked light sensitivity**, reduced visual acuity, squint and high prescriptions; the iris lets light through (transillumination).
 - **Treatment and follow-up:** There is no cure; there are well-prescribed glasses, filters, low vision aids, school support, sun protection for the skin and, in selected cases, squint or nystagmus surgery. Ophthalmic and optometric follow-up throughout childhood.
-- **When to get help:** Seek advice soon if a baby has wobbling eye movements, does not fix and follow, or is very bothered by light. Albinism does not cause emergencies of its own, but sudden loss of vision or severe eye pain needs same-day assessment.
+- **When to get help:** Seek advice soon if a baby has wobbling eye movements, does not fix and follow, or is very bothered by light. Albinism does not cause emergencies of its own, but sudden loss of vision or severe eye pain needs immediate assessment.
 
 ## What it is
 
@@ -150,7 +150,7 @@ Vision is **stable** in adulthood. Most people with albinism study, work and lea
 
 Usual reviews: ophthalmic and optometric every 6-12 months in childhood, and periodically in adulthood.
 
-**Warning signs**: go to eye casualty or A&E **the same day** with a **sudden loss of vision**, **severe eye pain** with a red eye, sudden **double vision** or an eye **injury**. Seek advice soon if a mole or patch on the skin changes.
+**Warning signs**: go to eye casualty or A&E **immediately** with a **sudden loss of vision**, **severe eye pain** with a red eye, sudden **double vision** or an eye **injury**. Seek advice soon if a mole or patch on the skin changes.
 
 ## Myths and facts
 

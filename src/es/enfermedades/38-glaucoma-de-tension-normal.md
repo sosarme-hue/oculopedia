@@ -14,7 +14,7 @@ rel: enfermedades/glaucoma-primario-de-angulo-abierto, pruebas/campimetria, prue
 - **Cuánto afecta:** Es la forma más frecuente de glaucoma de ángulo abierto en **Japón**, donde el estudio Tajimi encontró que más del 90 % de los casos tenían presiones normales (*Ophthalmology*, 2004). En poblaciones europeas supone una proporción importante, en torno a un tercio de los glaucomas de ángulo abierto en varios estudios.
 - **Síntomas o cómo se detecta:** **No da síntomas** hasta que el daño es avanzado. Se descubre en una revisión al ver un nervio óptico excavado, a menudo con una **pequeña hemorragia en el borde del disco**, y se confirma con OCT y campo visual.
 - **Tratamiento y seguimiento:** Aunque la presión sea normal, **bajarla un 30 %** frena la progresión (estudio colaborativo CNTGS, 1998). Colirios, láser o cirugía, y atención a la tensión arterial nocturna. Seguimiento de por vida.
-- **Cuándo consultar o ir a urgencias:** Revisión oftalmológica si hay antecedentes familiares o un nervio sospechoso. El mismo día si hay **pérdida brusca de visión** o defecto de campo de aparición súbita.
+- **Cuándo consultar o ir a urgencias:** Revisión oftalmológica si hay antecedentes familiares o un nervio sospechoso. De inmediato si hay **pérdida brusca de visión** o defecto de campo de aparición súbita.
 
 ## Qué es
 
@@ -129,7 +129,7 @@ No se puede prevenir, pero sí **detectar a tiempo**: revisiones oculares con ex
 
 ## Señales de alarma
 
-**Señales de alarma**: **pérdida brusca** de visión o de una parte del campo visual; visión borrosa con **dolor de cabeza nuevo**, dolor al masticar o sensibilidad en el cuero cabelludo en mayores de 50 años; ojo rojo con dolor intenso. Acude a **urgencias el mismo día** o llama al **112**.
+**Señales de alarma**: **pérdida brusca** de visión o de una parte del campo visual; visión borrosa con **dolor de cabeza nuevo**, dolor al masticar o sensibilidad en el cuero cabelludo en mayores de 50 años; ojo rojo con dolor intenso. Acude a **urgencias de inmediato** o llama al **112**.
 
 ## Mitos y realidades
 

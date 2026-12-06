@@ -13,7 +13,7 @@ rel: enfermedades/blefaritis, enfermedades/disfuncion-de-las-glandulas-de-meibom
 - **What it is:** Eye hygiene means keeping the eyelid margins, lashes and surrounding skin clean, and using cosmetics (eyeshadows, pencils, mascaras, make-up removers, extensions and tints) in a way that does not disturb the surface of the eye.
 - **Why it matters:** The lid margin houses the meibomian glands, which make the oily layer of the tears. Cosmetics can migrate into the tear film, block those glands, cause allergy or become contaminated with bacteria. The **TFOS Lifestyle report on cosmetics** (*The Ocular Surface*, 2023) concluded that cosmetics are an underestimated cause of dry eye and eye discomfort.
 - **What the guidelines recommend:** Apply make-up outside the lash line, do not share products, replace mascara every few months, remove make-up every night and, if you have blepharitis, clean your lids daily. Put contact lenses in before applying make-up and take them out before removing it.
-- **When to get help:** If your eyelids become red, itchy or swollen after a new product, or a stye does not settle. Go to A&E or eye casualty **the same day** if you injure your eye with an applicator and have severe pain or blurred vision, if you wear contact lenses and have a red, painful eye, or if a chemical splashes into the eye (rinse with plenty of water first).
+- **When to get help:** If your eyelids become red, itchy or swollen after a new product, or a stye does not settle. Go to A&E or eye casualty **immediately** if you injure your eye with an applicator and have severe pain or blurred vision, if you wear contact lenses and have a red, painful eye, or if a chemical splashes into the eye (rinse with plenty of water first).
 
 ## What it is and why it matters
 
@@ -120,7 +120,7 @@ On prostaglandin analogues, see [prostaglandin analogues](../../farmacos/analogo
 
 | Situation | Where to go |
 |---|---|
-| Chemical splash | **Rinse now, then A&E the same day** |
+| Chemical splash | **Rinse now, then A&E immediately** |
 | Red, painful eye with blurred vision or while wearing lenses | **A&E or eye casualty the same day** |
 | Applicator injury with severe pain that does not settle | Same day |
 | Swollen, itchy lids after a new product | Stop the product; see your GP or pharmacist |

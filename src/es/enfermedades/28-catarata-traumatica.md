@@ -118,7 +118,7 @@ Lo esencial es **sospechar el globo abierto y no empeorarlo**: medir la agudeza 
 
 | Situación | Derivación |
 |---|---|
-| Sospecha de **herida penetrante**, cuerpo extraño intraocular, pupila deformada, hifema o pérdida brusca de visión | **Urgente (el mismo día)**, con protector rígido y sin presionar el ojo |
+| Sospecha de **herida penetrante**, cuerpo extraño intraocular, pupila deformada, hifema o pérdida brusca de visión | **Inmediata (sin esperar)**, con protector rígido y sin presionar el ojo |
 | Golpe reciente con dolor intenso, visión doble o reflejo rojo alterado | **Urgente (el mismo día)** |
 | Niño con catarata tras golpe, aunque parezca ver bien | **Preferente** (riesgo de ambliopía) |
 | Opacidad del cristalino tras un golpe antiguo, con visión que empeora | **Normal**, según la repercusión en la vida diaria |
@@ -142,7 +142,7 @@ El seguimiento es largo: la catarata puede aparecer tarde y la **recesión del �
 
 ## Señales de alarma
 
-**Acude a urgencias** el mismo día (o llama al **112**) si tras un golpe o una herida en el ojo aparecen: **pérdida brusca de visión**, **dolor intenso**, **sangre dentro del ojo**, pupila deformada, visión doble, salida de líquido o tejido, **cortina o sombra** en la visión, o si sospechas que algo ha entrado en el ojo al martillear o usar una amoladora. Tras una cirugía de catarata traumática, consulta el mismo día si aumentan el dolor, el enrojecimiento o la visión borrosa.
+**Acude a urgencias** de inmediato (o llama al **112**) si tras un golpe o una herida en el ojo aparecen: **pérdida brusca de visión**, **dolor intenso**, **sangre dentro del ojo**, pupila deformada, visión doble, salida de líquido o tejido, **cortina o sombra** en la visión, o si sospechas que algo ha entrado en el ojo al martillear o usar una amoladora. Tras una cirugía de catarata traumática, consulta de inmediato si aumentan el dolor, el enrojecimiento o la visión borrosa.
 
 ## Mitos y realidades
 

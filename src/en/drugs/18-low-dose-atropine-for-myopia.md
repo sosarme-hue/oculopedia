@@ -114,7 +114,7 @@ The paediatrician, GP or health visitor detects vision problems at child health 
 - there is **rapidly progressing myopia** (more than 0.50 D a year) or myopia starting before age 8;
 - both parents are myopic and the child is young (monitoring).
 
-**Act immediately** if a child with high myopia notices **flashes, many new floaters or a shadow or curtain** in their vision: this may be a retinal tear or detachment and needs same-day assessment.
+**Act immediately** if a child with high myopia notices **flashes, many new floaters or a shadow or curtain** in their vision: this may be a retinal tear or detachment and needs immediate assessment.
 
 ## Questions to ask at your appointment
 

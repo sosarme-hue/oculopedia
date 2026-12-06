@@ -14,7 +14,7 @@ rel: tratamientos/cirugia-de-catarata, tratamientos/lentes-intraoculares, pregun
 - **Cuánto afecta:** Es la **primera causa de ceguera** en el mundo: según el Vision Loss Expert Group (*Lancet Global Health*, 2021), en 2020 más de **15 millones** de personas de 50 años o más eran ciegas por catarata (alrededor del 45 % de la ceguera mundial) y unos **79 millones** tenían discapacidad visual moderada o grave por esta causa. En España se realizan **cientos de miles de operaciones de catarata al año**; es una de las cirugías más frecuentes.
 - **Síntomas o cómo se detecta:** Visión borrosa o «como a través de un cristal sucio», **deslumbramiento** con el sol o los faros, halos, colores desvaídos, cambios frecuentes de graduación y, a veces, mejor visión de cerca sin gafas. Se diagnostica con la medida de la **agudeza visual** y la exploración con **lámpara de hendidura** con la pupila dilatada.
 - **Tratamiento y seguimiento:** No hay colirios ni pastillas que la curen. Al principio pueden bastar unas gafas nuevas; cuando la visión limita la vida diaria, el tratamiento es la **cirugía** (facoemulsificación con implante de **lente intraocular**), ambulatoria y con anestesia local, con mejoría visual en la gran mayoría de los pacientes.
-- **Cuándo consultar o ir a urgencias:** Consulta si notas que ves peor, te deslumbras al conducir o necesitas cambiar de gafas a menudo. La catarata **no** produce pérdida brusca de visión ni dolor: si ocurren, acude **el mismo día**, porque son signos de otra enfermedad.
+- **Cuándo consultar o ir a urgencias:** Consulta si notas que ves peor, te deslumbras al conducir o necesitas cambiar de gafas a menudo. La catarata **no** produce pérdida brusca de visión ni dolor: si ocurren, acude **de inmediato**, porque son signos de otra enfermedad.
 
 ## Qué es
 
@@ -146,7 +146,7 @@ No se puede evitar del todo, pero sí retrasar: **no fumar**, proteger los ojos 
 
 Sin cirugía, la catarata progresa y puede llegar a la ceguera, aunque a ritmos muy variables. Tras la operación, el pronóstico visual es excelente si la retina y el nervio óptico están sanos. La catarata **no se reproduce**, pero la cápsula puede opacificarse y se trata con láser. Estudios observacionales asocian la cirugía a **menos caídas, fracturas de cadera y accidentes de tráfico** y a mejor calidad de vida.
 
-**Señales de alarma**: acude **el mismo día** si tienes **pérdida brusca de visión**, **dolor ocular intenso**, un ojo rojo con halos, náuseas o vómitos, o si, tras una operación de catarata, notas **dolor creciente, visión que empeora, una cortina o sombra o muchas moscas volantes nuevas con destellos**.
+**Señales de alarma**: acude **de inmediato** si tienes **pérdida brusca de visión**, **dolor ocular intenso**, un ojo rojo con halos, náuseas o vómitos, o si, tras una operación de catarata, notas **dolor creciente, visión que empeora, una cortina o sombra o muchas moscas volantes nuevas con destellos**.
 
 ## Mitos y realidades
 

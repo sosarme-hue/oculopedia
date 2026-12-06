@@ -139,7 +139,7 @@ El médico de familia puede **sospechar el Behçet** en una persona joven con **
 |---|---|
 | Persona con Behçet y visión borrosa, moscas nuevas, ojo rojo o sombra en la visión | **Urgente (el mismo día)** |
 | Ojo rojo con hipopión, dolor y fotofobia | **Urgente (el mismo día)** |
-| Pérdida brusca de visión, dolor de cabeza intenso con visión doble o borrosa | **Urgente (el mismo día)**; valorar neuro-Behçet o trombosis venosa cerebral |
+| Pérdida brusca de visión, dolor de cabeza intenso con visión doble o borrosa | **Inmediata (sin esperar)**; valorar neuro-Behçet o trombosis venosa cerebral |
 | Sospecha de Behçet sin síntomas oculares | **Preferente** a reumatología o medicina interna, y valoración oftalmológica inicial |
 | Behçet conocido y estable | Revisiones oftalmológicas **periódicas** según el plan de la unidad |
 
@@ -165,7 +165,7 @@ No se puede prevenir la enfermedad, pero sí **el daño ocular**: diagnóstico p
 - La enfermedad tiende a **atenuarse con los años**, y muchas personas pueden reducir el tratamiento tras un periodo prolongado sin brotes, siempre de forma escalonada y pactada.
 - Con un tratamiento precoz y adecuado, la mayoría conserva hoy una **visión útil**, aunque los varones jóvenes con panuveítis siguen teniendo un pronóstico más reservado.
 
-**Acude a urgencias**: si tienes Behçet y notas una **pérdida brusca de visión**, una **sombra o cortina**, **muchas moscas nuevas**, un **ojo rojo con dolor intenso y visión borrosa**, o un **dolor de cabeza intenso con visión doble**, ve el mismo día. En una emergencia, llama al **112**.
+**Acude a urgencias**: si tienes Behçet y notas una **pérdida brusca de visión**, una **sombra o cortina**, **muchas moscas nuevas**, un **ojo rojo con dolor intenso y visión borrosa**, o un **dolor de cabeza intenso con visión doble**, ve de inmediato. En una emergencia, llama al **112**.
 
 ## Mitos y realidades
 

@@ -146,7 +146,7 @@ Algunas personas tienen una **arteria ciliorretiniana**, una rama de origen coro
 
 | Situación | Prioridad |
 |---|---|
-| Pérdida brusca de visión, cortina o sombra, muchas moscas nuevas con destellos | **Urgente, el mismo día** |
+| Pérdida brusca de visión, cortina o sombra, muchas moscas nuevas con destellos | **Inmediata, sin esperar** |
 | Metamorfopsia o mancha central reciente | **Preferente (pocos días)**: puede ser una DMAE neovascular |
 | Retinopatía diabética en el cribado | Según el grado, de preferente a normal |
 | Pérdida lenta de visión sin otros síntomas | Normal, tras descartar un problema de graduación |

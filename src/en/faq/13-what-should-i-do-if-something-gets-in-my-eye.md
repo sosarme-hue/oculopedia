@@ -12,7 +12,7 @@ rel: urgencias/cuerpo-extrano-en-el-ojo, urgencias/quemadura-quimica-ocular, urg
 
 - **Short answer:** **Do not rub** and **rinse the eye** with clean water or saline. This is almost always enough to wash out dust, sand or an eyelash. If a **chemical** splashes into your eye, rinse **immediately and continuously for at least 15–20 minutes** and then go to A&E.
 - **What not to do:** Do not rub, do not try to remove anything stuck or embedded with tweezers or pointed objects, do not use anaesthetic or steroid drops on your own, do not use home remedies (milk, chamomile, oil) and do not pull out an embedded object.
-- **When to go the same day:** If the discomfort persists after rinsing, if your vision is worse, if you were **hammering, grinding or cutting metal**, if there is blood or the pupil looks misshapen, and always after a chemical splash.
+- **When to go immediately:** If the discomfort persists after rinsing, if your vision is worse, if you were **hammering, grinding or cutting metal**, if there is blood or the pupil looks misshapen, and always after a chemical splash.
 - **When to call an ambulance:** If there is a large object **stuck** in the eye, a serious wound or an extensive chemical burn: **112 in Europe, or your local emergency number** (999 in the UK).
 
 *This text is for general information and does not replace urgent care.*

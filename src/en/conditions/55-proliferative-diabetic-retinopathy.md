@@ -14,7 +14,7 @@ rel: enfermedades/retinopatia-diabetica, tratamientos/fotocoagulacion-con-laser-
 - **How common it is:** The meta-analysis by Teo (*Ophthalmology*, 2021) estimated that about **6%** of people with diabetes have sight-threatening retinopathy (proliferative disease or macular oedema). In the Wisconsin study, **42%** of people with type 1 diabetes developed proliferative retinopathy over 25 years of follow-up (Klein, *Ophthalmology*, 2008).
 - **Symptoms or how it is found:** It may cause no symptoms until it bleeds. Then come **a shower of dark spots or floaters**, a **cobweb or curtain** and **sudden loss of vision**. It is found with screening photographs, dilated fundus examination and angiography.
 - **Treatment and follow-up:** **Panretinal laser photocoagulation**, **intravitreal anti-VEGF injections** (often combined) and **vitrectomy** if a haemorrhage does not clear or there is a tractional detachment. It needs close follow-up, and appointments must not be missed.
-- **When to get help:** The same day for **sudden loss of vision**, **many new floaters**, a **shadow or curtain**, or a **painful red eye with blurred vision**.
+- **When to get help:** Immediately for **sudden loss of vision**, **many new floaters**, a **shadow or curtain**, or a **painful red eye with blurred vision**.
 
 ## What it is
 
@@ -127,7 +127,7 @@ The GP and practice nurse **do not treat** proliferative disease, but their role
 
 | Situation | Referral |
 |---|---|
-| Sudden loss of vision, shower of floaters, curtain | **Urgent (same day)**; see [sudden loss of vision](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/) |
+| Sudden loss of vision, shower of floaters, curtain | **Immediate (do not wait)**; see [sudden loss of vision](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/) |
 | Painful red eye with blurred vision in a person with diabetes | **Urgent (same day)**: possible neovascular glaucoma |
 | New vessels or preretinal haemorrhage on a screening photograph | **Soon**, within days |
 | Treated proliferative disease with missed appointments | Soon: rebook as quickly as possible |
@@ -155,7 +155,7 @@ With timely treatment, most eyes keep useful vision. Follow-up is close at first
 
 ## Warning signs
 
-**Act immediately** and seek same-day care if you have diabetes and notice: **sudden loss of vision**, a **shower of dark spots or a red cloud**, a **shadow or curtain** that does not go away, or **severe eye pain with a red eye and blurred vision**. If there is also chest pain, breathlessness or weakness down one side, call **112 in Europe, or your local emergency number**.
+**Act immediately** and seek immediate care if you have diabetes and notice: **sudden loss of vision**, a **shower of dark spots or a red cloud**, a **shadow or curtain** that does not go away, or **severe eye pain with a red eye and blurred vision**. If there is also chest pain, breathlessness or weakness down one side, call **112 in Europe, or your local emergency number**.
 
 ## Myths and facts
 

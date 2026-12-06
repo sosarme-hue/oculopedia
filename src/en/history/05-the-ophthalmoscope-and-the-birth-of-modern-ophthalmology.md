@@ -88,7 +88,7 @@ The story of the ophthalmoscope continues in the techniques that look at the fun
 - [Optical coherence tomography](../../pruebas/tomografia-de-coherencia-optica/) (OCT, 1991) shows the layers of the retina in near-histological sections and has changed the treatment of AMD, macular oedema and glaucoma.
 - **Artificial intelligence** and [oculomics](../../novedades/oculomica-la-retina-como-ventana-a-la-salud/) revive Allbutt's old intuition: the retina as a mirror of cardiovascular, kidney and brain health.
 
-**Important:** [fundus examination](../../pruebas/fondo-de-ojo-y-dilatacion-de-la-pupila/) remains a basic test in primary care. GPs use it to assess the optic disc in a headache with warning signs and to check the [red reflex](../../pruebas/reflejo-rojo/) in newborns; optometrists can spot abnormalities and refer. Sudden loss of vision, a curtain or shadow, or many new floaters with flashes need same-day assessment at eye casualty or A&E.
+**Important:** [fundus examination](../../pruebas/fondo-de-ojo-y-dilatacion-de-la-pupila/) remains a basic test in primary care. GPs use it to assess the optic disc in a headache with warning signs and to check the [red reflex](../../pruebas/reflejo-rojo/) in newborns; optometrists can spot abnormalities and refer. Sudden loss of vision, a curtain or shadow, or many new floaters with flashes need immediate assessment at eye casualty or A&E.
 
 ## Sources
 

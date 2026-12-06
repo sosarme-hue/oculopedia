@@ -67,7 +67,7 @@ En el **embarazo** es habitual cierto emborronamiento por cambios de la córnea 
 
 ## Signos de alarma
 
-**Señales de alarma**: ve a urgencias **el mismo día** si la visión borrosa aparece **de forma brusca** (en minutos u horas), afecta a **un solo ojo** y no mejora al parpadear, se acompaña de **dolor ocular**, **ojo rojo** o **halos**, ves una **sombra o cortina**, **muchas moscas volantes nuevas o destellos**, **líneas torcidas** o una mancha central de aparición reciente, **visión doble**, dolor de cabeza intenso, dolor al masticar o en las sienes (sobre todo después de los 50 años), o síntomas como debilidad, hormigueos o dificultad para hablar.
+**Señales de alarma**: ve a urgencias **de inmediato** si la visión borrosa aparece **de forma brusca** (en minutos u horas), afecta a **un solo ojo** y no mejora al parpadear, se acompaña de **dolor ocular**, **ojo rojo** o **halos**, ves una **sombra o cortina**, **muchas moscas volantes nuevas o destellos**, **líneas torcidas** o una mancha central de aparición reciente, **visión doble**, dolor de cabeza intenso, dolor al masticar o en las sienes (sobre todo después de los 50 años), o síntomas como debilidad, hormigueos o dificultad para hablar.
 
 **Acude a urgencias**: si la pérdida de visión es brusca y va con debilidad de un lado del cuerpo, cara torcida o dificultad para hablar, **llama al 112**: puede ser un ictus.
 
@@ -95,7 +95,7 @@ En el **embarazo** es habitual cierto emborronamiento por cambios de la córnea 
 
 | Situación | Dónde y cuándo |
 |---|---|
-| Visión borrosa brusca, con dolor, ojo rojo, cortina, destellos, síntomas neurológicos o sospecha de arteritis | **Urgencias, el mismo día** (112 si hay signos de ictus) |
+| Visión borrosa brusca, con dolor, ojo rojo, cortina, destellos, síntomas neurológicos o sospecha de arteritis | **Urgencias, de inmediato** (112 si hay signos de ictus) |
 | Distorsión o mancha central reciente, sospecha de neuritis óptica | **Oftalmólogo en 24-72 horas** |
 | Visión que no mejora con la mejor graduación, catarata que limita la vida diaria, sospecha de glaucoma | **Preferente o normal**, según el grado |
 | Visión borrosa progresiva que mejora con estenopeico, presbicia | **Óptico-optometrista**; revisión ocular completa periódica |

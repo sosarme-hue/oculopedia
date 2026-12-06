@@ -124,7 +124,7 @@ El médico de familia suele conocer bien la historia oncológica de la persona. 
 
 | Situación | Derivación |
 |---|---|
-| Pérdida brusca de visión, cortina, dolor ocular intenso o visión doble súbita | **Urgencias, el mismo día** |
+| Pérdida brusca de visión, cortina, dolor ocular intenso o visión doble súbita | **Urgencias, de inmediato** |
 | Persona con cáncer y visión borrosa, distorsión, destellos o sombra de días o semanas | **Preferente** a oftalmología (en pocos días), avisando a oncología |
 | Ojo saltón o visión doble progresiva en una persona con cáncer | **Preferente** a oftalmología y estudio de imagen |
 | Hallazgo de una lesión coroidea en una retinografía sin cáncer conocido | **Preferente** a oftalmología |
@@ -141,7 +141,7 @@ No se puede prevenir de forma específica. Ayudan el **diagnóstico precoz** del
 - **Pronóstico vital**: depende del cáncer de base. En la serie de Shields (2018), la supervivencia global fue del **32 % a los 3 años** y del **24 % a los 5 años**; a los 5 años fue del 24 % en el cáncer de mama y del 13 % en el de pulmón. Las terapias dirigidas e inmunoterapias recientes están mejorando estas cifras en algunos tumores, y cada caso es distinto.
 - **Seguimiento**: revisiones oftalmológicas cada pocas semanas o meses según la respuesta, coordinadas con las visitas oncológicas.
 
-**Señales de alarma**: acude a urgencias **el mismo día** si notas una **[pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/)**, una **cortina o sombra** que avanza, **muchas moscas volantes nuevas con destellos**, **dolor ocular intenso con ojo rojo** o **visión doble de inicio brusco**. Llama al **112** si se acompaña de debilidad, dificultad para hablar, convulsiones o confusión.
+**Señales de alarma**: acude a urgencias **de inmediato** si notas una **[pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/)**, una **cortina o sombra** que avanza, **muchas moscas volantes nuevas con destellos**, **dolor ocular intenso con ojo rojo** o **visión doble de inicio brusco**. Llama al **112** si se acompaña de debilidad, dificultad para hablar, convulsiones o confusión.
 
 ## Mitos y realidades
 

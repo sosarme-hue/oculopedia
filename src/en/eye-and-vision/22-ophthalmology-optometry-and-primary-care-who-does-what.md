@@ -13,7 +13,7 @@ rel: preguntas-frecuentes/oftalmologo-optico-optometrista-o-medico-de-familia, o
 - **What it is:** Eye care is shared between several professions. The **ophthalmologist** is the medical specialist who diagnoses and treats eye disease with medicines, laser or surgery. The **optometrist** measures the prescription, fits glasses and contact lenses, manages binocular vision and low vision, and detects and refers. The **GP and practice nurse** (and the paediatrician for children) deal with red eyes and common problems, run screening, manage diabetes and blood pressure, and refer.
 - **Why it matters:** Seeing the right professional saves time and, in emergencies, sight. According to the WHO (World report on vision, 2019), at least a billion people have visual impairment that was preventable or has not been addressed, largely because eye care is fragmented and poorly integrated into primary care.
 - **What the guidelines recommend:** The WHO proposes **integrated people-centred eye care**, with clear roles for each profession, smooth referral and primary care as the entry point. Primary care referral guidance and the College of Optometrists' guidance set out which cases go to an ophthalmologist and how urgently.
-- **When to get help:** For a sight test or new glasses, see an optometrist; for a mild red eye or a problem you are unsure about, your GP, practice nurse or, in the UK, a community optometrist; for **sudden loss of vision, a red eye with severe pain or a chemical burn, go to A&E or eye casualty the same day**.
+- **When to get help:** For a sight test or new glasses, see an optometrist; for a mild red eye or a problem you are unsure about, your GP, practice nurse or, in the UK, a community optometrist; for **sudden loss of vision, a red eye with severe pain or a chemical burn, go to A&E or eye casualty immediately**.
 
 ## Why there are so many professions
 
@@ -63,12 +63,12 @@ The **paediatrician** and paediatric nurses carry out [childhood vision screenin
 | Red, itchy or sticky eye, good vision, no pain | GP, practice nurse or community optometrist; pharmacist for advice | Within days |
 | Relative with glaucoma, or raised eye pressure found by the optometrist | Ophthalmologist (via GP or direct optometrist referral) | Soon |
 | Child with a turning eye, squinting or holding things close | Paediatrician or GP, orthoptist | Soon |
-| [Sudden loss of vision](../../sintomas/perdida-subita-de-vision/), curtain or shadow, many new floaters with flashes | Eye casualty | **Same day** |
+| [Sudden loss of vision](../../sintomas/perdida-subita-de-vision/), curtain or shadow, many new floaters with flashes | Eye casualty | **Immediately** |
 | Red eye with severe pain, blurred vision or haloes | Eye casualty or A&E | **Same day** |
 | [Chemical burn](../../urgencias/quemadura-quimica-ocular/) | Rinse with plenty of water and call 112 (or 999 in the UK) | **Immediately** |
 | Hard blow or wound to the eye | A&E | **Immediately** |
 
-**Act immediately**: go to A&E or eye casualty (or call 112 in Europe, or your local emergency number) the same day for sudden loss of vision, a curtain or shadow, many new floaters with flashes, a red eye with severe pain and blurred vision, a chemical burn, a penetrating injury, sudden double vision or a newly dilated pupil with headache. More in [eye emergencies: when to go now](../../urgencias/urgencias-oculares-cuando-ir-ya/).
+**Act immediately**: go to A&E or eye casualty (or call 112 in Europe, or your local emergency number) immediately for sudden loss of vision, a curtain or shadow, many new floaters with flashes, a red eye with severe pain and blurred vision, a chemical burn, a penetrating injury, sudden double vision or a newly dilated pupil with headache. More in [eye emergencies: when to go now](../../urgencias/urgencias-oculares-cuando-ir-ya/).
 
 ## How they work together
 

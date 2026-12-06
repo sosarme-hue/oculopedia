@@ -113,7 +113,7 @@ Casi todas se hacen con **anestesia local** (peribulbar o subtenoniana) y sedaci
 - Revisiones al día siguiente, a la semana y en las semanas siguientes. La **nueva graduación** de gafas se hace cuando el ojo se estabiliza, a menudo pasados dos o tres meses.
 - Baja laboral: variable, de unas semanas en trabajos sedentarios a más tiempo en trabajos físicos.
 
-**Acude a urgencias** el mismo día si tras la operación aparecen **dolor intenso**, **náuseas o vómitos con dolor de ojo** (presión alta), **empeoramiento brusco de la visión**, una **nueva sombra o cortina**, ojo **muy rojo con secreción** o **fiebre**. Ver [complicaciones urgentes tras la cirugía ocular](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
+**Acude a urgencias** de inmediato si tras la operación aparecen **dolor intenso**, **náuseas o vómitos con dolor de ojo** (presión alta), **empeoramiento brusco de la visión**, una **nueva sombra o cortina**, ojo **muy rojo con secreción** o **fiebre**. Ver [complicaciones urgentes tras la cirugía ocular](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
 
 ## Qué se hace en atención primaria y en optometría
 
@@ -121,7 +121,7 @@ El médico y la enfermera de familia, y el óptico-optometrista, son a menudo lo
 
 | Situación | Derivación |
 |---|---|
-| Sombra o cortina en el campo visual, pérdida de visión | **Urgente, el mismo día** (urgencias de oftalmología) |
+| Sombra o cortina en el campo visual, pérdida de visión | **Inmediata, sin esperar** (urgencias de oftalmología) |
 | Destellos o moscas nuevas de comienzo reciente, sobre todo si son muchas o con «lluvia» de puntos | **Urgente**, en 24 horas como máximo según los protocolos locales |
 | Persona operada con gas: dolor, vómitos, pérdida de visión | **Urgente, el mismo día** |
 | Moscas antiguas sin cambios | Revisión no urgente |

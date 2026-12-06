@@ -13,7 +13,7 @@ rel: guias/oms-informe-mundial-sobre-la-vision, enfermedades/catarata-relacionad
 - **What it is:** **Visual impairment** is a limitation of sight (distance or near) that affects daily life and is not fully corrected by the glasses the person currently has. **Blindness**, as defined by the WHO, is visual acuity worse than 3/60 (0.05) in the better eye or a visual field of less than 10 degrees around fixation.
 - **Why it matters:** According to the Vision Loss Expert Group (*Lancet Global Health*, 2021), in 2020 there were **43 million blind people**, 295 million with moderate or severe visual impairment, 258 million with mild impairment and 510 million with poor near vision from uncorrected presbyopia: more than **a billion** in total. Most cases are due to **cataract and uncorrected refractive error**, both of which can be treated.
 - **What the guidelines recommend:** The WHO World report on vision (2019) and the World Health Assembly (2021) call for eye care to be integrated into primary care and for effective coverage of cataract surgery to rise by **30 percentage points** and of refractive error correction by **40 points** by 2030.
-- **When to get help:** If you notice your distance or near vision getting worse, if a child cannot see the board, or if you have diabetes, a family history of glaucoma or are over 60 and do not have regular sight tests. **Sudden loss of vision** is an emergency: get seen the same day.
+- **When to get help:** If you notice your distance or near vision getting worse, if a child cannot see the board, or if you have diabetes, a family history of glaucoma or are over 60 and do not have regular sight tests. **Sudden loss of vision** is an emergency: get seen immediately.
 
 ## What we mean by blindness and visual impairment
 
@@ -116,7 +116,7 @@ Most avoidable blindness can be detected with simple tools, and primary care and
 - **Regular eye checks** according to age (see [eye checks throughout life](../revisiones-oculares-a-lo-largo-de-la-vida/)). The **optometrist** tests sight, dispenses glasses and refers when disease is suspected; the **ophthalmologist** diagnoses and treats.
 - Offering **rehabilitation** when the loss can no longer be treated: optical aids, home adaptation, [orientation and mobility](../../optometria/orientacion-movilidad-y-perro-guia/), and support from ONCE or, in the UK, local sight loss charities and social services.
 
-**Act immediately**: go to A&E or eye casualty the same day if you have sudden loss of vision, a curtain or shadow across your vision, many new floaters with flashes, or a red, very painful eye with blurred vision.
+**Act immediately**: go to A&E or eye casualty immediately if you have sudden loss of vision, a curtain or shadow across your vision, many new floaters with flashes, or a red, very painful eye with blurred vision.
 
 ## Myths and facts
 

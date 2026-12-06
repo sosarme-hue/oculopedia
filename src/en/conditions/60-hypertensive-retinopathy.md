@@ -109,7 +109,7 @@ Most hypertension is diagnosed and managed in primary care. GPs and practice nur
 | Situation | Action |
 |---|---|
 | Pressure ≥ 180/120 mmHg with blurred vision, severe headache, chest pain, breathlessness, neurological signs, or a fundus with haemorrhages, exudates or disc swelling | **Hospital emergency department the same day** (112 if symptoms are severe) |
-| Sudden loss of vision in one eye in a person with hypertension | **Urgent, same day** to ophthalmology or eye casualty |
+| Sudden loss of vision in one eye in a person with hypertension | **Immediate, do not wait** to ophthalmology or eye casualty |
 | Haemorrhages or exudates on photography without symptoms and with pressure not extreme | **Soon** (priority) to ophthalmology; review and adjust blood pressure promptly |
 | Only arteriolar narrowing or crossings | Risk-factor management in primary care; referral is not usually needed |
 | Hypertension in a young person, resistant hypertension or severe retinopathy | Investigation for secondary hypertension (internal medicine, nephrology) |
@@ -120,7 +120,7 @@ Most hypertension is diagnosed and managed in primary care. GPs and practice nur
 
 - Do not try to bring very high blood pressure down suddenly on your own (for example with extra doses of medication): seek medical care.
 - Do not stop blood pressure medication because "there are no symptoms any more".
-- Do not put sudden loss of vision down to "blood pressure" without a same-day assessment by an ophthalmologist.
+- Do not put sudden loss of vision down to "blood pressure" without a immediate assessment by an ophthalmologist.
 
 ## Prevention
 
@@ -135,7 +135,7 @@ Most hypertension is diagnosed and managed in primary care. GPs and practice nur
 - **Exudative** changes resolve once pressure is controlled, although they may leave macular scarring or optic atrophy with permanent loss of vision.
 - Current research uses **artificial intelligence** to estimate cardiovascular risk from retinal photographs (see [oculomics](../../novedades/oculomica-la-retina-como-ventana-a-la-salud/)); it is promising but does not yet replace clinical assessment.
 
-**Warning signs**: very high blood pressure with **blurred vision** or loss of vision, **severe headache**, **confusion**, **chest pain**, **breathlessness**, weakness or loss of speech, or **sudden loss of vision** in one eye. Go to A&E the same day or call **112** (in Europe, or your local emergency number).
+**Warning signs**: very high blood pressure with **blurred vision** or loss of vision, **severe headache**, **confusion**, **chest pain**, **breathlessness**, weakness or loss of speech, or **sudden loss of vision** in one eye. Go to A&E immediately or call **112** (in Europe, or your local emergency number).
 
 ## Myths and facts
 

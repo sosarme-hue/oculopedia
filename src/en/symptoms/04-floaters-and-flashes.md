@@ -48,7 +48,7 @@ When describing your symptoms, it helps to say:
 | Vitreous opacities from age or myopia | Old, stable floaters, no flashes | Myopia, over 40-50 | Benign |
 | Posterior vitreous detachment without a tear | Sudden large floater or ring, flashes at the side | Age 50-70, myopia, after cataract surgery | Benign, but **needs a dilated fundus examination** to rule out a tear |
 | Retinal tear | As above, often with a shower of dots | Blood or pigment in the vitreous | **Urgent**: treated with laser or cryotherapy |
-| Retinal detachment | Shadow or curtain spreading, blurred vision | Preceded by floaters and flashes | **Urgent, same day**: surgery |
+| Retinal detachment | Shadow or curtain spreading, blurred vision | Preceded by floaters and flashes | **Immediate, do not wait**: surgery |
 | Vitreous haemorrhage | Smoke, dots or dark cobwebs, reduced vision | Diabetes with [proliferative retinopathy](../../enfermedades/retinopatia-diabetica-proliferativa/), vein occlusions, PVD | Urgent |
 | Migraine aura | Zigzag or shimmering lights, both eyes, 5-60 minutes | Previous history, sometimes followed by headache | Benign if typical; seek advice the first time |
 | [Intermediate](../../enfermedades/uveitis-intermedia/) or posterior uveitis | Floaters in both eyes, blurred vision, sometimes red eye | Younger people, inflammatory diseases | Soon (priority) |
@@ -59,7 +59,7 @@ Flashes seen **in both eyes at once**, in a **zigzag** pattern that grows and mo
 
 ## Warning signs
 
-**Act immediately**: go to eye casualty **the same day** if you notice **many new floaters all at once**, a **shower of black dots or soot**, new **flashes** (especially if they keep recurring), a **shadow, curtain or veil** covering part of your vision and spreading, or **loss of vision**. If you are also very short-sighted, have had cataract surgery or have had a blow to the eye, it is even more urgent. Do not wait until Monday: a retinal detachment that has not yet reached the macula has a better outlook if it is operated on promptly.
+**Act immediately**: go to eye casualty **immediately** if you notice **many new floaters all at once**, a **shower of black dots or soot**, new **flashes** (especially if they keep recurring), a **shadow, curtain or veil** covering part of your vision and spreading, or **loss of vision**. If you are also very short-sighted, have had cataract surgery or have had a blow to the eye, it is even more urgent. Do not wait until Monday: a retinal detachment that has not yet reached the macula has a better outlook if it is operated on promptly.
 
 **Important**: if no tear was found at your first visit, **go back straight away** if your symptoms change: more floaters, new flashes, a shadow or blurred vision. Many guidelines, such as the American Academy of Ophthalmology Preferred Practice Pattern (2025) and those of the College of Optometrists, recommend giving these instructions in writing and, in some cases, a second examination a few weeks later.
 
@@ -86,7 +86,7 @@ See [posterior vitreous detachment](../../enfermedades/desprendimiento-de-vitreo
 
 | Situation | Where and when |
 |---|---|
-| New floaters with a shadow, curtain or loss of vision | **Eye casualty, same day** |
+| New floaters with a shadow, curtain or loss of vision | **Eye casualty, immediately** |
 | New floaters or new flashes, without a shadow | **Ophthalmology within 24 hours** at most, with a dilated fundus examination |
 | Change in symptoms after a normal first examination | **Return the same day** |
 | Old, stable floaters already examined | **Routine review**; no urgency |

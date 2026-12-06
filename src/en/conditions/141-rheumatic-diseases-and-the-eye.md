@@ -14,7 +14,7 @@ rel: enfermedades/uveitis-anterior-y-hla-b27, enfermedades/escleritis, enfermeda
 - **How common it is:** Common. For example, about **1 in 3** people with ankylosing spondylitis has at least one episode of uveitis (Zeboulon and colleagues, *Annals of the Rheumatic Diseases*, 2008), and hydroxychloroquine retinopathy occurs in around **7.5%** of people taking it for more than 5 years (Melles and Marmor, *JAMA Ophthalmology*, 2014).
 - **Symptoms or how it is found:** It depends on the part affected: **dry, gritty eyes**, a **red, painful eye with light sensitivity** (anterior uveitis), **deep pain that wakes you at night** (scleritis), or **no symptoms at all** (uveitis in juvenile arthritis, hydroxychloroquine toxicity), which is why **scheduled checks** are needed.
 - **Treatment and follow-up:** Drops (lubricants, steroids, dilating drops) prescribed by the ophthalmologist, disease-modifying treatment (immunosuppressants, biologics) and **joint working** between rheumatology and ophthalmology.
-- **When to get help:** Go **the same day** to eye casualty or A&E if you have a **red eye with pain and blurred vision or light sensitivity**, **severe eye pain** that keeps you awake, **sudden loss of vision** or, if over 50, a **new headache with blurred or double vision**.
+- **When to get help:** Go **immediately** to eye casualty or A&E if you have a **red eye with pain and blurred vision or light sensitivity**, **severe eye pain** that keeps you awake, **sudden loss of vision** or, if over 50, a **new headache with blurred or double vision**.
 
 ## What it is
 
@@ -114,7 +114,7 @@ GPs and practice nurses see many red eyes, manage patients with rheumatic diseas
 
 | Situation | Referral |
 |---|---|
-| Red eye with pain, photophobia or blurred vision; severe eye pain; sudden loss of vision; suspected giant cell arteritis with visual symptoms; corneal thinning | **Urgent (same day)** |
+| Red eye with pain, photophobia or blurred vision; severe eye pain; sudden loss of vision; suspected giant cell arteritis with visual symptoms; corneal thinning | **Immediate (do not wait)** |
 | Child with juvenile idiopathic arthritis without scheduled eye screening; recurrent uveitis without rheumatology assessment; severe dry eye | **Soon** |
 | Hydroxychloroquine monitoring after 5 years (earlier if at risk); mild to moderate dry eye | **Routine** |
 

@@ -72,7 +72,7 @@ Exact intervals vary by programme. The ADA (2025) accepts 1-2-year intervals whe
 | Ungradable image (cataract, small pupil) | Re-imaging with dilation or ophthalmology |
 | Other findings (naevus, suspected glaucoma or AMD) | According to the finding |
 
-**Warning signs**: a person with diabetes who notices **sudden loss of vision, a curtain or a shower of new floaters** should go to A&E the same day, even after a recent normal screen (see [sudden loss of vision](../../sintomas/perdida-subita-de-vision/)).
+**Warning signs**: a person with diabetes who notices **sudden loss of vision, a curtain or a shower of new floaters** should go to A&E immediately, even after a recent normal screen (see [sudden loss of vision](../../sintomas/perdida-subita-de-vision/)).
 
 ## Performance and limitations
 

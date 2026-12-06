@@ -152,7 +152,7 @@ There is no known way to prevent sarcoidosis, but its eye consequences can be li
 - With current treatment **most people keep good vision**; macular oedema, glaucoma and cataract are the main threats.
 - Reviews include **visual acuity, intraocular pressure, OCT** and, where needed, angiography, alongside follow-up of lung and systemic disease.
 
-**Warning signs**: seek help **the same day** for a **red eye with severe pain and blurred vision**, **sudden loss of vision**, a **shadow or curtain** in your field of vision, **many new floaters with flashes** or **sudden double vision**. In an emergency call 112 in Europe, or your local emergency number.
+**Warning signs**: seek help **immediately** for a **red eye with severe pain and blurred vision**, **sudden loss of vision**, a **shadow or curtain** in your field of vision, **many new floaters with flashes** or **sudden double vision**. In an emergency call 112 in Europe, or your local emergency number.
 
 ## Myths and facts
 

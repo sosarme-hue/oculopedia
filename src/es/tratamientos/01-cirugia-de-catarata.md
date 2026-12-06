@@ -95,7 +95,7 @@ No existe una cifra mágica de agudeza visual. La guía **NICE NG77** (2017) rec
 | **Sorpresa refractiva, astigmatismo, disfotopsias** (destellos, sombra temporal) | Variable | Gafas, cambio de lente o láser en casos seleccionados; ver [complicaciones de las lentes intraoculares](../../enfermedades/complicaciones-de-las-lentes-intraoculares/) |
 | **Hemorragia supracoroidea, luxación de la lente** | Raras | Pueden requerir otra cirugía |
 
-**Señales de alarma** tras la operación: **dolor que aumenta**, **visión que empeora** en lugar de mejorar, ojo cada vez más rojo, secreción, o una cortina, sombra o lluvia de moscas volantes con destellos. Acude **el mismo día** a urgencias de oftalmología: son los síntomas de la endoftalmitis y del desprendimiento de retina. Más en [complicaciones urgentes tras cirugía ocular](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
+**Señales de alarma** tras la operación: **dolor que aumenta**, **visión que empeora** en lugar de mejorar, ojo cada vez más rojo, secreción, o una cortina, sombra o lluvia de moscas volantes con destellos. Acude **de inmediato** a urgencias de oftalmología: son los síntomas de la endoftalmitis y del desprendimiento de retina. Más en [complicaciones urgentes tras cirugía ocular](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
 
 ## Antes y después
 

@@ -93,7 +93,7 @@ The whole procedure takes about **half an hour** and does not require admission.
 - Vision may take **weeks** to improve; the fluid is absorbed gradually. Review with OCT is usually at **1-3 months**.
 - Monitor each eye separately with the [Amsler grid](../../pruebas/rejilla-de-amsler/) if advised.
 
-**Act immediately:** seek help at **eye casualty or A&E** the same day if after treatment you notice **sudden loss of vision**, **severe eye pain** or a **burn on skin** exposed to light. If you notice new [distorted vision](../../sintomas/vision-distorsionada/) in the other eye, get advice promptly.
+**Act immediately:** seek help at **eye casualty or A&E** immediately if after treatment you notice **sudden loss of vision**, **severe eye pain** or a **burn on skin** exposed to light. If you notice new [distorted vision](../../sintomas/vision-distorsionada/) in the other eye, get advice promptly.
 
 ## Common mistakes
 

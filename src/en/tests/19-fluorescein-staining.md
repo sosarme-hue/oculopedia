@@ -126,7 +126,7 @@ Topical fluorescein staining is **very safe**. Risks are minimal:
 - Allergic reactions are exceptional with topical use; the serious reactions described with fluorescein occur mainly with the **intravenous injection** used in angiography, not with staining.
 - If an anaesthetic is added, the eye stays numb for a while and should not be rubbed.
 
-**Warning signs**: severe pain, **loss of vision**, a very red eye in a contact lens wearer, a white spot on the cornea, an injury from a high-velocity object or a chemical burn need assessment **the same day** at eye casualty. In an emergency, call **112 in Europe, or your local emergency number** (999 in the UK).
+**Warning signs**: severe pain, **loss of vision**, a very red eye in a contact lens wearer, a white spot on the cornea, an injury from a high-velocity object or a chemical burn need assessment **immediately** at eye casualty. In an emergency, call **112 in Europe, or your local emergency number** (999 in the UK).
 
 ## Questions to ask
 

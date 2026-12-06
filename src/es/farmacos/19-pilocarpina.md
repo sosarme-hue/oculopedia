@@ -83,7 +83,7 @@ Los **comprimidos** de pilocarpina se usan para la **xerostomía** tras la radio
 | **Empeoramiento de un cierre angular** | En algunos ojos predispuestos, sobre todo con concentraciones altas |
 | **Efectos generales** | Raros con el colirio bien aplicado: sudoración, salivación, náuseas, diarrea, **bradicardia**, **broncoespasmo**. Más probables si se usa mucho colirio o se ingiere |
 
-**Señales de alarma**: si mientras usas pilocarpina notas **destellos de luz, muchas moscas volantes nuevas o una sombra o cortina** que tapa parte de la visión, acude a **urgencias el mismo día**: puede ser un [desprendimiento de retina](../../enfermedades/desprendimiento-de-retina-regmatogeno/).
+**Señales de alarma**: si mientras usas pilocarpina notas **destellos de luz, muchas moscas volantes nuevas o una sombra o cortina** que tapa parte de la visión, acude a **urgencias de inmediato**: puede ser un [desprendimiento de retina](../../enfermedades/desprendimiento-de-retina-regmatogeno/).
 
 ## Contraindicaciones y precauciones
 
@@ -108,7 +108,7 @@ Los **comprimidos** de pilocarpina se usan para la **xerostomía** tras la radio
 | Situación | Derivación |
 |---|---|
 | Ojo rojo doloroso con visión borrosa, halos y náuseas | **Urgente, el mismo día** |
-| Destellos, moscas volantes nuevas o cortina en un usuario de pilocarpina | **Urgente, el mismo día** |
+| Destellos, moscas volantes nuevas o cortina en un usuario de pilocarpina | **Inmediata, sin esperar** |
 | Pupila nueva dilatada con cefalea, ptosis o diplopía | **Urgente, el mismo día** (urgencias hospitalarias) |
 | Ángulo estrecho detectado en la óptica sin síntomas | Preferente |
 | Dolor de cejas o visión oscura persistentes con el colirio | Normal, para revisar el tratamiento |

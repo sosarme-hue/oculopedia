@@ -112,7 +112,7 @@ Latanoprost, travoprost, bimatoprost and tafluprost, and their combinations with
 - **Optometrist**: takes part in detection (pressure, optic nerve appearance, visual fields) and, in the UK and elsewhere, in shared-care and community monitoring schemes, and refers when glaucoma is suspected.
 - **Nurses and pharmacists**: teach technique, help with drop-aid devices, check expiry dates and preservatives, and support adherence.
 
-**Warning signs:** go to A&E or eye casualty the same day if you have **severe eye pain with blurred vision, haloes around lights, nausea or vomiting** (possible acute angle closure), or a **sudden loss of vision**. See [acute angle-closure glaucoma](../../enfermedades/glaucoma-agudo-de-angulo-cerrado/).
+**Warning signs:** go to A&E or eye casualty immediately if you have **severe eye pain with blurred vision, haloes around lights, nausea or vomiting** (possible acute angle closure), or a **sudden loss of vision**. See [acute angle-closure glaucoma](../../enfermedades/glaucoma-agudo-de-angulo-cerrado/).
 
 ## Frequently asked questions
 

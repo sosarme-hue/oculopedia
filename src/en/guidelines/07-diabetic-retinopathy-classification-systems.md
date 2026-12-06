@@ -13,7 +13,7 @@ rel: enfermedades/retinopatia-diabetica, enfermedades/edema-macular-diabetico, e
 - **What they are for:** Classification systems sort the retinal findings of [diabetic retinopathy](../../enfermedades/retinopatia-diabetica/) into severity levels that predict the risk of sight loss and determine **how often to review, when to refer and when to treat**.
 - **The main ones:** The **ETDRS** scale (research, 1990s), the **International Clinical Diabetic Retinopathy scale (ICDR, 2003)**, the most widely used in clinics and in Spain, the **ICO guidelines (2017)**, adapted to different resource settings, and **screening programme** systems (such as the NHS R0-R3/M0-M1 grading).
 - **Two separate axes:** **Retinopathy** (mild, moderate or severe non-proliferative, and proliferative) and **[diabetic macular oedema](../../enfermedades/edema-macular-diabetico/)**, which can occur at any level and is now defined with [OCT](../../pruebas/tomografia-de-coherencia-optica/) according to whether it involves the centre of the macula.
-- **What to do:** Everyone with diabetes should have their retina checked regularly, even if they see well. Sudden loss of vision or a shower of floaters needs assessment **the same day**.
+- **What to do:** Everyone with diabetes should have their retina checked regularly, even if they see well. Sudden loss of vision or a shower of floaters needs assessment **immediately**.
 
 *This is a plain-language summary. The level of retinopathy is set by the professional who grades the photograph or examines the retina.*
 
@@ -104,7 +104,7 @@ Scotland uses a similar scale with its own codes. Spanish programmes usually app
 - **Rapid improvement in glucose** (for example with some medicines or after bariatric surgery) can temporarily worsen retinopathy: check the retina in those who already have it.
 - More context in [diabetes and the eyes](../../enfermedades/diabetes-y-ojos/).
 
-**Warning signs:** sudden loss of vision, a shower of floaters or a shadow in a person with diabetes needs ophthalmology assessment **the same day** (possible vitreous haemorrhage or tractional retinal detachment). In an emergency call 112 in Europe, or your local emergency number.
+**Warning signs:** sudden loss of vision, a shower of floaters or a shadow in a person with diabetes needs ophthalmology assessment **immediately** (possible vitreous haemorrhage or tractional retinal detachment). In an emergency call 112 in Europe, or your local emergency number.
 
 ## Sources
 

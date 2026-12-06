@@ -14,7 +14,7 @@ rel: enfermedades/oclusion-de-la-vena-central-de-la-retina, enfermedades/retinop
 - **How common it is:** It is the **most common vein occlusion**: according to the meta-analysis by Song and colleagues (*Journal of Global Health*, 2019), the worldwide prevalence in 2015 among people aged 30 to 89 was **0.64%**, five times that of central vein occlusion.
 - **Symptoms or how it is found:** **Blurred or distorted vision** in one eye, or a **patch** missing from part of the visual field, without pain. Sometimes it causes **no symptoms** and is found at an eye test or on retinal photography. It is confirmed by fundus examination, **OCT** and, if needed, angiography.
 - **Treatment and follow-up:** Control of **blood pressure** and other risk factors. If macular oedema reduces vision, **anti-VEGF injections** (or a steroid implant, or grid laser). If abnormal vessels appear, **laser** to the ischaemic area. Many people regain good vision.
-- **When to get help:** Seek care **the same day** for sudden loss of vision in one eye. Go to eye casualty or A&E if you notice a **curtain or shadow**, a **shower of floaters** (possible vitreous haemorrhage) or a red, painful eye.
+- **When to get help:** Seek care **immediately** for sudden loss of vision in one eye. Go to eye casualty or A&E if you notice a **curtain or shadow**, a **shower of floaters** (possible vitreous haemorrhage) or a red, painful eye.
 
 ## What it is
 
@@ -115,8 +115,8 @@ The **GP** checks visual acuity, examines the fundus or reviews the retinal phot
 
 | Situation | Referral |
 |---|---|
-| Sudden loss of vision in one eye | **Urgent, same day** |
-| Shower of floaters, dark cloud or curtain | **Urgent, same day** (vitreous haemorrhage or detachment) |
+| Sudden loss of vision in one eye | **Immediate, do not wait** |
+| Shower of floaters, dark cloud or curtain | **Immediate, do not wait** (vitreous haemorrhage or detachment) |
 | Sectoral haemorrhages on a retinal photograph with good vision | **Soon** (within days or a few weeks) |
 | Any person with vein occlusion | Cardiovascular risk assessment and control in primary care |
 
@@ -149,7 +149,7 @@ The outlook is generally **better than for central occlusion**. With anti-VEGF, 
 - If reading remains difficult, good lighting, higher contrast and low vision aids help.
 - Keep a **home blood pressure record** and bring it to your appointments.
 
-**Warning signs**: seek help **the same day** if you have **sudden loss of vision**, a **shower of floaters**, **flashes** or an advancing **curtain**, or a **red, painful eye** after an injection. Call 112 (in Europe, or your local emergency number) if the visual problem comes with weakness, tingling on one side of the body or difficulty speaking (see [stroke and vision](../ictus-y-vision/)).
+**Warning signs**: seek help **immediately** if you have **sudden loss of vision**, a **shower of floaters**, **flashes** or an advancing **curtain**, or a **red, painful eye** after an injection. Call 112 (in Europe, or your local emergency number) if the visual problem comes with weakness, tingling on one side of the body or difficulty speaking (see [stroke and vision](../ictus-y-vision/)).
 
 ## Myths and facts
 

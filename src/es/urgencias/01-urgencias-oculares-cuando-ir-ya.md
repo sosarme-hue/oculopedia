@@ -13,7 +13,7 @@ rel: sintomas/perdida-subita-de-vision, sintomas/ojo-rojo, urgencias/quemadura-q
 - **Qué es:** Una urgencia ocular es cualquier problema de los ojos en el que esperar horas o días puede costar visión: pérdida brusca de visión, ojo rojo con dolor intenso, sustancias químicas en el ojo, heridas y golpes fuertes, visión doble súbita o una pupila nueva dilatada con dolor de cabeza.
 - **Qué hacer ya:** Si ha entrado un producto químico, **lava el ojo con agua abundante durante al menos 15-20 minutos** antes de nada. Si hay un objeto clavado o una herida, **no toques ni aprietes el ojo**, protégelo con un vaso de plástico o un protector rígido y ve a urgencias.
 - **Qué no hacer:** No frotes el ojo, no te pongas colirios que tengas en casa (sobre todo anestésicos o de corticoide), no intentes sacar objetos clavados y no conduzcas si ves mal.
-- **Cuándo ir a urgencias o llamar al 112:** El mismo día ante cualquiera de los signos anteriores; llama al **112** si hay una quemadura química extensa, un traumatismo grave de la cara o la cabeza, o la pérdida de visión se acompaña de debilidad, dificultad para hablar o desviación de la boca (posible ictus).
+- **Cuándo ir a urgencias o llamar al 112:** De inmediato ante cualquiera de los signos anteriores; llama al **112** si hay una quemadura química extensa, un traumatismo grave de la cara o la cabeza, o la pérdida de visión se acompaña de debilidad, dificultad para hablar o desviación de la boca (posible ictus).
 
 ## Qué hacer ya
 
@@ -21,7 +21,7 @@ Antes de leer nada más, si estás ante una urgencia:
 
 1. **Producto químico en el ojo** (lejía, amoniaco, cal, cemento, desatascadores): lava inmediatamente con agua del grifo o la ducha, con los párpados abiertos, **15-20 minutos como mínimo**, y sigue lavando de camino a urgencias. Lleva el envase. Más detalles en [quemadura química ocular](../quemadura-quimica-ocular/).
 2. **Objeto clavado, herida o sospecha de ojo «reventado»**: no lo retires ni presiones. Tapa el ojo con un protector rígido (un vaso de plástico cortado sirve), no comas ni bebas por si hace falta operar y ve a urgencias o llama al 112. Ver [herida perforante del ojo](../herida-perforante-del-ojo/).
-3. **Pérdida brusca de visión** de uno o los dos ojos, aunque sea indolora o se haya recuperado: urgencias **el mismo día**; si se acompaña de otros síntomas neurológicos, **112** (puede ser un ictus). Ver [pérdida brusca de visión](../perdida-brusca-de-vision-actuacion-inmediata/).
+3. **Pérdida brusca de visión** de uno o los dos ojos, aunque sea indolora o se haya recuperado: urgencias **de inmediato**; si se acompaña de otros síntomas neurológicos, **112** (puede ser un ictus). Ver [pérdida brusca de visión](../perdida-brusca-de-vision-actuacion-inmediata/).
 4. **Ojo rojo con dolor intenso, visión borrosa, halos o vómitos**: urgencias el mismo día. Ver [ojo rojo doloroso con pérdida de visión](../ojo-rojo-doloroso-con-perdida-de-vision/).
 5. **Golpe fuerte en el ojo** con visión borrosa, sangre dentro del ojo, visión doble o dolor intenso: urgencias. Ver [traumatismo ocular contuso](../traumatismo-ocular-contuso/).
 6. **Mota o partícula que no sale** con un lavado suave, sobre todo si estabas martilleando o amolando metal: valoración el mismo día. Ver [cuerpo extraño en el ojo](../cuerpo-extrano-en-el-ojo/).
@@ -33,7 +33,7 @@ Algunas estructuras del ojo toleran mal el tiempo: la retina sin riego sanguíne
 | Nivel | Plazo | Ejemplos |
 |---|---|---|
 | **Inmediata (minutos)** | Antes de ir al hospital | Quemadura química (lavar), herida perforante (proteger y trasladar) |
-| **Urgente (el mismo día, horas)** | Urgencias en horas | Pérdida brusca de visión, glaucoma agudo, queratitis con lentillas, desprendimiento de retina, endoftalmitis, diplopía brusca |
+| **Urgente (de inmediato, horas)** | Urgencias en horas | Pérdida brusca de visión, glaucoma agudo, queratitis con lentillas, desprendimiento de retina, endoftalmitis, diplopía brusca |
 | **Preferente (días)** | Cita con el oftalmólogo en pocos días | Recaída leve de una uveítis conocida, erosión que no mejora en 48 horas |
 | **Normal** | Semanas | Catarata, graduación, ojo seco |
 
@@ -126,7 +126,7 @@ El médico y la enfermera de familia son a menudo el primer contacto. En el cent
 | Nivel de derivación | Criterios |
 |---|---|
 | **112 / traslado inmediato** | Quemadura química extensa (tras iniciar el lavado), traumatismo facial grave, pérdida visual con focalidad neurológica |
-| **Urgente (el mismo día)** | Pérdida brusca de visión; ojo rojo con dolor intenso y baja visión; sospecha de glaucoma agudo; herida o sospecha de globo abierto; hifema; cuerpo extraño enclavado o tras martillear metal; lesión corneal en portador de lentillas; diplopía brusca; pupila dilatada con cefalea; celulitis orbitaria; complicación posquirúrgica; sospecha de arteritis |
+| **Inmediata (sin esperar)** | Pérdida brusca de visión; ojo rojo con dolor intenso y baja visión; sospecha de glaucoma agudo; herida o sospecha de globo abierto; hifema; cuerpo extraño enclavado o tras martillear metal; lesión corneal en portador de lentillas; diplopía brusca; pupila dilatada con cefalea; celulitis orbitaria; complicación posquirúrgica; sospecha de arteritis |
 | **Preferente (días)** | Erosión que no mejora en 48 horas; uveítis leve ya conocida; traumatismo contuso con visión normal (revisión del fondo de ojo) |
 | **Normal** | Disminución lenta de visión, ojo seco, problemas palpebrales sin inflamación aguda |
 
@@ -149,7 +149,7 @@ El pronóstico depende sobre todo de **la causa y del tiempo**: una quemadura qu
 
 ## Señales de alarma
 
-**Señales de alarma**: pérdida brusca de visión, cortina o sombra, muchas moscas volantes nuevas con destellos, ojo rojo con dolor intenso y visión borrosa, quemadura química, traumatismo penetrante, diplopía brusca o pupila nueva dilatada con dolor de cabeza. Ante cualquiera de ellas, urgencias **el mismo día**; si hay síntomas neurológicos o un traumatismo grave, **112**. Para intoxicaciones o dudas sobre un producto, el **Servicio de Información Toxicológica** atiende en el **91 562 04 20**.
+**Señales de alarma**: pérdida brusca de visión, cortina o sombra, muchas moscas volantes nuevas con destellos, ojo rojo con dolor intenso y visión borrosa, quemadura química, traumatismo penetrante, diplopía brusca o pupila nueva dilatada con dolor de cabeza. Ante cualquiera de ellas, urgencias **de inmediato**; si hay síntomas neurológicos o un traumatismo grave, **112**. Para intoxicaciones o dudas sobre un producto, el **Servicio de Información Toxicológica** atiende en el **91 562 04 20**.
 
 ## Mitos y realidades
 

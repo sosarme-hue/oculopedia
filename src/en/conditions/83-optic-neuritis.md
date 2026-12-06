@@ -132,7 +132,7 @@ If there are lasting effects, a **[low-vision](../../optometria/baja-vision-eval
 
 - Faced with **loss of vision in one eye with pain on eye movement** in a young person, the GP measures **visual acuity**, checks **colour vision** (if plates are available), looks for a **relative afferent pupillary defect** with a torch, examines the **fundus** and tests **visual fields by confrontation**.
 - Asks about previous **neurological symptoms** (tingling, weakness, unsteadiness, double vision) and about features of **arteritis** if the person is over 50.
-- **Refers the same day** to ophthalmology, eye casualty or A&E (see [sudden loss of vision: immediate action](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/)).
+- **Refers immediately** to ophthalmology, eye casualty or A&E (see [sudden loss of vision: immediate action](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/)).
 - Supports the person through a **diagnosis of multiple sclerosis**, monitors steroid side effects (glucose, blood pressure, mood, sleep) and those of disease-modifying treatments, and reviews vaccinations and risk factors (smoking, vitamin D, weight).
 
 | Situation | Referral |

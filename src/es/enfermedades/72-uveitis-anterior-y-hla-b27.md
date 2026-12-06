@@ -175,7 +175,7 @@ No se puede evitar tener el HLA-B27, pero sí reducir el daño:
 - Las **recurrencias** son frecuentes en el HLA-B27, con gran variación entre personas.
 - El pronóstico empeora si las crisis son frecuentes, se tratan tarde o se complican con **edema macular**, **glaucoma** o **catarata**; las formas que se hacen crónicas o bilaterales necesitan un seguimiento más estrecho.
 
-**Señales de alarma**: ve a urgencias **el mismo día** si tienes un **ojo rojo con dolor y fotofobia** y ves peor, si notas una **pérdida brusca de visión**, **muchas moscas volantes nuevas** o una **sombra** en la visión, o si mientras usas colirios de corticoide aparecen **dolor de cabeza intenso, halos o visión borrosa**. Ver [ojo rojo doloroso con pérdida de visión](../../urgencias/ojo-rojo-doloroso-con-perdida-de-vision/).
+**Señales de alarma**: ve a urgencias **de inmediato** si tienes un **ojo rojo con dolor y fotofobia** y ves peor, si notas una **pérdida brusca de visión**, **muchas moscas volantes nuevas** o una **sombra** en la visión, o si mientras usas colirios de corticoide aparecen **dolor de cabeza intenso, halos o visión borrosa**. Ver [ojo rojo doloroso con pérdida de visión](../../urgencias/ojo-rojo-doloroso-con-perdida-de-vision/).
 
 ## Mitos y realidades
 

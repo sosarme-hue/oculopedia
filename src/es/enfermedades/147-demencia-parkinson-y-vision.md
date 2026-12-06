@@ -14,7 +14,7 @@ rel: enfermedades/sindrome-de-charles-bonnet, enfermedades/catarata-relacionada-
 - **Cuánto afecta:** La OMS estima **57 millones** de personas con demencia en el mundo (2021) y más de **8,5 millones** con Parkinson (2019). En España, la Sociedad Española de Neurología calcula más de **800.000** personas con alzhéimer y unas **200.000** con Parkinson. La Comisión *Lancet* de 2024 atribuye alrededor del **2 %** de los casos de demencia a la pérdida de visión no tratada.
 - **Síntomas o cómo se detecta:** Dificultad para leer, encontrar objetos, calcular distancias o bajar escaleras; visión doble de cerca; ojos secos o irritados; dificultad para abrir los párpados; ver personas o animales que no están. Se valora con una **exploración ocular completa** adaptada y, si hace falta, una valoración neurológica.
 - **Tratamiento y seguimiento:** Gafas adecuadas, **cirugía de catarata** cuando está indicada, lágrimas artificiales, prismas en algunas visiones dobles, buena iluminación y contraste, revisión de los fármacos y apoyo de baja visión. Revisiones oculares **al menos cada uno o dos años**.
-- **Cuándo consultar o ir a urgencias:** Ve **el mismo día** si hay **pérdida brusca de visión**, **visión doble brusca**, **ojo rojo y doloroso** o un **cambio repentino de conducta con alucinaciones** (puede ser un delirium por infección o por fármacos).
+- **Cuándo consultar o ir a urgencias:** Ve **de inmediato** si hay **pérdida brusca de visión**, **visión doble brusca**, **ojo rojo y doloroso** o un **cambio repentino de conducta con alucinaciones** (puede ser un delirium por infección o por fármacos).
 
 ## Qué es
 
@@ -101,7 +101,7 @@ El equipo de atención primaria conoce a la persona y a su familia: puede compro
 
 | Situación | Derivación |
 |---|---|
-| Pérdida brusca de visión, visión doble brusca, ojo rojo y doloroso | **Urgente (el mismo día)** |
+| Pérdida brusca de visión, visión doble brusca, ojo rojo y doloroso | **Inmediata (sin esperar)** |
 | Alucinaciones con confusión de inicio brusco | **Urgente** a urgencias médicas (delirium) |
 | Catarata que limita la vida diaria, sospecha de glaucoma o DMAE | **Preferente** a oftalmología |
 | Quejas visuales con ojos normales (sospecha de atrofia cortical posterior) | **Preferente** a neurología |
@@ -125,7 +125,7 @@ El equipo de atención primaria conoce a la persona y a su familia: puede compro
 
 Las demencias y el Parkinson progresan, pero la **calidad de vida mejora** cuando la persona ve lo mejor posible. Conviene una revisión ocular **cada uno o dos años**, y antes si cambia la visión o aparecen alucinaciones, caídas o dificultades nuevas para leer. La conducción debe valorarse de forma conjunta: la agudeza visual puede ser suficiente y, aun así, la atención visual y el cálculo de distancias no serlo.
 
-**Señales de alarma**: acude **el mismo día** si hay **pérdida brusca de visión**, **visión doble de inicio brusco**, **ojo rojo y doloroso**, o **confusión repentina con alucinaciones**. Llama al **112** si aparece **debilidad de un lado del cuerpo, dificultad para hablar o la boca torcida**: puede ser un ictus (ver [ictus y visión](../ictus-y-vision/)).
+**Señales de alarma**: acude **de inmediato** si hay **pérdida brusca de visión**, **visión doble de inicio brusco**, **ojo rojo y doloroso**, o **confusión repentina con alucinaciones**. Llama al **112** si aparece **debilidad de un lado del cuerpo, dificultad para hablar o la boca torcida**: puede ser un ictus (ver [ictus y visión](../ictus-y-vision/)).
 
 ## Mitos y realidades
 

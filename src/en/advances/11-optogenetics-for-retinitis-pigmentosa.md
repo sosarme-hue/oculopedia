@@ -88,7 +88,7 @@ In general practice and in the optometrist's practice, what helps a person with 
 - **Early visual rehabilitation**: low vision aids, home adaptations and mobility training. In Spain the ONCE provides services to its members (see [from Braille to the ONCE](../../historia/del-braille-a-la-once-historia-de-la-ceguera/)); in the UK, local sight loss services and charities such as the RNIB offer similar support, and people may be registered as sight impaired or severely sight impaired.
 - **Reviewing driving**: visual field loss may mean a person can no longer legally drive (see [vision and driving](../../ojo-y-vision/vision-y-conduccion/)).
 
-**Warning signs**: sudden loss of vision, eye pain or a red eye after any intraocular injection needs same-day urgent ophthalmology assessment.
+**Warning signs**: sudden loss of vision, eye pain or a red eye after any intraocular injection needs immediate urgent ophthalmology assessment.
 
 ## Limitations
 

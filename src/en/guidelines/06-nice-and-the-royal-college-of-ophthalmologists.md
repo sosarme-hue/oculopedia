@@ -113,7 +113,7 @@ See also the pages on the [AAO and its Preferred Practice Patterns](../american-
 - **Using out-of-date versions.** NG81 changed in 2022; before that it did not recommend laser as first choice.
 - **Forgetting the community optometrist context.** Many recommendations assume examinations (applanation tonometry, OCT) that in Spain are done at other levels of care.
 
-**Important:** if you notice sudden loss of vision, a shadow or curtain, many new floaters with flashes, or a very painful red eye with blurred vision, go to eye casualty or A&E **the same day** (112 in Europe, or your local emergency number, if it is an emergency); no guideline replaces an examination. See [eye emergencies: when to go now](../../urgencias/urgencias-oculares-cuando-ir-ya/).
+**Important:** if you notice sudden loss of vision, a shadow or curtain, many new floaters with flashes, or a very painful red eye with blurred vision, go to eye casualty or A&E **immediately** (112 in Europe, or your local emergency number, if it is an emergency); no guideline replaces an examination. See [eye emergencies: when to go now](../../urgencias/urgencias-oculares-cuando-ir-ya/).
 
 ## Sources
 

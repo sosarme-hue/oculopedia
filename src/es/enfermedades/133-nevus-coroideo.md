@@ -122,7 +122,7 @@ El **óptico-optometrista** y el **médico de familia** son quienes más nevus d
 
 | Situación | Prioridad |
 |---|---|
-| Mancha pigmentada con sombra o cortina, pérdida brusca de visión o desprendimiento | **Urgente (el mismo día)** |
+| Mancha pigmentada con sombra o cortina, pérdida brusca de visión o desprendimiento | **Inmediata (sin esperar)** |
 | Grosor aparente, líquido, pigmento naranja, forma de champiñón o crecimiento documentado (MOLES ≥ 2) | **Preferente** a oncología ocular (en pocas semanas) |
 | Nevus nuevo, sin imágenes previas, de más de 5 mm o con síntomas | **Preferente u ordinaria** al oftalmólogo, según el aspecto |
 | Nevus plano, pequeño, con drusas, sin factores de riesgo (MOLES 0-1) | **No requiere derivación urgente**: fotografía y control (primera revisión a los 6 meses y después anual o según indicación) |
@@ -144,7 +144,7 @@ No se puede prevenir la aparición de un nevus. Lo que sí está en tu mano:
 - La aparición de **líquido, pigmento naranja o crecimiento** obliga a reevaluar en oncología ocular.
 - El pronóstico visual es **excelente** salvo en los nevus submaculares con líquido o neovascularización.
 
-**Señales de alarma**: acude **el mismo día** si notas una **sombra o cortina** en la visión, una **pérdida brusca de visión**, muchas **moscas volantes nuevas con destellos** o **deformación** súbita de las imágenes (ver [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/) y [moscas volantes y destellos](../../sintomas/moscas-volantes-y-destellos/)).
+**Señales de alarma**: acude **de inmediato** si notas una **sombra o cortina** en la visión, una **pérdida brusca de visión**, muchas **moscas volantes nuevas con destellos** o **deformación** súbita de las imágenes (ver [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/) y [moscas volantes y destellos](../../sintomas/moscas-volantes-y-destellos/)).
 
 ## Mitos y realidades
 

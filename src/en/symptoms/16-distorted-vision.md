@@ -48,7 +48,7 @@ Because the other eye **compensates**, many people do not notice the distortion 
 | **Macular hole** | Distortion with a **gap** or broken line in the centre | Women aged 60-70 | **Prompt** (surgery) |
 | **Vitreomacular traction** | Gradual distortion | Over 50 | Prompt |
 | **Myopic choroidal neovascularisation** | Sudden distortion and patch | **High myopia**, age 30-60 | **Urgent: within days** |
-| **Retinal detachment** reaching the macula | Peripheral shadow that spreads, then central distortion | Previous floaters and flashes | **Same-day emergency** |
+| **Retinal detachment** reaching the macula | Peripheral shadow that spreads, then central distortion | Previous floaters and flashes | **Immediate emergency** |
 | Macular dystrophies, drug toxicity | Slow distortion, often in both eyes | Young people with a family history; years of hydroxychloroquine | Routine or prompt |
 | **Irregular cornea** (keratoconus, scars) | Distorted or multiple images, better through a pinhole | Young people, frequent prescription changes | Routine |
 | **New glasses** (especially varifocals or a strong astigmatic correction) | Sloping floor, curved objects at the sides | Newly dispensed glasses | Adaptation over days; if not, recheck |
@@ -58,7 +58,7 @@ The so-called **"Alice in Wonderland syndrome"**, with brief episodes in which e
 
 ## Warning signs
 
-**Act immediately**: go to eye casualty **the same day** if the distortion comes with a **shadow or curtain** spreading in from the periphery, **many new floaters and flashes**, or a **sudden loss of vision** (see [sudden loss of vision](../perdida-subita-de-vision/)).
+**Act immediately**: go to eye casualty **immediately** if the distortion comes with a **shadow or curtain** spreading in from the periphery, **many new floaters and flashes**, or a **sudden loss of vision** (see [sudden loss of vision](../perdida-subita-de-vision/)).
 
 **Warning signs**: ask to be seen by **ophthalmology within a few days** (do not wait weeks) if you notice **new** or **worsening** distortion, or a **dark central patch**, especially if you are **over 50**, have **AMD** in the other eye or under monitoring, or have **high myopia**. In wet AMD every week counts: sight lost to bleeding or scarring in the macula **does not usually come back**.
 
@@ -84,7 +84,7 @@ For people with high-risk dry AMD there are also **home-monitoring** devices. In
 
 | Situation | Where and when |
 |---|---|
-| Distortion with a peripheral shadow, many floaters and flashes or sudden loss of vision | **Eye casualty, the same day** |
+| Distortion with a peripheral shadow, many floaters and flashes or sudden loss of vision | **Eye casualty, immediately** |
 | **New** distortion or central patch in someone over 50, with known AMD or high myopia | **Ophthalmology within a few days** (fast-track AMD pathway where available) |
 | Distortion in someone with diabetes or after a vein occlusion | **Ophthalmology, prompt** |
 | Distortion in a young man taking steroids | **Ophthalmology, prompt**; review the steroid with his doctor |

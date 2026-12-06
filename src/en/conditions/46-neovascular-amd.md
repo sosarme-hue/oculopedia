@@ -129,7 +129,7 @@ The clinical suspicion is simple: **an older person with recent distortion or a 
 
 | Situation | Referral |
 |---|---|
-| Sudden loss of vision, haemorrhage at the macula | **Urgent, same day** |
+| Sudden loss of vision, haemorrhage at the macula | **Immediate, do not wait** |
 | Recent distortion or central smudge, with or without known AMD | **Rapid, within days** (fast-track macular clinic; NICE asks for rapid-access referral pathways in the UK) |
 | Patient on treatment with pain, a red eye or worsening after an injection | **Urgent, same day** |
 | Patient on treatment who misses appointments | Contact them and help them return |

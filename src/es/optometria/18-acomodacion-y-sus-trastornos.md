@@ -85,7 +85,7 @@ Una pérdida brusca de la acomodación obliga a buscar la causa:
 - **Traumatismo ocular** contuso, con daño del esfínter del iris o del cuerpo ciliar.
 - **Enfermedades generales**: diabetes, botulismo, difteria (hoy rara en España), síndrome de Guillain-Barré y su variante de Miller Fisher.
 
-**Señales de alarma:** pérdida brusca de enfoque con **pupila dilatada** en un ojo, **párpado caído**, **visión doble** o **dolor de cabeza intenso**; o dificultad para enfocar con **debilidad para tragar o hablar**. Requieren valoración **urgente el mismo día**; llama al **112** si se acompañan de dificultad para respirar o empeoran con rapidez. Ver [pupilas de distinto tamaño](../../sintomas/pupilas-de-distinto-tamano/).
+**Señales de alarma:** pérdida brusca de enfoque con **pupila dilatada** en un ojo, **párpado caído**, **visión doble** o **dolor de cabeza intenso**; o dificultad para enfocar con **debilidad para tragar o hablar**. Requieren valoración **inmediata, sin esperar**; llama al **112** si se acompañan de dificultad para respirar o empeoran con rapidez. Ver [pupilas de distinto tamaño](../../sintomas/pupilas-de-distinto-tamano/).
 
 ## Relación con otros problemas
 

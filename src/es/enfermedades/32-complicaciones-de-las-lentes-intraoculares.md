@@ -14,7 +14,7 @@ rel: tratamientos/lentes-intraoculares, tratamientos/cirugia-de-catarata, enferm
 - **Cuánto afecta:** Son poco frecuentes. En un estudio de población de Olmsted (Minnesota, EE. UU.) con más de 14.000 cirugías (Pueringer y colaboradores, *Am J Ophthalmol*, 2011), el riesgo acumulado de luxación tardía de la lente fue del **0,1 % a los 10 años y del 1,7 % a los 25 años**.
 - **Síntomas o cómo se detecta:** Visión borrosa o doble en un ojo operado, halos o un arco de sombra en el borde del campo visual, deslumbramiento, ojo rojo y dolorido o una visión que empeora meses o años después de una cirugía que fue bien. Lo confirma el oftalmólogo con la lámpara de hendidura y, si hace falta, con OCT o biometría.
 - **Tratamiento y seguimiento:** Muchos problemas leves se resuelven con gafas o con tiempo (neuroadaptación). Los importantes requieren recolocar, fijar o **cambiar la lente** (explante e intercambio), a menudo con vitrectomía.
-- **Cuándo consultar o ir a urgencias:** **El mismo día** si tras una cirugía aparecen dolor intenso, ojo muy rojo, pérdida brusca de visión, una cortina o sombra, o muchas moscas volantes nuevas con destellos. Consulta preferente si notas visión doble en un ojo, una lente que «se mueve» o una visión que empeora poco a poco.
+- **Cuándo consultar o ir a urgencias:** **De inmediato** si tras una cirugía aparecen dolor intenso, ojo muy rojo, pérdida brusca de visión, una cortina o sombra, o muchas moscas volantes nuevas con destellos. Consulta preferente si notas visión doble en un ojo, una lente que «se mueve» o una visión que empeora poco a poco.
 
 ## Qué es
 
@@ -59,7 +59,7 @@ Dependen del problema, pero estos son los más habituales:
 - **Ojo rojo, dolor, fotofobia y visión con niebla** de forma recurrente: inflamación crónica o síndrome UGH; a veces con pequeños sangrados dentro del ojo (hifema) y presión alta.
 - **Pérdida brusca de visión** años después de la cirugía: luxación de la lente al vítreo; si se acompaña de destellos y cortina, sospechar desprendimiento de retina.
 
-**Señales de alarma**: ve a urgencias **el mismo día** si, tras una cirugía de catarata reciente o antigua, tienes **dolor intenso, ojo muy rojo y visión que empeora** (puede ser una endoftalmitis o una presión muy alta), **pérdida brusca de visión**, una **cortina o sombra** que avanza o **muchas moscas volantes nuevas con destellos**. No esperes a la revisión programada.
+**Señales de alarma**: ve a urgencias **de inmediato** si, tras una cirugía de catarata reciente o antigua, tienes **dolor intenso, ojo muy rojo y visión que empeora** (puede ser una endoftalmitis o una presión muy alta), **pérdida brusca de visión**, una **cortina o sombra** que avanza o **muchas moscas volantes nuevas con destellos**. No esperes a la revisión programada.
 
 ## Diagnóstico
 
@@ -126,7 +126,7 @@ En la consulta de atención primaria:
 | Situación | Derivación |
 |---|---|
 | Dolor intenso, ojo rojo y pérdida de visión en un ojo operado (sobre todo en las primeras 6 semanas) | **Urgente, el mismo día** (sospecha de endoftalmitis) |
-| Pérdida brusca de visión, cortina o sombra, destellos con muchas moscas volantes nuevas | **Urgente, el mismo día** |
+| Pérdida brusca de visión, cortina o sombra, destellos con muchas moscas volantes nuevas | **Inmediata, sin esperar** |
 | Ojo rojo y doloroso recurrente con visión con niebla en un ojo con lente | **Preferente** (posible síndrome UGH o uveítis) |
 | Visión doble en un ojo, lente que «baila», sombra persistente | **Preferente** |
 | Visión borrosa progresiva meses o años después, halos tolerables | **Normal** (óptico-optometrista u oftalmólogo; lo más probable es opacidad capsular) |

@@ -113,7 +113,7 @@ Consulta también la ficha de la [AAO y sus Preferred Practice Patterns](../amer
 - **Usar versiones antiguas.** NG81 cambió en 2022; antes no recomendaba el láser como primera opción.
 - **Olvidar el contexto del optometrista comunitario.** Muchas recomendaciones presuponen exploraciones (tonometría de aplanación, OCT) que en España se hacen en otros niveles.
 
-**Importante:** si notas pérdida brusca de visión, una sombra o cortina, muchas moscas volantes nuevas con destellos o un ojo rojo muy doloroso con visión borrosa, ve a urgencias **el mismo día**; ninguna guía sustituye a una exploración. Ver [urgencias oculares: cuándo ir ya](../../urgencias/urgencias-oculares-cuando-ir-ya/).
+**Importante:** si notas pérdida brusca de visión, una sombra o cortina, muchas moscas volantes nuevas con destellos o un ojo rojo muy doloroso con visión borrosa, ve a urgencias **de inmediato**; ninguna guía sustituye a una exploración. Ver [urgencias oculares: cuándo ir ya](../../urgencias/urgencias-oculares-cuando-ir-ya/).
 
 ## Fuentes
 

@@ -98,7 +98,7 @@ Es una de las pruebas más seguras de la medicina: luz infrarroja dentro de los 
 
 En atención primaria no suele haber OCT: el médico de familia mide la agudeza visual, explora el fondo de ojo o usa la retinografía, reconoce los síntomas que requieren derivación y ayuda a entender el informe. El [óptico-optometrista](../../optometria/optometria-en-atencion-primaria-y-derivacion-al-oftalmologo/) que dispone de OCT detecta hallazgos y **deriva** al oftalmólogo, que diagnostica y trata.
 
-**Acude a urgencias** el mismo día si notas una **pérdida brusca de visión**, una **sombra o cortina**, **muchas moscas volantes nuevas con destellos** o una **deformación brusca de las líneas rectas**: no esperes a la cita programada.
+**Acude a urgencias** de inmediato si notas una **pérdida brusca de visión**, una **sombra o cortina**, **muchas moscas volantes nuevas con destellos** o una **deformación brusca de las líneas rectas**: no esperes a la cita programada.
 
 ## Preguntas para la consulta
 

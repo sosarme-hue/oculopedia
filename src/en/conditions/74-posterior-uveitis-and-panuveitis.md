@@ -149,7 +149,7 @@ In the **MUST** trial, **systemic** treatment was associated with better visual 
 
 | Situation | Referral |
 |---|---|
-| Rapid loss of vision, shadow or curtain, many new floaters | **Urgent (same day)** |
+| Rapid loss of vision, shadow or curtain, many new floaters | **Immediate (do not wait)** |
 | Immunosuppressed person with blurred vision or spots | **Urgent (same day)** |
 | Painful red eye with blurred vision | **Urgent (same day)** |
 | Persistent blurred vision or floaters without warning signs | **Soon** (days) |
@@ -181,7 +181,7 @@ See also [sudden loss of vision: what to do now](../../urgencias/perdida-brusca-
 - The outlook depends on the cause, on how quickly treatment starts and on whether the **macula** or **optic nerve** is damaged. With current treatments many people keep useful vision, but some are left with visual impairment.
 - Monitoring covers visual acuity, eye pressure, OCT, angiography and medicine side effects.
 
-**Warning signs**: go to eye casualty or A&E **the same day** if you notice **sudden loss of vision**, a **curtain or shadow**, **many new floaters with flashes**, a **red, painful eye with blurred vision**, or worsening vision while **immunosuppressed**. See [sudden loss of vision](../../sintomas/perdida-subita-de-vision/).
+**Warning signs**: go to eye casualty or A&E **immediately** if you notice **sudden loss of vision**, a **curtain or shadow**, **many new floaters with flashes**, a **red, painful eye with blurred vision**, or worsening vision while **immunosuppressed**. See [sudden loss of vision](../../sintomas/perdida-subita-de-vision/).
 
 ## Myths and facts
 

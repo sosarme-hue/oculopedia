@@ -14,7 +14,7 @@ rel: enfermedades/glaucoma-neovascular, enfermedades/oclusion-de-la-arteria-cent
 - **How common it is:** It is **rare**: the classic estimate is about **7.5 cases per million people per year** (Sturrock and Mueller, *Br J Ophthalmol*, 1984), although it is probably underdiagnosed. It mainly affects people **over 60** and men twice as often as women.
 - **Symptoms or how it is found:** **Gradual loss of vision** in one eye over weeks or months, a **dull ache** around the eye, slow recovery of sight after looking at a bright light and, sometimes, episodes of temporary blindness. The fundus shows mid-peripheral haemorrhages, dilated veins and narrow arteries; **abnormal vessels on the iris** are common.
 - **Treatment and follow-up:** Treat the eye (anti-VEGF injections, laser, eye pressure control) and, above all, **investigate and treat the carotid and cardiovascular risk**, because five-year mortality is high, mainly from heart attack.
-- **When to get help:** Go to A&E or eye casualty **the same day** if you have **sudden loss of vision**, **temporary blindness in one eye** ("a curtain coming down and lifting"), or stroke symptoms (facial droop, weakness or speech problems: call **112** in Europe, or your local emergency number).
+- **When to get help:** Go to A&E or eye casualty **immediately** if you have **sudden loss of vision**, **temporary blindness in one eye** ("a curtain coming down and lifting"), or stroke symptoms (facial droop, weakness or speech problems: call **112** in Europe, or your local emergency number).
 
 ## What it is
 
@@ -110,7 +110,7 @@ The GP may suspect it in an older person with vascular risk factors who loses vi
 
 | Situation | Referral |
 |---|---|
-| Temporary blindness in one eye, sudden loss of vision or stroke symptoms | **Urgent, same day** (A&E or stroke unit; 112 if there are neurological symptoms) |
+| Temporary blindness in one eye, sudden loss of vision or stroke symptoms | **Immediate, do not wait** (A&E or stroke unit; 112 if there are neurological symptoms) |
 | Painful red eye with blurred vision, suspected neovascular glaucoma | **Urgent, same day** to ophthalmology or eye casualty |
 | Gradual loss of vision in one eye with asymmetrical retinopathy | **Soon** (priority) to ophthalmology, plus carotid imaging |
 | Confirmed carotid stenosis | **Soon** to vascular surgery or neurology |
@@ -133,7 +133,7 @@ Prevention is that of **cardiovascular risk**: not smoking, controlling blood pr
 - The **outlook for life** matters most: five-year mortality approaches **40%**, mainly from **coronary heart disease** and, to a lesser extent, stroke (Sivalingam et al., 1991). The diagnosis should therefore trigger a **full cardiovascular assessment**.
 - Eye follow-up is close (weeks or a few months) to watch for neovascularisation and pressure.
 
-**Warning signs**: **sudden loss of vision**, **temporary blindness in one eye**, **a red eye with severe pain and blurred vision**, or stroke symptoms (facial droop, weakness of an arm or leg, difficulty speaking). Go to A&E the same day or call **112** (in Europe, or your local emergency number).
+**Warning signs**: **sudden loss of vision**, **temporary blindness in one eye**, **a red eye with severe pain and blurred vision**, or stroke symptoms (facial droop, weakness of an arm or leg, difficulty speaking). Go to A&E immediately or call **112** (in Europe, or your local emergency number).
 
 ## Myths and facts
 

@@ -13,7 +13,7 @@ rel: guias/agudeza-visual-minima-para-conducir-en-espana, pruebas/agudeza-visual
 - **Qué es:** Conducir es, ante todo, una tarea visual: hay que ver con nitidez a distancia, abarcar un campo visual amplio, ver con una sola imagen (sin visión doble), percibir el contraste con poca luz y recuperarse rápido de los deslumbramientos.
 - **Por qué importa:** Una visión insuficiente aumenta el riesgo de accidente. La Organización Mundial de la Salud estimó en su informe de 2023 cerca de **1,19 millones de muertes al año** en las carreteras del mundo; la vista es uno de los factores humanos que se pueden detectar y corregir.
 - **Qué recomiendan las guías:** En España el Reglamento General de Conductores (Real Decreto 818/2009, anexo IV), que traslada la Directiva europea 2009/113/CE, exige para el permiso de turismo (grupo 1) una **agudeza visual binocular de al menos 0,5** (con gafas o lentillas si hace falta) y un **campo visual horizontal de al menos 120 grados**, sin defectos importantes en la zona central. Los profesionales (grupo 2) tienen requisitos más estrictos.
-- **Cuándo consultar:** Si te cuesta leer las señales, te deslumbran mucho los faros por la noche, ves doble, notas que «te aparecen» coches o peatones por un lado o te diagnostican catarata, glaucoma, DMAE o retinopatía diabética. Una pérdida brusca de visión o visión doble súbita es una urgencia: no conduzcas y acude el mismo día.
+- **Cuándo consultar:** Si te cuesta leer las señales, te deslumbran mucho los faros por la noche, ves doble, notas que «te aparecen» coches o peatones por un lado o te diagnostican catarata, glaucoma, DMAE o retinopatía diabética. Una pérdida brusca de visión o visión doble súbita es una urgencia: no conduzcas y acude de inmediato.
 
 ## Qué es y por qué la vista es clave al volante
 
@@ -97,7 +97,7 @@ Muchas personas notan que conducen peor de noche. Influyen el tamaño de la pupi
 - El **oftalmólogo** diagnostica y trata las enfermedades y emite informes cuando se necesitan (por ejemplo, campimetría para el reconocimiento).
 - El **Centro de Reconocimiento de Conductores** decide la aptitud legal.
 
-**Señales de alarma**: deja de conducir y acude a urgencias **el mismo día** si notas una pérdida brusca de visión, una cortina o sombra en el campo visual, muchas moscas volantes nuevas con destellos, visión doble de aparición súbita o un ojo rojo con dolor intenso y visión borrosa. Si hay que trasladarte, que conduzca otra persona; en caso de urgencia grave, llama al **112**.
+**Señales de alarma**: deja de conducir y acude a urgencias **de inmediato** si notas una pérdida brusca de visión, una cortina o sombra en el campo visual, muchas moscas volantes nuevas con destellos, visión doble de aparición súbita o un ojo rojo con dolor intenso y visión borrosa. Si hay que trasladarte, que conduzca otra persona; en caso de urgencia grave, llama al **112**.
 
 ## Cuándo plantearse dejar de conducir
 

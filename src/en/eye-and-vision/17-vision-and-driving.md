@@ -13,7 +13,7 @@ rel: guias/agudeza-visual-minima-para-conducir-en-espana, pruebas/agudeza-visual
 - **What it is:** Driving is above all a visual task: you need to see clearly at a distance, take in a wide field of view, see a single image (no double vision), pick out contrast in poor light and recover quickly from glare.
 - **Why it matters:** Poor vision increases the risk of a crash. The World Health Organization estimated in its 2023 report about **1.19 million road traffic deaths a year** worldwide; vision is one of the human factors that can be detected and corrected.
 - **What the guidelines recommend:** In Spain, the General Driver Regulations (Royal Decree 818/2009, Annex IV), which transpose European Directive 2009/113/EC, require for a car licence (group 1) a **binocular visual acuity of at least 0.5** (6/12), with glasses or contact lenses if needed, and a **horizontal visual field of at least 120 degrees** with no significant central defects. Professional drivers (group 2) must meet stricter standards. In the UK you must also be able to read a modern number plate at 20 metres.
-- **When to get help:** If you struggle to read road signs, are badly dazzled by headlights at night, see double, find that cars or pedestrians "appear out of nowhere" from one side, or have been diagnosed with cataract, glaucoma, AMD or diabetic retinopathy. Sudden loss of vision or sudden double vision is an emergency: do not drive, and get seen the same day.
+- **When to get help:** If you struggle to read road signs, are badly dazzled by headlights at night, see double, find that cars or pedestrians "appear out of nowhere" from one side, or have been diagnosed with cataract, glaucoma, AMD or diabetic retinopathy. Sudden loss of vision or sudden double vision is an emergency: do not drive, and get seen immediately.
 
 ## What it is and why vision is key behind the wheel
 
@@ -97,7 +97,7 @@ Many people find they drive worse at night. Pupil size ("night myopia"), early c
 - The **ophthalmologist** diagnoses and treats eye disease and provides reports when needed (for example, visual field results for licensing).
 - In Spain the **Driver Medical Assessment Centre** decides legal fitness; in the UK it is the **DVLA**.
 
-**Warning signs**: stop driving and get seen **the same day** if you notice sudden loss of vision, a curtain or shadow across your vision, a shower of new floaters with flashes, sudden double vision or a red, very painful eye with blurred vision. If you need to travel, let someone else drive; in a serious emergency call **112 in Europe, or your local emergency number**.
+**Warning signs**: stop driving and get seen **immediately** if you notice sudden loss of vision, a curtain or shadow across your vision, a shower of new floaters with flashes, sudden double vision or a red, very painful eye with blurred vision. If you need to travel, let someone else drive; in a serious emergency call **112 in Europe, or your local emergency number**.
 
 ## When to think about giving up driving
 

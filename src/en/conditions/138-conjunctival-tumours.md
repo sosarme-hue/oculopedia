@@ -158,7 +158,7 @@ The **optometrist** examines the ocular surface with the slit lamp when fitting 
 - **Marginal zone lymphoma**: excellent local control; follow-up watches for disease elsewhere.
 - **Follow-up**: reviews every few months at first, with photographs and OCT, then less often, for many years.
 
-**Warning signs**: see a professional soon if a patch on your eye **grows, darkens, thickens, bleeds or develops large vessels** around it. Go to A&E or eye casualty **the same day** for **sudden loss of vision**, **severe pain with a red eye** or sudden **double vision**.
+**Warning signs**: see a professional soon if a patch on your eye **grows, darkens, thickens, bleeds or develops large vessels** around it. Go to A&E or eye casualty **immediately** for **sudden loss of vision**, **severe pain with a red eye** or sudden **double vision**.
 
 ## Myths and facts
 

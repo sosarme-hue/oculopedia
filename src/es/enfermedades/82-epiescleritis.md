@@ -147,7 +147,7 @@ La epiescleritis típica **puede valorarse y seguirse en atención primaria**. E
 - La epiescleritis **raramente evoluciona a escleritis**; si aparece dolor intenso o cambia el color, hay que reevaluar.
 - En personas con varios brotes conviene una valoración oftalmológica y, si hay síntomas generales, un estudio de enfermedades sistémicas.
 
-**Señales de alarma**: consulta **el mismo día** si el ojo rojo se acompaña de **dolor intenso o profundo** (sobre todo si te despierta), **visión borrosa**, **mucha molestia con la luz**, **color violáceo** del blanco del ojo, o si ocurrió tras un **golpe**, una **quemadura química** o llevando **lentillas**.
+**Señales de alarma**: consulta **de inmediato** si el ojo rojo se acompaña de **dolor intenso o profundo** (sobre todo si te despierta), **visión borrosa**, **mucha molestia con la luz**, **color violáceo** del blanco del ojo, o si ocurrió tras un **golpe**, una **quemadura química** o llevando **lentillas**.
 
 ## Mitos y realidades
 

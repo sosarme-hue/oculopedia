@@ -14,7 +14,7 @@ rel: enfermedades/retinopatia-diabetica, enfermedades/edema-macular-diabetico, p
 - **Cuánto afecta:** Según la Federación Internacional de Diabetes (Atlas 2025), **589 millones** de adultos tienen diabetes en el mundo. Alrededor de **1 de cada 5** tiene retinopatía (Teo y colaboradores, *Ophthalmology*, 2021). En España, el estudio di@bet.es (2012) estimó una prevalencia de diabetes del **13,8 %** en adultos, casi la mitad sin diagnosticar.
 - **Síntomas o cómo se detecta:** Al principio **no da síntomas**: la visión puede ser perfecta con una retinopatía avanzada. Por eso se detecta con **cribado**: retinografía (foto del fondo de ojo) periódica.
 - **Tratamiento y seguimiento:** Control de la glucosa, la tensión arterial y los lípidos; no fumar. Si hay lesiones que amenazan la visión: **inyecciones intravítreas**, **láser** o **vitrectomía**. Revisiones de por vida.
-- **Cuándo consultar o ir a urgencias:** Pide cita si te toca el cribado o notas visión borrosa que no mejora. Ve a urgencias **el mismo día** si hay **pérdida brusca de visión**, una **cortina o sombra**, **muchas moscas volantes nuevas**, **ojo rojo y doloroso** o **visión doble brusca**.
+- **Cuándo consultar o ir a urgencias:** Pide cita si te toca el cribado o notas visión borrosa que no mejora. Ve a urgencias **de inmediato** si hay **pérdida brusca de visión**, una **cortina o sombra**, **muchas moscas volantes nuevas**, **ojo rojo y doloroso** o **visión doble brusca**.
 
 ## Qué es
 
@@ -76,7 +76,7 @@ El riesgo de retinopatía y de otras complicaciones oculares aumenta con:
 - **Ojo rojo y doloroso** con visión baja en el glaucoma neovascular.
 - Molestias de **ojo seco**.
 
-**Señales de alarma**: ve **el mismo día** a urgencias si tienes una [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/), una cortina o sombra, muchas moscas volantes nuevas o destellos, ojo rojo con dolor intenso y visión borrosa, o visión doble brusca (sobre todo si la pupila está dilatada o hay dolor de cabeza intenso).
+**Señales de alarma**: ve **de inmediato** a urgencias si tienes una [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/), una cortina o sombra, muchas moscas volantes nuevas o destellos, ojo rojo con dolor intenso y visión borrosa, o visión doble brusca (sobre todo si la pupila está dilatada o hay dolor de cabeza intenso).
 
 ## Diagnóstico
 
@@ -142,7 +142,7 @@ La atención primaria es el eje del control de la diabetes y, en muchas comunida
 
 | Situación | Derivación |
 |---|---|
-| Pérdida súbita de visión, cortina, muchas moscas volantes, ojo rojo doloroso con visión baja, visión doble brusca con pupila dilatada o dolor | **Urgente (el mismo día)** |
+| Pérdida súbita de visión, cortina, muchas moscas volantes, ojo rojo doloroso con visión baja, visión doble brusca con pupila dilatada o dolor | **Inmediata (sin esperar)** |
 | Retinopatía proliferativa o no proliferativa grave en el cribado; edema macular; bajada de visión no explicada | **Preferente** (según el programa, días a pocas semanas) |
 | Retinopatía no proliferativa moderada; retinografía no valorable (catarata, pupila pequeña); embarazo en diabetes previa | **Normal o preferente** según el programa |
 | Sin retinopatía o retinopatía leve | Seguir en el programa de cribado |

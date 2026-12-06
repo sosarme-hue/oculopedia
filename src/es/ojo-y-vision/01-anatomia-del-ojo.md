@@ -13,7 +13,7 @@ rel: ojo-y-vision/como-vemos-de-la-luz-al-cerebro, ojo-y-vision/la-cornea-y-la-s
 - **Qué es:** El ojo es un órgano casi esférico de unos **24 mm de longitud** en el adulto, formado por **tres capas** (externa fibrosa: esclera y córnea; media vascular: úvea; interna nerviosa: retina) que encierran tres medios transparentes (humor acuoso, cristalino y vítreo). Lo protegen y mueven los **anexos**: órbita, párpados, aparato lagrimal y seis músculos extraoculares.
 - **Por qué importa:** Cada estructura tiene sus propias enfermedades. Según el Vision Loss Expert Group (*Lancet Global Health*, 2021), en 2020 había en el mundo **43,3 millones de personas ciegas** y **295 millones** con discapacidad visual moderada o grave; la catarata (cristalino), los errores refractivos (longitud y curvaturas del ojo), el glaucoma (nervio óptico), la degeneración macular y la retinopatía diabética (retina) explican la mayor parte.
 - **Qué recomiendan las guías:** Revisiones oculares periódicas según la edad y el riesgo (Academia Americana de Oftalmología, OMS 2019), porque muchas enfermedades de las capas internas no duelen ni dan síntomas hasta fases avanzadas.
-- **Cuándo consultar:** Ante visión borrosa persistente, ojo rojo que no mejora o molestias que se repiten; **el mismo día** si hay pérdida brusca de visión, una sombra o cortina, muchas moscas volantes nuevas con destellos, ojo rojo con dolor intenso, visión doble brusca o un golpe o una quemadura en el ojo.
+- **Cuándo consultar:** Ante visión borrosa persistente, ojo rojo que no mejora o molestias que se repiten; **de inmediato** si hay pérdida brusca de visión, una sombra o cortina, muchas moscas volantes nuevas con destellos, ojo rojo con dolor intenso, visión doble brusca o un golpe o una quemadura en el ojo.
 
 ## El ojo de un vistazo
 
@@ -94,7 +94,7 @@ Los axones de las **células ganglionares** de la retina (alrededor de **1-1,2 m
 
 **El médico y la enfermera de familia** valoran el ojo rojo, toman la agudeza visual, tiñen con fluoresceína, miran el fondo de ojo, hacen el cribado de retinopatía diabética con retinografía y derivan. **El óptico-optometrista** mide la refracción, adapta gafas y lentes de contacto, valora la visión binocular y detecta signos que obligan a derivar. **El oftalmólogo** diagnostica y trata, médica y quirúrgicamente, las enfermedades de todas estas estructuras. Más detalles en [quién hace qué](../oftalmologia-optometria-y-atencion-primaria-quien-hace-que/).
 
-**Acude a urgencias** el mismo día si notas una pérdida brusca de visión, una sombra o cortina que avanza, muchas moscas volantes nuevas con destellos, ojo rojo con dolor intenso y visión borrosa, visión doble de comienzo brusco, una pupila nueva dilatada con dolor de cabeza, un golpe fuerte, una herida o una quemadura química (en este caso, lava primero con abundante agua). Más en [urgencias oculares: cuándo ir ya](../../urgencias/urgencias-oculares-cuando-ir-ya/).
+**Acude a urgencias** de inmediato si notas una pérdida brusca de visión, una sombra o cortina que avanza, muchas moscas volantes nuevas con destellos, ojo rojo con dolor intenso y visión borrosa, visión doble de comienzo brusco, una pupila nueva dilatada con dolor de cabeza, un golpe fuerte, una herida o una quemadura química (en este caso, lava primero con abundante agua). Más en [urgencias oculares: cuándo ir ya](../../urgencias/urgencias-oculares-cuando-ir-ya/).
 
 ## Mitos y realidades
 

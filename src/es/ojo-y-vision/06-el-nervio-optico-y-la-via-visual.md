@@ -13,7 +13,7 @@ rel: ojo-y-vision/campo-visual, pruebas/campimetria, enfermedades/neuritis-optic
 - **Qué es:** El **nervio óptico** es el cable que une el ojo con el cerebro: lo forman alrededor de **1,2 millones de axones** de las células ganglionares de la retina. Tras cruzarse parcialmente en el **quiasma**, la información sigue por las cintillas, el cuerpo geniculado lateral y las radiaciones ópticas hasta la **corteza visual occipital**.
 - **Por qué importa:** El nervio óptico, como el resto del sistema nervioso central, **no se regenera**: el daño del [glaucoma](../../enfermedades/glaucoma-vision-general/), de una [neuropatía óptica isquémica](../../enfermedades/neuropatia-optica-isquemica/) o de una compresión es permanente. Además, cada lesión de la vía deja un **patrón de campo visual característico** que permite localizarla.
 - **Qué recomiendan las guías:** Medir la presión ocular y explorar la papila en las revisiones a partir de los 40 años y antes si hay riesgo; estudiar con [campimetría](../../pruebas/campimetria/), OCT y, si hace falta, resonancia cualquier pérdida de campo o papila anómala.
-- **Cuándo consultar:** **El mismo día** ante una pérdida brusca de visión o de campo visual, dolor al mover el ojo con visión borrosa, visión doble brusca o una pupila nueva dilatada con dolor de cabeza; **urgencia inmediata** si una persona mayor de 50 años tiene pérdida de visión con dolor de cabeza, dolor al masticar o sensibilidad en el cuero cabelludo.
+- **Cuándo consultar:** **De inmediato** ante una pérdida brusca de visión o de campo visual, dolor al mover el ojo con visión borrosa, visión doble brusca o una pupila nueva dilatada con dolor de cabeza; **urgencia inmediata** si una persona mayor de 50 años tiene pérdida de visión con dolor de cabeza, dolor al masticar o sensibilidad en el cuero cabelludo.
 
 ## Qué es la vía visual
 
@@ -111,7 +111,7 @@ Conducir exige no solo agudeza visual sino un campo suficiente. La normativa eur
 
 | Situación | Prioridad |
 |---|---|
-| Pérdida brusca de visión o de campo; sospecha de arteritis de células gigantes | **Urgente, el mismo día** |
+| Pérdida brusca de visión o de campo; sospecha de arteritis de células gigantes | **Inmediata, sin esperar** |
 | Papilas hinchadas, sobre todo con cefalea | **Urgente, el mismo día** |
 | Dolor al mover el ojo con visión borrosa | **Urgente o preferente en 24-48 horas** |
 | Hemianopsia descubierta tras un ictus ya estudiado | Preferente: oftalmología, ortóptica y rehabilitación visual |

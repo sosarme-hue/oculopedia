@@ -13,7 +13,7 @@ rel: ojo-y-vision/la-pelicula-lagrimal, enfermedades/ojo-seco, enfermedades/quer
 - **Qué es:** La **córnea** es la cúpula transparente de la parte delantera del ojo: mide algo más de 0,5 mm de grosor, no tiene vasos sanguíneos y aporta cerca de **dos tercios** del poder de enfoque. Con la **conjuntiva**, el **limbo** (donde están sus células madre), la **película lagrimal**, los **párpados** y sus glándulas y nervios forma la **superficie ocular**, un sistema que mantiene la córnea lisa, húmeda, transparente y protegida.
 - **Por qué importa:** Cualquier irregularidad de la superficie se traduce en visión borrosa, molestias o dolor. El ojo seco afecta, según los estudios, a entre el **5 % y el 50 %** de los adultos (informe de epidemiología TFOS DEWS II, 2017), y las opacidades de la córnea (traumatismos, infecciones, tracoma, déficit de vitamina A) siguen siendo una causa importante de ceguera evitable en el mundo.
 - **Qué recomiendan las guías:** Proteger la superficie: buena higiene con las lentillas, no usar colirios anestésicos ni corticoides sin control oftalmológico, gafas protectoras en trabajos de riesgo y tratar a tiempo las enfermedades de los párpados.
-- **Cuándo consultar:** Si notas arenilla, picor o enrojecimiento que se repiten; **el mismo día** si tienes ojo rojo con dolor, fotofobia y visión borrosa, sobre todo si usas lentillas, o tras una quemadura química (lava antes con abundante agua) o un cuerpo extraño que no sale.
+- **Cuándo consultar:** Si notas arenilla, picor o enrojecimiento que se repiten; **de inmediato** si tienes ojo rojo con dolor, fotofobia y visión borrosa, sobre todo si usas lentillas, o tras una quemadura química (lava antes con abundante agua) o un cuerpo extraño que no sale.
 
 ## Qué es la superficie ocular
 
@@ -91,7 +91,7 @@ En el mundo, el tracoma sigue causando ceguera o discapacidad visual a cerca de 
 
 | Situación | Dónde y cuándo |
 |---|---|
-| Ojo rojo con dolor, fotofobia y visión borrosa; portador de lentillas con ojo rojo doloroso; quemadura química; cuerpo extraño que no se extrae; herida | **Urgencias o oftalmólogo el mismo día** |
+| Ojo rojo con dolor, fotofobia y visión borrosa; portador de lentillas con ojo rojo doloroso; quemadura química; cuerpo extraño que no se extrae; herida | **Urgencias o oftalmólogo de inmediato** |
 | Erosiones que se repiten, visión distorsionada progresiva en un joven (sospecha de queratocono), ojo seco que no mejora con medidas básicas | Oftalmólogo, de forma preferente |
 | Molestias leves de ojo seco o de blefaritis, irritación con pantallas | Médico de familia, farmacia u óptico-optometrista; derivar si no mejora |
 

@@ -107,7 +107,7 @@ Es normal un **escozor breve** al aplicar algunos colirios y una visión algo bo
 - Mareo, pulso lento, ahogo o cansancio inusual al empezar un colirio para el glaucoma.
 - Dolor que aumenta, visión que empeora o sensibilidad intensa a la luz.
 
-**Acude a urgencias** el mismo día si tienes un [ojo rojo](../../sintomas/ojo-rojo/) con dolor intenso y visión borrosa, o si te has echado por error en el ojo un producto que no es un colirio (pegamento, quitaesmaltes, otro líquido): **lava con abundante agua** al menos 15 minutos y consulta. Ver [quemadura química ocular](../../urgencias/quemadura-quimica-ocular/). Para intoxicaciones, el **Servicio de Información Toxicológica: 91 562 04 20**.
+**Acude a urgencias** de inmediato si tienes un [ojo rojo](../../sintomas/ojo-rojo/) con dolor intenso y visión borrosa, o si te has echado por error en el ojo un producto que no es un colirio (pegamento, quitaesmaltes, otro líquido): **lava con abundante agua** al menos 15 minutos y consulta. Ver [quemadura química ocular](../../urgencias/quemadura-quimica-ocular/). Para intoxicaciones, el **Servicio de Información Toxicológica: 91 562 04 20**.
 
 ## Papel del equipo
 

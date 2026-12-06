@@ -97,7 +97,7 @@ Nothing: it does not touch the eye, needs no drops and takes under a minute per 
 | **Stable** changes already known to your ophthalmologist | After-effect of a diagnosed condition | Keep watching for any worsening |
 | Squares smaller or larger in one area | Micropsia or macropsia (e.g. central serous chorioretinopathy) | Soon appointment |
 
-**Act immediately** and go to eye casualty or A&E the same day if, as well as wavy lines, you notice **sudden loss of vision**, a **curtain or shadow**, many new floaters with flashes or severe pain. See [sudden loss of vision](../../sintomas/perdida-subita-de-vision/).
+**Act immediately** and go to eye casualty or A&E immediately if, as well as wavy lines, you notice **sudden loss of vision**, a **curtain or shadow**, many new floaters with flashes or severe pain. See [sudden loss of vision](../../sintomas/perdida-subita-de-vision/).
 
 ## Sensitivity, specificity and limitations
 

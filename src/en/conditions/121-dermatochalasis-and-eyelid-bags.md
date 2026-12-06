@@ -161,7 +161,7 @@ Ageing cannot be avoided, but it can be slowed: **sun protection** with sunglass
 
 After blepharoplasty, cold compresses are used for the first few days, ointment is applied to the wound and stitches are removed at around one week. Swelling settles in 2-3 weeks and the final result is seen at about 3-6 months. Results are **long-lasting**, although ageing continues and some people need a touch-up years later. Where the visual field was reduced by skin, it improves in most cases. Dry eye symptoms usually respond to lubricants ([artificial tears](../../farmacos/lagrimas-artificiales/)).
 
-**Warning signs**: sudden loss of vision, severe pain or a bulging eye after surgery, an eyelid that suddenly droops with double vision, unequal pupils or a severe headache. In these cases go to A&E **the same day** or call the emergency number.
+**Warning signs**: sudden loss of vision, severe pain or a bulging eye after surgery, an eyelid that suddenly droops with double vision, unequal pupils or a severe headache. In these cases go to A&E **immediately** or call the emergency number.
 
 ## Myths and facts
 

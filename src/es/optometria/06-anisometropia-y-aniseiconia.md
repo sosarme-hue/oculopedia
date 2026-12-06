@@ -99,7 +99,7 @@ La **ley de Knapp**, un principio óptico clásico, predice que una anisometrop�
 
 | Situación | Derivación |
 |---|---|
-| Pérdida brusca de visión en un ojo | **Urgente, el mismo día** |
+| Pérdida brusca de visión en un ojo | **Inmediata, sin esperar** |
 | Reflejo rojo ausente, blanco o asimétrico en un lactante | Preferente, en pocos días (urgente si hay leucocoria) |
 | Niño con agudeza visual distinta entre ojos o anisometropía en el cribado | Preferente al oftalmólogo pediátrico |
 | Adulto con imagen deformada o más grande en un ojo | Preferente (posible causa macular) |
@@ -111,7 +111,7 @@ La **ley de Knapp**, un principio óptico clásico, predice que una anisometrop�
 
 En los niños con anisometropía se revisa la graduación y la agudeza de cada ojo cada pocos meses mientras se trata la ambliopía y, después, al menos una vez al año, porque la ambliopía puede reaparecer. El pronóstico es mejor cuanto **antes** se detecta, menor es la diferencia y mejor es el cumplimiento. En adultos, la aniseiconía óptica suele resolverse con lentes de contacto o un diseño adecuado de las gafas.
 
-**Señales de alarma**: acude **el mismo día** si pierdes visión de forma brusca en un ojo, ves una cortina o una sombra, o aparecen destellos con muchas moscas volantes nuevas. En un lactante, consulta pronto ante una pupila blanca o un ojo que se desvía.
+**Señales de alarma**: acude **de inmediato** si pierdes visión de forma brusca en un ojo, ves una cortina o una sombra, o aparecen destellos con muchas moscas volantes nuevas. En un lactante, consulta pronto ante una pupila blanca o un ojo que se desvía.
 
 ## Mitos y realidades
 

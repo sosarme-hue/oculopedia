@@ -14,7 +14,7 @@ rel: enfermedades/desgarro-de-retina, tratamientos/cirugia-del-desprendimiento-d
 - **How common it is:** Roughly **6 to 18 cases per 100,000 people a year**, depending on the country (Mitry systematic review, *Br J Ophthalmol*, 2010; 18.2 per 100,000 in the Netherlands, Van de Put, *Ophthalmology*, 2013). It is commonest between 50 and 70, in short-sighted people and after cataract surgery.
 - **Symptoms or how it is found:** New flashes and floaters, followed by a **shadow or curtain** spreading in from one side and, if the macula is involved, loss of central vision. It is confirmed by a dilated fundus examination and, if the view is poor, by ultrasound.
 - **Treatment and follow-up:** Urgent **surgery**: pneumatic retinopexy (gas), scleral buckling or vitrectomy. One operation repairs about 85-90% of cases, and more than 95% in the end.
-- **When to get help:** **The same day**, without waiting, if you have a shadow or curtain, sudden loss of vision, or flashes with many new floaters.
+- **When to get help:** **Immediately**, without waiting, if you have a shadow or curtain, sudden loss of vision, or flashes with many new floaters.
 
 ## What it is
 
@@ -65,7 +65,7 @@ Several European studies suggest that incidence **is rising**, driven by an agei
 
 It does not hurt and the eye does not go red, so people sometimes delay seeking help. Some young people with slow inferior detachments notice nothing for months.
 
-**Act immediately**: a **shadow or curtain** in your vision, **sudden loss of vision**, or flashes with **many new floaters** need assessment by an ophthalmologist **the same day**. Go to a hospital with an eye casualty service or call **112 in Europe, or your local emergency number**, if you do not know where to go. More in [sudden loss of vision: immediate action](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/).
+**Act immediately**: a **shadow or curtain** in your vision, **sudden loss of vision**, or flashes with **many new floaters** need assessment by an ophthalmologist **immediately**. Go to a hospital with an eye casualty service or call **112 in Europe, or your local emergency number**, if you do not know where to go. More in [sudden loss of vision: immediate action](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/).
 
 ## Diagnosis
 
@@ -145,7 +145,7 @@ The role of the GP, emergency department and optometrist is to **recognise the s
 
 | Situation | Referral |
 |---|---|
-| Shadow, curtain or field defect, with or without loss of vision | **Emergency, same day** (hospital with eye casualty) |
+| Shadow, curtain or field defect, with or without loss of vision | **Emergency, immediately** (hospital with eye casualty) |
 | New flashes and floaters, with or without other symptoms | **Same day or within 24 hours** according to local pathways |
 | Person after detachment surgery with severe pain, nausea or loss of vision | **Emergency, same day** (possible pressure rise or infection) |
 | Person after surgery who needs a general anaesthetic | Tell the anaesthetist if there is gas in the eye |

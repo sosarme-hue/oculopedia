@@ -126,7 +126,7 @@ La tinción tópica con fluoresceína es **muy segura**. Los riesgos son mínimo
 - Las reacciones alérgicas son excepcionales con el uso tópico; las reacciones graves descritas con la fluoresceína se dan sobre todo con la **inyección intravenosa** de la angiografía, no con la tinción.
 - Si se añade anestésico, el ojo queda insensible durante un rato y no debe frotarse.
 
-**Señales de alarma**: dolor intenso, **pérdida de visión**, ojo muy rojo en un portador de lentillas, una mancha blanca en la córnea, un traumatismo con objeto a gran velocidad o una quemadura química requieren valoración **el mismo día** en urgencias oftalmológicas. En España, ante una urgencia grave, llama al **112**.
+**Señales de alarma**: dolor intenso, **pérdida de visión**, ojo muy rojo en un portador de lentillas, una mancha blanca en la córnea, un traumatismo con objeto a gran velocidad o una quemadura química requieren valoración **de inmediato** en urgencias oftalmológicas. En España, ante una urgencia grave, llama al **112**.
 
 ## Preguntas para la consulta
 

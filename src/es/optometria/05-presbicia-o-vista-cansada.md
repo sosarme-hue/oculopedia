@@ -13,7 +13,7 @@ rel: optometria/gafas-lentes-monofocales-bifocales-y-progresivas, tratamientos/c
 - **Qué es:** La pérdida gradual, ligada a la edad, de la capacidad del ojo para enfocar de cerca (acomodación), porque el cristalino se vuelve más rígido. No es una enfermedad, sino un cambio natural que llega a casi todas las personas a partir de los 40-45 años.
 - **Por qué importa:** Es la causa más frecuente de mala visión de cerca en el mundo. Fricke y colaboradores (*Ophthalmology*, 2018) estimaron unos **1.800 millones** de personas con presbicia en 2015, y el Vision Loss Expert Group calculó unos **510 millones** con deficiencia visual de cerca por presbicia **no corregida** en 2020, sobre todo en países de ingresos bajos y medios. Limita la lectura, el trabajo y el uso del móvil.
 - **Qué recomiendan las guías:** Una revisión visual completa (graduación y salud ocular) cuando aparecen los síntomas, y revisiones periódicas a partir de los 40 años; corrección con gafas, lentes de contacto o, en casos seleccionados, cirugía (AAO, *Preferred Practice Pattern* de errores refractivos, 2022; OMS, *Informe mundial sobre la visión*, 2019).
-- **Cuándo consultar:** Cuando necesites alejar los textos o más luz para leer, o tengas cansancio y dolor de cabeza con la lectura. Consulta **pronto** si ves líneas torcidas o una mancha en el centro, y ve **el mismo día** a urgencias si pierdes visión de forma brusca, ves una cortina o una sombra, o aparecen muchas moscas volantes nuevas con destellos: eso no es presbicia.
+- **Cuándo consultar:** Cuando necesites alejar los textos o más luz para leer, o tengas cansancio y dolor de cabeza con la lectura. Consulta **pronto** si ves líneas torcidas o una mancha en el centro, y ve **de inmediato** a urgencias si pierdes visión de forma brusca, ves una cortina o una sombra, o aparecen muchas moscas volantes nuevas con destellos: eso no es presbicia.
 
 ## Qué es
 
@@ -118,7 +118,7 @@ Los **colirios mióticos** (como la [pilocarpina](../../farmacos/pilocarpina/) e
 
 | Situación | Derivación |
 |---|---|
-| Pérdida brusca de visión, cortina, muchas moscas volantes nuevas con destellos | **Urgente, el mismo día** |
+| Pérdida brusca de visión, cortina, muchas moscas volantes nuevas con destellos | **Inmediata, sin esperar** |
 | Líneas torcidas, mancha central o visión de un solo ojo que empeora | Preferente al oftalmólogo |
 | Mala visión de lejos que no mejora con gafas, deslumbramiento progresivo | Normal al oftalmólogo (posible catarata) |
 | Antecedentes familiares de glaucoma, diabetes, miopía alta | Revisiones periódicas con el oftalmólogo |
@@ -130,7 +130,7 @@ Los **colirios mióticos** (como la [pilocarpina](../../farmacos/pilocarpina/) e
 
 La adición aumenta hasta los 60-65 años y después se estabiliza. Conviene revisar la graduación y la salud ocular cada 1-2 años desde los 40 o con la periodicidad que indique el profesional, como se explica en [revisiones oculares a lo largo de la vida](../../ojo-y-vision/revisiones-oculares-a-lo-largo-de-la-vida/). La presbicia no causa ceguera; corregida, permite leer y trabajar con normalidad.
 
-**Señales de alarma**: ve a urgencias **el mismo día** si tienes una pérdida brusca de visión, una sombra o cortina en el campo visual, destellos con muchas moscas volantes nuevas o un ojo rojo con dolor intenso.
+**Señales de alarma**: ve a urgencias **de inmediato** si tienes una pérdida brusca de visión, una sombra o cortina en el campo visual, destellos con muchas moscas volantes nuevas o un ojo rojo con dolor intenso.
 
 ## Mitos y realidades
 

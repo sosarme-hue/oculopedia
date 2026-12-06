@@ -14,7 +14,7 @@ rel: pruebas/tomografia-de-coherencia-optica, tratamientos/vitrectomia, enfermed
 - **Cuánto afecta:** Es poco frecuente: en el condado de Olmsted (Minnesota, EE. UU.) se estimaron unos **8 casos nuevos por 100.000 habitantes y año** (McCannel y colaboradores, *Ophthalmology*, 2009), dos a tres veces más en mujeres, con un pico entre los 60 y los 75 años. En torno a un **10 %** de las personas acaba teniendo también un agujero en el otro ojo.
 - **Síntomas o cómo se detecta:** Visión central borrosa o **deformada** (las líneas rectas se ven torcidas o «pellizcadas» hacia el centro) y, en fases avanzadas, una **mancha** en el centro de la visión de un ojo. Se confirma con una **[tomografía de coherencia óptica (OCT)](../../pruebas/tomografia-de-coherencia-optica/)**.
 - **Tratamiento y seguimiento:** La **[vitrectomía](../../tratamientos/vitrectomia/)** con pelado de la membrana limitante interna y una burbuja de gas cierra el agujero en más del **90 %** de los agujeros pequeños y medianos; la visión suele mejorar en los meses siguientes. Después casi siempre aparece una **catarata** en el ojo operado.
-- **Cuándo consultar o ir a urgencias:** Pide cita preferente con oftalmología si notas deformación o una mancha central en un ojo. Ve a urgencias **el mismo día** si la pérdida de visión es brusca, si aparecen muchas moscas volantes nuevas con destellos o una **cortina o sombra**, o si tras la cirugía hay dolor intenso, ojo muy rojo o empeoramiento rápido.
+- **Cuándo consultar o ir a urgencias:** Pide cita preferente con oftalmología si notas deformación o una mancha central en un ojo. Ve a urgencias **de inmediato** si la pérdida de visión es brusca, si aparecen muchas moscas volantes nuevas con destellos o una **cortina o sombra**, o si tras la cirugía hay dolor intenso, ojo muy rojo o empeoramiento rápido.
 
 ## Qué es
 
@@ -126,7 +126,7 @@ En atención primaria se puede sospechar: medir la agudeza visual **de cada ojo 
 
 | Situación | Derivación |
 |---|---|
-| Pérdida brusca de visión, muchas moscas nuevas con destellos, cortina o sombra | **Urgente, el mismo día** |
+| Pérdida brusca de visión, muchas moscas nuevas con destellos, cortina o sombra | **Inmediata, sin esperar** |
 | Tras vitrectomía: dolor intenso, ojo muy rojo, visión que empeora rápido, náuseas | **Urgente, el mismo día** (ver [complicaciones urgentes tras cirugía ocular](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/)) |
 | Deformación o mancha central de días o semanas en un ojo | **Preferente** (en pocas semanas): el pronóstico es mejor si se opera pronto |
 | Hallazgo casual de tracción vitreomacular en OCT sin síntomas | Normal, seguimiento por oftalmología |
@@ -151,7 +151,7 @@ No hay forma conocida de prevenir el agujero idiopático. Sí ayudan:
 
 Tras la cirugía se hacen revisiones con OCT en las primeras semanas y a los pocos meses. La **recuperación visual es lenta**: puede tardar hasta un año, y muchas personas siguen viendo una ligera deformación residual. El ojo operado puede necesitar después una cirugía de catarata. Si el agujero no cierra, puede plantearse una segunda cirugía. La **conducción** depende de la agudeza del mejor ojo y del campo visual; ver [visión y conducción](../../ojo-y-vision/vision-y-conduccion/).
 
-**Señales de alarma**: acude a urgencias **el mismo día** si pierdes visión de forma brusca, ves una **cortina o sombra** que avanza, aparecen muchas **moscas volantes nuevas con destellos** o, tras la cirugía, tienes **dolor intenso**, náuseas, el ojo muy rojo o la visión empeora en lugar de mejorar.
+**Señales de alarma**: acude a urgencias **de inmediato** si pierdes visión de forma brusca, ves una **cortina o sombra** que avanza, aparecen muchas **moscas volantes nuevas con destellos** o, tras la cirugía, tienes **dolor intenso**, náuseas, el ojo muy rojo o la visión empeora en lugar de mejorar.
 
 ## Mitos y realidades
 

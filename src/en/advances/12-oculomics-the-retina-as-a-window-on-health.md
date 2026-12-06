@@ -92,7 +92,7 @@ AUC ranges from 0.5 (chance) to 1 (perfect): above 0.8 is considered good and ab
 - An **optometrist** who takes retinal photographs or OCT scans may detect findings that should be passed on to the GP (for example, signs of hypertension or undiagnosed diabetes), with a clear referral pathway.
 - [Eye checks](../../ojo-y-vision/revisiones-oculares-a-lo-largo-de-la-vida/) and [diabetes](../../enfermedades/diabetes-y-ojos/) monitoring follow the usual recommendations.
 
-**Warning signs**: sudden loss of vision in one eye, even if it recovers within minutes (amaurosis fugax), may herald a stroke and needs same-day urgent assessment.
+**Warning signs**: sudden loss of vision in one eye, even if it recovers within minutes (amaurosis fugax), may herald a stroke and needs immediate urgent assessment.
 
 ## What we still need to know
 

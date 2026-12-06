@@ -98,7 +98,7 @@ It is one of the safest tests in medicine: infrared light within safety limits, 
 
 GP surgeries do not usually have OCT: the GP checks visual acuity, examines the fundus or uses retinal photographs, recognises symptoms that need referral and helps explain the report. An [optometrist](../../optometria/optometria-en-atencion-primaria-y-derivacion-al-oftalmologo/) with OCT detects findings and **refers** to an ophthalmologist, who diagnoses and treats.
 
-**Act immediately**: go to eye casualty or A&E the same day if you notice **sudden loss of vision**, a **shadow or curtain**, **a shower of new floaters with flashes** or **sudden distortion of straight lines**; do not wait for your scheduled appointment.
+**Act immediately**: go to eye casualty or A&E immediately if you notice **sudden loss of vision**, a **shadow or curtain**, **a shower of new floaters with flashes** or **sudden distortion of straight lines**; do not wait for your scheduled appointment.
 
 ## Questions to ask
 

@@ -152,7 +152,7 @@ Its onset cannot be prevented, but **blindness** can: early diagnosis and sustai
 
 Follow-up is **lifelong**: frequent reviews during active phases and every few months when stable, with photographs, fornix measurement and intraocular pressure checks ([glaucoma](../glaucoma-vision-general/) is common and hard to measure in these eyes). With systemic treatment, most series show that inflammation is controlled in a large proportion of patients, although **relapses** are common when treatment is reduced. Without treatment, a significant proportion progress to advanced stages and severe visual loss.
 
-**Warning signs**: go to eye casualty or A&E **the same day** if you notice **severe eye pain**, **sudden loss of vision**, a **white spot** on the eye or clear fluid leaking after a sudden pain. In an emergency, call 112 in Europe, or your local emergency number. Seek prompt advice if you develop fever or infections while taking immunosuppressants.
+**Warning signs**: go to eye casualty or A&E **immediately** if you notice **severe eye pain**, **sudden loss of vision**, a **white spot** on the eye or clear fluid leaking after a sudden pain. In an emergency, call 112 in Europe, or your local emergency number. Seek prompt advice if you develop fever or infections while taking immunosuppressants.
 
 ## Myths and facts
 

@@ -13,7 +13,7 @@ rel: ojo-y-vision/anatomia-del-ojo, ojo-y-vision/la-retina-y-la-macula, ojo-y-vi
 - **What it is:** Seeing means **focusing** light on the retina (cornea and lens), **converting** it into electrical signals (cones and rods), **processing** it in the retina itself and **sending** it along the optic nerve to the brain, where dozens of areas recognise shapes, colours, movement and depth. In reality, we see with the brain.
 - **Why it matters:** Each stage can fail in a different way: a focusing error can be corrected with glasses; a disease of the retina, optic nerve or brain cannot. Uncorrected refractive errors are the leading cause of moderate or severe visual impairment worldwide (Vision Loss Expert Group, *Lancet Global Health*, 2021).
 - **What the guidelines recommend:** Measure the visual acuity of each eye separately and have regular eye tests according to age; if vision loss does not improve with glasses or a pinhole, look for a cause in the retina, the optic nerve or the brain.
-- **When to get help:** If your vision is persistently blurred or you struggle to adapt to the dark; **the same day** for sudden loss of vision or of part of the visual field, sudden double vision, or flashes with many new floaters.
+- **When to get help:** If your vision is persistently blurred or you struggle to adapt to the dark; **immediately** for sudden loss of vision or of part of the visual field, sudden double vision, or flashes with many new floaters.
 
 ## Step one: the eye as a camera
 
@@ -111,7 +111,7 @@ When moving from sunlight into a dark room, at first we see almost nothing: cone
 
 **In primary care**, visual acuity with and without a pinhole, pupil reflexes, confrontation fields and fundoscopy help to locate the weak link. **The optometrist** resolves focusing problems and picks up those that do not improve with refraction, which need to see an **ophthalmologist**.
 
-**Act immediately** and seek same-day care (eye casualty or A&E) if you suddenly lose vision in one eye (even if it recovers within minutes), notice that half of your visual field is missing, see a shadow or curtain, suddenly see many floaters with flashes, or develop sudden double vision. Transient visual loss can be the warning sign of a stroke. More in [sudden loss of vision](../../sintomas/perdida-subita-de-vision/).
+**Act immediately** and seek immediate care (eye casualty or A&E) if you suddenly lose vision in one eye (even if it recovers within minutes), notice that half of your visual field is missing, see a shadow or curtain, suddenly see many floaters with flashes, or develop sudden double vision. Transient visual loss can be the warning sign of a stroke. More in [sudden loss of vision](../../sintomas/perdida-subita-de-vision/).
 
 ## Myths and facts
 

@@ -115,7 +115,7 @@ El médico de familia a menudo **renueva la receta** de la hidroxicloroquina y p
 | Inicio del tratamiento | Comprobar la **dosis según el peso real** y la función renal; solicitar la **exploración basal** oftalmológica |
 | Más de 5 años de tratamiento (o antes con factores de riesgo) | Asegurarse de que se hace el **cribado anual** con OCT |
 | Síntomas visuales (dificultad lectora, escotomas, colores alterados) | Derivación **preferente** al oftalmólogo |
-| Pérdida brusca de visión, dolor ocular intenso, ojo rojo con visión borrosa | **Urgente, el mismo día** (no suele ser por la hidroxicloroquina, pero hay que valorarlo) |
+| Pérdida brusca de visión, dolor ocular intenso, ojo rojo con visión borrosa | **Inmediata, sin esperar** (no suele ser por la hidroxicloroquina, pero hay que valorarlo) |
 | Inicio de tamoxifeno o deterioro de la función renal | Avisar al prescriptor y adelantar el cribado |
 
 **El óptico-optometrista** puede detectar una dificultad de lectura que no mejora con la graduación y preguntar por la medicación; si dispone de OCT puede señalar cambios, pero el diagnóstico corresponde al oftalmólogo. **Enfermería** colabora en la educación sobre el cribado, el registro del peso y el seguimiento de las citas.
@@ -137,7 +137,7 @@ El médico de familia a menudo **renueva la receta** de la hidroxicloroquina y p
 
 Con dosis adecuadas, el riesgo en los primeros 10 años es **bajo** y la mayoría de las personas nunca desarrollará toxicidad. Si se detecta en fase leve y se retira el fármaco, la visión suele conservarse. En fases graves, la pérdida puede progresar y afectar a la lectura y a la autonomía. La revisión anual permite decidir a tiempo.
 
-**Señales de alarma**: dificultad nueva para leer, manchas o huecos cerca del centro de la visión o cambios en los colores mientras se toma hidroxicloroquina: pide cita **pronto** con oftalmología. Una **pérdida brusca de visión**, un **ojo rojo con dolor intenso** o una **cortina en la visión** requieren urgencias **el mismo día**.
+**Señales de alarma**: dificultad nueva para leer, manchas o huecos cerca del centro de la visión o cambios en los colores mientras se toma hidroxicloroquina: pide cita **pronto** con oftalmología. Una **pérdida brusca de visión**, un **ojo rojo con dolor intenso** o una **cortina en la visión** requieren urgencias **de inmediato**.
 
 ## Mitos y realidades
 

@@ -95,7 +95,7 @@ There is no magic visual acuity threshold. **NICE guideline NG77** (2017) recomm
 | **Refractive surprise, astigmatism, dysphotopsia** (flashes, temporal shadow) | Variable | Glasses, lens exchange or laser in selected cases; see [intraocular lens complications](../../enfermedades/complicaciones-de-las-lentes-intraoculares/) |
 | **Suprachoroidal haemorrhage, lens dislocation** | Rare | May need further surgery |
 
-**Warning signs** after surgery: **increasing pain**, **vision getting worse** instead of better, an eye that becomes redder, discharge, or a curtain, shadow or shower of floaters with flashes. Go to **eye casualty the same day**: these are the symptoms of endophthalmitis and retinal detachment. More in [urgent complications after eye surgery](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
+**Warning signs** after surgery: **increasing pain**, **vision getting worse** instead of better, an eye that becomes redder, discharge, or a curtain, shadow or shower of floaters with flashes. Go to **eye casualty immediately**: these are the symptoms of endophthalmitis and retinal detachment. More in [urgent complications after eye surgery](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
 
 ## Before and after
 

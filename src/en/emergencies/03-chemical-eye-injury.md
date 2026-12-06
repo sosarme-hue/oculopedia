@@ -114,7 +114,7 @@ In general practice, in the ambulance or at the workplace, the first step is to 
 
 | Level | Criteria |
 |---|---|
-| **Urgent (same day) to ophthalmology** | Any alkali or strong acid burn; epithelial defect; white limbus or hazy cornea; reduced vision; severe pain; particles not removed; a child |
+| **Immediate (do not wait) to ophthalmology** | Any alkali or strong acid burn; epithelial defect; white limbus or hazy cornea; reduced vision; severe pain; particles not removed; a child |
 | **112 / immediate transfer** | Extensive burns to the face or body, respiratory involvement, poisoning |
 | **Primary care follow-up** | Mild irritant (for example hand gel or soap) with normal pH after irrigation, no epithelial defect and normal vision, reviewed within 24 hours |
 

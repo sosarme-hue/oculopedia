@@ -13,7 +13,7 @@ rel: preguntas-frecuentes/cada-cuanto-hay-que-revisarse-la-vista, ojo-y-vision/c
 - **Qué es:** Un calendario orientativo de **exploraciones de la vista y de la salud ocular** según la edad y los factores de riesgo: el reflejo rojo del recién nacido, el cribado de ambliopía en preescolares, las revisiones de graduación en la edad escolar y, a partir de los 40, la búsqueda de enfermedades silenciosas como el glaucoma.
 - **Por qué importa:** Según el **Informe mundial sobre la visión de la OMS (2019)**, al menos **2.200 millones** de personas tienen algún problema de visión y en al menos **1.000 millones** se podría haber prevenido o aún no se ha atendido; las causas principales (defectos de refracción sin corregir y catarata) se detectan con una revisión. Enfermedades como el [glaucoma](../../enfermedades/glaucoma-primario-de-angulo-abierto/) o la [retinopatía diabética](../../enfermedades/retinopatia-diabetica/) no dan síntomas hasta fases avanzadas.
 - **Qué recomiendan las guías:** En adultos sin factores de riesgo, la Academia Americana de Oftalmología (AAO) propone una exploración completa de referencia a los **40 años** y después cada **2-4 años** hasta los 54, cada **1-3 años** de 55 a 64 y cada **1-2 años** desde los 65. Las personas con **diabetes** necesitan revisión del fondo de ojo desde el diagnóstico (diabetes tipo 2) y luego de forma periódica; las que tienen **familiares directos con glaucoma**, revisiones más frecuentes.
-- **Cuándo consultar:** Sin esperar a la revisión, ante visión borrosa persistente, líneas torcidas, dolor ocular o dificultad nueva para leer o conducir. **El mismo día** ante pérdida brusca de visión, cortina o sombra, muchas moscas volantes nuevas con destellos, ojo rojo con dolor intenso y visión borrosa, o visión doble brusca.
+- **Cuándo consultar:** Sin esperar a la revisión, ante visión borrosa persistente, líneas torcidas, dolor ocular o dificultad nueva para leer o conducir. **De inmediato** ante pérdida brusca de visión, cortina o sombra, muchas moscas volantes nuevas con destellos, ojo rojo con dolor intenso y visión borrosa, o visión doble brusca.
 
 ## Por qué revisarse si se ve bien
 
@@ -113,7 +113,7 @@ La dilatación de la pupila deja la visión borrosa y sensible a la luz durante 
 
 | Situación detectada | Derivación |
 |---|---|
-| Pérdida brusca de visión, cortina, muchas moscas nuevas con destellos, ojo rojo doloroso con visión borrosa, quemadura química | **Urgente, el mismo día** |
+| Pérdida brusca de visión, cortina, muchas moscas nuevas con destellos, ojo rojo doloroso con visión borrosa, quemadura química | **Inmediata, sin esperar** |
 | Retinopatía diabética proliferativa o edema macular en el cribado | **Preferente** (días o pocas semanas, según el programa) |
 | Presión intraocular alta, papila sospechosa, defecto de campo | Preferente o normal según la gravedad |
 | Distorsión o mancha central reciente | Preferente (posible DMAE neovascular) |
@@ -122,7 +122,7 @@ La dilatación de la pupila deja la visión borrosa y sensible a la luz durante 
 
 **Qué no hacer**: no dejar de acudir al cribado de diabetes porque «se ve bien»; no usar gafas premontadas de lectura como sustituto indefinido de una revisión; no posponer una revisión infantil porque el niño «no se queja».
 
-**Señales de alarma**: ante pérdida brusca de visión, sombra o cortina, destellos con muchas moscas volantes nuevas, dolor ocular intenso con ojo rojo y visión borrosa, visión doble brusca o una pupila nueva dilatada con dolor de cabeza, acude a urgencias **el mismo día** o llama al **112**.
+**Señales de alarma**: ante pérdida brusca de visión, sombra o cortina, destellos con muchas moscas volantes nuevas, dolor ocular intenso con ojo rojo y visión borrosa, visión doble brusca o una pupila nueva dilatada con dolor de cabeza, acude a urgencias **de inmediato** o llama al **112**.
 
 ## Mitos y realidades
 

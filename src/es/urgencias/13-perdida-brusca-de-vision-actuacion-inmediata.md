@@ -3,7 +3,7 @@ title: Pérdida brusca de visión: actuación inmediata
 desc: Perder la visión de un ojo de golpe, aunque no duela y aunque se recupere, es una urgencia: puede ser un ictus del ojo, una arteritis o un desprendimiento de retina. Qué hacer en los primeros minutos, cuándo llamar al 112 y qué no hacer.
 img: urgenc-perdida-brusca-de-vision-ac
 img_alt: Persona que se tapa un ojo con la mano para comprobar la visión del otro
-img_pie: Taparse un ojo y luego el otro ayuda a saber qué ojo ha perdido visión y a describirlo en urgencias.
+img_pie: Comprobar qué se ve con cada ojo por separado ayuda a describirlo en urgencias, sin retrasar la atención.
 health: si
 grupo: Urgencias oculares
 rel: sintomas/perdida-subita-de-vision, enfermedades/oclusion-de-la-arteria-central-de-la-retina, enfermedades/arteritis-de-celulas-gigantes-y-el-ojo, enfermedades/desprendimiento-de-retina-regmatogeno, enfermedades/ictus-y-vision, urgencias/urgencias-oculares-cuando-ir-ya
@@ -11,7 +11,7 @@ rel: sintomas/perdida-subita-de-vision, enfermedades/oclusion-de-la-arteria-cent
 **En resumen**
 
 - **Qué es:** La pérdida de visión que aparece **en segundos, minutos u horas**, en uno o en los dos ojos, completa o parcial (una mancha, una sombra, media imagen), con o sin dolor, y que puede durar o recuperarse sola. Entre sus causas están el **ictus de la retina** (oclusión de la arteria central), la **arteritis de células gigantes**, el **desprendimiento de retina**, la **neuropatía óptica isquémica** y el **ictus cerebral**.
-- **Qué hacer ya:** Mira la hora, tápate un ojo y luego el otro para saber cuál falla, y **busca atención médica de inmediato**. Si la pérdida es **súbita, indolora y en un ojo**, o se acompaña de debilidad, torpeza, dificultad para hablar o asimetría de la cara, **llama al 112**: se trata como un ictus.
+- **Qué hacer ya:** Mira la hora y **busca atención médica de inmediato**. Si la pérdida es **súbita, indolora y en un ojo**, o se acompaña de debilidad, torpeza, dificultad para hablar o asimetría de la cara, **llama al 112**: se trata como un ictus.
 - **Qué no hacer:** No esperar a ver si se pasa, no pedir cita para dentro de unos días, no conducir hasta el hospital, no ponerse colirios ni presionar el ojo por cuenta propia, no quitarle importancia porque «ya se ha recuperado».
 - **Cuándo ir a urgencias o llamar al 112:** **Siempre el mismo día**, y por la vía más rápida. Llama al **112** si hay síntomas neurológicos, si ha ocurrido en las últimas horas sin dolor o si eres mayor de 50 años con dolor de cabeza nuevo, dolor al masticar o dolor en el cuero cabelludo.
 
@@ -20,11 +20,11 @@ rel: sintomas/perdida-subita-de-vision, enfermedades/oclusion-de-la-arteria-cent
 La retina es tejido cerebral y tolera muy mal la falta de riego: **el tiempo es retina**. Estos pasos sirven aunque no sepas qué te pasa:
 
 1. **Anota la hora** en que empezó (o la última vez que viste bien). En el hospital es el dato que más decisiones condiciona.
-2. **Tápate un ojo y después el otro.** Si la pérdida desaparece al tapar un ojo, el problema está en ese ojo; si persiste con cualquiera de los dos, puede estar en el cerebro (por ejemplo, una pérdida de la mitad derecha o izquierda del campo visual de ambos ojos).
+2. **Comprueba qué ves con cada ojo por separado** y descríbelo en urgencias, sin retrasar la atención para hacer comprobaciones.
 3. **Busca otros síntomas de ictus** con la regla de la cara, el brazo y el habla: boca torcida, debilidad u hormigueo de un brazo o una pierna, habla torpe o incomprensible, mareo intenso con inestabilidad. Si aparece cualquiera, **llama al 112** y di «posible ictus».
 4. **Si la pérdida es súbita, indolora y de un ojo**, aunque no haya más síntomas, **llama al 112 o acude de inmediato a un hospital con urgencias** (mejor con unidad de ictus y oftalmología de guardia). La American Heart Association recomienda tratar la oclusión de la arteria central de la retina como un **ictus agudo** (Mac Grory, *Stroke*, 2021).
 5. **Si eres mayor de 50 años** y en las semanas previas has tenido **dolor de cabeza nuevo, dolor al peinarte, dolor de mandíbula al masticar, fiebrícula, cansancio o pérdida de peso**, dilo nada más llegar: hay que descartar una [arteritis de células gigantes](../../enfermedades/arteritis-de-celulas-gigantes-y-el-ojo/), que puede dejar ciego también el otro ojo en días.
-6. **Si viste destellos, una lluvia de puntos negros y después una sombra o cortina** que avanza, acude **el mismo día** a urgencias de oftalmología: es la secuencia típica de un desprendimiento de retina.
+6. **Si viste destellos, una lluvia de puntos negros y después una sombra o cortina** que avanza, acude **de inmediato** a urgencias de oftalmología: es la secuencia típica de un desprendimiento de retina.
 7. **Si el ojo está rojo, duele mucho y ves halos**, quizá con náuseas o vómitos, ve a urgencias **de inmediato**: puede ser un [cierre angular agudo](../../enfermedades/glaucoma-agudo-de-angulo-cerrado/) (ver también [ojo rojo doloroso con pérdida de visión](../ojo-rojo-doloroso-con-perdida-de-vision/)).
 8. **Lleva contigo** la lista de medicamentos y, si los tienes, informes oftalmológicos previos.
 
@@ -122,7 +122,7 @@ El papel del **médico y la enfermera de familia** es **no retrasar**: reconocer
 | Pérdida súbita indolora de un ojo en las últimas horas, o con síntomas neurológicos | **112 / código ictus**, hospital con unidad de ictus y oftalmología |
 | Sospecha de arteritis de células gigantes | **Urgente, el mismo día** (oftalmología y reumatología según circuito), con corticoide sin demora |
 | Amaurosis fugaz ya resuelta | **Mismo día**: urgencias hospitalarias o vía rápida de AIT |
-| Cortina, sombra, destellos con moscas nuevas | **Urgencias de oftalmología el mismo día** |
+| Cortina, sombra, destellos con moscas nuevas | **Urgencias de oftalmología de inmediato** |
 | Ojo rojo doloroso con visión borrosa | **Urgencias de oftalmología de inmediato** |
 | Pérdida progresiva en días de visión central, joven, dolor al mover el ojo | **Preferente** en 24-48 horas |
 | Visión borrosa de semanas, sin dolor ni otros síntomas | Normal (oftalmología u óptico-optometrista según el caso) |

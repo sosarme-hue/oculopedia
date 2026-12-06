@@ -3,7 +3,7 @@ title: Sudden vision loss: what to do now
 desc: Losing the sight of one eye suddenly, even if it does not hurt and even if it comes back, is an emergency: it may be an eye stroke, giant cell arteritis or a retinal detachment. What to do in the first minutes, when to call 112 and what not to do.
 img: urgenc-perdida-brusca-de-vision-ac
 img_alt: Person covering one eye with a hand to check the vision of the other
-img_pie: Covering one eye and then the other helps to work out which eye has lost vision and to describe it in A&E.
+img_pie: Checking what you see with each eye separately helps you describe it in A&E, without delaying care.
 health: si
 grupo: Eye emergencies
 rel: sintomas/perdida-subita-de-vision, enfermedades/oclusion-de-la-arteria-central-de-la-retina, enfermedades/arteritis-de-celulas-gigantes-y-el-ojo, enfermedades/desprendimiento-de-retina-regmatogeno, enfermedades/ictus-y-vision, urgencias/urgencias-oculares-cuando-ir-ya
@@ -11,7 +11,7 @@ rel: sintomas/perdida-subita-de-vision, enfermedades/oclusion-de-la-arteria-cent
 **In brief**
 
 - **What it is:** Loss of vision that comes on **over seconds, minutes or hours**, in one or both eyes, complete or partial (a patch, a shadow, half the picture), with or without pain, and which may persist or recover on its own. Causes include **stroke of the retina** (central retinal artery occlusion), **giant cell arteritis**, **retinal detachment**, **ischaemic optic neuropathy** and **stroke of the brain**.
-- **What to do now:** Note the time, cover one eye and then the other to find out which one is affected, and **get medical help immediately**. If the loss is **sudden, painless and in one eye**, or comes with weakness, clumsiness, difficulty speaking or a drooping face, **call 112 (in Europe, or your local emergency number)**: it is treated like a stroke.
+- **What to do now:** Note the time, and **get medical help immediately**. If the loss is **sudden, painless and in one eye**, or comes with weakness, clumsiness, difficulty speaking or a drooping face, **call 112 (in Europe, or your local emergency number)**: it is treated like a stroke.
 - **What not to do:** Do not wait to see whether it passes, do not book an appointment for a few days' time, do not drive yourself to hospital, do not put in eye drops or press on the eye on your own, and do not dismiss it because "it has already come back".
 - **When to go to A&E or call 112:** **Always the same day**, by the fastest route. Call **112** if there are neurological symptoms, if it happened in the last few hours without pain, or if you are over 50 with a new headache, pain on chewing or a tender scalp.
 
@@ -20,11 +20,11 @@ rel: sintomas/perdida-subita-de-vision, enfermedades/oclusion-de-la-arteria-cent
 The retina is brain tissue and copes very badly without blood supply: **time is retina**. These steps apply even if you do not know what is happening:
 
 1. **Write down the time** it started (or the last time you saw normally). In hospital this is the piece of information that drives most decisions.
-2. **Cover one eye and then the other.** If the loss disappears when one eye is covered, the problem is in that eye; if it persists whichever eye you use, it may be in the brain (for example, loss of the right or left half of the visual field in both eyes).
+2. **Check what you see with each eye separately** and describe it at the emergency department, without delaying care to run checks.
 3. **Look for other stroke symptoms** using the face, arm and speech rule: a drooping mouth, weakness or tingling of an arm or leg, slurred or confused speech, severe dizziness with unsteadiness. If any of these appears, **call 112** and say "possible stroke".
 4. **If the loss is sudden, painless and in one eye**, even with no other symptoms, **call 112 or go straight to a hospital emergency department** (ideally one with a stroke unit and on-call ophthalmology). The American Heart Association recommends treating central retinal artery occlusion as an **acute stroke** (Mac Grory, *Stroke*, 2021).
 5. **If you are over 50** and in the preceding weeks have had a **new headache, pain when combing your hair, jaw pain on chewing, low-grade fever, tiredness or weight loss**, say so as soon as you arrive: [giant cell arteritis](../../enfermedades/arteritis-de-celulas-gigantes-y-el-ojo/) must be ruled out, as it can blind the other eye within days.
-6. **If you saw flashes, a shower of black dots and then a shadow or curtain** spreading across, go to eye casualty **the same day**: this is the typical sequence of a retinal detachment.
+6. **If you saw flashes, a shower of black dots and then a shadow or curtain** spreading across, go to eye casualty **immediately**: this is the typical sequence of a retinal detachment.
 7. **If the eye is red, very painful and you see haloes**, perhaps with nausea or vomiting, go to A&E **immediately**: it may be [acute angle closure](../../enfermedades/glaucoma-agudo-de-angulo-cerrado/) (see also [painful red eye with loss of vision](../ojo-rojo-doloroso-con-perdida-de-vision/)).
 8. **Take with you** your list of medicines and, if you have them, previous eye reports.
 
@@ -97,7 +97,7 @@ Describing the loss accurately is very helpful:
 | Loss for seconds to minutes that recovers, one eye | Amaurosis fugax (retinal TIA) | Same day: stroke work-up |
 | Over 50, headache, jaw claudication, raised ESR/CRP | Giant cell arteritis | Immediate: steroids without waiting for biopsy |
 | On waking, upper or lower field defect, swollen disc | Non-arteritic ischaemic optic neuropathy | Same day (rule out arteritis) |
-| Flashes, floaters, curtain | Retinal detachment | Same day |
+| Flashes, floaters, curtain | Retinal detachment | Immediately |
 | Shower of dots or "smoke", diabetes | Vitreous haemorrhage | Same day |
 | Young, pain on eye movement, washed-out colours | Optic neuritis | Urgent, 24-48 h |
 | Red eye, pain, haloes, nausea | Acute angle closure | Immediate |
@@ -122,12 +122,12 @@ The role of the **GP and practice nurse** is **not to delay**: recognise the eme
 | Sudden painless loss in one eye within the last few hours, or with neurological symptoms | **112 / stroke call**, hospital with a stroke unit and ophthalmology |
 | Suspected giant cell arteritis | **Urgent, same day** (ophthalmology and rheumatology according to local pathway), with steroids without delay |
 | Amaurosis fugax that has resolved | **Same day**: hospital emergency department or rapid-access TIA clinic |
-| Curtain, shadow, flashes with new floaters | **Eye casualty the same day** |
+| Curtain, shadow, flashes with new floaters | **Eye casualty immediately** |
 | Painful red eye with blurred vision | **Eye casualty immediately** |
 | Progressive central vision loss over days, young, pain on eye movement | **Urgent** within 24-48 hours |
 | Blurred vision for weeks, no pain or other symptoms | Routine (ophthalmology or optometrist as appropriate) |
 
-The **optometrist**, often the first to see these patients, should recognise the warning signs and **refer immediately** to A&E with a note of the visual acuity, rather than carrying out a sight test and booking another appointment. **Nurses** help with triage (time of onset, visual acuity, stroke scale) and with education on risk factors. General criteria are in [referral criteria in ophthalmology](../../guias/oftalmologia-en-atencion-primaria-criterios-de-derivacion/). In the UK, the Royal College of Ophthalmologists and the College of Optometrists both treat sudden vision loss as an emergency for same-day assessment.
+The **optometrist**, often the first to see these patients, should recognise the warning signs and **refer immediately** to A&E with a note of the visual acuity, rather than carrying out a sight test and booking another appointment. **Nurses** help with triage (time of onset, visual acuity, stroke scale) and with education on risk factors. General criteria are in [referral criteria in ophthalmology](../../guias/oftalmologia-en-atencion-primaria-criterios-de-derivacion/). In the UK, the Royal College of Ophthalmologists and the College of Optometrists both treat sudden vision loss as an emergency for immediate assessment.
 
 **Important**: what **not** to do: reassure because "the eye is white and does not hurt", book an appointment in days, send someone with amaurosis fugax home without investigation, apply anaesthetic or steroid drops, or delay steroids when arteritis is reasonably suspected while waiting for a biopsy.
 

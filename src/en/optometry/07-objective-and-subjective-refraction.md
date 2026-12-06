@@ -129,7 +129,7 @@ In primary care it is enough to measure each eye's acuity with and without glass
 
 | Situation | What to do |
 |---|---|
-| **Sudden** loss of vision, curtain, flashes, severe pain or red eye with blurred vision | **Same-day eye casualty** |
+| **Sudden** loss of vision, curtain, flashes, severe pain or red eye with blurred vision | **Immediate eye casualty** |
 | Vision that **does not improve** with pinhole or current glasses | Ophthalmology, soon |
 | Rapid change of prescription in an adult (especially older or with diabetes) | Ophthalmology, routine or soon depending on acuity |
 | Distorted vision (wavy lines) | Ophthalmology soon; urgent if recent |

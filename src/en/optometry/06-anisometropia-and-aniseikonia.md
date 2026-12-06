@@ -99,7 +99,7 @@ By origin, anisometropia may be **axial** (one eye longer than the other, the mo
 
 | Situation | Referral |
 |---|---|
-| Sudden loss of vision in one eye | **Urgent, same day** |
+| Sudden loss of vision in one eye | **Immediate, do not wait** |
 | Absent, white or asymmetric red reflex in a baby | Soon, within days (urgent if there is a white pupil) |
 | Child with different acuity between the eyes or anisometropia at screening | Soon, to a paediatric ophthalmologist or orthoptist |
 | Adult with a distorted or larger image in one eye | Soon (possible macular cause) |
@@ -111,7 +111,7 @@ By origin, anisometropia may be **axial** (one eye longer than the other, the mo
 
 Children with anisometropia have their prescription and the acuity of each eye checked every few months while amblyopia is being treated and then at least yearly, because amblyopia can recur. The outlook is better the **earlier** it is found, the smaller the difference and the better the adherence. In adults, optical aniseikonia usually resolves with contact lenses or suitable spectacle design.
 
-**Warning signs**: seek help **the same day** if you suddenly lose vision in one eye, see a curtain or shadow, or notice flashes with many new floaters. In a baby, seek advice promptly if a pupil looks white or an eye turns.
+**Warning signs**: seek help **immediately** if you suddenly lose vision in one eye, see a curtain or shadow, or notice flashes with many new floaters. In a baby, seek advice promptly if a pupil looks white or an eye turns.
 
 ## Myths and facts
 

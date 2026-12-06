@@ -151,7 +151,7 @@ The GP and practice nurse often see the first attack: they take the history, mea
 
 The outlook is **good**: for most people, attacks become less frequent with lubrication and night-time measures, and those who keep having them usually improve with a procedure. Some relapse years later, especially if they have basement membrane dystrophy. Vision is almost never permanently affected, apart from complications (infection, central scarring). The ophthalmologist reviews after each procedure and, with a bandage lens, within a few days.
 
-**Warning signs**: go to eye casualty or A&E **the same day** if the **pain does not improve** within a few hours or gets worse, **your vision drops**, there is **discharge** or a **white spot** on the cornea, or you wear a **contact lens** and the eye becomes red and painful. If you notice a **sudden loss of vision**, a curtain or many new floaters, see [eye emergencies: when to go now](../../urgencias/urgencias-oculares-cuando-ir-ya/).
+**Warning signs**: go to eye casualty or A&E **immediately** if the **pain does not improve** within a few hours or gets worse, **your vision drops**, there is **discharge** or a **white spot** on the cornea, or you wear a **contact lens** and the eye becomes red and painful. If you notice a **sudden loss of vision**, a curtain or many new floaters, see [eye emergencies: when to go now](../../urgencias/urgencias-oculares-cuando-ir-ya/).
 
 ## Myths and facts
 

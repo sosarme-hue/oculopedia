@@ -46,7 +46,7 @@ Describing it well is very helpful:
 | **Acute sinusitis** | Facial and frontal pain, blocked nose, worse on bending | May spread to the orbit ([orbital cellulitis](../../enfermedades/celulitis-orbitaria/)) | Urgent if the eyelid is swollen and painful, the eye does not move well or there is fever |
 | **Cluster headache** | Excruciating pain around one eye, 15-180 min, with watering, red eye, blocked nose, drooping eyelid and small pupil | Mimics an eye problem | Prompt neurological assessment |
 | **Medication-overuse headache** | Near-daily headache in someone taking painkillers on more than 10-15 days a month | None | Routine |
-| **Giant cell arteritis** | Over 50; temple pain, tender scalp, jaw pain on chewing, tiredness, fever | Sudden loss of vision from ischaemic optic neuropathy, sometimes in both eyes; double vision | **Same-day emergency** |
+| **Giant cell arteritis** | Over 50; temple pain, tender scalp, jaw pain on chewing, tiredness, fever | Sudden loss of vision from ischaemic optic neuropathy, sometimes in both eyes; double vision | **Immediate emergency** |
 | **Acute angle-closure glaucoma** | Severe eye and brow pain, nausea and vomiting, blurred vision with haloes | Red eye, hazy cornea, fixed mid-dilated pupil, hard eye | **Same-day emergency** |
 | **Idiopathic intracranial hypertension** and other causes of papilloedema | Gradually worsening headache, worse lying down, pulsatile tinnitus, seconds-long greying of vision | Papilloedema, double vision (sixth nerve), field loss | Urgent; emergency if vision is being lost |
 | **Optic neuritis** | Young adult; pain on eye movement; blurred vision and washed-out colours in one eye | Relative afferent pupillary defect | Urgent (days) |

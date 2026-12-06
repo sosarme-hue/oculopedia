@@ -160,7 +160,7 @@ The disease cannot be prevented, but its consequences can: **early diagnosis**, 
 - With early and adequate treatment, **most** people regain **good vision**; worse outcomes are linked to delayed treatment, chronic recurrent disease, cataract, glaucoma and new vessels.
 - **Depigmentation** of skin and hair may persist.
 
-**Act immediately**: if you notice **loss of vision in both eyes**, a **shadow or curtain**, a **red eye with severe pain and blurred vision**, or a **severe headache with fever and neck stiffness**, go the same day or call 112 in Europe, or your local emergency number.
+**Act immediately**: if you notice **loss of vision in both eyes**, a **shadow or curtain**, a **red eye with severe pain and blurred vision**, or a **severe headache with fever and neck stiffness**, go immediately or call 112 in Europe, or your local emergency number.
 
 ## Myths and facts
 

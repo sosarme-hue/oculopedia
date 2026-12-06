@@ -14,7 +14,7 @@ rel: tratamientos/trasplante-de-cornea, pruebas/paquimetria, pruebas/topografia-
 - **How common it is:** A meta-analysis estimated a prevalence of **7.3%** in adults (Aiello, *Journal of Ophthalmology*, 2022), around 300 million people over 30 in 2020; it is two to three times more common in women and the most frequent reason for endothelial transplantation.
 - **Symptoms or how it is found:** **Blurred vision on waking** that improves during the day, **halos** and **glare**; in advanced stages, pain from blisters on the cornea. It is seen on the slit lamp and measured with specular microscopy, pachymetry and corneal tomography.
 - **Treatment and follow-up:** In early stages, hypertonic drops or ointment and simple measures; when vision deteriorates, **endothelial transplantation** (DMEK or DSAEK), with very good results. Regular reviews with the ophthalmologist.
-- **When to get help:** See your optometrist or GP if you have morning blur, halos or glare; seek same-day care for severe pain, a red eye or sudden loss of vision, especially after eye surgery.
+- **When to get help:** See your optometrist or GP if you have morning blur, halos or glare; seek immediate care for severe pain, a red eye or sudden loss of vision, especially after eye surgery.
 
 ## What it is
 
@@ -118,7 +118,7 @@ GPs and optometrists suspect the disease with **morning blur, halos or glare** i
 
 | Situation | Referral |
 |---|---|
-| Severe pain, red eye or sudden loss of vision, especially after a transplant or recent surgery | **Urgent (same day)** |
+| Severe pain, red eye or sudden loss of vision, especially after a transplant or recent surgery | **Immediate (do not wait)** |
 | Blurred vision not corrected by glasses, with progressive halos or glare | **Soon** |
 | Guttae found at a check-up, no symptoms | **Routine**, for assessment and follow-up |
 | Person with Fuchs about to have cataract surgery | Endothelial assessment **before** surgery |
@@ -141,7 +141,7 @@ The disease progresses slowly and **many people never need surgery**. When a tra
 
 ## Warning signs
 
-**Act immediately** and seek same-day care if you have **severe eye pain**, **a red eye**, **sudden loss of vision** or **marked light sensitivity**, especially if you have recently had cataract surgery or a corneal transplant. See [urgent complications after eye surgery](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
+**Act immediately** and seek immediate care if you have **severe eye pain**, **a red eye**, **sudden loss of vision** or **marked light sensitivity**, especially if you have recently had cataract surgery or a corneal transplant. See [urgent complications after eye surgery](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
 
 ## Myths and facts
 

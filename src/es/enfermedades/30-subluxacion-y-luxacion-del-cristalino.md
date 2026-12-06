@@ -133,7 +133,7 @@ El médico de familia y el pediatra pueden sospecharla en un niño o un joven co
 | Situación | Derivación |
 |---|---|
 | Dolor intenso, ojo rojo, visión muy baja, náuseas o cristalino visible delante del iris | **Urgente (el mismo día)** |
-| Pérdida brusca de visión, cortina o sombra, destellos nuevos | **Urgente (el mismo día)** |
+| Pérdida brusca de visión, cortina o sombra, destellos nuevos | **Inmediata (sin esperar)** |
 | Niño con sospecha de ectopia del cristalino o ambliopía | **Preferente** |
 | Ectopia confirmada sin estudio cardiológico ni metabólico | **Preferente** a cardiología y genética |
 | Subluxación estable conocida | Revisiones programadas |
@@ -154,7 +154,7 @@ Con un diagnóstico precoz y el tratamiento adecuado, muchas personas alcanzan u
 
 ## Señales de alarma
 
-**Acude a urgencias** el mismo día (o llama al **112**) si aparecen **dolor ocular intenso con ojo rojo y visión borrosa**, náuseas o vómitos con dolor ocular, **pérdida brusca de visión**, una **cortina o sombra**, o muchas moscas volantes nuevas con destellos. En una persona con Marfan, un **dolor torácico o de espalda brusco e intenso** obliga a llamar al 112.
+**Acude a urgencias** de inmediato (o llama al **112**) si aparecen **dolor ocular intenso con ojo rojo y visión borrosa**, náuseas o vómitos con dolor ocular, **pérdida brusca de visión**, una **cortina o sombra**, o muchas moscas volantes nuevas con destellos. En una persona con Marfan, un **dolor torácico o de espalda brusco e intenso** obliga a llamar al 112.
 
 ## Mitos y realidades
 

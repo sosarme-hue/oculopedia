@@ -14,7 +14,7 @@ rel: enfermedades/arteritis-de-celulas-gigantes-y-el-ojo, sintomas/perdida-subit
 - **Cuánto afecta:** Es la neuropatía óptica aguda más frecuente a partir de los 50 años: entre **2,3 y 10,2 casos por 100.000 personas mayores de 50 años y año** en los estudios poblacionales de Estados Unidos (Johnson y Arnold, 1994; Hattenhauer y colaboradores, 1997).
 - **Síntomas o cómo se detecta:** **Pérdida de visión brusca e indolora en un ojo**, a menudo al despertar, con frecuencia en la **mitad inferior o superior** del campo visual. En el fondo de ojo, el nervio aparece **hinchado**.
 - **Tratamiento y seguimiento:** En la forma no arterítica **no hay ningún tratamiento de eficacia demostrada**; se controlan los factores de riesgo vascular, la apnea del sueño y los fármacos implicados. La forma arterítica exige **corticoides a dosis altas de inmediato**.
-- **Cuándo consultar o ir a urgencias:** **Toda pérdida brusca de visión es una urgencia del mismo día**. Si además hay dolor de cabeza nuevo, dolor al masticar, sensibilidad en el cuero cabelludo o malestar general en una persona mayor de 50 años, acude a urgencias **sin esperar**.
+- **Cuándo consultar o ir a urgencias:** **Toda pérdida brusca de visión es una urgencia dde inmediato**. Si además hay dolor de cabeza nuevo, dolor al masticar, sensibilidad en el cuero cabelludo o malestar general en una persona mayor de 50 años, acude a urgencias **sin esperar**.
 
 ## Qué es
 
@@ -63,7 +63,7 @@ En la NOIA-NA, la teoría más aceptada es que, en una papila con poco espacio (
 - En una parte de los casos la visión **empeora durante días o semanas** (forma progresiva) antes de estabilizarse.
 - En la **forma arterítica** la pérdida suele ser **muy intensa** (a veces solo se perciben movimientos de la mano o luz) y puede ir precedida de episodios de **visión borrosa transitoria** (amaurosis fugaz) o de visión doble. Se acompaña de **dolor de cabeza nuevo**, dolor de la mandíbula al masticar, sensibilidad del cuero cabelludo, cansancio, pérdida de peso, fiebre o dolores de hombros y caderas.
 
-**Acude a urgencias**: una **pérdida brusca de visión**, aunque sea parcial y sin dolor, debe valorarse **el mismo día**. Si tienes más de 50 años y además dolor de cabeza nuevo, dolor al masticar o malestar general, di en urgencias que sospechas una **arteritis de la temporal**: el tratamiento no puede esperar.
+**Acude a urgencias**: una **pérdida brusca de visión**, aunque sea parcial y sin dolor, debe valorarse **de inmediato**. Si tienes más de 50 años y además dolor de cabeza nuevo, dolor al masticar o malestar general, di en urgencias que sospechas una **arteritis de la temporal**: el tratamiento no puede esperar.
 
 ## Diagnóstico
 
@@ -124,7 +124,7 @@ En el centro de salud se puede **medir la agudeza visual** con optotipo y esteno
 
 | Situación | Actuación |
 |---|---|
-| Pérdida brusca de visión en un ojo, con o sin dolor | **Urgente (el mismo día)** a oftalmología |
+| Pérdida brusca de visión en un ojo, con o sin dolor | **Inmediata (sin esperar)** a oftalmología |
 | Pérdida de visión + más de 50 años + cefalea nueva, claudicación mandibular, cuero cabelludo doloroso, polimialgia o VSG/PCR altas | **Urgente (el mismo día)**; valorar iniciar corticoides según el protocolo local y avisar a oftalmología y reumatología |
 | Persona con NOIA-NA ya diagnosticada | Seguimiento en primaria de los **factores de riesgo vascular**, cribado de **apnea del sueño**, revisión de fármacos |
 | Pérdida de visión nueva en el **otro ojo** | **Urgente (el mismo día)** |
@@ -132,7 +132,7 @@ En el centro de salud se puede **medir la agudeza visual** con optotipo y esteno
 
 Consulta también la guía de [criterios de derivación en oftalmología](../../guias/oftalmologia-en-atencion-primaria-criterios-de-derivacion/).
 
-**El papel del óptico-optometrista**: puede atender a alguien que acude «porque ve peor» creyendo que necesita gafas nuevas, o ver una papila hinchada en una revisión. Ante una pérdida brusca, un defecto de campo o un edema de papila debe **derivar el mismo día**, no cambiar la graduación. Después, ayuda con ayudas ópticas e iluminación. Ver [optometría y derivación al oftalmólogo](../../optometria/optometria-en-atencion-primaria-y-derivacion-al-oftalmologo/).
+**El papel del óptico-optometrista**: puede atender a alguien que acude «porque ve peor» creyendo que necesita gafas nuevas, o ver una papila hinchada en una revisión. Ante una pérdida brusca, un defecto de campo o un edema de papila debe **derivar de inmediato**, no cambiar la graduación. Después, ayuda con ayudas ópticas e iluminación. Ver [optometría y derivación al oftalmólogo](../../optometria/optometria-en-atencion-primaria-y-derivacion-al-oftalmologo/).
 
 **El papel de enfermería**: educación y control de los factores de riesgo, apoyo con la CPAP y el abandono del tabaco, y enseñar los síntomas de alarma.
 

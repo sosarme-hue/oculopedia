@@ -152,7 +152,7 @@ No hay forma conocida de prevenir la sarcoidosis, pero sí sus secuelas oculares
 - Con el tratamiento actual, la **mayoría conserva buena visión**; el edema macular, el glaucoma y la catarata son las principales amenazas.
 - Las revisiones incluyen **agudeza visual, presión intraocular, OCT** y, según el caso, angiografía, además del seguimiento de la enfermedad pulmonar y sistémica.
 
-**Señales de alarma**: consulta **el mismo día** si tienes un **ojo rojo con dolor intenso y visión borrosa**, una **pérdida brusca de visión**, una **sombra o cortina** en el campo visual, **muchas moscas nuevas con destellos** o **visión doble brusca**. En una emergencia, llama al **112**.
+**Señales de alarma**: consulta **de inmediato** si tienes un **ojo rojo con dolor intenso y visión borrosa**, una **pérdida brusca de visión**, una **sombra o cortina** en el campo visual, **muchas moscas nuevas con destellos** o **visión doble brusca**. En una emergencia, llama al **112**.
 
 ## Mitos y realidades
 

@@ -156,7 +156,7 @@ See also the [ophthalmology referral criteria for primary care](../../guias/ofta
 - After a transplant for herpes, the risk of recurrence and rejection is high, so antiviral prophylaxis is continued.
 - Most people keep good vision with proper treatment and prevention of recurrences.
 
-**Warning signs**: seek **same-day** care if the red eye with blurred vision comes back, if pain or photophobia increase during treatment, if you see a **white spot** on the cornea or if you notice **sudden loss of vision**. See [painful red eye with loss of vision](../../urgencias/ojo-rojo-doloroso-con-perdida-de-vision/).
+**Warning signs**: seek **immediate** care if the red eye with blurred vision comes back, if pain or photophobia increase during treatment, if you see a **white spot** on the cornea or if you notice **sudden loss of vision**. See [painful red eye with loss of vision](../../urgencias/ojo-rojo-doloroso-con-perdida-de-vision/).
 
 ## Myths and facts
 

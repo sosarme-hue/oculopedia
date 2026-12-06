@@ -85,7 +85,7 @@ A sudden loss of accommodation calls for a search for the cause:
 - **Blunt eye injury**, damaging the iris sphincter or ciliary body.
 - **General diseases**: diabetes, botulism, diphtheria (now rare in Europe), Guillain-Barré syndrome and its Miller Fisher variant.
 
-**Warning signs:** sudden loss of focus with a **dilated pupil** in one eye, a **droopy eyelid**, **double vision** or **severe headache**; or difficulty focusing with **weakness in swallowing or speaking**. These need **urgent same-day** assessment; call **112 in Europe, or your local emergency number (999 in the UK)**, if there is difficulty breathing or rapid worsening. See [unequal pupils](../../sintomas/pupilas-de-distinto-tamano/).
+**Warning signs:** sudden loss of focus with a **dilated pupil** in one eye, a **droopy eyelid**, **double vision** or **severe headache**; or difficulty focusing with **weakness in swallowing or speaking**. These need **urgent immediate** assessment; call **112 in Europe, or your local emergency number (999 in the UK)**, if there is difficulty breathing or rapid worsening. See [unequal pupils](../../sintomas/pupilas-de-distinto-tamano/).
 
 ## Links with other problems
 

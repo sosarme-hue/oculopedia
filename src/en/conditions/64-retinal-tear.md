@@ -14,7 +14,7 @@ rel: enfermedades/desprendimiento-de-vitreo-posterior, sintomas/moscas-volantes-
 - **How common it is:** About **14%** of people seen by an ophthalmologist for sudden-onset flashes or floaters have a tear (Hollands meta-analysis, *JAMA*, 2009). Without treatment, a substantial share of symptomatic tears go on to retinal detachment.
 - **Symptoms or how it is found:** Flashes of light, a shower of black dots or a new "cobweb", sometimes blurred vision. It can only be diagnosed by examining the retina right out to the periphery with the pupil dilated.
 - **Treatment and follow-up:** The ophthalmologist seals the tear with **laser** or **cryotherapy** in clinic, in a few minutes. Check-ups are needed over the following weeks, because new breaks can appear.
-- **When to get help:** **The same day** if you notice new flashes or floaters, especially many of them, or a shadow or curtain across your vision.
+- **When to get help:** **Immediately** if you notice new flashes or floaters, especially many of them, or a shadow or curtain across your vision.
 
 ## What it is
 
@@ -65,7 +65,7 @@ The tear itself does not hurt. The symptoms are those of the vitreous detachment
 
 Many peripheral tears cause no symptoms at all and are found at a routine eye examination.
 
-**Warning signs**: go **the same day** to an emergency service with an ophthalmologist (eye casualty) if you have new flashes or floaters, a shower of black dots, loss of vision or a shadow or curtain in your field of vision. See [floaters and flashes](../../sintomas/moscas-volantes-y-destellos/) and [sudden loss of vision](../../sintomas/perdida-subita-de-vision/).
+**Warning signs**: go **immediately** to an emergency service with an ophthalmologist (eye casualty) if you have new flashes or floaters, a shower of black dots, loss of vision or a shadow or curtain in your field of vision. See [floaters and flashes](../../sintomas/moscas-volantes-y-destellos/) and [sudden loss of vision](../../sintomas/perdida-subita-de-vision/).
 
 ## Diagnosis
 
@@ -168,7 +168,7 @@ After laser or cryotherapy, the AAO guideline advises dilated examinations in th
 
 The **outlook is very good**: a tear treated in time rarely affects vision, and floaters usually become less bothersome over weeks or months. The risk of detachment does not vanish completely, so it is important to **know the warning symptoms for life**.
 
-**Important**: after treatment, come back **the same day** if you get new intense flashes, a shower of dots or a shadow or curtain. Do not wait for your scheduled appointment.
+**Important**: after treatment, come back **immediately** if you get new intense flashes, a shower of dots or a shadow or curtain. Do not wait for your scheduled appointment.
 
 ## Myths and facts
 

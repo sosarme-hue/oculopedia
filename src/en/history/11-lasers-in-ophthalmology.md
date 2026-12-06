@@ -108,7 +108,7 @@ The laser remains an everyday tool: photocoagulation of tears and diabetic retin
 
 In primary care and optometric practice, remember that people with diabetes should attend diabetic eye screening even if they see well, that someone with previous retinal laser may have a reduced visual field, and that one should **never** look into a laser pointer or at the sun.
 
-**Act immediately:** go to eye casualty the same day with **flashes and many new floaters**, a **curtain or shadow** across the vision, or **sudden loss of vision**: a retinal tear treated promptly with laser can prevent a detachment.
+**Act immediately:** go to eye casualty immediately with **flashes and many new floaters**, a **curtain or shadow** across the vision, or **sudden loss of vision**: a retinal tear treated promptly with laser can prevent a detachment.
 
 ## Sources
 

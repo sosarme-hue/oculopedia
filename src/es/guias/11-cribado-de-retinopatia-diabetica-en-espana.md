@@ -72,7 +72,7 @@ Las cifras exactas varían según el programa. La ADA (2025) acepta intervalos d
 | Imagen no valorable (catarata, pupila pequeña) | Revisión con dilatación u oftalmología |
 | Otros hallazgos (nevus, sospecha de glaucoma o de DMAE) | Según el hallazgo |
 
-**Señales de alarma**: la persona con diabetes que nota **pérdida brusca de visión, una cortina o muchas moscas volantes nuevas** debe acudir a urgencias el mismo día, aunque tenga una retinografía reciente normal (ver [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/)).
+**Señales de alarma**: la persona con diabetes que nota **pérdida brusca de visión, una cortina o muchas moscas volantes nuevas** debe acudir a urgencias de inmediato, aunque tenga una retinografía reciente normal (ver [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/)).
 
 ## Rendimiento y limitaciones
 

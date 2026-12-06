@@ -14,7 +14,7 @@ rel: optometria/miopia, optometria/miopia-infantil-y-su-control, pruebas/tomogra
 - **Cuánto afecta:** El estudio de Holden y colaboradores (*Ophthalmology*, 2016) calculó que en **2050** habrá unos **938 millones** de personas con miopía alta (9,8 % de la población mundial). La maculopatía miópica causaba discapacidad visual a unos **10 millones** de personas en 2015 (Fricke, *Br J Ophthalmol*, 2018).
 - **Síntomas o cómo se detecta:** Visión que se deforma (líneas torcidas), una mancha central nueva o una pérdida de visión que no mejora cambiando las gafas. Se diagnostica con fondo de ojo dilatado, **OCT** y, si se sospecha un vaso anómalo, angio-OCT o angiografía.
 - **Tratamiento y seguimiento:** Las gafas o lentillas corrigen la graduación, pero no protegen la retina. La **neovascularización miópica** se trata con **inyecciones intravítreas anti-VEGF**; la tracción macular y el agujero, con **vitrectomía**. La atrofia no tiene tratamiento curativo. Revisión con fondo de ojo periódica de por vida.
-- **Cuándo consultar o ir a urgencias:** En el mismo día si notas **deformación brusca de las líneas**, una **mancha central**, **destellos con muchas moscas nuevas** o una **cortina o sombra** en el campo visual.
+- **Cuándo consultar o ir a urgencias:** En de inmediato si notas **deformación brusca de las líneas**, una **mancha central**, **destellos con muchas moscas nuevas** o una **cortina o sombra** en el campo visual.
 
 ## Qué es
 
@@ -154,7 +154,7 @@ Las personas con miopía alta necesitan **fondo de ojo dilatado de forma periód
 
 ## Señales de alarma
 
-**Acude a urgencias** el mismo día si eres miope alto y notas: deformación brusca de las líneas rectas, una **mancha oscura central** nueva, **destellos con una lluvia de moscas volantes**, una **cortina o sombra** que avanza o una **pérdida brusca de visión**.
+**Acude a urgencias** de inmediato si eres miope alto y notas: deformación brusca de las líneas rectas, una **mancha oscura central** nueva, **destellos con una lluvia de moscas volantes**, una **cortina o sombra** que avanza o una **pérdida brusca de visión**.
 
 ## Mitos y realidades
 

@@ -14,7 +14,7 @@ rel: enfermedades/degeneracion-macular-asociada-a-la-edad, enfermedades/demencia
 - **Cuánto afecta:** Una revisión sistemática de 2022 estimó que lo presenta alrededor de **1 de cada 5 personas con baja visión** (19,7 %); otra, de 2020, el **15,8 %** de las personas con DMAE, con cifras más altas en los centros de rehabilitación visual. Está muy infradiagnosticado porque muchas personas **no lo cuentan** por miedo a que las tomen por locas.
 - **Síntomas o cómo se detecta:** Dibujos geométricos (rejillas, ladrillos, encajes), caras, personas con trajes antiguos, animales, flores, edificios o paisajes, a menudo muy nítidos y en color, **mudos**, que aparecen y desaparecen solos. Se diagnostica con una buena entrevista y una exploración ocular y, si hay dudas, neurológica.
 - **Tratamiento y seguimiento:** **Explicar** qué es y que no es una demencia (lo que más alivia), tratar la causa ocular si se puede, rehabilitación visual, cambios de luz y técnicas sencillas como **mover los ojos de un lado a otro**. Los fármacos se reservan para casos raros y muy angustiantes.
-- **Cuándo consultar o ir a urgencias:** Consulta pronto si empiezas a ver cosas que no están. Ve **el mismo día** si coinciden con **pérdida brusca de visión**, **confusión**, **fiebre**, **dolor de cabeza intenso**, **debilidad** o dificultad para hablar, o si crees que son reales.
+- **Cuándo consultar o ir a urgencias:** Consulta pronto si empiezas a ver cosas que no están. Ve **de inmediato** si coinciden con **pérdida brusca de visión**, **confusión**, **fiebre**, **dolor de cabeza intenso**, **debilidad** o dificultad para hablar, o si crees que son reales.
 
 ## Qué es
 
@@ -122,7 +122,7 @@ El médico y la enfermera de familia pueden **preguntar activamente** a las pers
 | Situación | Derivación |
 |---|---|
 | Alucinaciones con confusión, fiebre o empeoramiento brusco del estado general | **Urgente (el mismo día)** a urgencias médicas |
-| Alucinaciones con pérdida brusca de visión, dolor de cabeza intenso o signos neurológicos | **Urgente (el mismo día)** |
+| Alucinaciones con pérdida brusca de visión, dolor de cabeza intenso o signos neurológicos | **Inmediata (sin esperar)** |
 | Alucinaciones nuevas en persona con mala visión ya conocida, sin otros datos | **Preferente**: oftalmología para revisar la causa ocular |
 | Alucinaciones sin pérdida de visión que las explique, o con dudas cognitivas | **Preferente** a neurología o psicogeriatría |
 | Imágenes conocidas y bien toleradas | **Normal**: seguimiento y apoyo; baja visión |
@@ -141,7 +141,7 @@ No se puede prevenir siempre, pero sí reducir su impacto: **detectar y tratar a
 
 En muchas personas las imágenes se vuelven **menos frecuentes con los meses**, sobre todo si la visión se estabiliza; en otras persisten años o vuelven si la vista empeora. Conviene un seguimiento con el oftalmólogo por la enfermedad de base y con el equipo de primaria para valorar el bienestar emocional.
 
-**Señales de alarma**: acude **el mismo día** si las alucinaciones aparecen con **confusión**, **fiebre**, **pérdida brusca de visión**, **dolor de cabeza intenso**, **debilidad, hormigueo o dificultad para hablar**, si **oyes voces** o si **dejas de saber que no son reales**. Llama al **112** si hay signos de ictus.
+**Señales de alarma**: acude **de inmediato** si las alucinaciones aparecen con **confusión**, **fiebre**, **pérdida brusca de visión**, **dolor de cabeza intenso**, **debilidad, hormigueo o dificultad para hablar**, si **oyes voces** o si **dejas de saber que no son reales**. Llama al **112** si hay signos de ictus.
 
 ## Mitos y realidades
 

@@ -14,7 +14,7 @@ rel: enfermedades/retinosis-pigmentaria, pruebas/pruebas-geneticas-en-oftalmolog
 - **Cuánto afecta:** En conjunto, las distrofias hereditarias de retina afectan aproximadamente a 1 de cada 3.000-4.000 personas; la ACL, a unos 2-3 de cada 100.000 recién nacidos (den Hollander y colaboradores, *Prog Retin Eye Res*, 2008). En Inglaterra y Gales son la primera causa de certificados de ceguera en edad laboral (Liew y colaboradores, *BMJ Open*, 2014).
 - **Síntomas o cómo se detecta:** En la ACL, un bebé que no fija la mirada, con nistagmo antes de los 6 meses y que se aprieta los ojos. En otras distrofias, ceguera nocturna, pérdida de campo o de visión central. Se confirma con electrorretinograma, OCT y estudio genético.
 - **Tratamiento y seguimiento:** Para la mayoría no hay cura, pero sí rehabilitación de baja visión y consejo genético. Para la distrofia por mutaciones bialélicas en *RPE65* hay una terapia génica aprobada (voretigén neparvovec, EMA 2018).
-- **Cuándo consultar o ir a urgencias:** Consulta pronto si un bebé de más de 2-3 meses no fija la mirada. Urgencias el mismo día ante una pérdida brusca de visión, una cortina o un ojo rojo doloroso.
+- **Cuándo consultar o ir a urgencias:** Consulta pronto si un bebé de más de 2-3 meses no fija la mirada. Urgencias de inmediato ante una pérdida brusca de visión, una cortina o un ojo rojo doloroso.
 
 ## Qué es
 
@@ -140,7 +140,7 @@ El pediatra, el médico de familia y la enfermera detectan las señales en las r
 | Bebé que no fija a partir de los 2-3 meses, nistagmo o signo oculodigital | **Preferente** (pocas semanas) a oftalmología pediátrica |
 | Ceguera nocturna o pérdida de campo en niño o adulto | **Normal-preferente** a oftalmología |
 | Familiar con DHR y deseo de información reproductiva | **Normal** a oftalmología y genética clínica |
-| Pérdida brusca de visión, cortina, ojo rojo doloroso | **Urgente el mismo día** |
+| Pérdida brusca de visión, cortina, ojo rojo doloroso | **Inmediata, sin esperar** |
 
 El **óptico-optometrista** sospecha una DHR ante una agudeza que no mejora con lentes o un campo reducido, deriva al oftalmólogo y después adapta las ayudas de baja visión. **Enfermería** acompaña a la familia y coordina la atención temprana y los recursos sociales.
 

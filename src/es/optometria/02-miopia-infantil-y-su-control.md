@@ -11,7 +11,7 @@ rel: optometria/miopia, farmacos/atropina-en-baja-dosis-para-la-miopia, optometr
 **En resumen**
 
 - **Qué es:** La [miopía](../miopia/) que aparece en la infancia, habitualmente entre los 6 y los 12 años, porque el ojo crece en longitud más de la cuenta. Cuanto antes empieza, más deprisa avanza y más alta suele terminar.
-- **Por qué importa:** Cada dioptría de más aumenta el riesgo, años después, de [maculopatía miópica](../../enfermedades/miopia-magna-y-maculopatia-miopica/), desprendimiento de retina, glaucoma y catarata. Frenar la miopía en la infancia reduce ese riesgo para toda la vida.
+- **Por qué importa:** Cada dioptría de más aumenta el riesgo, años después, de [maculopatía miópica](../../enfermedades/miopia-magna-y-maculopatia-miopica/), desprendimiento de retina, glaucoma y catarata. Por eso se espera que frenar la miopía en la infancia reduzca ese riesgo, aunque ningún ensayo ha seguido todavía a los niños tratados durante décadas para demostrarlo directamente.
 - **Qué recomiendan las guías:** Prevenir con **al menos 2 horas diarias al aire libre** y pausas en el trabajo de cerca; corregir la graduación por completo; y, en niños miopes que progresan, ofrecer un **tratamiento de control**: [atropina en baja dosis](../../farmacos/atropina-en-baja-dosis-para-la-miopia/), gafas con lentes de desenfoque periférico, [lentes de contacto de control de miopía](../lentes-de-contacto-para-el-control-de-la-miopia/) u [ortoqueratología](../ortoqueratologia/) (IMI; BCLA CLEAR, 2021).
 - **Cuándo consultar:** Si el niño entorna los ojos, se acerca a la pantalla o no ve la pizarra; si los padres son miopes, con revisiones desde la edad preescolar; y, una vez miope, cada 6-12 meses.
 
@@ -48,7 +48,7 @@ El cambio de estilo de vida, con más escolarización temprana, más tiempo en i
 
 ## Frenar la progresión: opciones con pruebas
 
-El objetivo del **control de la miopía** no es curarla ni «quitar las gafas», sino **ralentizar el alargamiento del ojo** para que el niño termine con menos dioptrías. La eficacia se expresa como porcentaje de reducción frente a gafas monofocales en ensayos de 2-3 años; en la práctica, supone ahorrar del orden de **0,5 a 1 dioptría** a lo largo de la infancia, lo que reduce los riesgos a largo plazo.
+El objetivo del **control de la miopía** no es curarla ni «quitar las gafas», sino **ralentizar el alargamiento del ojo** para que el niño termine con menos dioptrías. La eficacia se expresa como porcentaje de reducción frente a gafas monofocales en ensayos de 2-3 años; en la práctica, supone ahorrar del orden de **0,5 a 1 dioptría** a lo largo de la infancia, lo que, según los modelos basados en estudios de población, debería reducir los riesgos a largo plazo; es una inferencia, no un resultado medido en los ensayos.
 
 | Opción | Principales estudios | Eficacia aproximada | Inconvenientes |
 |---|---|---|---|
@@ -67,6 +67,15 @@ Ideas prácticas:
 - **Medir la longitud axial** con [biometría](../../pruebas/biometria-ocular/) permite seguir el crecimiento del ojo mejor que la graduación sola.
 - **El tratamiento dura años**, en general hasta la adolescencia tardía, y se retira de forma progresiva para limitar el rebote.
 - **Las gafas bifocales o progresivas** tradicionales y la **hipocorrección** tienen un efecto escaso o nulo y no se recomiendan como control de la miopía.
+
+## Qué está demostrado y qué se infiere
+
+| Aspecto | Qué debe quedar claro |
+|---|---|
+| **Resultado anatómico** | Los ensayos miden sobre todo la **longitud axial** y la graduación a 2-3 años (algunos, hasta 5-6). Es el resultado mejor demostrado. |
+| **Resultado funcional** | Ninguna opción mejora la agudeza visual con la corrección puesta; el niño sigue necesitando gafas. Los ensayos recogen además tolerancia, visión de cerca y molestias. |
+| **Evidencia a largo plazo** | Que menos dioptrías en la infancia signifiquen **menos maculopatía, desprendimiento o glaucoma** décadas después se **infiere** de la relación entre miopía y complicaciones en estudios de población (Bullimore y Brennan, 2019); no se ha demostrado aún con seguimiento prolongado de niños tratados, y no todos los tratamientos tienen el mismo grado de evidencia. |
+| **Situación regulatoria** | Depende del país y de la indicación: en la Unión Europea, la atropina al 0,01 % (Ryjunea) está autorizada desde junio de 2025 para niños de 3 a 14 años; las gafas y lentillas de control tienen marcado CE como productos sanitarios. Datos consultados en diciembre de 2026. |
 
 ## Situación en España
 
@@ -90,7 +99,7 @@ Ideas prácticas:
 - **Revisión cada 6 meses** al principio del tratamiento y después cada 6-12 meses, con graduación (cicloplejía si procede) y longitud axial.
 - Se considera que el tratamiento **funciona** si la progresión se ralentiza respecto a lo esperado para la edad; si no, se cambia o se combina.
 - **Cumplimiento**: las gafas o lentillas deben llevarse **todo el día** y la atropina, **cada noche**.
-- **Señales para consultar antes**: ojo rojo y doloroso con lentillas u ortoqueratología (**retirar la lente y consultar el mismo día**: puede ser una queratitis), molestia intensa a la luz o visión borrosa de cerca con atropina, o caída brusca de la visión.
+- **Señales para consultar antes**: ojo rojo y doloroso con lentillas u ortoqueratología (**retirar la lente y consultar de inmediato**: puede ser una queratitis), molestia intensa a la luz o visión borrosa de cerca con atropina, o caída brusca de la visión.
 
 ## Mitos y realidades
 
@@ -121,5 +130,6 @@ Ideas prácticas:
 15. Jiang Y, Zhu Z, Tan X, et al. Effect of repeated low-level red-light therapy for myopia control in children: a multicenter randomized controlled trial. *Ophthalmology*. 2022;129(5):509-19.
 16. Lawrenson JG, Shah R, Huntjens B, et al. Interventions for myopia control in children: a living systematic review and network meta-analysis. *Cochrane Database Syst Rev*. 2023;2:CD014758.
 17. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: Centro de Información online de Medicamentos](https://cima.aemps.es/).
+18. Bullimore MA, Brennan NA. Myopia control: why each diopter matters. *Optom Vis Sci*. 2019;96(6):463-5.
 
 *Fuentes revisadas en diciembre de 2026.*

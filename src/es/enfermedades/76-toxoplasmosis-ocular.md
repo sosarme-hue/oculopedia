@@ -171,7 +171,7 @@ La toxoplasmosis ocular se diagnostica y trata en oftalmología, pero el médico
 - La **visión final** depende sobre todo de la **localización**: un foco periférico deja una cicatriz sin consecuencias visuales, mientras que uno macular o yuxtapapilar puede dejar una pérdida permanente.
 - Las **recidivas** son frecuentes y aparecen sobre todo en el primer año; cada nuevo foco suma una cicatriz.
 
-**Señales de alarma**: acude **el mismo día** si notas una **pérdida brusca de visión**, una **sombra o cortina** en el campo visual, **muchas moscas nuevas con destellos**, o un **ojo rojo con dolor intenso y visión borrosa**. Si estás embarazada o inmunodeprimida y aparecen moscas o visión borrosa, no esperes.
+**Señales de alarma**: acude **de inmediato** si notas una **pérdida brusca de visión**, una **sombra o cortina** en el campo visual, **muchas moscas nuevas con destellos**, o un **ojo rojo con dolor intenso y visión borrosa**. Si estás embarazada o inmunodeprimida y aparecen moscas o visión borrosa, no esperes.
 
 ## Mitos y realidades
 

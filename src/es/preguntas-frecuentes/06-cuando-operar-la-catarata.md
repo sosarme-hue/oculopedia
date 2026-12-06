@@ -62,7 +62,7 @@ Las complicaciones graves son **poco frecuentes**. La más temida, la [endoftalm
 
 El **óptico-optometrista** suele detectar la catarata en una revisión; el **médico de familia** valora el impacto, controla la diabetes y la tensión y deriva; el **oftalmólogo** indica y realiza la cirugía.
 
-**Acude a urgencias** el mismo día si tras la operación notas dolor intenso, visión que empeora, ojo cada vez más rojo o una cortina en la visión (ver [complicaciones urgentes tras cirugía ocular](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/)).
+**Acude a urgencias** de inmediato si tras la operación notas dolor intenso, visión que empeora, ojo cada vez más rojo o una cortina en la visión (ver [complicaciones urgentes tras cirugía ocular](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/)).
 
 ## Fuentes
 

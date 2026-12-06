@@ -14,7 +14,7 @@ rel: enfermedades/nistagmo, pruebas/electrorretinograma-y-potenciales-evocados-v
 - **Cuánto afecta:** Una revisión sistemática (*Invest Ophthalmol Vis Sci*, 2023) estimó en Europa una media de **1 caso por cada 12.000 personas** (rango 1/10.000-1/15.000) para el oculocutáneo, con cifras mucho más altas en África subsahariana; el albinismo ocular ligado al X afecta a 1 de cada 50.000-60.000 varones.
 - **Síntomas o cómo se detecta:** **Nistagmo** (movimiento involuntario de los ojos) en los primeros meses, **molestia intensa con la luz**, agudeza visual reducida, estrabismo y graduaciones altas; el iris deja pasar la luz (transiluminación).
 - **Tratamiento y seguimiento:** No hay tratamiento que cure la enfermedad; sí gafas bien graduadas, filtros, ayudas de baja visión, apoyo escolar, protección solar de la piel y, en casos seleccionados, cirugía del estrabismo o del nistagmo. Seguimiento oftalmológico y optométrico durante la infancia.
-- **Cuándo consultar o ir a urgencias:** Consulta pronto si un bebé tiene movimientos oscilantes de los ojos, no fija la mirada o le molesta mucho la luz. El albinismo no causa urgencias propias, pero ante pérdida brusca de visión o dolor ocular intenso hay que ir a urgencias el mismo día.
+- **Cuándo consultar o ir a urgencias:** Consulta pronto si un bebé tiene movimientos oscilantes de los ojos, no fija la mirada o le molesta mucho la luz. El albinismo no causa urgencias propias, pero ante pérdida brusca de visión o dolor ocular intenso hay que ir a urgencias de inmediato.
 
 ## Qué es
 
@@ -150,7 +150,7 @@ La visión es **estable** en la edad adulta. La mayoría de las personas con alb
 
 Revisiones habituales: oftalmológicas y optométricas cada 6-12 meses en la infancia, y periódicas en la edad adulta.
 
-**Señales de alarma**: acude a urgencias **el mismo día** ante una **pérdida brusca de visión**, **dolor ocular intenso** con ojo rojo, **diplopía** de comienzo brusco o un **traumatismo** ocular. Consulta pronto si un lunar o mancha de la piel cambia.
+**Señales de alarma**: acude a urgencias **de inmediato** ante una **pérdida brusca de visión**, **dolor ocular intenso** con ojo rojo, **diplopía** de comienzo brusco o un **traumatismo** ocular. Consulta pronto si un lunar o mancha de la piel cambia.
 
 ## Mitos y realidades
 

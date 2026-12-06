@@ -13,7 +13,7 @@ rel: pruebas/campimetria, ojo-y-vision/el-nervio-optico-y-la-via-visual, enferme
 - **Qué es:** El **campo visual** es toda la porción del espacio que percibe un ojo (o los dos) mientras la mirada está fija en un punto. Con los dos ojos abarca unos **180 grados en horizontal**; el centro aporta el detalle y la periferia, el movimiento y la orientación.
 - **Por qué importa:** Muchas enfermedades graves (el [glaucoma](../../enfermedades/glaucoma-primario-de-angulo-abierto/), las lesiones del nervio óptico, los tumores de hipófisis o el ictus) **roban campo visual sin dolor y sin que la persona lo note**, porque el cerebro «rellena» los huecos y el otro ojo compensa. La OMS considera ceguera un campo reducido a menos de 10 grados alrededor del punto de fijación, aunque la agudeza visual sea buena.
 - **Qué recomiendan las guías:** Medirlo con **perimetría automatizada** cuando hay sospecha de glaucoma o de enfermedad neurológica, repetirlo para confirmar los defectos y valorar su progresión (European Glaucoma Society, 6.ª ed.; NICE NG81), y comprobarlo para obtener y renovar el permiso de conducir (Reglamento General de Conductores, anexo IV).
-- **Cuándo consultar:** Si tropiezas con objetos de un lado, te chocas con marcos de puertas, no ves coches que llegan por un lateral o te «faltan» palabras al leer. **El mismo día** si aparece de golpe una **sombra, cortina o mancha** en la visión, o si pierdes la mitad del campo de forma brusca (puede ser un [desprendimiento de retina](../../enfermedades/desprendimiento-de-retina-regmatogeno/) o un ictus: llama al **112**).
+- **Cuándo consultar:** Si tropiezas con objetos de un lado, te chocas con marcos de puertas, no ves coches que llegan por un lateral o te «faltan» palabras al leer. **De inmediato** si aparece de golpe una **sombra, cortina o mancha** en la visión, o si pierdes la mitad del campo de forma brusca (puede ser un [desprendimiento de retina](../../enfermedades/desprendimiento-de-retina-regmatogeno/) o un ictus: llama al **112**).
 
 ## Qué es el campo visual
 
@@ -116,7 +116,7 @@ En la consulta del médico de familia se pregunta por los síntomas, se mide la 
 
 | Situación | Derivación |
 |---|---|
-| Pérdida brusca de campo, cortina o sombra, con o sin destellos | **Urgente, el mismo día** (oftalmología) |
+| Pérdida brusca de campo, cortina o sombra, con o sin destellos | **Inmediata, sin esperar** (oftalmología) |
 | Hemianopsia o cuadrantanopsia de inicio brusco, con o sin otros síntomas neurológicos | **112 / urgencias hospitalarias**: posible ictus |
 | Hemianopsia bitemporal, defecto con edema de papila o con cefalea progresiva | **Preferente o urgente** según el contexto (oftalmología/neurología) |
 | Defecto compatible con glaucoma, papila sospechosa o presión alta | **Preferente/normal** según la gravedad |
@@ -124,7 +124,7 @@ En la consulta del médico de familia se pregunta por los síntomas, se mide la 
 
 **Qué no hacer**: no atribuir sin más a «la edad» o a «las gafas» una queja de chocarse con cosas; no dar por normal un campo solo porque la confrontación lo sea; no dejar conducir a una persona con un defecto conocido sin valoración.
 
-**Señales de alarma**: sombra o cortina que avanza, pérdida brusca de la mitad del campo, mancha central de aparición repentina, defecto de campo con dolor al mover el ojo ([neuritis óptica](../../enfermedades/neuritis-optica/)), o con dolor de cabeza intenso, dolor en la mandíbula al masticar o fiebre en mayores de 50 años (posible arteritis de células gigantes). Requieren valoración **el mismo día**.
+**Señales de alarma**: sombra o cortina que avanza, pérdida brusca de la mitad del campo, mancha central de aparición repentina, defecto de campo con dolor al mover el ojo ([neuritis óptica](../../enfermedades/neuritis-optica/)), o con dolor de cabeza intenso, dolor en la mandíbula al masticar o fiebre en mayores de 50 años (posible arteritis de células gigantes). Requieren valoración **de inmediato**.
 
 ## Mitos y realidades
 

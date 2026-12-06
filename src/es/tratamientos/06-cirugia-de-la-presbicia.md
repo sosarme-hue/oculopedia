@@ -107,7 +107,7 @@ En la década de 2010 se comercializaron pequeños implantes que se colocaban de
 - La visión de lejos suele ser buena en días; la de cerca y la intermedia, y la adaptación a los halos, pueden tardar semanas o meses.
 - Revisiones al día siguiente, a la semana y al mes, como mínimo.
 
-**Acude a urgencias el mismo día** si tras la cirugía tienes **dolor creciente, ojo cada vez más rojo, pérdida de visión, muchas moscas volantes nuevas, destellos o una cortina** en el campo visual. Ver [complicaciones urgentes tras cirugía ocular](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
+**Acude a urgencias de inmediato** si tras la cirugía tienes **dolor creciente, ojo cada vez más rojo, pérdida de visión, muchas moscas volantes nuevas, destellos o una cortina** en el campo visual. Ver [complicaciones urgentes tras cirugía ocular](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
 
 ## Errores frecuentes
 

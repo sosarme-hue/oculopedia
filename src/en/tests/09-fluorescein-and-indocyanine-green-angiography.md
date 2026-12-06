@@ -113,7 +113,7 @@ In **pregnancy** no harm to the baby has been shown but, as a precaution, the te
 
 Angiography is a hospital test. GPs and practice nurses help explain why it has been requested, review allergies and medicines, and manage blood glucose, blood pressure, lipids and smoking. See also [diabetes and the eyes](../../enfermedades/diabetes-y-ojos/).
 
-**Act immediately**: call 112 (in Europe, or your local emergency number, such as 999 in the UK) if after the test you have **difficulty breathing, swelling of the face or throat, widespread hives, severe dizziness or chest pain**. Seek same-day care for **sudden loss of vision** or a shadow in your field of vision.
+**Act immediately**: call 112 (in Europe, or your local emergency number, such as 999 in the UK) if after the test you have **difficulty breathing, swelling of the face or throat, widespread hives, severe dizziness or chest pain**. Seek immediate care for **sudden loss of vision** or a shadow in your field of vision.
 
 ## Questions to ask
 

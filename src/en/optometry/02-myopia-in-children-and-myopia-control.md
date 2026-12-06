@@ -11,7 +11,7 @@ rel: optometria/miopia, farmacos/atropina-en-baja-dosis-para-la-miopia, optometr
 **In brief**
 
 - **What it is:** [Myopia](../miopia/) (short-sightedness) that starts in childhood, usually between the ages of 6 and 12, because the eye grows too long. The earlier it starts, the faster it progresses and the higher it tends to end up.
-- **Why it matters:** Each extra dioptre raises the risk, years later, of [myopic maculopathy](../../enfermedades/miopia-magna-y-maculopatia-miopica/), retinal detachment, glaucoma and cataract. Slowing myopia in childhood lowers that risk for life.
+- **Why it matters:** Each extra dioptre raises the risk, years later, of [myopic maculopathy](../../enfermedades/miopia-magna-y-maculopatia-miopica/), retinal detachment, glaucoma and cataract. That is why slowing myopia in childhood is expected to lower that risk, although no trial has yet followed treated children for decades to show it directly.
 - **What the guidelines recommend:** Prevention with **at least 2 hours a day outdoors** and breaks from close work; full correction of the prescription; and, for myopic children who are progressing, a **myopia control treatment**: [low-dose atropine](../../farmacos/atropina-en-baja-dosis-para-la-miopia/), defocus spectacle lenses, [myopia control contact lenses](../lentes-de-contacto-para-el-control-de-la-miopia/) or [orthokeratology](../ortoqueratologia/) (IMI; BCLA CLEAR, 2021).
 - **When to get help:** If a child squints, sits close to the screen or cannot see the board; if the parents are myopic, with eye checks from preschool age; and, once myopic, every 6-12 months.
 
@@ -48,7 +48,7 @@ Changes in lifestyle, with earlier and more intensive schooling, more time indoo
 
 ## Slowing progression: evidence-based options
 
-The aim of **myopia control** (or "myopia management") is not to cure myopia or "get rid of glasses", but to **slow eye elongation** so that the child ends up with fewer dioptres. Efficacy is expressed as a percentage reduction compared with single-vision glasses in 2-3-year trials; in practice it means saving in the order of **0.5 to 1 dioptre** over childhood, which lowers long-term risks.
+The aim of **myopia control** (or "myopia management") is not to cure myopia or "get rid of glasses", but to **slow eye elongation** so that the child ends up with fewer dioptres. Efficacy is expressed as a percentage reduction compared with single-vision glasses in 2-3-year trials; in practice it means saving in the order of **0.5 to 1 dioptre** over childhood, which, according to models based on population studies, should lower long-term risks; this is an inference, not an outcome measured in the trials.
 
 | Option | Key studies | Approximate efficacy | Drawbacks |
 |---|---|---|---|
@@ -67,6 +67,15 @@ Practical points:
 - **Measuring axial length** with [biometry](../../pruebas/biometria-ocular/) tracks eye growth better than the prescription alone.
 - **Treatment lasts years**, generally until the late teens, and is tapered to limit rebound.
 - Traditional **bifocal or varifocal glasses** and **under-correction** have little or no effect and are not recommended for myopia control.
+
+## What has been shown and what is inferred
+
+| Aspect | What should be clear |
+|---|---|
+| **Anatomical outcome** | Trials mainly measure **axial length** and refraction over 2-3 years (some up to 5-6). This is the best-demonstrated outcome. |
+| **Functional outcome** | No option improves visual acuity with correction; the child still needs glasses. Trials also record tolerance, near vision and side effects. |
+| **Long-term evidence** | That fewer dioptres in childhood mean **less maculopathy, detachment or glaucoma** decades later is **inferred** from the link between myopia and complications in population studies (Bullimore and Brennan, 2019); it has not yet been shown by long-term follow-up of treated children, and not all treatments have the same level of evidence. |
+| **Regulatory status** | Depends on country and indication: in the European Union, 0.01% atropine (Ryjunea) has been authorised since June 2025 for children aged 3 to 14; myopia control spectacles and contact lenses carry CE marking as medical devices; in the UK and the US, approvals differ. Checked in December 2026. |
 
 ## Availability in Spain and the UK
 
@@ -121,5 +130,6 @@ Practical points:
 15. Jiang Y, Zhu Z, Tan X, et al. Effect of repeated low-level red-light therapy for myopia control in children: a multicenter randomized controlled trial. *Ophthalmology*. 2022;129(5):509-19.
 16. Lawrenson JG, Shah R, Huntjens B, et al. Interventions for myopia control in children: a living systematic review and network meta-analysis. *Cochrane Database Syst Rev*. 2023;2:CD014758.
 17. College of Optometrists. [Guidance for Professional Practice: myopia management](https://guidance.college-optometrists.org/).
+18. Bullimore MA, Brennan NA. Myopia control: why each diopter matters. *Optom Vis Sci*. 2019;96(6):463-5.
 
 *Sources reviewed in December 2026.*

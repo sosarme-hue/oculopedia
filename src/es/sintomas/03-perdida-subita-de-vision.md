@@ -3,7 +3,7 @@ title: Pérdida súbita de visión
 desc: Perder la visión de golpe, aunque sea unos minutos, es una urgencia: puede ser un «ictus del ojo», una arteritis, un desprendimiento de retina o un problema del nervio óptico o del cerebro. Qué puede significar, signos de alarma, qué hacer ya y quién lo valora.
 img: sintom-perdida-subita-de-vision
 img_alt: Ilustración de un campo visual con una zona oscura
-img_pie: Una pérdida brusca de visión, total o parcial, transitoria o persistente, requiere valoración el mismo día.
+img_pie: Una pérdida brusca de visión, total o parcial, transitoria o persistente, requiere atención inmediata.
 health: si
 grupo: Síntomas frecuentes
 rel: urgencias/perdida-brusca-de-vision-actuacion-inmediata, enfermedades/oclusion-de-la-arteria-central-de-la-retina, enfermedades/arteritis-de-celulas-gigantes-y-el-ojo, enfermedades/desprendimiento-de-retina-regmatogeno, enfermedades/neuropatia-optica-isquemica, enfermedades/ictus-y-vision
@@ -39,7 +39,7 @@ Conviene anotar la **hora exacta** de inicio o la última vez que se vio bien: a
 | Arteritis de células gigantes | Pérdida brusca, a veces precedida de episodios transitorios | Más de 50 años, cefalea nueva, dolor al masticar, sienes sensibles, malestar, polimialgia | **Emergencia**: riesgo de perder el otro ojo |
 | Neuropatía óptica isquémica no arterítica | Al despertar, un ojo, a menudo la mitad inferior o superior del campo | Más de 50, diabetes, hipertensión, apnea del sueño, disco óptico pequeño | Urgente |
 | Oclusión de la vena central o de rama | Visión borrosa brusca o progresiva en horas | Hipertensión, diabetes, glaucoma | Urgente (preferente si es leve) |
-| Desprendimiento de retina | Sombra o cortina que avanza, tras destellos y moscas | Miopía, cirugía de catarata, traumatismo | **Urgente el mismo día**, sobre todo si la mácula aún no está afectada |
+| Desprendimiento de retina | Sombra o cortina que avanza, tras destellos y moscas | Miopía, cirugía de catarata, traumatismo | **Inmediata, sin esperar**, sobre todo si la mácula aún no está afectada |
 | Hemorragia vítrea | Lluvia de puntos o «humo» que tapa la visión | Diabetes, desprendimiento de vítreo | Urgente |
 | DMAE neovascular | Mancha central y [visión distorsionada](../vision-distorsionada/) en días | Mayores de 55-60 | Urgente (días) |
 | Neuritis óptica | En horas o días, un ojo, dolor al mover el ojo, colores apagados | 20-45 años, mujeres, esclerosis múltiple | Urgente |
@@ -58,7 +58,7 @@ Además, a veces una catarata, una DMAE o una ambliopía **se descubren** de rep
 
 ## Signos de alarma
 
-**Acude a urgencias**: cualquier pérdida brusca de visión, aunque se haya recuperado, se valora **el mismo día**. **Llama al 112** si se acompaña de debilidad o adormecimiento de un lado del cuerpo, cara torcida, dificultad para hablar o entender, inestabilidad o un dolor de cabeza brusco e intenso.
+**Acude a urgencias**: cualquier pérdida brusca de visión, aunque se haya recuperado, se valora **de inmediato**. **Llama al 112** si se acompaña de debilidad o adormecimiento de un lado del cuerpo, cara torcida, dificultad para hablar o entender, inestabilidad o un dolor de cabeza brusco e intenso.
 
 **Señales de alarma** que aumentan la urgencia:
 
@@ -93,9 +93,9 @@ Además, a veces una catarata, una DMAE o una ambliopía **se descubren** de rep
 | Situación | Dónde y cuándo |
 |---|---|
 | Pérdida brusca con síntomas neurológicos | **112 / unidad de ictus, inmediato** |
-| Pérdida brusca de un ojo, persistente o transitoria, sin otros síntomas | **Urgencias hospitalarias el mismo día** (como ictus si es indolora) |
+| Pérdida brusca de un ojo, persistente o transitoria, sin otros síntomas | **Urgencias hospitalarias de inmediato** (como ictus si es indolora) |
 | Mayor de 50 con pérdida visual y síntomas de arteritis | **Urgencias el mismo día**; tratamiento sin demora |
-| Cortina o sombra con destellos | **Oftalmología urgente el mismo día** |
+| Cortina o sombra con destellos | **Oftalmología inmediata, sin esperar** |
 | Visión borrosa central de días con distorsión | **Oftalmología en 24-72 horas** |
 
 ## Qué puedes hacer mientras

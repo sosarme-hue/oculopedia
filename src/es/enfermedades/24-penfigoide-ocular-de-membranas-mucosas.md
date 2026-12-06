@@ -152,7 +152,7 @@ No se puede prevenir la aparición, pero sí la **ceguera**: el diagnóstico pre
 
 El seguimiento es **de por vida**: revisiones frecuentes en las fases activas y cada pocos meses en las estables, con fotografías, medición de los fondos de saco y control de la presión intraocular (el [glaucoma](../glaucoma-vision-general/) es frecuente y difícil de medir en estos ojos). Con tratamiento sistémico, la mayoría de las series muestran que la inflamación se controla en una gran parte de los pacientes, aunque las **recaídas** son frecuentes al reducir el tratamiento. Sin tratamiento, una parte importante progresa hacia estadios avanzados y pérdida visual grave.
 
-**Señales de alarma**: acude a urgencias **el mismo día** si notas **dolor ocular intenso**, **pérdida brusca de visión**, una **mancha blanca** en el ojo o salida de líquido claro tras un dolor brusco. Consulta pronto si tienes fiebre o infecciones mientras tomas inmunosupresores.
+**Señales de alarma**: acude a urgencias **de inmediato** si notas **dolor ocular intenso**, **pérdida brusca de visión**, una **mancha blanca** en el ojo o salida de líquido claro tras un dolor brusco. Consulta pronto si tienes fiebre o infecciones mientras tomas inmunosupresores.
 
 ## Mitos y realidades
 

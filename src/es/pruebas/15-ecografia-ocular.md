@@ -121,7 +121,7 @@ La ecografía diagnóstica es **muy segura**. Los riesgos principales son:
 - **Abrasión corneal leve o queratitis** con las técnicas de contacto, y riesgo teórico de infección si la sonda no se desinfecta bien entre pacientes.
 - **Energía acústica**: el ojo es especialmente sensible al calor porque el cristalino y el vítreo están poco irrigados. Las agencias reguladoras, como la **FDA**, fijan límites de potencia mucho más bajos para los usos oftálmicos que para otras aplicaciones. Por eso, cuando se usa un ecógrafo general, hay que elegir el **preajuste oftálmico** y no prolongar el Doppler sobre el ojo.
 
-**Importante**: la ecografía no retrasa nunca la atención urgente. Si tienes una cortina o sombra que avanza en la visión, muchas [moscas volantes nuevas con destellos](../../sintomas/moscas-volantes-y-destellos/) o un traumatismo con pérdida de visión, acude a urgencias **el mismo día**; allí decidirán si hace falta la ecografía. Ver [urgencias oculares: cuándo ir ya](../../urgencias/urgencias-oculares-cuando-ir-ya/).
+**Importante**: la ecografía no retrasa nunca la atención urgente. Si tienes una cortina o sombra que avanza en la visión, muchas [moscas volantes nuevas con destellos](../../sintomas/moscas-volantes-y-destellos/) o un traumatismo con pérdida de visión, acude a urgencias **de inmediato**; allí decidirán si hace falta la ecografía. Ver [urgencias oculares: cuándo ir ya](../../urgencias/urgencias-oculares-cuando-ir-ya/).
 
 ## Preguntas para la consulta
 

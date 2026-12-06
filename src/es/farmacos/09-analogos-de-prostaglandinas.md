@@ -112,7 +112,7 @@ Latanoprost, travoprost, bimatoprost y tafluprost, y sus combinaciones con timol
 - **Óptico-optometrista**: participa en la detección (presión, aspecto del nervio óptico, campo visual) y en el seguimiento compartido en algunos sistemas sanitarios, y deriva si detecta sospecha de glaucoma.
 - **Enfermería y farmacia**: enseñan la técnica, ayudan con dispositivos para poner gotas, revisan la caducidad y los conservantes, y refuerzan la adherencia.
 
-**Señales de alarma:** acude a urgencias el mismo día si tienes **dolor ocular intenso con visión borrosa, halos alrededor de las luces, náuseas o vómitos** (posible cierre angular agudo), o una **pérdida brusca de visión**. Ver [glaucoma agudo de ángulo cerrado](../../enfermedades/glaucoma-agudo-de-angulo-cerrado/).
+**Señales de alarma:** acude a urgencias de inmediato si tienes **dolor ocular intenso con visión borrosa, halos alrededor de las luces, náuseas o vómitos** (posible cierre angular agudo), o una **pérdida brusca de visión**. Ver [glaucoma agudo de ángulo cerrado](../../enfermedades/glaucoma-agudo-de-angulo-cerrado/).
 
 ## Preguntas frecuentes
 

@@ -160,7 +160,7 @@ La enfermedad no se puede prevenir, pero sí sus secuelas: **diagnóstico precoz
 - Con un tratamiento precoz y suficiente, la **mayoría** de las personas recupera una **buena visión**; los peores resultados se asocian a retraso del tratamiento, evolución crónica recurrente, catarata, glaucoma y neovasos.
 - La **despigmentación** de piel y pelo puede persistir.
 
-**Acude a urgencias**: si notas una **pérdida de visión en los dos ojos**, una **sombra o cortina**, un **ojo rojo con dolor intenso y visión borrosa**, o un **dolor de cabeza intenso con fiebre y rigidez de nuca**, acude el mismo día o llama al **112**.
+**Acude a urgencias**: si notas una **pérdida de visión en los dos ojos**, una **sombra o cortina**, un **ojo rojo con dolor intenso y visión borrosa**, o un **dolor de cabeza intenso con fiebre y rigidez de nuca**, acude de inmediato o llama al **112**.
 
 ## Mitos y realidades
 

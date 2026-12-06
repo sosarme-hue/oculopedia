@@ -14,7 +14,7 @@ rel: enfermedades/glaucoma-neovascular, enfermedades/oclusion-de-la-arteria-cent
 - **Cuánto afecta:** Es **raro**: la estimación clásica es de unos **7,5 casos por millón de personas y año** (Sturrock y Mueller, *Br J Ophthalmol*, 1984), aunque probablemente está infradiagnosticado. Afecta sobre todo a personas de **más de 60 años** y el doble a hombres que a mujeres.
 - **Síntomas o cómo se detecta:** **Pérdida de visión progresiva** de un ojo en semanas o meses, **dolor sordo** alrededor del ojo, recuperación lenta de la vista tras mirar una luz intensa y, a veces, episodios de ceguera pasajera. En el fondo de ojo hay hemorragias en la periferia media, venas dilatadas y arterias finas; a menudo aparecen **vasos anómalos en el iris**.
 - **Tratamiento y seguimiento:** Tratar el ojo (inyecciones antiangiogénicas, láser, control de la presión intraocular) y, sobre todo, **estudiar y tratar la carótida y el riesgo cardiovascular**, porque la mortalidad a cinco años es alta, sobre todo por infarto de miocardio.
-- **Cuándo consultar o ir a urgencias:** Ve a urgencias **el mismo día** si tienes una **pérdida brusca de visión**, una **ceguera pasajera de un ojo** («una cortina que baja y sube»), o síntomas de ictus (cara torcida, pérdida de fuerza o del habla: llama al **112**).
+- **Cuándo consultar o ir a urgencias:** Ve a urgencias **de inmediato** si tienes una **pérdida brusca de visión**, una **ceguera pasajera de un ojo** («una cortina que baja y sube»), o síntomas de ictus (cara torcida, pérdida de fuerza o del habla: llama al **112**).
 
 ## Qué es
 
@@ -110,7 +110,7 @@ El médico de familia puede sospecharlo ante una persona mayor con factores de r
 
 | Situación | Derivación |
 |---|---|
-| Ceguera pasajera de un ojo, pérdida brusca de visión o síntomas de ictus | **Urgente, el mismo día** (urgencias o unidad de ictus; 112 si hay síntomas neurológicos) |
+| Ceguera pasajera de un ojo, pérdida brusca de visión o síntomas de ictus | **Inmediata, sin esperar** (urgencias o unidad de ictus; 112 si hay síntomas neurológicos) |
 | Ojo rojo doloroso con visión borrosa, sospecha de glaucoma neovascular | **Urgente, el mismo día** al oftalmólogo |
 | Pérdida de visión progresiva en un ojo con retinopatía asimétrica | **Preferente** al oftalmólogo y estudio de carótidas |
 | Estenosis carotídea confirmada | **Preferente** a cirugía vascular o neurología |
@@ -133,7 +133,7 @@ La prevención es la del **riesgo cardiovascular**: no fumar, controlar la presi
 - El **pronóstico vital** es lo más importante: la mortalidad a cinco años se acerca al **40 %**, principalmente por **cardiopatía isquémica** y, en menor medida, por ictus (Sivalingam et al., 1991). Por eso el diagnóstico debe poner en marcha un **estudio cardiovascular completo**.
 - El seguimiento oftalmológico es estrecho (semanas o pocos meses) para vigilar la neovascularización y la presión intraocular.
 
-**Señales de alarma**: **pérdida brusca de visión**, **ceguera pasajera de un ojo**, **ojo rojo con dolor intenso y visión borrosa**, o síntomas de ictus (cara torcida, debilidad de un brazo o una pierna, dificultad para hablar). Acude a urgencias el mismo día o llama al **112**.
+**Señales de alarma**: **pérdida brusca de visión**, **ceguera pasajera de un ojo**, **ojo rojo con dolor intenso y visión borrosa**, o síntomas de ictus (cara torcida, debilidad de un brazo o una pierna, dificultad para hablar). Acude a urgencias de inmediato o llama al **112**.
 
 ## Mitos y realidades
 

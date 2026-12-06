@@ -14,7 +14,7 @@ rel: sintomas/moscas-volantes-y-destellos, enfermedades/desgarro-de-retina, enfe
 - **How common it is:** It is rare before 40 and present in **most people over 70–80**; it occurs earlier in people with **myopia** and after **cataract surgery**. When it causes sudden symptoms, about **1 in 7 people** (14%) already has a **retinal tear** (Hollands et al., *JAMA*, 2009).
 - **Symptoms or how it is found:** Sudden onset of **floaters** (a ring, a cobweb or dots that move with the gaze) and **flashes of light** at the edge of vision, especially in the dark. It is diagnosed by **dilated fundus examination**.
 - **Treatment and follow-up:** The vitreous detachment itself **needs no treatment**. What matters is **ruling out a tear** (which is treated with laser) and coming back if symptoms change.
-- **When to get help:** Go to eye casualty **the same day** if you notice **many new floaters**, **flashes**, a **shower of black dots**, a **shadow or curtain** spreading from one side, or **loss of vision**.
+- **When to get help:** Go to eye casualty **immediately** if you notice **many new floaters**, **flashes**, a **shower of black dots**, a **shadow or curtain** spreading from one side, or **loss of vision**.
 
 ## What it is
 
@@ -121,7 +121,7 @@ In primary care the **history** can be taken, **visual acuity** measured and vis
 | Situation | Referral |
 |---|---|
 | Floaters and/or flashes of **recent onset** (days or a few weeks) | **Urgent, within 24 hours at most** (ideally the same day) to ophthalmology or eye casualty |
-| Plus: shadow or curtain, loss of vision, shower of dots, high myopia or recent eye surgery | **Urgent, same day** |
+| Plus: shadow or curtain, loss of vision, shower of dots, high myopia or recent eye surgery | **Immediate, do not wait** |
 | Old, stable floaters without flashes, already examined | **Routine** review; explain warning signs |
 | Known PVD with a clear increase in floaters or a new shadow | **Urgent, same day** |
 
@@ -143,7 +143,7 @@ PVD cannot be prevented: it is part of the normal ageing of the eye. Its **conse
 - The outlook for uncomplicated PVD is **excellent**: it leaves no lasting effect on vision, although some floaters persist.
 - When a tear is treated in time, the outlook is also very good.
 
-**Warning signs**: **many new floaters**, **flashes**, a **shower of black dots**, a **shadow or curtain** over part of your vision or **sudden loss of vision**. Go to eye casualty **the same day** (see [sudden loss of vision: what to do now](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/)).
+**Warning signs**: **many new floaters**, **flashes**, a **shower of black dots**, a **shadow or curtain** over part of your vision or **sudden loss of vision**. Go to eye casualty **immediately** (see [sudden loss of vision: what to do now](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/)).
 
 ## Myths and facts
 

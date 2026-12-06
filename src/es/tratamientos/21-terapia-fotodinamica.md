@@ -93,7 +93,7 @@ Todo el procedimiento dura alrededor de **media hora** y no requiere ingreso.
 - La visión puede tardar **semanas** en mejorar; el líquido se reabsorbe poco a poco. La revisión con OCT suele hacerse a los **1-3 meses**.
 - Vigila la visión de cada ojo por separado con la [rejilla de Amsler](../../pruebas/rejilla-de-amsler/) si te lo indican.
 
-**Acude a urgencias** el mismo día si tras el tratamiento notas una **pérdida brusca de visión**, un **dolor ocular intenso** o una **quemadura en la piel** expuesta a la luz. Ante cualquier [visión distorsionada](../../sintomas/vision-distorsionada/) nueva en el otro ojo, consulta pronto.
+**Acude a urgencias** de inmediato si tras el tratamiento notas una **pérdida brusca de visión**, un **dolor ocular intenso** o una **quemadura en la piel** expuesta a la luz. Ante cualquier [visión distorsionada](../../sintomas/vision-distorsionada/) nueva en el otro ojo, consulta pronto.
 
 ## Errores frecuentes
 

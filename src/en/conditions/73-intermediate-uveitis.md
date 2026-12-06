@@ -14,7 +14,7 @@ rel: enfermedades/uveitis-vision-general, enfermedades/esclerosis-multiple-y-vis
 - **How common it is:** It is a **minority** form: in referral-centre series it makes up roughly **5-15%** of uveitis. It is commoner in **children, teenagers and young adults** and usually affects **both eyes**.
 - **Symptoms or how it is found:** **[Floaters](../../sintomas/moscas-volantes-y-destellos/)** and **blurred vision** coming on slowly, **without pain or redness**. It is diagnosed by dilated fundus examination, OCT and angiography; sarcoidosis, tuberculosis, syphilis, multiple sclerosis and, in older people, lymphoma must be ruled out.
 - **Treatment and follow-up:** From **observation** (if vision is good and there is no macular oedema) to **steroid injections or implants**, **oral steroids**, **immunosuppressants** and **biologics**; sometimes **peripheral laser or cryotherapy** or **vitrectomy**. Follow-up lasts for years.
-- **When to get help:** See someone soon if you notice new floaters or persistent blurring; **the same day** if vision drops suddenly, a **curtain or shadow** appears, or there are many new floaters with **flashes** or neurological symptoms.
+- **When to get help:** See someone soon if you notice new floaters or persistent blurring; **immediately** if vision drops suddenly, a **curtain or shadow** appears, or there are many new floaters with **flashes** or neurological symptoms.
 
 ## What it is
 
@@ -129,7 +129,7 @@ Intermediate uveitis cannot be seen without dilating the pupil or with a quick l
 
 | Situation | Referral |
 |---|---|
-| Sudden loss of vision, curtain or shadow, many new floaters with flashes | **Urgent (same day)** |
+| Sudden loss of vision, curtain or shadow, many new floaters with flashes | **Immediate (do not wait)** |
 | Floaters with persistent blurred vision in a young person | **Soon** (days) |
 | Child with reduced visual acuity at a check | **Soon** |
 | Known uveitis with worsening vision | **Urgent or soon**, according to the unit's protocol |
@@ -157,7 +157,7 @@ There is no way to prevent intermediate uveitis itself. Its **after-effects** ca
 - Children need monitoring for **amblyopia**, and everyone for the **development of multiple sclerosis**, which may appear years after the first eye episode.
 - Check-ups include visual acuity, eye pressure, fundus examination and OCT, at intervals that depend on activity.
 
-**Warning signs**: go to eye casualty or A&E **the same day** if you notice **sudden loss of vision**, a **curtain or shadow** in your field of vision, **many new floaters with flashes**, **severe eye pain** or new neurological symptoms (weakness, numbness, double vision). Call 112 in Europe, or your local emergency number, if you have stroke-like symptoms. See [sudden loss of vision](../../sintomas/perdida-subita-de-vision/).
+**Warning signs**: go to eye casualty or A&E **immediately** if you notice **sudden loss of vision**, a **curtain or shadow** in your field of vision, **many new floaters with flashes**, **severe eye pain** or new neurological symptoms (weakness, numbness, double vision). Call 112 in Europe, or your local emergency number, if you have stroke-like symptoms. See [sudden loss of vision](../../sintomas/perdida-subita-de-vision/).
 
 ## Myths and facts
 

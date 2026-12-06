@@ -147,7 +147,7 @@ The outlook depends on the **stage**, the **cause** (complete trigeminal lesions
 
 The ophthalmologist reviews often (sometimes weekly) while a defect remains open and monitors intraocular pressure if steroids are used.
 
-**Warning signs**: go to eye casualty **the same day** if you notice **sudden loss of vision**, a **white spot** on the cornea, a sudden **leak of fluid** from the eye, a **very red eye with discharge** or, if you wear a bandage lens, you get worse while wearing it. Remember that in this disease **the absence of pain is not reassuring**.
+**Warning signs**: go to eye casualty **immediately** if you notice **sudden loss of vision**, a **white spot** on the cornea, a sudden **leak of fluid** from the eye, a **very red eye with discharge** or, if you wear a bandage lens, you get worse while wearing it. Remember that in this disease **the absence of pain is not reassuring**.
 
 ## Myths and facts
 

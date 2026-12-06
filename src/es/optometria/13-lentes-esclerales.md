@@ -13,7 +13,7 @@ rel: enfermedades/queratocono, optometria/lentes-rigidas-permeables-al-gas, enfe
 - **Qué es:** Lentes de contacto rígidas permeables al gas de gran diámetro (por encima de unos 15 mm, a menudo de 16 a 20 mm) que **no tocan la córnea**: se apoyan en la conjuntiva y la esclera y forman una bóveda llena de suero salino sin conservantes. Esa cámara líquida neutraliza las irregularidades corneales y baña la superficie ocular de forma continua.
 - **Por qué importa:** Permiten ver bien a personas con córneas muy irregulares ([queratocono](../../enfermedades/queratocono/) avanzado, trasplantes, cicatrices) que no toleran otras lentes, y en algunos casos **retrasan o evitan un trasplante de córnea**. Además, son un tratamiento de soporte para enfermedades graves de la superficie ocular (ojo seco grave, enfermedad de injerto contra huésped, síndrome de Stevens-Johnson, queratitis neurotrófica, exposición corneal).
 - **Qué recomiendan las guías:** Adaptación en centros con experiencia y coordinación entre oftalmólogo y óptico-optometrista; uso diurno (no dormir con ellas); suero sin conservantes para llenarlas; vigilancia de la salud corneal, sobre todo del endotelio (BCLA CLEAR 2021; Scleral Lens Education Society).
-- **Cuándo consultar:** El mismo día si aparecen dolor, enrojecimiento intenso, fotofobia o baja brusca de visión; de forma programada si la visión se empaña a mitad del día, la lente molesta o deja marcas en el ojo.
+- **Cuándo consultar:** De inmediato si aparecen dolor, enrojecimiento intenso, fotofobia o baja brusca de visión; de forma programada si la visión se empaña a mitad del día, la lente molesta o deja marcas en el ojo.
 
 ## Qué son
 
@@ -106,7 +106,7 @@ Una lente escleral es un producto **hecho a medida** de coste elevado; en Españ
 
 Los trabajos de **Michaud y colaboradores** (*Cont Lens Anterior Eye*, 2012) sobre la transmisión de oxígeno a través de lentes esclerales recomendaron usar materiales de **muy alta permeabilidad**, lentes no demasiado gruesas y reservorios moderados para minimizar la hipoxia, sobre todo en ojos con un **endotelio frágil** (trasplante, distrofia de Fuchs), en los que se aconseja especial prudencia.
 
-**Señales de alarma**: **dolor** que no cede al retirar la lente, **enrojecimiento intenso**, **fotofobia**, **baja brusca de visión** o una **mancha blanca** en la córnea. Retira la lente y acude **el mismo día** a urgencias oftalmológicas. Si llevas la lente por una enfermedad grave de la superficie ocular, avisa también a tu oftalmólogo de referencia.
+**Señales de alarma**: **dolor** que no cede al retirar la lente, **enrojecimiento intenso**, **fotofobia**, **baja brusca de visión** o una **mancha blanca** en la córnea. Retira la lente y acude **de inmediato** a urgencias oftalmológicas. Si llevas la lente por una enfermedad grave de la superficie ocular, avisa también a tu oftalmólogo de referencia.
 
 ## Qué se hace en atención primaria y cuándo derivar
 

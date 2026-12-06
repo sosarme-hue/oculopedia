@@ -14,7 +14,7 @@ rel: enfermedades/retinopatia-diabetica-proliferativa, enfermedades/desgarro-de-
 - **Cuánto afecta:** Es una causa frecuente de pérdida brusca de visión sin dolor; las series clásicas estiman unos **7 casos por 100.000 habitantes y año** (Spraul y Grossniklaus, *Surv Ophthalmol*, 1997). La retinopatía diabética proliferativa es la causa más frecuente en los países de ingresos altos.
 - **Síntomas o cómo se detecta:** Lluvia de puntos negros, telarañas o una neblina rojiza; en las hemorragias densas, pérdida de visión importante. El oftalmólogo la ve en la exploración y, si la sangre no deja ver la retina, hace una **ecografía** para descartar un desprendimiento.
 - **Tratamiento y seguimiento:** Depende de la causa: observación con la cabeza elevada, **láser**, **inyecciones anti-VEGF** o **vitrectomía**. En la diabetes, el ensayo DRCR Protocolo AB mostró que tanto el aflibercept como la vitrectomía inicial son opciones válidas.
-- **Cuándo consultar o ir a urgencias:** **El mismo día** ante una lluvia de puntos negros, una neblina rojiza o una pérdida brusca de visión, sobre todo si hay destellos, una sombra o diabetes.
+- **Cuándo consultar o ir a urgencias:** **De inmediato** ante una lluvia de puntos negros, una neblina rojiza o una pérdida brusca de visión, sobre todo si hay destellos, una sombra o diabetes.
 
 ## Qué es
 
@@ -67,7 +67,7 @@ En España no hay datos de incidencia específicos; el peso de la diabetes (alre
 - **Destellos** o **sombra** si hay un desgarro o un desprendimiento asociados.
 - El ojo no está rojo por fuera ni duele, salvo que la causa sea un traumatismo, un glaucoma neovascular o una inflamación.
 
-**Acude a urgencias**: ve **el mismo día** a un hospital con oftalmología de guardia si notas una lluvia de puntos negros, una neblina rojiza o una pérdida brusca de visión. Llama al **112** si se acompaña de un **dolor de cabeza brusco e intenso**, confusión o debilidad (posible hemorragia cerebral) o si se produce tras un traumatismo importante.
+**Acude a urgencias**: ve **de inmediato** a un hospital con oftalmología de guardia si notas una lluvia de puntos negros, una neblina rojiza o una pérdida brusca de visión. Llama al **112** si se acompaña de un **dolor de cabeza brusco e intenso**, confusión o debilidad (posible hemorragia cerebral) o si se produce tras un traumatismo importante.
 
 ## Diagnóstico
 
@@ -136,13 +136,13 @@ Catarata (muy frecuente en mayores de 50 años con cristalino propio), nueva hem
 
 | Situación | Derivación |
 |---|---|
-| Pérdida brusca de visión, neblina roja o lluvia de puntos negros | **Urgente, el mismo día** a oftalmología |
+| Pérdida brusca de visión, neblina roja o lluvia de puntos negros | **Inmediata, sin esperar** a oftalmología |
 | Con cefalea brusca intensa, focalidad neurológica o tras un traumatismo craneal | **Urgencias hospitalarias de inmediato** (112) |
 | Lactante o niño pequeño con hemorragias oculares sin explicación clara | **Urgencias hospitalarias** y activación del protocolo de protección infantil |
 | Diabético con retinopatía proliferativa en la retinografía, sin síntomas | **Preferente** a oftalmología |
 | Hemorragia vítrea conocida en seguimiento que empeora o con dolor | **Urgente, el mismo día** |
 
-**Papel del óptico-optometrista**: ante una disminución brusca de visión o una lluvia de puntos negros, **no gradúa**: deriva al oftalmólogo el mismo día. Puede detectar la retinopatía diabética en la exploración rutinaria y recordar la importancia del cribado.
+**Papel del óptico-optometrista**: ante una disminución brusca de visión o una lluvia de puntos negros, **no gradúa**: deriva al oftalmólogo de inmediato. Puede detectar la retinopatía diabética en la exploración rutinaria y recordar la importancia del cribado.
 
 **Papel de enfermería**: realiza las retinografías de cribado en muchos centros, educa sobre el control de la diabetes y la tensión, explica la postura con la cabeza elevada y la importancia de no abandonar la medicación sin consultar.
 

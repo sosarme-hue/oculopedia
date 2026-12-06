@@ -116,7 +116,7 @@ El médico de familia y el **óptico-optometrista** son, con frecuencia, quienes
 
 | Situación | Prioridad |
 |---|---|
-| Lesión pigmentada con desprendimiento de retina, pérdida brusca de visión o cortina | **Urgente (el mismo día)** |
+| Lesión pigmentada con desprendimiento de retina, pérdida brusca de visión o cortina | **Inmediata (sin esperar)** |
 | Lesión pigmentada elevada, con líquido, pigmento naranja, síntomas o crecimiento documentado | **Preferente** (oncología ocular, en pocas semanas) |
 | Mancha en el iris que crece o deforma la pupila | **Preferente** |
 | Nevus plano, pequeño, sin rasgos de riesgo, ya documentado | **Normal** (seguimiento por oftalmología u optometría) |
@@ -136,7 +136,7 @@ No existe una prevención demostrada. Lo más útil es la **detección precoz**:
 - El riesgo principal es la **metástasis**, que puede aparecer incluso décadas después. Una serie finlandesa con seguimiento de décadas (Kujala, *Invest Ophthalmol Vis Sci*, 2003) mostró que la mortalidad por metástasis sigue aumentando más allá de los 10 y 20 años. Los tumores pequeños y con perfil genético favorable tienen un riesgo mucho menor.
 - La guía británica (Nathan y colaboradores, *Eur J Cancer*, 2015) recomienda estratificar el riesgo y ofrecer **vigilancia hepática** periódica (preferiblemente con resonancia o ecografía) a los pacientes de riesgo alto.
 
-**Señales de alarma**: acude **el mismo día** si notas una **sombra o cortina** en la visión, **pérdida brusca de visión**, muchas **moscas volantes nuevas con destellos**, o un **ojo rojo y muy doloroso** con visión borrosa (ver [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/)). Si ya has sido tratado, consulta pronto si aparecen dolor en el lado derecho del abdomen, ictericia o pérdida de peso.
+**Señales de alarma**: acude **de inmediato** si notas una **sombra o cortina** en la visión, **pérdida brusca de visión**, muchas **moscas volantes nuevas con destellos**, o un **ojo rojo y muy doloroso** con visión borrosa (ver [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/)). Si ya has sido tratado, consulta pronto si aparecen dolor en el lado derecho del abdomen, ictericia o pérdida de peso.
 
 ## Mitos y realidades
 

@@ -111,7 +111,7 @@ El médico de familia identifica la lesión con buena luz, mide la [agudeza visu
 
 | Situación | Derivación |
 |---|---|
-| Ojo rojo con **dolor intenso, pérdida brusca de visión** o úlcera corneal | **Urgente (el mismo día)** |
+| Ojo rojo con **dolor intenso, pérdida brusca de visión** o úlcera corneal | **Inmediata (sin esperar)** |
 | Lesión **atípica**: pigmentada, gelatinosa, con vasos gruesos en penacho, en el lado temporal sin pterigión nasal, crecimiento rápido o en persona inmunodeprimida | **Preferente** (para descartar neoplasia) |
 | Pterigión que **se acerca a la pupila**, baja la visión o produce astigmatismo | **Normal**, con prioridad según la visión |
 | Pterigión pequeño y estable con molestias leves | Control en primaria y óptica; derivación **normal** si la persona desea valorar cirugía |
@@ -133,7 +133,7 @@ El pterigión crece **lentamente** y muchos se mantienen estables durante años.
 
 ## Señales de alarma
 
-**Señales de alarma**: consulta pronto si la lesión **cambia de color** (marrón o negro), **crece rápido**, tiene un aspecto **gelatinoso o blanco nacarado**, **sangra** o aparece en el lado de la sien sin uno nasal. Ve **el mismo día** a urgencias si tienes **dolor intenso, pérdida brusca de visión** o una mancha blanca en la córnea.
+**Señales de alarma**: consulta pronto si la lesión **cambia de color** (marrón o negro), **crece rápido**, tiene un aspecto **gelatinoso o blanco nacarado**, **sangra** o aparece en el lado de la sien sin uno nasal. Ve **de inmediato** a urgencias si tienes **dolor intenso, pérdida brusca de visión** o una mancha blanca en la córnea.
 
 ## Mitos y realidades
 

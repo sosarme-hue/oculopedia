@@ -105,7 +105,7 @@ In out-of-hours services, minor injuries units and general A&E, the aim is **not
 | Situation | Referral |
 |---|---|
 | Suspected open globe, intraocular foreign body or severe loss of vision | **Emergency: 112/999 or immediate transfer** to eye casualty |
-| Chemical burn, hyphaema, orbital fracture | **Urgent (same day)** |
+| Chemical burn, hyphaema, orbital fracture | **Immediate (do not wait)** |
 | Eyelid burn with corneal involvement | **Urgent (same day)** |
 | Superficial debris with good vision after irrigation | Ophthalmology assessment the same day or within 24 h |
 | Mild skin burn without eye symptoms | Primary care, keeping an eye on vision |

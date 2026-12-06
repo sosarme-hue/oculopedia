@@ -129,7 +129,7 @@ En la consulta de primaria basta con medir la agudeza de cada ojo con y sin gafa
 
 | Situación | Qué hacer |
 |---|---|
-| Pérdida de visión **brusca**, cortina, destellos, dolor intenso u ojo rojo con visión borrosa | **Urgencias de oftalmología el mismo día** |
+| Pérdida de visión **brusca**, cortina, destellos, dolor intenso u ojo rojo con visión borrosa | **Urgencias de oftalmología de inmediato** |
 | Visión que **no mejora** con estenopeico o con la gafa actual | Oftalmólogo, preferente |
 | Cambio rápido de graduación en adulto (sobre todo mayor o con diabetes) | Oftalmólogo, normal o preferente según la agudeza |
 | Visión deformada (líneas torcidas) | Oftalmólogo preferente; urgente si es reciente |

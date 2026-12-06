@@ -104,7 +104,7 @@ Not only drops: **inhaled, nasal, eyelid-skin, oral or intravitreal** steroids c
 - **Optometrist**: at routine checks can detect raised pressure or early cataract in steroid users and refer; asks about medication. In the UK, independent prescribing optometrists may use steroids within agreed protocols.
 - **Nurses and pharmacists**: teach how to shake the suspension, instil properly, follow the taper and not reuse leftover bottles.
 
-**Act immediately** and seek same-day care (eye casualty or A&E) if, while on steroids, you develop **severe eye pain**, sudden **blurred vision**, **coloured haloes** around lights with headache and nausea, or a white spot on the cornea. For sudden loss of vision, call **112 in Europe, or your local emergency number**.
+**Act immediately** and seek immediate care (eye casualty or A&E) if, while on steroids, you develop **severe eye pain**, sudden **blurred vision**, **coloured haloes** around lights with headache and nausea, or a white spot on the cornea. For sudden loss of vision, call **112 in Europe, or your local emergency number**.
 
 ## Alternatives
 

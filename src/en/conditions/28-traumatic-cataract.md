@@ -118,7 +118,7 @@ At first contact the key is to **suspect an open globe and not make it worse**: 
 
 | Situation | Referral |
 |---|---|
-| Suspected **penetrating wound**, intraocular foreign body, distorted pupil, hyphaema or sudden loss of vision | **Urgent (same day)**, with a rigid shield and no pressure on the eye |
+| Suspected **penetrating wound**, intraocular foreign body, distorted pupil, hyphaema or sudden loss of vision | **Immediate (do not wait)**, with a rigid shield and no pressure on the eye |
 | Recent blow with severe pain, double vision or abnormal red reflex | **Urgent (same day)** |
 | Child with cataract after a blow, even if they seem to see well | **Soon** (risk of amblyopia) |
 | Lens opacity after an old injury, with worsening vision | **Routine**, depending on the effect on daily life |
@@ -142,7 +142,7 @@ Follow-up is long: cataract can appear late, and **angle recession** can cause g
 
 ## Warning signs
 
-**Act immediately**: go to eye casualty or A&E the same day (or call 112 in Europe, 999 in the UK, or your local emergency number) if after a blow or wound to the eye you have **sudden loss of vision**, **severe pain**, **blood inside the eye**, a distorted pupil, double vision, leakage of fluid or tissue, a **curtain or shadow** over your vision, or if you think something entered the eye while hammering or using a grinder. After surgery for traumatic cataract, seek help the same day if pain, redness or blurred vision increase.
+**Act immediately**: go to eye casualty or A&E immediately (or call 112 in Europe, 999 in the UK, or your local emergency number) if after a blow or wound to the eye you have **sudden loss of vision**, **severe pain**, **blood inside the eye**, a distorted pupil, double vision, leakage of fluid or tissue, a **curtain or shadow** over your vision, or if you think something entered the eye while hammering or using a grinder. After surgery for traumatic cataract, seek help immediately if pain, redness or blurred vision increase.
 
 ## Myths and facts
 

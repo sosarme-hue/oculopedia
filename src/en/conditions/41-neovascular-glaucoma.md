@@ -131,7 +131,7 @@ Follow-up is close at first (weeks) and then lifelong, because neovascularisatio
 
 ## Warning signs
 
-**Act immediately**: go **the same day** to eye casualty or A&E if you have a **red eye with severe pain**, **blurred vision or haloes**, **headache with nausea or vomiting** or **sudden loss of vision**, especially if you have diabetes or have had a retinal vein occlusion. If you also have signs of stroke (weakness, difficulty speaking), call **112 in Europe, or your local emergency number** (999 in the UK).
+**Act immediately**: go **immediately** to eye casualty or A&E if you have a **red eye with severe pain**, **blurred vision or haloes**, **headache with nausea or vomiting** or **sudden loss of vision**, especially if you have diabetes or have had a retinal vein occlusion. If you also have signs of stroke (weakness, difficulty speaking), call **112 in Europe, or your local emergency number** (999 in the UK).
 
 ## Myths and facts
 

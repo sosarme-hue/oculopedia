@@ -108,7 +108,7 @@ El láser sigue siendo una herramienta diaria: fotocoagulación de desgarros y d
 
 En atención primaria y en la óptica conviene recordar que las personas con diabetes deben seguir el cribado de retinopatía aunque vean bien, que un paciente con láser previo en la retina puede tener menos campo visual, y que **nunca** se debe mirar un puntero láser ni el sol.
 
-**Acude a urgencias** el mismo día ante **destellos con muchas moscas volantes nuevas**, una **cortina o sombra** en la visión o una **pérdida brusca de visión**: un desgarro de retina tratado a tiempo con láser puede evitar un desprendimiento.
+**Acude a urgencias** de inmediato ante **destellos con muchas moscas volantes nuevas**, una **cortina o sombra** en la visión o una **pérdida brusca de visión**: un desgarro de retina tratado a tiempo con láser puede evitar un desprendimiento.
 
 ## Fuentes
 

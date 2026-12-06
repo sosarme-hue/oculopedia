@@ -13,7 +13,7 @@ rel: tratamientos/cirugia-de-catarata, enfermedades/endoftalmitis, tratamientos/
 - **What it is:** The problems that can arise in the hours, days or weeks after eye surgery (cataract, retina, glaucoma, cornea, refractive surgery, eyelids) or an **intravitreal injection** and that need prompt treatment: **infection inside the eye (endophthalmitis)**, **toxic inflammation**, **a sudden rise in pressure**, **retinal detachment**, **corneal graft rejection**, **bleeding** or problems with **gas** inside the eye.
 - **What to do now:** If you have **more pain**, **worse vision** or the eye is **redder** than the day before, **call the unit where you had the operation or go to eye casualty that same day**, even at the weekend. Take the operation report and your eye drops.
 - **What not to do:** Do not wait for the scheduled check-up, do not rub the eye, do not stop or change your drops on your own, do not use leftover drops belonging to someone else, do not fly or travel to high altitude if you have **gas** in the eye, and do not accept an anaesthetic with **nitrous oxide** without saying you have gas.
-- **When to go to A&E or call 112:** **The same day** for increasing pain, vision loss, spreading redness, pus or a white level in the eye, a curtain or shadow, or a very hard eye with headache and vomiting. **112 (in Europe, or your local emergency number)** if, after eyelid surgery, the eye suddenly swells and bulges with severe pain and loss of vision.
+- **When to go to A&E or call 112:** **Immediately** for increasing pain, vision loss, spreading redness, pus or a white level in the eye, a curtain or shadow, or a very hard eye with headache and vomiting. **112 (in Europe, or your local emergency number)** if, after eyelid surgery, the eye suddenly swells and bulges with severe pain and loss of vision.
 
 ## What to do now
 
@@ -140,7 +140,7 @@ Most complications treated promptly **have a good outlook**: TASS, high pressure
 
 ## Warning signs
 
-**Act immediately**: **the same day** if, after an operation or injection in the eye, you notice **more pain, more redness or less vision**, a white level inside the eye, a curtain or shadow, or severe pain with nausea. **112** if, after eyelid or orbital surgery, the eye swells and bulges with loss of vision. See [eye emergencies: when to go now](../urgencias-oculares-cuando-ir-ya/).
+**Act immediately**: **immediately** if, after an operation or injection in the eye, you notice **more pain, more redness or less vision**, a white level inside the eye, a curtain or shadow, or severe pain with nausea. **112** if, after eyelid or orbital surgery, the eye swells and bulges with loss of vision. See [eye emergencies: when to go now](../urgencias-oculares-cuando-ir-ya/).
 
 ## Myths and facts
 

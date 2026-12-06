@@ -13,7 +13,7 @@ rel: enfermedades/catarata-relacionada-con-la-edad, enfermedades/degeneracion-ma
 - **Qué es:** Con los años el ojo cambia: se pierde la capacidad de enfocar de cerca (presbicia), el cristalino se vuelve menos transparente, la pupila se hace más pequeña y la retina necesita más luz y más contraste. Son cambios normales, pero a partir de los 60 años también aumentan la catarata, el glaucoma, la degeneración macular asociada a la edad (DMAE) y la retinopatía diabética.
 - **Por qué importa:** La mala visión en las personas mayores se asocia a caídas, fracturas, aislamiento, depresión, pérdida de autonomía y, según la Comisión Lancet de 2024, a un mayor riesgo de demencia. Buena parte es evitable: en el mundo, la catarata y el error refractivo sin corregir son las principales causas de ceguera y discapacidad visual (Vision Loss Expert Group, *Lancet Global Health*, 2021).
 - **Qué recomiendan las guías:** Revisión ocular completa periódica a partir de los 60-65 años (cada uno o dos años, o según indique el profesional), gafas actualizadas, buena iluminación, control de la diabetes y la tensión arterial, no fumar y valorar la vista dentro de la prevención de caídas.
-- **Cuándo consultar:** Si cuesta leer, ver la televisión o reconocer caras, si las rectas se ven torcidas, si molesta mucho la luz o se ve peor de noche. Ve a urgencias **el mismo día** ante una pérdida brusca de visión, una sombra o cortina, destellos con moscas volantes nuevas o un ojo rojo y muy doloroso.
+- **Cuándo consultar:** Si cuesta leer, ver la televisión o reconocer caras, si las rectas se ven torcidas, si molesta mucho la luz o se ve peor de noche. Ve a urgencias **de inmediato** ante una pérdida brusca de visión, una sombra o cortina, destellos con moscas volantes nuevas o un ojo rojo y muy doloroso.
 
 ## Qué cambia en el ojo al envejecer
 
@@ -74,14 +74,14 @@ El **médico y la enfermera de familia** preguntan por la visión en las revisio
 
 | Situación | Derivación |
 |---|---|
-| Pérdida brusca de visión, cortina, destellos con moscas nuevas, ojo rojo doloroso con visión borrosa, cefalea con dolor al masticar y visión borrosa (posible arteritis de células gigantes) | **Urgente, el mismo día** |
+| Pérdida brusca de visión, cortina, destellos con moscas nuevas, ojo rojo doloroso con visión borrosa, cefalea con dolor al masticar y visión borrosa (posible arteritis de células gigantes) | **Inmediata, sin esperar** |
 | Distorsión de las rectas o mancha central de aparición reciente (posible DMAE neovascular) | **Preferente, en pocos días** |
 | Retinopatía diabética con signos de gravedad en la retinografía | Preferente |
 | Visión borrosa progresiva, deslumbramiento, sospecha de catarata | Normal |
 | Sospecha de glaucoma (antecedentes, presión alta, nervio sospechoso) | Normal o preferente según hallazgos |
 | Visión baja que no mejora con gafas y limita la vida diaria | Oftalmología y servicios de baja visión (en España, también la ONCE si cumple criterios) |
 
-**Señales de alarma**: acude a urgencias **el mismo día** si pierdes visión de forma brusca, ves una sombra o cortina, aparecen muchas moscas volantes nuevas con destellos, tienes un ojo rojo con dolor intenso y visión borrosa, ves doble de repente, o si a una visión borrosa súbita se suman dolor de cabeza nuevo, dolor al masticar o sensibilidad en el cuero cabelludo. Si hay síntomas de ictus (boca torcida, debilidad, dificultad para hablar), llama al **112**.
+**Señales de alarma**: acude a urgencias **de inmediato** si pierdes visión de forma brusca, ves una sombra o cortina, aparecen muchas moscas volantes nuevas con destellos, tienes un ojo rojo con dolor intenso y visión borrosa, ves doble de repente, o si a una visión borrosa súbita se suman dolor de cabeza nuevo, dolor al masticar o sensibilidad en el cuero cabelludo. Si hay síntomas de ictus (boca torcida, debilidad, dificultad para hablar), llama al **112**.
 
 ## Prevención y vida diaria
 

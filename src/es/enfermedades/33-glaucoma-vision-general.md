@@ -63,7 +63,7 @@ Para entender el papel de la presión conviene recordar la circulación del **hu
 - **Glaucoma de ángulo abierto y cierre angular crónico**: **sin síntomas** en las fases iniciales e intermedias. No duele, el ojo no se pone rojo y la visión central se conserva. Cuando la persona nota algo (tropieza con objetos a los lados, le cuesta bajar escaleras, «desaparecen» letras al leer, ve peor con poca luz), suele haber perdido mucho campo visual. Ver visión borrosa.
 - **Cierre angular agudo**: dolor ocular intenso, **ojo rojo**, visión borrosa con **halos de colores** alrededor de las luces, pupila en semimidriasis que no reacciona, dolor de cabeza, **náuseas y vómitos**. Es una urgencia: ver glaucoma agudo de ángulo cerrado y ojo rojo doloroso con pérdida de visión.
 
-**Señales de alarma**: ve a urgencias **el mismo día** si tienes **ojo rojo con dolor intenso y visión borrosa**, **halos de colores** con dolor de cabeza y vómitos, o **pérdida brusca de visión**.
+**Señales de alarma**: ve a urgencias **de inmediato** si tienes **ojo rojo con dolor intenso y visión borrosa**, **halos de colores** con dolor de cabeza y vómitos, o **pérdida brusca de visión**.
 
 ## Diagnóstico
 

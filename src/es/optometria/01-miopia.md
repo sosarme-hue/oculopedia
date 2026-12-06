@@ -13,7 +13,7 @@ rel: optometria/miopia-infantil-y-su-control, enfermedades/miopia-magna-y-maculo
 - **Qué es:** Un defecto de refracción en el que la imagen de los objetos lejanos se enfoca **por delante de la retina**, casi siempre porque el globo ocular es **más largo** de lo normal. Se ve borroso de lejos y bien de cerca. Se mide en dioptrías negativas.
 - **Por qué importa:** Es el defecto visual más frecuente: afecta a cerca de **un tercio de la población mundial** y podría alcanzar a la mitad en 2050 (Holden y colaboradores, *Ophthalmology*, 2016). La miopía sin corregir es una de las primeras causas de discapacidad visual evitable, y la miopía alta multiplica el riesgo de [maculopatía miópica](../../enfermedades/miopia-magna-y-maculopatia-miopica/), [desprendimiento de retina](../../enfermedades/desprendimiento-de-retina-regmatogeno/), glaucoma y catarata.
 - **Qué recomiendan las guías:** Corregirla por completo con gafas, lentillas o cirugía refractiva; en niños, vigilar y frenar su progresión ([miopía infantil y su control](../miopia-infantil-y-su-control/)), con más tiempo al aire libre; y, en la miopía alta, revisar la retina con periodicidad.
-- **Cuándo consultar:** Si ves borroso de lejos, entornas los ojos o te cuesta conducir de noche; **el mismo día** si aparecen de golpe **muchas moscas volantes, destellos o una sombra o cortina**, o si ves **líneas torcidas** o una mancha en el centro.
+- **Cuándo consultar:** Si ves borroso de lejos, entornas los ojos o te cuesta conducir de noche; **de inmediato** si aparecen de golpe **muchas moscas volantes, destellos o una sombra o cortina**, o si ves **líneas torcidas** o una mancha en el centro.
 
 ## Qué es
 

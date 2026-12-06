@@ -14,7 +14,7 @@ rel: enfermedades/retinopatia-diabetica-proliferativa, enfermedades/desgarro-de-
 - **How common it is:** A common cause of sudden painless loss of vision; classic series estimate about **7 cases per 100,000 people a year** (Spraul and Grossniklaus, *Surv Ophthalmol*, 1997). Proliferative diabetic retinopathy is the commonest cause in high-income countries.
 - **Symptoms or how it is found:** A shower of black dots, cobwebs or a reddish haze; with dense haemorrhage, marked loss of vision. The ophthalmologist sees it on examination and, if the blood hides the retina, performs an **ultrasound** scan to rule out detachment.
 - **Treatment and follow-up:** It depends on the cause: observation with the head raised, **laser**, **anti-VEGF injections** or **vitrectomy**. In diabetes, the DRCR Protocol AB trial showed that both aflibercept and initial vitrectomy are valid options.
-- **When to get help:** **The same day** for a shower of black dots, a reddish haze or sudden loss of vision, especially with flashes, a shadow or diabetes.
+- **When to get help:** **Immediately** for a shower of black dots, a reddish haze or sudden loss of vision, especially with flashes, a shadow or diabetes.
 
 ## What it is
 
@@ -67,7 +67,7 @@ What about **anticoagulants and antiplatelet drugs**? They may make a haemorrhag
 - **Flashes** or a **shadow** if there is an associated tear or detachment.
 - The eye is not red on the outside and does not hurt, unless the cause is injury, neovascular glaucoma or inflammation.
 
-**Act immediately**: go **the same day** to a hospital with an eye casualty service if you notice a shower of black dots, a reddish haze or sudden loss of vision. Call **112 in Europe, or your local emergency number**, if it comes with a **sudden, severe headache**, confusion or weakness (possible brain haemorrhage) or follows a major injury.
+**Act immediately**: go **immediately** to a hospital with an eye casualty service if you notice a shower of black dots, a reddish haze or sudden loss of vision. Call **112 in Europe, or your local emergency number**, if it comes with a **sudden, severe headache**, confusion or weakness (possible brain haemorrhage) or follows a major injury.
 
 ## Diagnosis
 
@@ -136,7 +136,7 @@ Cataract (very common in people over 50 who still have their own lens), re-bleed
 
 | Situation | Referral |
 |---|---|
-| Sudden loss of vision, red haze or a shower of black dots | **Emergency, same day** to ophthalmology |
+| Sudden loss of vision, red haze or a shower of black dots | **Emergency, immediately** to ophthalmology |
 | With sudden severe headache, neurological signs or after head injury | **Hospital emergency department at once** (112 / local emergency number) |
 | Infant or young child with unexplained eye haemorrhages | **Hospital emergency department** and safeguarding procedures |
 | Person with diabetes and proliferative retinopathy on screening, no symptoms | **Urgent** referral to ophthalmology |

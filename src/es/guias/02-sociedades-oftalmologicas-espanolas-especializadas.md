@@ -78,7 +78,7 @@ Algunas sociedades y la propia SEO ofrecen folletos y páginas divulgativas. Son
 
 - Las guías de subespecialidad ayudan a saber **qué se hará** tras derivar y qué **plazos** son razonables.
 - Los criterios de derivación prácticos están resumidos en [oftalmología en atención primaria: criterios de derivación](../oftalmologia-en-atencion-primaria-criterios-de-derivacion/) y en [optometría en atención primaria y derivación](../../optometria/optometria-en-atencion-primaria-y-derivacion-al-oftalmologo/).
-- La urgencia no espera a ninguna guía: pérdida brusca de visión, cortina o sombra, ojo rojo doloroso con visión borrosa o quemadura química van a urgencias **el mismo día** (ver [urgencias oculares: cuándo ir ya](../../urgencias/urgencias-oculares-cuando-ir-ya/)).
+- La urgencia no espera a ninguna guía: pérdida brusca de visión, cortina o sombra, ojo rojo doloroso con visión borrosa o quemadura química van a urgencias **de inmediato** (ver [urgencias oculares: cuándo ir ya](../../urgencias/urgencias-oculares-cuando-ir-ya/)).
 
 ### Si eres residente
 

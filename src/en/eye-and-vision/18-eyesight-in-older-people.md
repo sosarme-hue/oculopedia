@@ -13,7 +13,7 @@ rel: enfermedades/catarata-relacionada-con-la-edad, enfermedades/degeneracion-ma
 - **What it is:** The eye changes over the years: the ability to focus up close is lost (presbyopia), the lens becomes less clear, the pupil gets smaller and the retina needs more light and more contrast. These are normal changes, but from the age of 60 cataract, glaucoma, age-related macular degeneration (AMD) and diabetic retinopathy also become more common.
 - **Why it matters:** Poor vision in older people is linked to falls, fractures, isolation, depression, loss of independence and, according to the 2024 Lancet Commission, a higher risk of dementia. Much of it is avoidable: worldwide, cataract and uncorrected refractive error are the leading causes of blindness and vision impairment (Vision Loss Expert Group, *Lancet Global Health*, 2021).
 - **What the guidelines recommend:** A full eye examination at regular intervals from 60-65 (every one to two years, or as advised), an up-to-date prescription, good lighting, control of diabetes and blood pressure, not smoking, and including vision in falls prevention.
-- **When to get help:** If reading, watching television or recognising faces becomes harder, straight lines look bent, light is very uncomfortable or night vision gets worse. Go to A&E or eye casualty **the same day** with sudden loss of vision, a shadow or curtain, flashes with new floaters, or a red and very painful eye.
+- **When to get help:** If reading, watching television or recognising faces becomes harder, straight lines look bent, light is very uncomfortable or night vision gets worse. Go to A&E or eye casualty **immediately** with sudden loss of vision, a shadow or curtain, flashes with new floaters, or a red and very painful eye.
 
 ## What changes in the eye with age
 
@@ -74,14 +74,14 @@ The **GP and practice nurse** ask about vision at health checks, measure visual 
 
 | Situation | Referral |
 |---|---|
-| Sudden loss of vision, curtain, flashes with new floaters, painful red eye with blurred vision, headache with jaw pain on chewing and blurred vision (possible giant cell arteritis) | **Urgent, same day** |
+| Sudden loss of vision, curtain, flashes with new floaters, painful red eye with blurred vision, headache with jaw pain on chewing and blurred vision (possible giant cell arteritis) | **Immediate, do not wait** |
 | New distortion of straight lines or a central blur (possible wet AMD) | **Soon, within days** (in the UK, a fast-track wet AMD referral) |
 | Diabetic retinopathy with signs of severity on photography | Soon |
 | Gradually blurred vision, glare, suspected cataract | Routine |
 | Suspected glaucoma (family history, raised pressure, suspicious nerve) | Routine or soon depending on findings |
 | Poor vision that does not improve with glasses and limits daily life | Ophthalmology and low vision services (in Spain, also ONCE if criteria are met; in the UK, certification of visual impairment) |
 
-**Warning signs**: go to A&E or eye casualty **the same day** if you suddenly lose vision, see a shadow or curtain, notice a shower of new floaters with flashes, have a red eye with severe pain and blurred vision, develop sudden double vision, or if sudden blurring comes with a new headache, jaw pain on chewing or scalp tenderness. If there are signs of stroke (facial droop, weakness, difficulty speaking), call **112 in Europe, or your local emergency number** (999 in the UK).
+**Warning signs**: go to A&E or eye casualty **immediately** if you suddenly lose vision, see a shadow or curtain, notice a shower of new floaters with flashes, have a red eye with severe pain and blurred vision, develop sudden double vision, or if sudden blurring comes with a new headache, jaw pain on chewing or scalp tenderness. If there are signs of stroke (facial droop, weakness, difficulty speaking), call **112 in Europe, or your local emergency number** (999 in the UK).
 
 ## Prevention and daily life
 

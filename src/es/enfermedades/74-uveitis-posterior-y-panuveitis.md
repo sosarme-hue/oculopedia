@@ -148,7 +148,7 @@ En el ensayo **MUST**, el tratamiento **sistémico** se asoció a mejor agudeza 
 
 | Situación | Derivación |
 |---|---|
-| Pérdida de visión rápida, sombra o cortina, muchas moscas nuevas | **Urgente (el mismo día)** |
+| Pérdida de visión rápida, sombra o cortina, muchas moscas nuevas | **Inmediata (sin esperar)** |
 | Inmunodeprimido con visión borrosa o manchas | **Urgente (el mismo día)** |
 | Ojo rojo doloroso con visión borrosa | **Urgente (el mismo día)** |
 | Visión borrosa o moscas persistentes sin signos de alarma | **Preferente** (días) |
@@ -180,7 +180,7 @@ Ver también [pérdida brusca de visión: actuación inmediata](../../urgencias/
 - El pronóstico depende de la causa, de la rapidez del tratamiento y de si la **mácula** o el **nervio óptico** quedan dañados. Con los tratamientos actuales, muchas personas conservan una visión útil, pero una parte queda con discapacidad visual.
 - Se controlan la agudeza visual, la presión ocular, la OCT, las angiografías y los efectos adversos de los fármacos.
 
-**Señales de alarma**: acude a urgencias **el mismo día** si notas una **pérdida brusca de visión**, una **cortina o sombra**, **muchas moscas volantes nuevas con destellos**, un **ojo rojo con dolor y visión borrosa**, o empeoramiento visual si estás **inmunodeprimido**. Ver [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/).
+**Señales de alarma**: acude a urgencias **de inmediato** si notas una **pérdida brusca de visión**, una **cortina o sombra**, **muchas moscas volantes nuevas con destellos**, un **ojo rojo con dolor y visión borrosa**, o empeoramiento visual si estás **inmunodeprimido**. Ver [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/).
 
 ## Mitos y realidades
 

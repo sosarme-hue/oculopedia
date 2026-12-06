@@ -14,7 +14,7 @@ rel: pruebas/retinografia-y-cribado-de-retinopatia-diabetica, enfermedades/edema
 - **Cuánto afecta:** Un metaanálisis (Teo, *Ophthalmology*, 2021) estimó que el **22 %** de las personas con diabetes tiene retinopatía, unos **103 millones** en 2020, y que el **6 %** tiene una forma que amenaza la visión. En España, los programas de cribado en atención primaria encuentran retinopatía en torno a **1 de cada 6** personas con diabetes cribadas.
 - **Síntomas o cómo se detecta:** Durante años **no da síntomas**. Se detecta con una **retinografía** de cribado o con un fondo de ojo dilatado. Cuando aparecen síntomas (visión borrosa, manchas, moscas) suele estar avanzada.
 - **Tratamiento y seguimiento:** Lo que más protege es controlar la **glucosa**, la **tensión arterial** y los **lípidos**, y no fumar. Las formas avanzadas se tratan con **láser**, **inyecciones intravítreas** o **vitrectomía**. Revisión periódica de por vida.
-- **Cuándo consultar o ir a urgencias:** El mismo día si hay **pérdida brusca de visión**, una **lluvia de moscas** o una **sombra**. Pide cita si no te han hecho la retinografía en el plazo indicado o si la visión empeora poco a poco.
+- **Cuándo consultar o ir a urgencias:** De inmediato si hay **pérdida brusca de visión**, una **lluvia de moscas** o una **sombra**. Pide cita si no te han hecho la retinografía en el plazo indicado o si la visión empeora poco a poco.
 
 ## Qué es
 
@@ -145,7 +145,7 @@ Con diagnóstico precoz y tratamiento a tiempo, el riesgo de pérdida grave de v
 
 ## Señales de alarma
 
-**Acude a urgencias** el mismo día si tienes diabetes y notas una **pérdida brusca de visión**, una **lluvia de manchas o moscas**, una **sombra o cortina**, o un **ojo rojo y doloroso con visión borrosa**.
+**Acude a urgencias** de inmediato si tienes diabetes y notas una **pérdida brusca de visión**, una **lluvia de manchas o moscas**, una **sombra o cortina**, o un **ojo rojo y doloroso con visión borrosa**.
 
 ## Mitos y realidades
 

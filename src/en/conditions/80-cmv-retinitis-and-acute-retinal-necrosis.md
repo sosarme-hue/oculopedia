@@ -178,7 +178,7 @@ The GP plays a decisive role in **early suspicion** and **prevention**:
 - In **ARN**, the visual outlook is **guarded**: in published series a substantial proportion of eyes end up with poor vision, mainly from retinal detachment and optic nerve damage. Early, combined treatment improves results.
 - Reviews are **frequent at first** (often weekly) and spaced out once the retinitis is inactive, with **serial fundus photographs**. The **other eye** is always watched.
 
-**Act immediately**: be seen **the same day** if you are immunosuppressed and notice **new floaters, flashes, a shadow or curtain** or **loss of vision**, or if you have a **red, painful eye with blurred vision** after shingles, herpes or chickenpox. If you have had retinitis before, seek help at once for **any symptom in the other eye**. Go to eye casualty or A&E, or call 112 in Europe, or your local emergency number, if you cannot be seen quickly.
+**Act immediately**: be seen **immediately** if you are immunosuppressed and notice **new floaters, flashes, a shadow or curtain** or **loss of vision**, or if you have a **red, painful eye with blurred vision** after shingles, herpes or chickenpox. If you have had retinitis before, seek help at once for **any symptom in the other eye**. Go to eye casualty or A&E, or call 112 in Europe, or your local emergency number, if you cannot be seen quickly.
 
 ## Myths and facts
 

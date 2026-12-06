@@ -13,7 +13,7 @@ rel: sintomas/moscas-volantes-y-destellos, enfermedades/desprendimiento-de-vitre
 - **Short answer:** **Hardly ever.** Long-standing, stable floaters are shadows cast by small clumps in the vitreous, the gel that fills the eye, and they are very common, especially after 50 and in short-sighted people. They are a nuisance but do not harm your sight.
 - **When they can be dangerous:** When they **appear suddenly** or increase markedly, especially with **flashes**, a "shower" of specks or a **shadow or curtain**. In that situation about **1 in 7 people (14%)** already have a **retinal tear** (Hollands and colleagues, *JAMA*, 2009), which can lead to a detachment.
 - **What is done:** A **dilated fundus examination** that checks the whole peripheral retina. Floaters themselves need no treatment; tears are sealed with laser.
-- **When to get help:** **The same day** with an ophthalmologist, eye casualty or an optometrist offering urgent care if they are new or have changed; **urgently** if there is a shadow, curtain or loss of vision.
+- **When to get help:** **Immediately** with an ophthalmologist, eye casualty or an optometrist offering urgent care if they are new or have changed; **urgently** if there is a shadow, curtain or loss of vision.
 
 *This text is for general information and does not replace a retinal examination.*
 

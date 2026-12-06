@@ -62,7 +62,7 @@ La mala visión nocturna se presenta de varias formas, y distinguirlas ayuda muc
 
 **Señales de alarma**: consulta pronto si la visión nocturna **empeora en semanas**, si notas que **no ves lo que tienes a los lados** o tropiezas con objetos, si en tu familia hay personas con retinosis pigmentaria o ceguera nocturna, si un **niño** tiene miedo a la oscuridad fuera de lo habitual o tropieza al anochecer, o si la mala visión nocturna llega con **ojos muy secos**, diarrea crónica, pérdida de peso o tras una **cirugía de la obesidad**.
 
-**Acude a urgencias**: el mismo día si, además de ver mal de noche, tienes una **pérdida brusca de visión**, una **sombra o cortina**, un **ojo rojo con dolor intenso** y visión borrosa, o **halos de colores con dolor de cabeza y vómitos**, que pueden indicar un [glaucoma agudo de ángulo cerrado](../../enfermedades/glaucoma-agudo-de-angulo-cerrado/). En caso de emergencia, llama al **112**.
+**Acude a urgencias**: de inmediato si, además de ver mal de noche, tienes una **pérdida brusca de visión**, una **sombra o cortina**, un **ojo rojo con dolor intenso** y visión borrosa, o **halos de colores con dolor de cabeza y vómitos**, que pueden indicar un [glaucoma agudo de ángulo cerrado](../../enfermedades/glaucoma-agudo-de-angulo-cerrado/). En caso de emergencia, llama al **112**.
 
 ## Qué preguntará y explorará el profesional
 
@@ -87,7 +87,7 @@ La mala visión nocturna se presenta de varias formas, y distinguirlas ayuda muc
 
 | Situación | Dónde y cuándo |
 |---|---|
-| Mala visión nocturna con pérdida brusca de visión, cortina o ojo rojo doloroso | **Urgencias de oftalmología, el mismo día** |
+| Mala visión nocturna con pérdida brusca de visión, cortina o ojo rojo doloroso | **Urgencias de oftalmología, de inmediato** |
 | Déficit de vitamina A sospechado (cirugía bariátrica, malabsorción) con ojo seco intenso | **Preferente**: médico de familia y oftalmología en días |
 | Pérdida de campo visual, antecedentes familiares, niños | **Preferente** a oftalmología |
 | Deslumbramiento y borrosidad progresivos en mayores | Óptico-optometrista y, si no mejora con la graduación, oftalmología **normal** |

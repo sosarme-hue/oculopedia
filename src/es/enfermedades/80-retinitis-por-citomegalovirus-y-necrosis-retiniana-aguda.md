@@ -178,7 +178,7 @@ El médico de familia tiene un papel decisivo en la **sospecha precoz** y en la 
 - En la **NRA**, el pronóstico visual es **reservado**: en las series publicadas, una proporción importante de ojos termina con visión baja, sobre todo por desprendimiento de retina y daño del nervio óptico. El tratamiento precoz y combinado mejora los resultados.
 - Las revisiones son **frecuentes al principio** (a menudo semanales) y se espacian cuando la retinitis está inactiva, con **fotografías comparativas** del fondo de ojo. Se vigila siempre el **otro ojo**.
 
-**Acude a urgencias**: ve **el mismo día** si estás inmunodeprimido y notas **moscas volantes nuevas, destellos, una sombra o cortina** o **pérdida de visión**, o si tienes un **ojo rojo, doloroso y con visión borrosa** tras un herpes o una varicela. Si ya tuviste una retinitis, consulta enseguida ante **cualquier síntoma en el otro ojo**.
+**Acude a urgencias**: ve **de inmediato** si estás inmunodeprimido y notas **moscas volantes nuevas, destellos, una sombra o cortina** o **pérdida de visión**, o si tienes un **ojo rojo, doloroso y con visión borrosa** tras un herpes o una varicela. Si ya tuviste una retinitis, consulta enseguida ante **cualquier síntoma en el otro ojo**.
 
 ## Mitos y realidades
 

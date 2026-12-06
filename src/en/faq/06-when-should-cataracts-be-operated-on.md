@@ -62,7 +62,7 @@ Serious complications are **uncommon**. The most feared, [endophthalmitis](../..
 
 The **optometrist** often detects the cataract at a routine eye test; the **GP** assesses the impact, manages diabetes and blood pressure and refers; the **ophthalmologist** decides on and performs the surgery.
 
-**Act immediately**: seek help the same day (eye casualty or A&E) if after surgery you notice severe pain, worsening vision, an increasingly red eye or a curtain across your vision (see [urgent complications after eye surgery](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/)).
+**Act immediately**: seek help immediately (eye casualty or A&E) if after surgery you notice severe pain, worsening vision, an increasingly red eye or a curtain across your vision (see [urgent complications after eye surgery](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/)).
 
 ## Sources
 

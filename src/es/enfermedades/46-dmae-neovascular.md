@@ -128,7 +128,7 @@ La sospecha clínica es sencilla: **persona mayor con distorsión o mancha centr
 
 | Situación | Derivación |
 |---|---|
-| Pérdida brusca de visión, hemorragia en la mácula | **Urgente, el mismo día** |
+| Pérdida brusca de visión, hemorragia en la mácula | **Inmediata, sin esperar** |
 | Distorsión o mancha central reciente, con o sin DMAE conocida | **Preferente rápida: en pocos días** (en muchos hospitales hay circuitos rápidos de mácula; NICE pide una vía de acceso rápido en el Reino Unido) |
 | Paciente en tratamiento con dolor, ojo rojo o empeoramiento tras una inyección | **Urgente, el mismo día** |
 | Paciente en tratamiento que falta a sus citas | Contactar y facilitar la reincorporación |

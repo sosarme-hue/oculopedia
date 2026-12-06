@@ -66,7 +66,7 @@ A preservative-free formulation approved by the FDA in **October 2023** after th
 - **Headache or brow ache**, red eye, transient blurring, induced myopia.
 - **Contraindications or caution**: active [uveitis](../../enfermedades/uveitis-anterior-y-hla-b27/) (miosis worsens it), some cases of [angle closure](../../enfermedades/cierre-angular-primario/), and contact lenses, which must be removed before the drop (see [how to use eye drops properly](../../farmacos/colirios-como-ponerlos-bien/)).
 
-**Warning signs:** go to A&E or eye casualty the same day if, after starting a drop, you notice **many new floaters, flashes or a shadow or curtain** in your vision (see [floaters and flashes](../../sintomas/moscas-volantes-y-destellos/)).
+**Warning signs:** go to A&E or eye casualty immediately if, after starting a drop, you notice **many new floaters, flashes or a shadow or curtain** in your vision (see [floaters and flashes](../../sintomas/moscas-volantes-y-destellos/)).
 
 ## Current status (December 2026)
 

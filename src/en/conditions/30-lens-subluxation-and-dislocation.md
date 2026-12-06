@@ -133,7 +133,7 @@ GPs and paediatricians may suspect it in a child or young person with **high myo
 | Situation | Referral |
 |---|---|
 | Severe pain, red eye, very poor vision, nausea or lens visible in front of the iris | **Urgent (same day)** |
-| Sudden loss of vision, curtain or shadow, new flashes | **Urgent (same day)** |
+| Sudden loss of vision, curtain or shadow, new flashes | **Immediate (do not wait)** |
 | Child with suspected ectopia lentis or amblyopia | **Soon** |
 | Confirmed ectopia without cardiac or metabolic assessment | **Soon**, to cardiology and clinical genetics |
 | Known stable subluxation | Scheduled reviews |
@@ -154,7 +154,7 @@ With early diagnosis and appropriate treatment, many people achieve good vision.
 
 ## Warning signs
 
-**Act immediately**: go to eye casualty or A&E the same day (or call 112 in Europe, 999 in the UK, or your local emergency number) if you have **severe eye pain with a red eye and blurred vision**, nausea or vomiting with eye pain, **sudden loss of vision**, a **curtain or shadow**, or many new floaters with flashes. In a person with Marfan syndrome, **sudden severe chest or back pain** means calling the emergency number at once.
+**Act immediately**: go to eye casualty or A&E immediately (or call 112 in Europe, 999 in the UK, or your local emergency number) if you have **severe eye pain with a red eye and blurred vision**, nausea or vomiting with eye pain, **sudden loss of vision**, a **curtain or shadow**, or many new floaters with flashes. In a person with Marfan syndrome, **sudden severe chest or back pain** means calling the emergency number at once.
 
 ## Myths and facts
 

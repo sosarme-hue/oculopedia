@@ -92,7 +92,7 @@ El AUC va de 0,5 (azar) a 1 (perfecto): por encima de 0,8 se considera bueno y p
 - El **óptico-optometrista** que hace retinografías o OCT puede detectar hallazgos que deben comunicarse al médico de familia (por ejemplo, signos de hipertensión o de diabetes no conocida), con un circuito de derivación claro.
 - Las [revisiones oculares](../../ojo-y-vision/revisiones-oculares-a-lo-largo-de-la-vida/) y el control de la [diabetes](../../enfermedades/diabetes-y-ojos/) siguen las recomendaciones habituales.
 
-**Señales de alarma**: una pérdida brusca de visión en un ojo, aunque se recupere en minutos (amaurosis fugaz), puede anunciar un ictus y requiere valoración urgente el mismo día.
+**Señales de alarma**: una pérdida brusca de visión en un ojo, aunque se recupere en minutos (amaurosis fugaz), puede anunciar un ictus y requiere valoración inmediata, sin esperar.
 
 ## Qué falta por saber
 

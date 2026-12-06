@@ -115,7 +115,7 @@ Un estudio clásico con datos de Medicare (**Javitt y colaboradores**, *Ophthalm
 ## Qué se hace en atención primaria
 
 - Ante una persona operada de catarata que **vuelve a ver mal poco a poco**, el médico de familia o el óptico-optometrista mide la [agudeza visual](../../pruebas/agudeza-visual-y-optotipos/), comprueba si mejora con agujero estenopeico y deriva al oftalmólogo con **prioridad normal**; la opacificación de la cápsula puede verse a veces como un velo en el [reflejo rojo](../../pruebas/reflejo-rojo/).
-- **Derivación urgente el mismo día** si, tras un láser reciente, aparecen dolor intenso, ojo rojo, cortina, destellos con muchas moscas nuevas o pérdida brusca de visión.
+- **Derivación inmediata, sin esperar** si, tras un láser reciente, aparecen dolor intenso, ojo rojo, cortina, destellos con muchas moscas nuevas o pérdida brusca de visión.
 - La **enfermera** puede reforzar la técnica de instilación de los colirios y los signos de alarma.
 
 ## Alternativas

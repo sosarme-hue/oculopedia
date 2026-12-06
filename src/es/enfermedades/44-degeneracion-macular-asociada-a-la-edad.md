@@ -115,7 +115,7 @@ Se pregunta por la distorsión y la pérdida de visión, se mide la **agudeza vi
 
 | Situación | Derivación |
 |---|---|
-| Pérdida brusca de visión o sangre en el fondo de ojo | **Urgente, el mismo día** |
+| Pérdida brusca de visión o sangre en el fondo de ojo | **Inmediata, sin esperar** |
 | Distorsión o mancha central **reciente** (días o semanas) en mayores de 50 o con DMAE conocida | **Preferente rápida, en pocos días**: posible DMAE húmeda |
 | Pérdida lenta de visión central o drusas en una retinografía | **Normal** |
 | DMAE estable con dudas sobre suplementos o baja visión | Normal; baja visión u óptico-optometrista |
@@ -139,7 +139,7 @@ Se pregunta por la distorsión y la pérdida de visión, se mide la **agudeza vi
 
 ## Señales de alarma
 
-**Acude a urgencias** o pide consulta oftalmológica **el mismo día** si notas una **pérdida brusca de visión**, una **mancha oscura** central nueva o una **distorsión** que aparece de repente, sobre todo si ya tienes DMAE. Tras una inyección, ve ese mismo día si hay **dolor intenso, ojo muy rojo o visión cada vez peor**: puede ser una [endoftalmitis](../endoftalmitis/).
+**Acude a urgencias** o pide consulta oftalmológica **de inmediato** si notas una **pérdida brusca de visión**, una **mancha oscura** central nueva o una **distorsión** que aparece de repente, sobre todo si ya tienes DMAE. Tras una inyección, ve ese mismo día si hay **dolor intenso, ojo muy rojo o visión cada vez peor**: puede ser una [endoftalmitis](../endoftalmitis/).
 
 ## Mitos y realidades
 

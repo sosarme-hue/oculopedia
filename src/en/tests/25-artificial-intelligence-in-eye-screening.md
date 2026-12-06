@@ -63,7 +63,7 @@ No special preparation is needed: bring your glasses and your diabetes details. 
 | **Sight-threatening retinopathy** (if the system distinguishes it) | Possible proliferative retinopathy or macular oedema | **Urgent** referral |
 | **Ungradable image** | Small pupil, cataract, blinking, poor technique | Repeat with dilation or refer for examination |
 
-A negative result is **not** valid if you have symptoms: with sudden loss of vision, a curtain or shadow, or a shower of new floaters with flashes, go to **eye casualty or A&E the same day**.
+A negative result is **not** valid if you have symptoms: with sudden loss of vision, a curtain or shadow, or a shower of new floaters with flashes, go to **eye casualty or A&E immediately**.
 
 ## Accuracy: what the studies show
 

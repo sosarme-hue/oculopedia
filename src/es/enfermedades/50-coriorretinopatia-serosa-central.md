@@ -14,7 +14,7 @@ rel: pruebas/tomografia-de-coherencia-optica, tratamientos/terapia-fotodinamica,
 - **Cuánto afecta:** En el condado de Olmsted (Minnesota, EE. UU.) se estimó una incidencia de **9,9 casos por 100.000 hombres y 1,7 por 100.000 mujeres al año** (Kitzmann y colaboradores, *Ophthalmology*, 2008). Es una de las causas más frecuentes de pérdida de visión por enfermedad de la retina en **adultos jóvenes y de mediana edad**, sobre todo hombres de 30 a 50 años.
 - **Síntomas o cómo se detecta:** Mancha central gris o borrosa en un ojo, objetos más pequeños o deformados, colores apagados y un aparente aumento de la hipermetropía. Se confirma con la **[OCT](../../pruebas/tomografia-de-coherencia-optica/)**, que muestra el líquido.
 - **Tratamiento y seguimiento:** La forma aguda se resuelve sola en la mayoría en unos **3-4 meses**; lo más importante es **retirar los corticoides** si se usan (siempre con el médico que los pautó). Si el líquido persiste o se cronifica, el tratamiento de elección es la **[terapia fotodinámica](../../tratamientos/terapia-fotodinamica/) con verteporfina a media dosis**. Recidiva con frecuencia.
-- **Cuándo consultar o ir a urgencias:** Pide cita con oftalmología (preferente) si notas una mancha o deformación central en un ojo. Ve a urgencias **el mismo día** si la pérdida de visión es brusca e intensa, si hay dolor o ojo rojo, o si aparecen una **cortina o sombra** o muchas moscas volantes con destellos.
+- **Cuándo consultar o ir a urgencias:** Pide cita con oftalmología (preferente) si notas una mancha o deformación central en un ojo. Ve a urgencias **de inmediato** si la pérdida de visión es brusca e intensa, si hay dolor o ojo rojo, o si aparecen una **cortina o sombra** o muchas moscas volantes con destellos.
 
 ## Qué es
 
@@ -129,7 +129,7 @@ El médico de familia puede sospecharla en una persona joven o de mediana edad c
 
 | Situación | Derivación |
 |---|---|
-| Pérdida brusca e intensa de visión, cortina o sombra, dolor u ojo rojo | **Urgente, el mismo día** |
+| Pérdida brusca e intensa de visión, cortina o sombra, dolor u ojo rojo | **Inmediata, sin esperar** |
 | Mancha o deformación central reciente en un ojo | **Preferente** (días a pocas semanas) |
 | CSC conocida con nuevo episodio o empeoramiento | **Preferente** a su oftalmólogo |
 | CSC resuelta, sin síntomas | Revisión programada por oftalmología |
@@ -151,7 +151,7 @@ Ver [oftalmología en atención primaria: criterios de derivación](../../guias/
 
 El pronóstico de la forma aguda es **bueno**: la mayoría recupera una visión buena. Sin embargo, las **recidivas** son frecuentes (alrededor de un tercio a la mitad en los años siguientes) y las formas crónicas pueden dejar **pérdida de visión permanente** por atrofia del epitelio pigmentario y de los fotorreceptores, y a veces neovasos coroideos. El seguimiento se hace con OCT hasta la resolución y después de forma periódica o ante síntomas. Si la visión queda reducida, la [evaluación de baja visión](../../optometria/baja-vision-evaluacion-funcional/) ayuda a mantener la lectura y el trabajo.
 
-**Señales de alarma**: acude a urgencias **el mismo día** si pierdes visión de forma brusca e intensa, aparece una **cortina o sombra**, muchas **moscas volantes con destellos**, o dolor y ojo rojo con visión borrosa.
+**Señales de alarma**: acude a urgencias **de inmediato** si pierdes visión de forma brusca e intensa, aparece una **cortina o sombra**, muchas **moscas volantes con destellos**, o dolor y ojo rojo con visión borrosa.
 
 ## Mitos y realidades
 

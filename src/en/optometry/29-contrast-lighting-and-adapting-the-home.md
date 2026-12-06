@@ -114,7 +114,7 @@ Falls are among the most serious consequences of sight loss in older people. Bes
 
 ## Warning signs
 
-**Act immediately** if your vision drops suddenly, or you notice a **shadow or curtain**, **many new floaters with flashes**, a **red eye with severe pain** or **new wavy lines** (see [sudden loss of vision](../../sintomas/perdida-subita-de-vision/)). After a fall with a blow to the head or eye, also seek help the same day — call 112 in Europe, or your local emergency number, if it is serious.
+**Act immediately** if your vision drops suddenly, or you notice a **shadow or curtain**, **many new floaters with flashes**, a **red eye with severe pain** or **new wavy lines** (see [sudden loss of vision](../../sintomas/perdida-subita-de-vision/)). After a fall with a blow to the head or eye, also seek help immediately — call 112 in Europe, or your local emergency number, if it is serious.
 
 ## Myths and facts
 

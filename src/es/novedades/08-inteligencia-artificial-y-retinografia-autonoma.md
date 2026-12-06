@@ -67,7 +67,7 @@ La **enfermería** y los técnicos de atención primaria hacen las fotos y expli
 - **Responsabilidad**: quién responde de un error (el fabricante, el centro, el profesional) no está del todo resuelto; algunas empresas han asumido la responsabilidad del diagnóstico autónomo.
 - **Protección de datos**: las retinografías son datos de salud y biométricos.
 
-**Señales de alarma:** con o sin cribado, consulta el mismo día ante **pérdida brusca de visión**, una **sombra o cortina** o muchas **moscas volantes nuevas** (ver [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/)).
+**Señales de alarma:** con o sin cribado, consulta de inmediato ante **pérdida brusca de visión**, una **sombra o cortina** o muchas **moscas volantes nuevas** (ver [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/)).
 
 ## Mitos y realidades
 

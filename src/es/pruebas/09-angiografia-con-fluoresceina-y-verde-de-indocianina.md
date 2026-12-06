@@ -113,7 +113,7 @@ En el **embarazo** no se ha demostrado daño fetal, pero, por prudencia, se evit
 
 Es una prueba hospitalaria. El médico de familia y la enfermera ayudan a entender por qué se pide, revisan alergias y medicación y controlan glucosa, tensión arterial, lípidos y tabaco. Ver también [diabetes y ojos](../../enfermedades/diabetes-y-ojos/).
 
-**Acude a urgencias** o llama al **112** si, tras la prueba, notas **dificultad para respirar, hinchazón de la cara o la garganta, ronchas extensas, mareo intenso o dolor en el pecho**. Y consulta el mismo día ante una **pérdida brusca de visión** o una sombra en el campo visual.
+**Acude a urgencias** o llama al **112** si, tras la prueba, notas **dificultad para respirar, hinchazón de la cara o la garganta, ronchas extensas, mareo intenso o dolor en el pecho**. Y consulta de inmediato ante una **pérdida brusca de visión** o una sombra en el campo visual.
 
 ## Preguntas para la consulta
 

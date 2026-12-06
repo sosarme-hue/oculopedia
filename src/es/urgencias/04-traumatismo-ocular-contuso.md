@@ -161,7 +161,7 @@ El pronóstico visual depende sobre todo de la agudeza visual inicial y de si hu
 
 ## Señales de alarma
 
-**Señales de alarma**: pérdida o empeoramiento de la visión, **sangre** dentro del ojo, **visión doble**, **pupila deformada**, dolor intenso con náuseas, **destellos, moscas volantes nuevas o una cortina**, ojo que **sobresale y está duro** o, por el contrario, hundido. Ante cualquiera de ellas, urgencias **el mismo día**; si hay traumatismo craneal grave, **112**.
+**Señales de alarma**: pérdida o empeoramiento de la visión, **sangre** dentro del ojo, **visión doble**, **pupila deformada**, dolor intenso con náuseas, **destellos, moscas volantes nuevas o una cortina**, ojo que **sobresale y está duro** o, por el contrario, hundido. Ante cualquiera de ellas, urgencias **de inmediato**; si hay traumatismo craneal grave, **112**.
 
 ## Mitos y realidades
 

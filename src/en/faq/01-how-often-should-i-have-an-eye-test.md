@@ -51,7 +51,7 @@ Having your glasses prescription updated is not the same as having your eyes exa
 
 **Warning signs**
 
-Do not wait for your check-up: seek help **the same day** (eye casualty or A&E) if you notice sudden loss of vision, a curtain or shadow, a shower of new floaters with flashes, a red eye with severe pain and blurred vision, sudden double vision or a chemical injury (rinse with plenty of water first). In an emergency call 112 in Europe, or your local emergency number. More in [eye emergencies: when to go now](../../urgencias/urgencias-oculares-cuando-ir-ya/).
+Do not wait for your check-up: seek help **immediately** (eye casualty or A&E) if you notice sudden loss of vision, a curtain or shadow, a shower of new floaters with flashes, a red eye with severe pain and blurred vision, sudden double vision or a chemical injury (rinse with plenty of water first). In an emergency call 112 in Europe, or your local emergency number. More in [eye emergencies: when to go now](../../urgencias/urgencias-oculares-cuando-ir-ya/).
 
 ## Common myths
 

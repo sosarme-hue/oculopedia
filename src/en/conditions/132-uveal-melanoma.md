@@ -116,7 +116,7 @@ The GP and the **optometrist** are often the first to see the lesion on retinal 
 
 | Situation | Priority |
 |---|---|
-| Pigmented lesion with retinal detachment, sudden loss of vision or a curtain | **Urgent (same day)** |
+| Pigmented lesion with retinal detachment, sudden loss of vision or a curtain | **Immediate (do not wait)** |
 | Raised pigmented lesion with fluid, orange pigment, symptoms or documented growth | **Soon** (ocular oncology, within a few weeks) |
 | Iris spot that grows or distorts the pupil | **Soon** |
 | Flat, small naevus without risk features, already documented | **Routine** (follow-up by ophthalmology or optometry) |
@@ -136,7 +136,7 @@ There is no proven prevention. The most useful thing is **early detection**:
 - The main risk is **metastasis**, which can appear even decades later. A Finnish series with decades of follow-up (Kujala, *Invest Ophthalmol Vis Sci*, 2003) showed that deaths from metastasis keep increasing beyond 10 and 20 years. Small tumours with a favourable genetic profile carry a much lower risk.
 - The UK guidelines (Nathan and colleagues, *Eur J Cancer*, 2015) recommend risk stratification and regular **liver surveillance** (preferably with MRI or ultrasound) for high-risk patients.
 
-**Warning signs**: go to **eye casualty the same day** if you notice a **shadow or curtain** in your vision, **sudden loss of vision**, many **new floaters with flashes**, or a **red, very painful eye** with blurred vision (see [sudden loss of vision](../../sintomas/perdida-subita-de-vision/)). If you have already been treated, seek advice soon if you develop pain on the right side of the abdomen, jaundice or weight loss.
+**Warning signs**: go to **eye casualty immediately** if you notice a **shadow or curtain** in your vision, **sudden loss of vision**, many **new floaters with flashes**, or a **red, very painful eye** with blurred vision (see [sudden loss of vision](../../sintomas/perdida-subita-de-vision/)). If you have already been treated, seek advice soon if you develop pain on the right side of the abdomen, jaundice or weight loss.
 
 ## Myths and facts
 

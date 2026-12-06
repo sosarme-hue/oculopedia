@@ -145,7 +145,7 @@ Son pruebas **seguras**. Pueden producir:
 - De forma excepcional, una crisis en personas con **epilepsia fotosensible** por los estímulos parpadeantes, por lo que hay que avisar antes.
 - Si se necesita sedación o anestesia en niños, los riesgos propios de esos procedimientos.
 
-**Señales de alarma**: estas pruebas se programan; nunca sustituyen a una valoración urgente. Una **pérdida brusca de visión**, una **cortina o sombra** en la visión, o un dolor ocular con mala visión requieren atención **el mismo día**. Ver [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/). En España, ante una urgencia grave, llama al **112**.
+**Señales de alarma**: estas pruebas se programan; nunca sustituyen a una valoración urgente. Una **pérdida brusca de visión**, una **cortina o sombra** en la visión, o un dolor ocular con mala visión requieren atención **de inmediato**. Ver [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/). En España, ante una urgencia grave, llama al **112**.
 
 ## Preguntas para la consulta
 

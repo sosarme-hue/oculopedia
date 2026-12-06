@@ -156,7 +156,7 @@ El médico de familia es a menudo quien ve primero un ojo rojo. Debe:
 |---|---|
 | Ojo rojo con dolor, fotofobia y visión borrosa | **Urgente (el mismo día)** |
 | Uveítis conocida con nueva crisis | **Urgente (el mismo día o en 24 horas)**, según el protocolo pactado |
-| Pérdida brusca de visión, muchas moscas nuevas, hipopión | **Urgente (el mismo día)** |
+| Pérdida brusca de visión, muchas moscas nuevas, hipopión | **Inmediata (sin esperar)** |
 | Niño con AIJ sin revisiones oftalmológicas | **Preferente** (cribado según el riesgo) |
 | Persona en tratamiento con corticoides tópicos que refiere visión borrosa o dolor de cabeza | **Preferente** (posible aumento de presión) |
 
@@ -184,7 +184,7 @@ El médico de familia es a menudo quien ve primero un ojo rojo. Debe:
 - La mayor amenaza para la visión son las **complicaciones**: edema macular, glaucoma, catarata, cicatrices en la mácula y, en niños, ambliopía.
 - Con los tratamientos actuales, muchas personas mantienen una visión útil y una vida laboral normal; si la visión queda reducida, la [baja visión](../../optometria/baja-vision-evaluacion-funcional/) ofrece apoyo.
 
-**Señales de alarma**: acude a urgencias **el mismo día** si tienes un **ojo rojo con dolor y fotofobia** y ves peor, una **pérdida brusca de visión**, **muchas moscas volantes nuevas**, una **sombra** en el campo visual o un **dolor de cabeza intenso con vómitos** mientras usas colirios de corticoide. Ver [ojo rojo doloroso con pérdida de visión](../../urgencias/ojo-rojo-doloroso-con-perdida-de-vision/).
+**Señales de alarma**: acude a urgencias **de inmediato** si tienes un **ojo rojo con dolor y fotofobia** y ves peor, una **pérdida brusca de visión**, **muchas moscas volantes nuevas**, una **sombra** en el campo visual o un **dolor de cabeza intenso con vómitos** mientras usas colirios de corticoide. Ver [ojo rojo doloroso con pérdida de visión](../../urgencias/ojo-rojo-doloroso-con-perdida-de-vision/).
 
 ## Mitos y realidades
 

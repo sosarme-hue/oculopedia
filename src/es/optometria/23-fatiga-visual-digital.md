@@ -125,7 +125,7 @@ El **médico de familia** pregunta por los síntomas y el entorno laboral, revis
 | Ojo rojo con dolor, fotofobia intensa o pérdida de visión | **Urgente, el mismo día** |
 | Visión doble brusca o constante | **Urgente** (ver [visión doble](../../sintomas/vision-doble/)) |
 
-**Señales de alarma**: la fatiga digital no causa pérdida de visión. Si notas una **pérdida brusca de visión**, una **sombra o cortina**, **visión doble que no desaparece**, un **ojo rojo con dolor intenso** o **líneas torcidas**, no es cansancio: consulta el mismo día o acude a urgencias (ver [urgencias oculares: cuándo ir ya](../../urgencias/urgencias-oculares-cuando-ir-ya/)).
+**Señales de alarma**: la fatiga digital no causa pérdida de visión. Si notas una **pérdida brusca de visión**, una **sombra o cortina**, **visión doble que no desaparece**, un **ojo rojo con dolor intenso** o **líneas torcidas**, no es cansancio: consulta de inmediato o acude a urgencias (ver [urgencias oculares: cuándo ir ya](../../urgencias/urgencias-oculares-cuando-ir-ya/)).
 
 ## Niños y adolescentes
 

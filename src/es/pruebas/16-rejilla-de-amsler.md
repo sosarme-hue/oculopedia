@@ -97,7 +97,7 @@ Nada: no toca el ojo, no requiere gotas y dura menos de un minuto por ojo. A alg
 | Cambios **estables** que ya conocía tu oftalmólogo | Secuela de una enfermedad ya diagnosticada | Seguir vigilando por si empeoran |
 | Cuadrados más pequeños o más grandes en una zona | Micropsia o macropsia (p. ej., coriorretinopatía serosa central) | Consulta preferente |
 
-**Acude a urgencias** el mismo día si, además de las líneas torcidas, notas una **pérdida brusca de visión**, una **cortina o sombra**, muchas moscas volantes nuevas con destellos o dolor intenso. Ver [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/).
+**Acude a urgencias** de inmediato si, además de las líneas torcidas, notas una **pérdida brusca de visión**, una **cortina o sombra**, muchas moscas volantes nuevas con destellos o dolor intenso. Ver [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/).
 
 ## Sensibilidad, especificidad y limitaciones
 

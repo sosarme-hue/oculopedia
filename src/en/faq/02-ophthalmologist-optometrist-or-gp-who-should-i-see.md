@@ -39,14 +39,14 @@ More detail in [ophthalmology, optometry and primary care: who does what](../../
 | Diabetes | GP and practice nurse; diabetic eye screening ([retinal photography](../../pruebas/retinografia-y-cribado-de-retinopatia-diabetica/)) | If screening shows significant retinopathy |
 | Child who doesn't see well or has a turn in one eye | GP, health visitor or optometrist | Whenever squint or amblyopia is suspected |
 | New floaters with flashes | Eye casualty, urgent optometry service or ophthalmologist the same day | Always, to rule out a [retinal tear](../../enfermedades/desgarro-de-retina/) |
-| Sudden loss of vision, curtain or shadow | Eye casualty or A&E | Always, the same day |
-| Hard blow, wound or chemical injury | A&E (rinse with water first if chemical) | Always, the same day |
+| Sudden loss of vision, curtain or shadow | Eye casualty or A&E | Always, immediately |
+| Hard blow, wound or chemical injury | A&E (rinse with water first if chemical) | Always, immediately |
 
 In the UK, many areas have an NHS **minor eye conditions or urgent eye care service** run by community optometrists, which can see red, painful or sore eyes quickly without a GP appointment; check with your local practice or NHS 111. In Spain's public system, an ophthalmologist is usually seen **after referral** by a GP or paediatrician, except in emergencies. An optometrist who finds something abnormal, such as raised [eye pressure](../../pruebas/tonometria-y-presion-intraocular/) or a suspicious optic disc, will refer you or advise you to see your GP. Typical criteria are in [referral criteria in primary care](../../guias/oftalmologia-en-atencion-primaria-criterios-de-derivacion/).
 
 **Act immediately**
 
-Go the same day, without waiting for an optician's appointment, if you have: sudden loss of vision, a curtain or shadow, a shower of new floaters with flashes, a red eye with severe pain and blurred vision, sudden double vision, a newly enlarged pupil with headache, a penetrating injury or a chemical injury. Call 112 in Europe, or your local emergency number (999 in the UK), if needed. See [eye emergencies: when to go now](../../urgencias/urgencias-oculares-cuando-ir-ya/).
+Go immediately, without waiting for an optician's appointment, if you have: sudden loss of vision, a curtain or shadow, a shower of new floaters with flashes, a red eye with severe pain and blurred vision, sudden double vision, a newly enlarged pupil with headache, a penetrating injury or a chemical injury. Call 112 in Europe, or your local emergency number (999 in the UK), if needed. See [eye emergencies: when to go now](../../urgencias/urgencias-oculares-cuando-ir-ya/).
 
 ## What not to do
 

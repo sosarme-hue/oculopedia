@@ -116,7 +116,7 @@ Cámara anterior estrecha, recuento endotelial bajo o distrofia endotelial (por 
 ## Qué se hace en atención primaria
 
 - Informar de que existe esta opción para graduaciones altas y derivar a oftalmología si la persona lo desea (no está financiada por el Sistema Nacional de Salud).
-- Reconocer y **derivar el mismo día** el ojo rojo doloroso con visión borrosa, la pérdida brusca de visión o los síntomas de desprendimiento de retina en una persona con lente fáquica.
+- Reconocer y **derivar de inmediato** el ojo rojo doloroso con visión borrosa, la pérdida brusca de visión o los síntomas de desprendimiento de retina en una persona con lente fáquica.
 - El **óptico-optometrista** puede detectar candidatos, comprobar la estabilidad de la graduación, adaptar gafas si queda graduación residual y recordar las revisiones.
 
 ## Alternativas

@@ -124,7 +124,7 @@ The GP usually knows the person's cancer history well. When there are visual sym
 
 | Situation | Referral |
 |---|---|
-| Sudden loss of vision, curtain, severe eye pain or sudden double vision | **A&E or eye casualty, the same day** |
+| Sudden loss of vision, curtain, severe eye pain or sudden double vision | **A&E or eye casualty, immediately** |
 | Person with cancer and blurred vision, distortion, flashes or a shadow for days or weeks | **Urgent** to ophthalmology (within a few days), informing oncology |
 | Bulging eye or progressive double vision in a person with cancer | **Urgent** to ophthalmology and imaging |
 | Choroidal lesion found on retinal photography with no known cancer | **Urgent** to ophthalmology |
@@ -141,7 +141,7 @@ There is no specific prevention. What helps is **early diagnosis** of the underl
 - **Outlook for life**: depends on the underlying cancer. In the Shields series (2018), overall survival was **32% at 3 years** and **24% at 5 years**; at 5 years it was 24% for breast cancer and 13% for lung cancer. Recent targeted therapies and immunotherapies are improving these figures for some tumours, and every case is different.
 - **Follow-up**: eye reviews every few weeks or months depending on the response, coordinated with oncology visits.
 
-**Warning signs**: go to A&E **the same day** if you notice **[sudden loss of vision](../../sintomas/perdida-subita-de-vision/)**, a spreading **curtain or shadow**, **many new floaters with flashes**, **severe eye pain with redness** or **sudden double vision**. Call **112 in Europe, or your local emergency number** (999 in the UK) if this comes with weakness, difficulty speaking, seizures or confusion.
+**Warning signs**: go to A&E **immediately** if you notice **[sudden loss of vision](../../sintomas/perdida-subita-de-vision/)**, a spreading **curtain or shadow**, **many new floaters with flashes**, **severe eye pain with redness** or **sudden double vision**. Call **112 in Europe, or your local emergency number** (999 in the UK) if this comes with weakness, difficulty speaking, seizures or confusion.
 
 ## Myths and facts
 

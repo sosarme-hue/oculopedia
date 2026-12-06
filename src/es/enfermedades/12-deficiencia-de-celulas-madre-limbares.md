@@ -65,7 +65,7 @@ En 2019, un grupo de trabajo internacional de la Cornea Society (Deng y colabora
 - **Sensibilidad a la luz** y **lagrimeo**.
 - **Visión borrosa** que empeora poco a poco, a medida que el tejido opaco avanza hacia el centro.
 
-**Señales de alarma**: dolor intenso con pérdida brusca de visión, una mancha blanca en la córnea o salida de líquido del ojo pueden indicar úlcera infectada o perforación: urgencias **el mismo día**. Tras cualquier producto químico en el ojo, **lavar primero y después acudir a urgencias**.
+**Señales de alarma**: dolor intenso con pérdida brusca de visión, una mancha blanca en la córnea o salida de líquido del ojo pueden indicar úlcera infectada o perforación: urgencias **de inmediato**. Tras cualquier producto químico en el ojo, **lavar primero y después acudir a urgencias**.
 
 ## Diagnóstico
 
@@ -141,7 +141,7 @@ En atención primaria el papel clave es **actuar ante una quemadura química** (
 | Situación | Derivación |
 |---|---|
 | Quemadura química o térmica ocular | **Urgente**: lavar primero y enviar a urgencias oftalmológicas; llamar al 112 si es extensa |
-| Defecto epitelial que no cierra, úlcera, dolor intenso o pérdida brusca de visión | **Urgente, el mismo día** |
+| Defecto epitelial que no cierra, úlcera, dolor intenso o pérdida brusca de visión | **Inmediata, sin esperar** |
 | Ojo rojo crónico con vasos que invaden la córnea o visión que empeora en usuario de lentillas | **Preferente**, a oftalmología (córnea) |
 | Aniridia, Stevens-Johnson o penfigoide con molestias oculares | **Preferente**, a unidad de superficie ocular |
 

@@ -11,9 +11,9 @@ rel: sintomas/ojo-rojo, enfermedades/glaucoma-agudo-de-angulo-cerrado, enfermeda
 **In brief**
 
 - **What it is:** A combination of symptoms, not a disease: **red eye + pain + blurred or reduced vision**. It means the problem is not only in the conjunctiva but in the **cornea**, the **inside of the eye**, the **sclera** or the **orbit**. The most important causes are [acute angle-closure glaucoma](../../enfermedades/glaucoma-agudo-de-angulo-cerrado/), [infectious keratitis](../../enfermedades/queratitis-bacteriana/), [anterior uveitis](../../enfermedades/uveitis-anterior-y-hla-b27/), [scleritis](../../enfermedades/escleritis/), [endophthalmitis](../../enfermedades/endoftalmitis/) and injuries.
-- **What to do now:** Take out contact lenses (and keep them in their case), check the vision in each eye, do not put drops in on your own and **go to eye casualty the same day**. If there was a chemical splash, first rinse with plenty of water for 15 minutes.
+- **What to do now:** Take out contact lenses (and keep them in their case), check the vision in each eye, do not put drops in on your own and **go to eye casualty immediately**. If there was a chemical splash, first rinse with plenty of water for 15 minutes.
 - **What not to do:** Do not treat it as conjunctivitis, do not use **steroid drops**, **anaesthetic drops** or drops that dilate the pupil without assessment, do not rub or patch the eye and do not "wait and see".
-- **When to go to A&E or call 112:** Always the same day. Go immediately if there is also **nausea or vomiting with headache**, **coloured haloes**, **recent eye surgery or injection**, **injury**, a **chemical burn**, **fever with swollen eyelids and a bulging eye**, or if it happens in a **newborn baby**. Call **112** (in Europe, or your local emergency number, such as 999 in the UK) if there is a serious injury or the person is very unwell.
+- **When to go to A&E or call 112:** Always immediately. Go immediately if there is also **nausea or vomiting with headache**, **coloured haloes**, **recent eye surgery or injection**, **injury**, a **chemical burn**, **fever with swollen eyelids and a bulging eye**, or if it happens in a **newborn baby**. Call **112** (in Europe, or your local emergency number, such as 999 in the UK) if there is a serious injury or the person is very unwell.
 
 ## What to do now
 

@@ -113,7 +113,7 @@ Almost all are done under **local anaesthetic** (peribulbar or sub-Tenon) with s
 - Reviews the next day, at one week and over the following weeks. A **new glasses prescription** is done once the eye settles, often after two or three months.
 - Time off work: from a few weeks in desk jobs to longer in physical work.
 
-**Act immediately**: go to eye casualty or A&E the same day if after surgery you have **severe pain**, **nausea or vomiting with eye pain** (high pressure), a **sudden drop in vision**, a **new shadow or curtain**, a **very red eye with discharge** or **fever**. See [urgent complications after eye surgery](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
+**Act immediately**: go to eye casualty or A&E immediately if after surgery you have **severe pain**, **nausea or vomiting with eye pain** (high pressure), a **sudden drop in vision**, a **new shadow or curtain**, a **very red eye with discharge** or **fever**. See [urgent complications after eye surgery](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
 
 ## What primary care and optometry do
 
@@ -121,7 +121,7 @@ GPs, practice nurses and optometrists are often the first to see someone with **
 
 | Situation | Referral |
 |---|---|
-| Shadow or curtain in the visual field, loss of vision | **Urgent, same day** (eye casualty) |
+| Shadow or curtain in the visual field, loss of vision | **Immediate, do not wait** (eye casualty) |
 | Recent-onset flashes or floaters, especially many or a "shower" of dots | **Urgent**, within 24 hours at most according to local pathways |
 | Person with gas in the eye: pain, vomiting, loss of vision | **Urgent, same day** |
 | Long-standing, unchanged floaters | Routine review |

@@ -14,7 +14,7 @@ rel: enfermedades/retinopatia-diabetica, enfermedades/edema-macular-diabetico, p
 - **How common it is:** According to the International Diabetes Federation (Atlas 2025), **589 million** adults worldwide have diabetes. About **1 in 5** has retinopathy (Teo and colleagues, *Ophthalmology*, 2021). In Spain, the di@bet.es study (2012) estimated diabetes prevalence at **13.8%** of adults, almost half undiagnosed.
 - **Symptoms or how it is found:** Early on there are **no symptoms**: vision can be perfect with advanced retinopathy. That is why it is detected by **screening**: regular retinal photographs.
 - **Treatment and follow-up:** Control of glucose, blood pressure and lipids; not smoking. If lesions threaten sight: **intravitreal injections**, **laser** or **vitrectomy**. Lifelong review.
-- **When to get help:** Book an appointment if your screening is due or you notice blurred vision that does not improve. Go to A&E or eye casualty **the same day** if there is **sudden loss of vision**, a **curtain or shadow**, **many new floaters**, a **red, painful eye** or **sudden double vision**.
+- **When to get help:** Book an appointment if your screening is due or you notice blurred vision that does not improve. Go to A&E or eye casualty **immediately** if there is **sudden loss of vision**, a **curtain or shadow**, **many new floaters**, a **red, painful eye** or **sudden double vision**.
 
 ## What it is
 
@@ -76,7 +76,7 @@ The risk of retinopathy and other eye complications rises with:
 - **Red, painful eye** with poor vision in neovascular glaucoma.
 - **Dry eye** symptoms.
 
-**Warning signs**: go to A&E or eye casualty **the same day** with [sudden loss of vision](../../sintomas/perdida-subita-de-vision/), a curtain or shadow, many new floaters or flashes, a red eye with severe pain and blurred vision, or sudden double vision (especially with a dilated pupil or severe headache).
+**Warning signs**: go to A&E or eye casualty **immediately** with [sudden loss of vision](../../sintomas/perdida-subita-de-vision/), a curtain or shadow, many new floaters or flashes, a red eye with severe pain and blurred vision, or sudden double vision (especially with a dilated pupil or severe headache).
 
 ## Diagnosis
 
@@ -142,7 +142,7 @@ Primary care is at the heart of diabetes management and, in many Spanish regions
 
 | Situation | Referral |
 |---|---|
-| Sudden loss of vision, curtain, many floaters, red painful eye with poor vision, sudden double vision with dilated pupil or pain | **Urgent (same day)** |
+| Sudden loss of vision, curtain, many floaters, red painful eye with poor vision, sudden double vision with dilated pupil or pain | **Immediate (do not wait)** |
 | Proliferative or severe non-proliferative retinopathy on screening; macular oedema; unexplained drop in vision | **Soon** (days to a few weeks, depending on the programme) |
 | Moderate non-proliferative retinopathy; ungradable images (cataract, small pupil); pregnancy with pre-existing diabetes | **Routine or soon**, depending on the programme |
 | No retinopathy or mild retinopathy | Continue in the screening programme |

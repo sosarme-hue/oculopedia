@@ -14,7 +14,7 @@ rel: optometria/fatiga-visual-digital, optometria/miopia-infantil-y-su-control, 
 - **En los niños:** el exceso de tiempo de cerca (pantallas incluidas) y, sobre todo, la **falta de tiempo al aire libre** se asocian a más **miopía**, y la miopía alta sí tiene riesgos a largo plazo.
 - **La luz azul de las pantallas:** no hay pruebas de que dañe la retina; las gafas con filtro azul no han demostrado beneficio (Cochrane, 2023).
 - **Qué hacer:** pausas frecuentes, distancia y luz adecuadas, parpadear, graduación al día y, en la infancia, al menos dos horas diarias al aire libre.
-- **Cuándo consultar:** si las molestias persisten pese a las pausas, si un niño acerca mucho la pantalla o entorna los ojos, o ante cualquier pérdida brusca de visión (urgencias el mismo día).
+- **Cuándo consultar:** si las molestias persisten pese a las pausas, si un niño acerca mucho la pantalla o entorna los ojos, o ante cualquier pérdida brusca de visión (urgencias de inmediato).
 
 ## Lo que sí hacen las pantallas: fatiga visual digital
 
@@ -57,7 +57,7 @@ La luz que emiten las pantallas tiene mucha menos energía azul que la luz del s
 
 ## Quién lo valora
 
-El **óptico-optometrista** comprueba la graduación, la acomodación y la visión binocular; el **médico de familia** valora el ojo rojo o seco persistente; el **oftalmólogo**, la miopía alta o cualquier signo de enfermedad. Acude a urgencias **el mismo día** si notas una pérdida brusca de visión, una cortina o sombra, o dolor intenso con ojo rojo.
+El **óptico-optometrista** comprueba la graduación, la acomodación y la visión binocular; el **médico de familia** valora el ojo rojo o seco persistente; el **oftalmólogo**, la miopía alta o cualquier signo de enfermedad. Acude a urgencias **de inmediato** si notas una pérdida brusca de visión, una cortina o sombra, o dolor intenso con ojo rojo.
 
 ## Fuentes
 

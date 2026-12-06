@@ -67,7 +67,7 @@ In **pregnancy** some blurring from changes in the cornea and tear film is commo
 
 ## Warning signs
 
-**Warning signs**: go to eye casualty or A&E **the same day** if blurred vision comes on **suddenly** (over minutes or hours), affects **one eye only** and does not clear on blinking, comes with **eye pain**, a **red eye** or **haloes**, if you see a **shadow or curtain**, **many new floaters or flashes**, **wavy lines** or a newly appeared central smudge, **double vision**, severe headache, pain on chewing or in the temples (especially over the age of 50), or symptoms such as weakness, tingling or difficulty speaking.
+**Warning signs**: go to eye casualty or A&E **immediately** if blurred vision comes on **suddenly** (over minutes or hours), affects **one eye only** and does not clear on blinking, comes with **eye pain**, a **red eye** or **haloes**, if you see a **shadow or curtain**, **many new floaters or flashes**, **wavy lines** or a newly appeared central smudge, **double vision**, severe headache, pain on chewing or in the temples (especially over the age of 50), or symptoms such as weakness, tingling or difficulty speaking.
 
 **Act immediately**: if the loss of vision is sudden and comes with weakness on one side of the body, a drooping face or difficulty speaking, **call 112 in Europe, or your local emergency number** (999 in the UK): it may be a stroke.
 
@@ -95,7 +95,7 @@ In **pregnancy** some blurring from changes in the cornea and tear film is commo
 
 | Situation | Where and when |
 |---|---|
-| Sudden blurring, with pain, red eye, curtain, flashes, neurological symptoms or suspected arteritis | **Emergency, same day** (112/999 if stroke signs) |
+| Sudden blurring, with pain, red eye, curtain, flashes, neurological symptoms or suspected arteritis | **Emergency, immediately** (112/999 if stroke signs) |
 | Recent distortion or central smudge, suspected optic neuritis | **Ophthalmologist within 24-72 hours** |
 | Vision not improving with the best prescription, cataract limiting daily life, suspected glaucoma | **Soon or routine**, depending on severity |
 | Gradual blurring that improves with a pinhole, presbyopia | **Optometrist**; regular full eye examination |

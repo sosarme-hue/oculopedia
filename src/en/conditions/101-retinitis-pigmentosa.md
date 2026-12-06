@@ -14,7 +14,7 @@ rel: pruebas/electrorretinograma-y-potenciales-evocados-visuales, pruebas/prueba
 - **How common it is:** About **1 in 4,000 people** worldwide; estimates for Spain range from 1 in 3,000 to 1 in 7,000. In the largest Spanish genetic study (6,089 people, *Scientific Reports*, 2021), retinitis pigmentosa was the diagnosis in 55.6% of families with inherited retinal dystrophies.
 - **Symptoms or how it is found:** **Poor night vision** from childhood or early adulthood, bumping into things because of **loss of peripheral field** ("tunnel" vision), glare and, later, loss of visual acuity. It is confirmed with fundus examination, electroretinography, OCT, visual fields and genetic testing.
 - **Treatment and follow-up:** **Gene therapy** (voretigene neparvovec) only for the form caused by mutations in both copies of *RPE65*; for everyone else, treatment of macular oedema and cataract, low vision rehabilitation, genetic counselling and clinical trials. Yearly ophthalmic review, or as needed.
-- **When to get help:** See a professional if you see poorly at night or bump into things at your sides. Go to eye casualty the same day with a **sudden loss of vision**, a **curtain**, **many new flashes and floaters**, or a **painful red eye**.
+- **When to get help:** See a professional if you see poorly at night or bump into things at your sides. Go to eye casualty immediately with a **sudden loss of vision**, a **curtain**, **many new flashes and floaters**, or a **painful red eye**.
 
 ## What it is
 
@@ -132,7 +132,7 @@ The GP or paediatrician often hears the complaint "I can't see at night" or noti
 
 | Situation | Referral |
 |---|---|
-| Sudden loss of vision, a curtain, flashes with many new floaters, painful red eye | **Urgent, same day** |
+| Sudden loss of vision, a curtain, flashes with many new floaters, painful red eye | **Immediate, do not wait** |
 | Rapidly worsening vision in someone with known RP | **Soon (expedited)** (macular oedema, cataract, another cause) |
 | Undiagnosed night blindness or stumbling, in a child or adult | **Soon** to ophthalmology (medical retina or inherited retinal disease clinic) |
 | Confirmed diagnosis, follow-up | **Routine**, yearly; refer for genetic counselling and low vision |
@@ -156,7 +156,7 @@ Progression is **slow and highly variable**: many people keep good central acuit
 
 **Driving**: in Spain, the Reglamento General de Conductores (annex IV) requires a minimum binocular **visual field** as well as visual acuity; in the UK, the DVLA must be told about any condition affecting both eyes' visual fields, and a field test may be required. In RP it is usually the field that limits driving, and night driving is often the first to be advised against. See [vision and driving](../../ojo-y-vision/vision-y-conduccion/).
 
-**Warning signs**: go to eye casualty or A&E **the same day** if you notice a **sudden loss of vision**, a **shadow or curtain**, **many new floaters with flashes**, or a **painful red eye**: these are not part of the slow course of the disease and may signal retinal detachment, inflammation or acute glaucoma.
+**Warning signs**: go to eye casualty or A&E **immediately** if you notice a **sudden loss of vision**, a **shadow or curtain**, **many new floaters with flashes**, or a **painful red eye**: these are not part of the slow course of the disease and may signal retinal detachment, inflammation or acute glaucoma.
 
 ## Myths and facts
 

@@ -65,7 +65,7 @@ El desgarro en sí no duele. Los síntomas son los del desprendimiento de vítre
 
 Muchos desgarros periféricos no dan ningún síntoma y aparecen en una revisión rutinaria.
 
-**Señales de alarma**: acude **el mismo día** a un servicio de urgencias con oftalmólogo si tienes destellos o moscas volantes nuevas, una lluvia de puntos negros, pérdida de visión o una sombra o cortina en el campo visual. Consulta [moscas volantes y destellos](../../sintomas/moscas-volantes-y-destellos/) y [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/).
+**Señales de alarma**: acude **de inmediato** a un servicio de urgencias con oftalmólogo si tienes destellos o moscas volantes nuevas, una lluvia de puntos negros, pérdida de visión o una sombra o cortina en el campo visual. Consulta [moscas volantes y destellos](../../sintomas/moscas-volantes-y-destellos/) y [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/).
 
 ## Diagnóstico
 
@@ -168,7 +168,7 @@ Tras el láser o la crioterapia, la guía de la AAO aconseja revisiones con fond
 
 El **pronóstico es muy bueno**: un desgarro tratado a tiempo casi nunca deja secuelas, y las moscas volantes suelen hacerse menos molestas en semanas o meses. El riesgo de desprendimiento no desaparece del todo, por lo que hay que **conocer los síntomas de alarma de por vida**.
 
-**Importante**: después del tratamiento, vuelve **el mismo día** si aparecen nuevos destellos intensos, una lluvia de puntos o una sombra o cortina. No esperes a la cita programada.
+**Importante**: después del tratamiento, vuelve **de inmediato** si aparecen nuevos destellos intensos, una lluvia de puntos o una sombra o cortina. No esperes a la cita programada.
 
 ## Mitos y realidades
 

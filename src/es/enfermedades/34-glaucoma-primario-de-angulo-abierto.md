@@ -58,7 +58,7 @@ Cuando el daño es avanzado, la persona puede notar:
 - Dificultad para **leer** (faltan letras o palabras) o para **conducir**, sobre todo de noche.
 - En fases finales, una **visión en túnel** y, finalmente, pérdida de la visión central.
 
-**Señales de alarma**: el GPAA no causa urgencias, pero ve a urgencias **el mismo día** si tienes **ojo rojo con dolor intenso, visión borrosa y halos de colores** (puede ser un [cierre angular](../cierre-angular-primario/) agudo) o una **pérdida brusca de visión**, una **cortina o sombra**, o muchas moscas volantes nuevas con destellos.
+**Señales de alarma**: el GPAA no causa urgencias, pero ve a urgencias **de inmediato** si tienes **ojo rojo con dolor intenso, visión borrosa y halos de colores** (puede ser un [cierre angular](../cierre-angular-primario/) agudo) o una **pérdida brusca de visión**, una **cortina o sombra**, o muchas moscas volantes nuevas con destellos.
 
 ## Diagnóstico
 

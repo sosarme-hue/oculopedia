@@ -130,7 +130,7 @@ In Spain the National Health System generally does not fund adults' glasses; som
 
 ## What happens in primary care and when to refer
 
-GPs and practice nurses check whether poor vision with glasses improves with a pinhole and, if so, refer to an optometrist. They refer to ophthalmology when vision does not improve with correction, when the prescription changes quickly (diabetes, cataract) or when persistent double vision appears. **Sudden double vision, sudden loss of vision or a curtain** need **same-day eye casualty or A&E**.
+GPs and practice nurses check whether poor vision with glasses improves with a pinhole and, if so, refer to an optometrist. They refer to ophthalmology when vision does not improve with correction, when the prescription changes quickly (diabetes, cataract) or when persistent double vision appears. **Sudden double vision, sudden loss of vision or a curtain** need **immediate eye casualty or A&E**.
 
 ## Myths and facts
 

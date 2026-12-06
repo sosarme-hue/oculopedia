@@ -121,7 +121,7 @@ El médico de familia suele encontrarse la DMAE seca en una **retinografía de c
 | Situación | Derivación |
 |---|---|
 | Distorsión o mancha central **de aparición reciente** en un ojo | **Preferente rápida (en días)**: descartar DMAE húmeda |
-| Pérdida brusca de visión | **Urgente, el mismo día** |
+| Pérdida brusca de visión | **Inmediata, sin esperar** |
 | Drusas grandes o cambios de pigmento en una retinografía, sin síntomas nuevos | **Normal**, para estadificar y decidir suplementos |
 | Drusas pequeñas aisladas en mayores de 55 años | No precisa derivación específica; revisiones habituales |
 | Visión baja estable que limita la vida diaria | Baja visión u óptico-optometrista |

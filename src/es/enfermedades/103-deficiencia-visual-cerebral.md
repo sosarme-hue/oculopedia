@@ -14,7 +14,7 @@ rel: ojo-y-vision/el-nervio-optico-y-la-via-visual, ojo-y-vision/el-desarrollo-d
 - **Cuánto afecta:** Es la primera causa de discapacidad visual infantil en los países de ingresos altos (Solebo y colaboradores, *Arch Dis Child*, 2017). En escuelas ordinarias de Inglaterra, alrededor de 1 de cada 30 niños tenía al menos un problema visual de origen cerebral (Williams y colaboradores, *Dev Med Child Neurol*, 2021).
 - **Síntomas o cómo se detecta:** Visión que varía de un momento a otro, dificultad para encontrar objetos entre muchos, reconocer caras o bajar escaleras, preferencia por objetos que se mueven o de colores vivos y por mirar a las luces. Se sospecha en niños prematuros o con lesión cerebral y se diagnostica con una valoración oftalmológica, neurológica y funcional.
 - **Tratamiento y seguimiento:** No hay un fármaco que la cure; se trabaja con adaptación del entorno, estimulación visual planificada, apoyo educativo y tratamiento de los problemas oculares asociados. Muchos niños mejoran con el tiempo.
-- **Cuándo consultar o ir a urgencias:** Consulta si un bebé no fija la mirada a los 2-3 meses o si un niño con antecedentes neurológicos «ve unas veces sí y otras no». Ve a urgencias el mismo día ante una pérdida brusca de visión, una pupila dilatada nueva con dolor de cabeza o una visión doble repentina.
+- **Cuándo consultar o ir a urgencias:** Consulta si un bebé no fija la mirada a los 2-3 meses o si un niño con antecedentes neurológicos «ve unas veces sí y otras no». Ve a urgencias de inmediato ante una pérdida brusca de visión, una pupila dilatada nueva con dolor de cabeza o una visión doble repentina.
 
 ## Qué es
 
@@ -125,7 +125,7 @@ El pediatra y la enfermera de pediatría vigilan la fijación y el seguimiento v
 
 | Situación | Derivación |
 |---|---|
-| Pérdida brusca de visión, pupila dilatada nueva con dolor de cabeza o visión doble repentina | **Urgente el mismo día** |
+| Pérdida brusca de visión, pupila dilatada nueva con dolor de cabeza o visión doble repentina | **Inmediata, sin esperar** |
 | Bebé que no fija ni sigue a los 2-3 meses, o nistagmo | **Preferente** a oftalmología pediátrica |
 | Niño con lesión cerebral, prematuridad o parálisis cerebral sin valoración visual | **Normal-preferente** a oftalmología pediátrica |
 | Escolar con dificultades visuales funcionales y exploración ocular normal | **Normal**, con coordinación con neuropediatría y equipos educativos |

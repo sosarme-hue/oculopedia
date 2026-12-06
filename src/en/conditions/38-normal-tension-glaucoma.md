@@ -14,7 +14,7 @@ rel: enfermedades/glaucoma-primario-de-angulo-abierto, pruebas/campimetria, prue
 - **How common it is:** It is the most common form of open-angle glaucoma in **Japan**, where the Tajimi study found that over 90% of cases had normal pressures (*Ophthalmology*, 2004). In European populations it accounts for a substantial share, around a third of open-angle glaucoma in several studies.
 - **Symptoms or how it is found:** **No symptoms** until damage is advanced. It is found at an eye examination when a cupped optic nerve is seen, often with a **small haemorrhage at the disc margin**, and confirmed with OCT and visual field testing.
 - **Treatment and follow-up:** Even though pressure is normal, **lowering it by 30%** slows progression (Collaborative Normal-Tension Glaucoma Study, 1998). Drops, laser or surgery, and attention to night-time blood pressure. Lifelong follow-up.
-- **When to get help:** An eye examination if there is a family history or a suspicious nerve. The same day for **sudden loss of vision** or a sudden visual field defect.
+- **When to get help:** An eye examination if there is a family history or a suspicious nerve. Immediately for **sudden loss of vision** or a sudden visual field defect.
 
 ## What it is
 
@@ -129,7 +129,7 @@ It cannot be prevented, but it can be **detected in time**: eye examinations inc
 
 ## Warning signs
 
-**Warning signs**: **sudden loss** of vision or of part of the visual field; blurred vision with a **new headache**, pain on chewing or scalp tenderness in people over 50; a red eye with severe pain. Seek **same-day emergency care** or call **112 in Europe, or your local emergency number**.
+**Warning signs**: **sudden loss** of vision or of part of the visual field; blurred vision with a **new headache**, pain on chewing or scalp tenderness in people over 50; a red eye with severe pain. Seek **immediate emergency care** or call **112 in Europe, or your local emergency number**.
 
 ## Myths and facts
 

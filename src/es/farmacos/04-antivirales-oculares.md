@@ -123,7 +123,7 @@ El **Zoster Eye Disease Study (ZEDS)** (Cohen y colaboradores, *JAMA Ophthalmolo
 - **Óptico-optometrista**: detecta signos de queratitis en usuarios de lentillas o en revisiones y **deriva**; no trata.
 - **Enfermería y farmacia**: enseñan la aplicación del gel, la higiene de manos, la adherencia a la profilaxis y vigilan efectos adversos.
 
-**Acude a urgencias el mismo día** si tienes un ojo rojo con **dolor**, **sensibilidad a la luz** o **visión borrosa**, una erupción de zóster que afecta a la punta de la nariz o al párpado, o una **pérdida de visión** o muchas **moscas volantes** nuevas siendo una persona inmunodeprimida. Si hay pérdida brusca de visión, llama al **112**.
+**Acude a urgencias de inmediato** si tienes un ojo rojo con **dolor**, **sensibilidad a la luz** o **visión borrosa**, una erupción de zóster que afecta a la punta de la nariz o al párpado, o una **pérdida de visión** o muchas **moscas volantes** nuevas siendo una persona inmunodeprimida. Si hay pérdida brusca de visión, llama al **112**.
 
 ## Alternativas y medidas complementarias
 

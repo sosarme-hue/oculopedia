@@ -13,7 +13,7 @@ rel: enfermedades/retinopatia-diabetica, enfermedades/edema-macular-diabetico, e
 - **Para qué sirven:** Las clasificaciones ordenan las lesiones del fondo de ojo de la [retinopatía diabética](../../enfermedades/retinopatia-diabetica/) en niveles de gravedad que predicen el riesgo de perder visión y marcan **cada cuánto revisar, cuándo derivar y cuándo tratar**.
 - **Las principales:** La escala **ETDRS** (investigación, años noventa), la **Clasificación Clínica Internacional (ICDR, 2003)**, que es la más usada en consulta y en España, las **guías del ICO (2017)**, adaptadas a distintos recursos, y los sistemas de los **programas de cribado** (como el R0-R3/M0-M1 del NHS).
 - **Dos ejes distintos:** La **retinopatía** (no proliferativa leve, moderada o grave, y proliferativa) y el **[edema macular diabético](../../enfermedades/edema-macular-diabetico/)**, que puede aparecer en cualquier nivel y hoy se define con [OCT](../../pruebas/tomografia-de-coherencia-optica/) según afecte o no al centro de la mácula.
-- **Qué hacer:** Cualquier persona con diabetes debe tener su fondo de ojo revisado periódicamente, aunque vea bien. La pérdida brusca de visión o una nube de moscas volantes exigen valoración **el mismo día**.
+- **Qué hacer:** Cualquier persona con diabetes debe tener su fondo de ojo revisado periódicamente, aunque vea bien. La pérdida brusca de visión o una nube de moscas volantes exigen valoración **de inmediato**.
 
 *Este texto es un resumen divulgativo. El nivel de retinopatía lo establece el profesional que lee la retinografía o explora el fondo de ojo.*
 
@@ -104,7 +104,7 @@ Escocia usa una escala parecida con sus propios códigos. Los programas español
 - **La mejora rápida de la glucosa** (por ejemplo, con algunos fármacos o tras cirugía bariátrica) puede empeorar transitoriamente la retinopatía: conviene revisar el fondo de ojo en quien ya la tiene.
 - Más contexto en [diabetes y ojos](../../enfermedades/diabetes-y-ojos/).
 
-**Señales de alarma:** pérdida brusca de visión, una nube de moscas volantes o una sombra en una persona con diabetes requieren valoración oftalmológica **el mismo día** (posible hemorragia vítrea o desprendimiento de retina traccional).
+**Señales de alarma:** pérdida brusca de visión, una nube de moscas volantes o una sombra en una persona con diabetes requieren valoración oftalmológica **de inmediato** (posible hemorragia vítrea o desprendimiento de retina traccional).
 
 ## Fuentes
 

@@ -147,7 +147,7 @@ El pronóstico depende del **estadio**, de la **causa** (las lesiones completas 
 
 El oftalmólogo revisa a menudo (a veces cada semana) mientras haya un defecto abierto, y vigila la presión intraocular si se usan corticoides.
 
-**Señales de alarma**: acude **el mismo día** a urgencias oftalmológicas si notas una **pérdida brusca de visión**, aparece una **mancha blanca** en la córnea, sale **líquido** del ojo de repente, el ojo se pone **muy rojo con secreción** o, si llevas lentilla terapéutica, empeoras con ella puesta. Recuerda que en esta enfermedad **la ausencia de dolor no tranquiliza**.
+**Señales de alarma**: acude **de inmediato** a urgencias oftalmológicas si notas una **pérdida brusca de visión**, aparece una **mancha blanca** en la córnea, sale **líquido** del ojo de repente, el ojo se pone **muy rojo con secreción** o, si llevas lentilla terapéutica, empeoras con ella puesta. Recuerda que en esta enfermedad **la ausencia de dolor no tranquiliza**.
 
 ## Mitos y realidades
 

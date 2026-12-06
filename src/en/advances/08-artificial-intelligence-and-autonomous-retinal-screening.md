@@ -67,7 +67,7 @@ A qualitative study in clinics in Thailand (Beede and colleagues, 2020) showed t
 - **Liability**: who is responsible for an error (manufacturer, provider, professional) is not fully settled; some companies have accepted liability for autonomous diagnosis.
 - **Data protection**: retinal images are health and biometric data.
 
-**Warning signs:** with or without screening, seek help the same day for **sudden loss of vision**, a **shadow or curtain**, or many **new floaters** (see [sudden loss of vision](../../sintomas/perdida-subita-de-vision/)).
+**Warning signs:** with or without screening, seek help immediately for **sudden loss of vision**, a **shadow or curtain**, or many **new floaters** (see [sudden loss of vision](../../sintomas/perdida-subita-de-vision/)).
 
 ## Myths and facts
 

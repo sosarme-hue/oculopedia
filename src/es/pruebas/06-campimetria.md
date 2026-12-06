@@ -133,7 +133,7 @@ En la Unión Europea, la Directiva 2009/113/CE establece para los permisos de tu
 - **Óptico-optometrista:** puede realizar campimetrías de detección o completas, identificar defectos y derivar; en baja visión, valora cómo afecta el campo a la vida diaria.
 - **Atención primaria:** la **confrontación** puede detectar una hemianopsia en un paciente con ictus o un defecto bitemporal; ante un **defecto de campo de aparición brusca**, la derivación es **urgente** (ictus, neuropatía isquémica, desprendimiento de retina).
 
-**Acude a urgencias** el mismo día o llama al **112** si notas de repente que **no ves una mitad del campo**, una **cortina o sombra** que avanza, o pérdida de visión con debilidad, dificultad para hablar o asimetría de la cara.
+**Acude a urgencias** de inmediato o llama al **112** si notas de repente que **no ves una mitad del campo**, una **cortina o sombra** que avanza, o pérdida de visión con debilidad, dificultad para hablar o asimetría de la cara.
 
 ## Preguntas para la consulta
 

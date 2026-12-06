@@ -58,7 +58,7 @@ When damage is advanced, the person may notice:
 - Difficulty **reading** (missing letters or words) or **driving**, especially at night.
 - In the final stages, **tunnel vision** and eventually loss of central vision.
 
-**Warning signs**: POAG does not cause emergencies, but go to eye casualty or A&E **the same day** if you have a **red eye with severe pain, blurred vision and coloured halos** (possible acute [angle closure](../cierre-angular-primario/)) or **sudden loss of vision**, a **curtain or shadow**, or a shower of new floaters with flashes.
+**Warning signs**: POAG does not cause emergencies, but go to eye casualty or A&E **immediately** if you have a **red eye with severe pain, blurred vision and coloured halos** (possible acute [angle closure](../cierre-angular-primario/)) or **sudden loss of vision**, a **curtain or shadow**, or a shower of new floaters with flashes.
 
 ## Diagnosis
 

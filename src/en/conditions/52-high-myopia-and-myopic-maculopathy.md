@@ -14,7 +14,7 @@ rel: optometria/miopia, optometria/miopia-infantil-y-su-control, pruebas/tomogra
 - **How common it is:** Holden and colleagues (*Ophthalmology*, 2016) estimated that by **2050** about **938 million** people will have high myopia (9.8% of the world's population). Myopic maculopathy caused visual impairment in about **10 million** people in 2015 (Fricke, *Br J Ophthalmol*, 2018).
 - **Symptoms or how it is found:** Distorted vision (wavy lines), a new central blur or a drop in vision that new glasses do not fix. It is diagnosed with a dilated fundus examination, **OCT** and, if a new vessel is suspected, OCT angiography or fluorescein angiography.
 - **Treatment and follow-up:** Glasses and contact lenses correct the focus but do not protect the retina. **Myopic choroidal neovascularisation** is treated with **anti-VEGF intravitreal injections**; macular traction and holes with **vitrectomy**. Atrophy has no cure. Lifelong periodic fundus examinations.
-- **When to get help:** The same day if you notice **sudden distortion of straight lines**, a **central dark patch**, **flashes with many new floaters** or a **curtain or shadow** across your vision.
+- **When to get help:** Immediately if you notice **sudden distortion of straight lines**, a **central dark patch**, **flashes with many new floaters** or a **curtain or shadow** across your vision.
 
 ## What it is
 
@@ -127,7 +127,7 @@ In general practice the clinician asks about the prescription, measures visual a
 | Situation | Referral |
 |---|---|
 | New distortion or central blur, sudden drop in vision | **Urgent (same day)** to ophthalmology or eye casualty |
-| Flashes with new floaters, curtain or shadow | **Urgent (same day)**: rule out tear or detachment |
+| Flashes with new floaters, curtain or shadow | **Immediate (do not wait)**: rule out tear or detachment |
 | Slow loss of corrected vision, no other symptoms | Soon |
 | High myopia with no fundus check in the last one or two years | Routine, for periodic review |
 | Child with early-onset or rapidly progressing myopia | Routine to paediatric ophthalmology or an optometrist offering myopia management |
@@ -154,7 +154,7 @@ People with high myopia need a **dilated fundus examination at regular intervals
 
 ## Warning signs
 
-**Act immediately** and seek same-day care if you are highly myopic and notice: sudden distortion of straight lines, a **new dark central patch**, **flashes with a shower of floaters**, a **curtain or shadow** spreading across your vision or a **sudden loss of vision**. In an emergency call 112 in Europe, or your local emergency number.
+**Act immediately** and seek immediate care if you are highly myopic and notice: sudden distortion of straight lines, a **new dark central patch**, **flashes with a shower of floaters**, a **curtain or shadow** spreading across your vision or a **sudden loss of vision**. In an emergency call 112 in Europe, or your local emergency number.
 
 ## Myths and facts
 

@@ -14,7 +14,7 @@ rel: enfermedades/aniridia, pruebas/pruebas-geneticas-en-oftalmologia, enfermeda
 - **How common it is:** **Uncommon**: European population studies report around **2 to 19 cases per 100,000 births**, depending on whether they include coloboma alone or also microphthalmia and anophthalmia (the MAC spectrum) (Morrison and colleagues, *J Med Genet*, 2002; Shah and colleagues, *Invest Ophthalmol Vis Sci*, 2011).
 - **Symptoms or how it is found:** A keyhole pupil is visible to the naked eye; colobomas at the back of the eye **can only be seen on fundus examination**. Vision may be **normal or very reduced**, depending on whether the macula or optic nerve is involved.
 - **Treatment and follow-up:** No treatment can "close" a coloboma. Refractive error and **amblyopia** are treated, the eye is protected from light, **genetics** and other organs are assessed, and **retinal detachment** is watched for throughout life.
-- **When to get help:** Seek advice **promptly** if you notice an oddly shaped pupil or an abnormal reflex in a baby. Go to eye casualty **the same day** if someone with a coloboma notices **flashes, many new floaters or a shadow or curtain** in their vision.
+- **When to get help:** Seek advice **promptly** if you notice an oddly shaped pupil or an abnormal reflex in a baby. Go to eye casualty **immediately** if someone with a coloboma notices **flashes, many new floaters or a shadow or curtain** in their vision.
 
 ## What it is
 
@@ -135,7 +135,7 @@ The **optometrist** may detect an irregular pupil or a fundus defect, corrects r
 
 ## Warning signs
 
-**Act immediately** and seek same-day care if a person with a coloboma notices **flashes of light**, **many new [floaters](../../sintomas/moscas-volantes-y-destellos/)**, **a shadow or curtain** spreading across their vision or a **sudden loss of vision**, or if a baby develops a **white pupil**.
+**Act immediately** and seek immediate care if a person with a coloboma notices **flashes of light**, **many new [floaters](../../sintomas/moscas-volantes-y-destellos/)**, **a shadow or curtain** spreading across their vision or a **sudden loss of vision**, or if a baby develops a **white pupil**.
 
 ## Myths and facts
 

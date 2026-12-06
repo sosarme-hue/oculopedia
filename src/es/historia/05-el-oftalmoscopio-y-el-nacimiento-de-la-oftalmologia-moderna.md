@@ -88,7 +88,7 @@ La historia del oftalmoscopio continúa en las técnicas que miran el fondo de o
 - La [tomografía de coherencia óptica](../../pruebas/tomografia-de-coherencia-optica/) (OCT, 1991) permite ver las capas de la retina en cortes casi histológicos y ha cambiado el tratamiento de la DMAE, el edema macular y el glaucoma.
 - La **inteligencia artificial** y la [oculómica](../../novedades/oculomica-la-retina-como-ventana-a-la-salud/) recuperan la vieja intuición de Allbutt: la retina como espejo de la salud cardiovascular, renal y neurológica.
 
-**Importante:** el [fondo de ojo](../../pruebas/fondo-de-ojo-y-dilatacion-de-la-pupila/) sigue siendo una exploración básica en atención primaria. El médico de familia lo usa para valorar la papila ante un dolor de cabeza con signos de alarma y para el [reflejo rojo](../../pruebas/reflejo-rojo/) en los recién nacidos; el óptico-optometrista puede detectar alteraciones y derivar. Ante una pérdida brusca de visión, una cortina o sombra, o muchas moscas volantes nuevas con destellos, hay que acudir a urgencias **el mismo día**.
+**Importante:** el [fondo de ojo](../../pruebas/fondo-de-ojo-y-dilatacion-de-la-pupila/) sigue siendo una exploración básica en atención primaria. El médico de familia lo usa para valorar la papila ante un dolor de cabeza con signos de alarma y para el [reflejo rojo](../../pruebas/reflejo-rojo/) en los recién nacidos; el óptico-optometrista puede detectar alteraciones y derivar. Ante una pérdida brusca de visión, una cortina o sombra, o muchas moscas volantes nuevas con destellos, hay que acudir a urgencias **de inmediato**.
 
 ## Fuentes
 

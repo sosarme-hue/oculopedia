@@ -107,7 +107,7 @@ In the 2010s small implants were marketed for placement inside the cornea of one
 - Distance vision is usually good within days; near and intermediate vision, and adaptation to halos, can take weeks or months.
 - Check-ups the next day, at one week and at one month as a minimum.
 
-**Act immediately** and seek same-day care (eye casualty or A&E) if after surgery you have **increasing pain, a redder and redder eye, loss of vision, many new floaters, flashes or a curtain** across your vision. See [urgent complications after eye surgery](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
+**Act immediately** and seek immediate care (eye casualty or A&E) if after surgery you have **increasing pain, a redder and redder eye, loss of vision, many new floaters, flashes or a curtain** across your vision. See [urgent complications after eye surgery](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
 
 ## Common mistakes
 

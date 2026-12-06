@@ -67,7 +67,7 @@ Gonin's rule ("**find all the breaks and close them all**") remains the founding
 
 His name lives on in the **Gonin Medal**, awarded by the International Council of Ophthalmology (ICO) and regarded as one of the highest honours in the specialty, and in the **Club Jules Gonin**, an international society of retinal specialists.
 
-For the public, the practical legacy is a lesson about time: a detachment treated **before it reaches the macula** usually keeps good vision. That is why the sudden onset of [many new floaters with flashes](../../sintomas/moscas-volantes-y-destellos/) or a **curtain or shadow** across the field of vision calls for assessment **the same day**, at eye casualty or A&E (see [sudden loss of vision: what to do now](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/)). A GP cannot rule out a tear without dilating the pupil, so these symptoms warrant urgent referral to ophthalmology.
+For the public, the practical legacy is a lesson about time: a detachment treated **before it reaches the macula** usually keeps good vision. That is why the sudden onset of [many new floaters with flashes](../../sintomas/moscas-volantes-y-destellos/) or a **curtain or shadow** across the field of vision calls for assessment **immediately**, at eye casualty or A&E (see [sudden loss of vision: what to do now](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/)). A GP cannot rule out a tear without dilating the pupil, so these symptoms warrant urgent referral to ophthalmology.
 
 ## Sources
 

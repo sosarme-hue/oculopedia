@@ -66,7 +66,7 @@ La **aceclidina** es un agonista colinérgico que actúa sobre todo en el **esf�
 - **Dolor de cabeza o de ceja**, ojo rojo, visión borrosa transitoria, miopización.
 - **Contraindicaciones o precaución**: [uveítis](../../enfermedades/uveitis-anterior-y-hla-b27/) activa (la miosis la empeora), algunos casos de [cierre angular](../../enfermedades/cierre-angular-primario/), y lentes de contacto, que deben retirarse antes de la gota (ver [cómo poner bien los colirios](../../farmacos/colirios-como-ponerlos-bien/)).
 
-**Señales de alarma:** acude a urgencias el mismo día si tras empezar un colirio aparecen **muchas moscas volantes nuevas, destellos o una sombra o cortina** en la visión (ver [moscas volantes y destellos](../../sintomas/moscas-volantes-y-destellos/)).
+**Señales de alarma:** acude a urgencias de inmediato si tras empezar un colirio aparecen **muchas moscas volantes nuevas, destellos o una sombra o cortina** en la visión (ver [moscas volantes y destellos](../../sintomas/moscas-volantes-y-destellos/)).
 
 ## Estado actual (diciembre de 2026)
 

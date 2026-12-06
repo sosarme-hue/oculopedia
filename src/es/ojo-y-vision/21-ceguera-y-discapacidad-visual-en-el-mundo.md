@@ -13,7 +13,7 @@ rel: guias/oms-informe-mundial-sobre-la-vision, enfermedades/catarata-relacionad
 - **Qué es:** La **discapacidad visual** es una limitación de la visión (de lejos o de cerca) que afecta a la vida diaria y que no se corrige del todo con gafas en la situación actual de la persona. La **ceguera**, en la definición de la OMS, es una agudeza visual inferior a 3/60 (0,05) en el mejor ojo o un campo visual menor de 10 grados alrededor del punto de fijación.
 - **Por qué importa:** Según el Vision Loss Expert Group (*Lancet Global Health*, 2021), en 2020 había **43 millones de personas ciegas**, 295 millones con discapacidad visual moderada o grave, 258 millones con discapacidad leve y 510 millones con mala visión de cerca por presbicia sin corregir: más de **1.000 millones** en total. La mayoría de los casos se deben a **cataratas y a defectos de graduación sin corregir**, que tienen solución.
 - **Qué recomiendan las guías:** El Informe mundial sobre la visión de la OMS (2019) y la Asamblea Mundial de la Salud (2021) piden integrar la atención ocular en la atención primaria y aumentar para 2030 en **30 puntos** la cobertura eficaz de la cirugía de catarata y en **40 puntos** la de la corrección de errores refractivos.
-- **Cuándo consultar:** Si notas que ves peor de lejos o de cerca, si un niño no ve bien la pizarra o si tienes diabetes, glaucoma en la familia o más de 60 años y no te revisas. Una **pérdida brusca de visión** es una urgencia: acude el mismo día.
+- **Cuándo consultar:** Si notas que ves peor de lejos o de cerca, si un niño no ve bien la pizarra o si tienes diabetes, glaucoma en la familia o más de 60 años y no te revisas. Una **pérdida brusca de visión** es una urgencia: acude de inmediato.
 
 ## Qué se entiende por ceguera y discapacidad visual
 
@@ -117,7 +117,7 @@ La mayor parte de la ceguera evitable se detecta con medios sencillos, y ahí la
 - **Revisiones** según la edad (ver [revisiones oculares a lo largo de la vida](../revisiones-oculares-a-lo-largo-de-la-vida/)). El **óptico-optometrista** gradúa, adapta gafas y deriva cuando sospecha enfermedad; el **oftalmólogo** diagnostica y trata.
 - Ofrecer **rehabilitación** cuando la pérdida ya no tiene tratamiento: ayudas ópticas, adaptación del hogar, [orientación y movilidad](../../optometria/orientacion-movilidad-y-perro-guia/) y apoyo de la ONCE.
 
-**Acude a urgencias** el mismo día si notas una pérdida brusca de visión, una cortina o sombra en el campo visual, muchas moscas volantes nuevas con destellos o un ojo rojo con dolor intenso y visión borrosa.
+**Acude a urgencias** de inmediato si notas una pérdida brusca de visión, una cortina o sombra en el campo visual, muchas moscas volantes nuevas con destellos o un ojo rojo con dolor intenso y visión borrosa.
 
 ## Mitos y realidades
 

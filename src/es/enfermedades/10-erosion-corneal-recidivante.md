@@ -151,7 +151,7 @@ El médico y la enfermera de familia atienden a menudo la primera crisis: toman 
 
 El pronóstico es **bueno**: en la mayoría de las personas las crisis se espacian con lubricación y medidas nocturnas, y quienes siguen teniéndolas suelen mejorar con un procedimiento. Algunas recaen años después, sobre todo si hay una distrofia de membrana basal. La visión casi nunca se afecta de forma permanente, salvo complicaciones (infección, cicatriz central). El oftalmólogo revisa tras cada procedimiento y, si hay lente de vendaje, en pocos días.
 
-**Señales de alarma**: acude a urgencias **el mismo día** si el **dolor no mejora** en unas horas o empeora, **ves peor**, aparece **secreción** o una **mancha blanca** en la córnea, o llevas una **lente de contacto** y el ojo se pone rojo y duele. Si notas una **pérdida brusca de visión**, una cortina o muchas moscas volantes nuevas, consulta [urgencias oculares: cuándo ir ya](../../urgencias/urgencias-oculares-cuando-ir-ya/).
+**Señales de alarma**: acude a urgencias **de inmediato** si el **dolor no mejora** en unas horas o empeora, **ves peor**, aparece **secreción** o una **mancha blanca** en la córnea, o llevas una **lente de contacto** y el ojo se pone rojo y duele. Si notas una **pérdida brusca de visión**, una cortina o muchas moscas volantes nuevas, consulta [urgencias oculares: cuándo ir ya](../../urgencias/urgencias-oculares-cuando-ir-ya/).
 
 ## Mitos y realidades
 

@@ -13,7 +13,7 @@ rel: preguntas-frecuentes/oftalmologo-optico-optometrista-o-medico-de-familia, o
 - **Qué es:** El cuidado de los ojos lo comparten varias profesiones. El **oftalmólogo** es el médico especialista que diagnostica y trata las enfermedades oculares, con fármacos, láser o cirugía. El **óptico-optometrista** mide la graduación, adapta gafas y lentes de contacto, trabaja la visión binocular y la baja visión, y detecta y deriva. El **médico y la enfermera de familia** (y el pediatra en los niños) atienden el ojo rojo y los problemas frecuentes, hacen cribados, controlan la diabetes y la hipertensión y derivan.
 - **Por qué importa:** Ir al profesional adecuado ahorra tiempo y, en las urgencias, visión. Según la OMS (Informe mundial sobre la visión, 2019), al menos 1.000 millones de personas tienen una discapacidad visual evitable o no atendida, en buena parte por una atención ocular fragmentada y poco integrada en la atención primaria.
 - **Qué recomiendan las guías:** La OMS propone una **atención ocular integrada y centrada en las personas**, con funciones claras para cada profesión, derivaciones ágiles y la atención primaria como puerta de entrada. Las guías de derivación de la atención primaria (semFYC y otras) y las del College of Optometrists fijan qué casos se envían al oftalmólogo y con qué prioridad.
-- **Cuándo consultar:** Para graduarte o renovar gafas, al óptico-optometrista; para un ojo rojo leve o un problema que no sabes a quién llevar, a tu médico o enfermera de familia; para una **pérdida brusca de visión, un ojo rojo con dolor intenso o una quemadura química, a urgencias el mismo día**.
+- **Cuándo consultar:** Para graduarte o renovar gafas, al óptico-optometrista; para un ojo rojo leve o un problema que no sabes a quién llevar, a tu médico o enfermera de familia; para una **pérdida brusca de visión, un ojo rojo con dolor intenso o una quemadura química, a urgencias de inmediato**.
 
 ## Por qué hay tantas profesiones
 
@@ -63,12 +63,12 @@ El **pediatra** y la enfermería pediátrica hacen el [cribado visual infantil](
 | Ojo rojo con picor o legañas, buena visión, sin dolor | Médico o enfermera de familia, farmacia para consejo | En días |
 | Familiar con glaucoma o tensión ocular alta detectada en la óptica | Médico de familia para derivar, u oftalmólogo | Preferente |
 | Niño que tuerce un ojo, guiña o se acerca mucho | Pediatra | Preferente |
-| [Pérdida brusca de visión](../../sintomas/perdida-subita-de-vision/), cortina o sombra, muchas moscas nuevas con destellos | Urgencias de oftalmología | **El mismo día** |
+| [Pérdida brusca de visión](../../sintomas/perdida-subita-de-vision/), cortina o sombra, muchas moscas nuevas con destellos | Urgencias de oftalmología | **De inmediato** |
 | Ojo rojo con dolor intenso, visión borrosa o halos | Urgencias | **El mismo día** |
 | [Quemadura química](../../urgencias/quemadura-quimica-ocular/) | Lavar con agua abundante y llamar al 112 | **Inmediato** |
 | Golpe fuerte o herida en el ojo | Urgencias | **Inmediato** |
 
-**Acude a urgencias** (o llama al 112) el mismo día ante una pérdida brusca de visión, una cortina o sombra, muchas moscas volantes nuevas con destellos, un ojo rojo con dolor intenso y visión borrosa, una quemadura química, un traumatismo penetrante, una visión doble brusca o una pupila nueva dilatada con dolor de cabeza. Más en [urgencias oculares: cuándo ir ya](../../urgencias/urgencias-oculares-cuando-ir-ya/).
+**Acude a urgencias** (o llama al 112) de inmediato ante una pérdida brusca de visión, una cortina o sombra, muchas moscas volantes nuevas con destellos, un ojo rojo con dolor intenso y visión borrosa, una quemadura química, un traumatismo penetrante, una visión doble brusca o una pupila nueva dilatada con dolor de cabeza. Más en [urgencias oculares: cuándo ir ya](../../urgencias/urgencias-oculares-cuando-ir-ya/).
 
 ## Cómo se coordinan
 

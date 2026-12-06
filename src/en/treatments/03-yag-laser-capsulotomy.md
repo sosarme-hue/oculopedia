@@ -115,7 +115,7 @@ A classic study using Medicare data (**Javitt and colleagues**, *Ophthalmology*,
 ## What happens in primary care
 
 - When someone who has had cataract surgery **gradually sees worse again**, the GP or optometrist measures [visual acuity](../../pruebas/agudeza-visual-y-optotipos/), checks whether it improves with a pinhole and refers to the ophthalmologist **routinely**; capsule opacification can sometimes be seen as a haze in the [red reflex](../../pruebas/reflejo-rojo/).
-- **Same-day urgent referral** if, after a recent laser, there is severe pain, a red eye, a curtain, flashes with many new floaters or sudden loss of vision.
+- **Immediate urgent referral** if, after a recent laser, there is severe pain, a red eye, a curtain, flashes with many new floaters or sudden loss of vision.
 - The **nurse** can reinforce eye-drop technique and the warning signs.
 
 ## Alternatives

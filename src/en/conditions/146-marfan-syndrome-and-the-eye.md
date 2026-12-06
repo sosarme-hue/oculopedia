@@ -14,7 +14,7 @@ rel: enfermedades/subluxacion-y-luxacion-del-cristalino, enfermedades/desprendim
 - **How common it is:** Usually estimated at **1 in 5,000 to 10,000 people**; national registry studies give somewhat lower figures (around 5-6.5 per 100,000). In clinical series, **half or more** of patients have ectopia lentis.
 - **Symptoms or how it is found:** Blurred or fluctuating vision, **high myopia** or changing astigmatism, double vision in one eye, a trembling iris (iridodonesis). It is seen on **slit-lamp examination with the pupil dilated**.
 - **Treatment and follow-up:** Well-fitted glasses or contact lenses, treatment of **amblyopia** in children and, if vision does not improve or complications arise, **surgery** to remove the lens. Eye checks at least once a year for life, alongside cardiology follow-up.
-- **When to get help:** Go to eye casualty or A&E **the same day** if you notice **flashes, many new floaters or a curtain** over your vision (retinal detachment), or **severe pain with a red eye and blurred vision** (the lens may have moved forwards and raised the eye pressure).
+- **When to get help:** Go to eye casualty or A&E **immediately** if you notice **flashes, many new floaters or a curtain** over your vision (retinal detachment), or **severe pain with a red eye and blurred vision** (the lens may have moved forwards and raised the eye pressure).
 
 ## What it is
 
@@ -135,7 +135,7 @@ The GP often **puts the pieces together** (a tall, thin teenager with a sunken c
 
 | Situation | Referral |
 |---|---|
-| Flashes, new floaters, curtain or shadow | **Urgent (same day)** to ophthalmology |
+| Flashes, new floaters, curtain or shadow | **Immediate (do not wait)** to ophthalmology |
 | Red eye with severe pain, blurred vision, nausea, or a lens visible in front of the iris | **Urgent (same day)** |
 | Eye injury in a person with Marfan syndrome | **Urgent (same day)** |
 | Suspected ectopia lentis, monocular diplopia or a changing prescription | **Soon** (weeks) to ophthalmology |
@@ -162,7 +162,7 @@ The condition cannot be prevented, but many of its consequences can:
 - **Eye examination** at least **once a year** for life, and more often in children, after surgery or if there are complications; it includes refraction, eye pressure and a dilated fundus examination.
 - The **visual outlook** is usually good if refraction is well corrected and amblyopia is prevented; serious loss is mainly due to **retinal detachment**, glaucoma and untreated amblyopia.
 
-**Warning signs**: go to eye casualty or A&E **the same day** if you have **flashes**, **many new floaters**, a **shadow or curtain**, a **sudden loss of vision**, or **severe eye pain with a red eye and blurred vision**. Call **112 (in Europe, or your local emergency number; 999 in the UK)** if you have **severe chest or back pain**, fainting or breathlessness: it could be an aortic dissection.
+**Warning signs**: go to eye casualty or A&E **immediately** if you have **flashes**, **many new floaters**, a **shadow or curtain**, a **sudden loss of vision**, or **severe eye pain with a red eye and blurred vision**. Call **112 (in Europe, or your local emergency number; 999 in the UK)** if you have **severe chest or back pain**, fainting or breathlessness: it could be an aortic dissection.
 
 ## Myths and facts
 

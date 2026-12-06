@@ -145,7 +145,7 @@ These are **safe** tests. They can cause:
 - Exceptionally, a seizure in people with **photosensitive epilepsy** due to flickering stimuli, which is why this must be mentioned beforehand.
 - If sedation or anaesthesia is needed in children, the risks of those procedures.
 
-**Warning signs**: these tests are planned in advance and never replace urgent assessment. **Sudden loss of vision**, a **curtain or shadow** across the vision, or eye pain with poor vision need attention **the same day**. See [sudden loss of vision](../../sintomas/perdida-subita-de-vision/). In an emergency, call **112 in Europe, or your local emergency number** (999 in the UK).
+**Warning signs**: these tests are planned in advance and never replace urgent assessment. **Sudden loss of vision**, a **curtain or shadow** across the vision, or eye pain with poor vision need attention **immediately**. See [sudden loss of vision](../../sintomas/perdida-subita-de-vision/). In an emergency, call **112 in Europe, or your local emergency number** (999 in the UK).
 
 ## Questions to ask
 

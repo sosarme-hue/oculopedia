@@ -116,7 +116,7 @@ The GP or practice nurse asks about distortion and sight loss, measures **visual
 
 | Situation | Referral |
 |---|---|
-| Sudden loss of vision or blood at the back of the eye | **Urgent, same day** |
+| Sudden loss of vision or blood at the back of the eye | **Immediate, do not wait** |
 | **Recent** distortion or central smudge (days or weeks) in someone over 50 or with known AMD | **Rapid, within days** (fast-track macular clinic in the UK): possible wet AMD |
 | Slow loss of central vision or drusen on a retinal photo | **Routine** |
 | Stable AMD with questions about supplements or low vision | Routine; low vision service or optometrist |
@@ -140,7 +140,7 @@ The GP or practice nurse asks about distortion and sight loss, measures **visual
 
 ## Warning signs
 
-**Act immediately** and get a same-day eye assessment if you notice **sudden loss of vision**, a new dark **central spot** or **distortion** that comes on suddenly, especially if you already have AMD. After an injection, seek help the same day if you have **severe pain, a very red eye or worsening vision**: it could be [endophthalmitis](../endoftalmitis/).
+**Act immediately** and get a immediate eye assessment if you notice **sudden loss of vision**, a new dark **central spot** or **distortion** that comes on suddenly, especially if you already have AMD. After an injection, seek help immediately if you have **severe pain, a very red eye or worsening vision**: it could be [endophthalmitis](../endoftalmitis/).
 
 ## Myths and facts
 

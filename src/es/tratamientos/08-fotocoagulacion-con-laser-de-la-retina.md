@@ -109,7 +109,7 @@ El láser terapéutico de la consulta es seguro en manos expertas, pero los **pu
 - Puede hacer falta **más láser con los años**: la diabetes sigue su curso y el control de la glucemia, la tensión arterial y los lípidos sigue siendo esencial.
 - Tras láser de barrera por un desgarro, la adherencia completa tarda unas **2 semanas**; en ese tiempo puede aconsejarse evitar esfuerzos intensos.
 
-**Acude a urgencias el mismo día** si, tras un láser o en cualquier momento, notas **una cortina o sombra** que avanza, **una lluvia de moscas volantes nuevas con destellos**, una **pérdida brusca de visión** o un ojo rojo y muy doloroso con visión borrosa. Ver [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/).
+**Acude a urgencias de inmediato** si, tras un láser o en cualquier momento, notas **una cortina o sombra** que avanza, **una lluvia de moscas volantes nuevas con destellos**, una **pérdida brusca de visión** o un ojo rojo y muy doloroso con visión borrosa. Ver [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/).
 
 ## Errores frecuentes
 

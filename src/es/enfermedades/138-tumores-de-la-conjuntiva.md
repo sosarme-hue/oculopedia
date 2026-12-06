@@ -158,7 +158,7 @@ El **óptico-optometrista** examina la superficie ocular con lámpara de hendidu
 - **Linfoma de la zona marginal**: excelente control local; se vigila la aparición de enfermedad en otras partes.
 - **Seguimiento**: revisiones cada pocos meses al principio, con fotos y OCT, y luego más espaciadas, durante muchos años.
 
-**Señales de alarma**: consulta pronto si una mancha del ojo **crece, se oscurece, se engrosa, sangra o aparecen vasos gruesos** a su alrededor. Ve a urgencias **el mismo día** ante una **pérdida brusca de visión**, **dolor intenso con ojo rojo** o **visión doble** de inicio súbito.
+**Señales de alarma**: consulta pronto si una mancha del ojo **crece, se oscurece, se engrosa, sangra o aparecen vasos gruesos** a su alrededor. Ve a urgencias **de inmediato** ante una **pérdida brusca de visión**, **dolor intenso con ojo rojo** o **visión doble** de inicio súbito.
 
 ## Mitos y realidades
 

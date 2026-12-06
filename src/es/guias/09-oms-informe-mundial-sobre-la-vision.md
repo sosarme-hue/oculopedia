@@ -93,7 +93,7 @@ Desde la consulta de atención primaria, aplicar el informe es **preguntar por l
 - Medir la **cobertura eficaz** exige encuestas poblacionales que pocos países hacen de forma periódica.
 - Las metas son de 2021 y el informe de 2019: conviene consultar las **actualizaciones de la OMS** sobre su seguimiento.
 
-**Importante:** ningún informe sustituye a una revisión. La pérdida brusca de visión, una cortina o sombra, o un ojo rojo con dolor intenso requieren valoración **el mismo día**; ver [urgencias oculares](../../urgencias/urgencias-oculares-cuando-ir-ya/). En una emergencia, llama al **112**.
+**Importante:** ningún informe sustituye a una revisión. La pérdida brusca de visión, una cortina o sombra, o un ojo rojo con dolor intenso requieren valoración **de inmediato**; ver [urgencias oculares](../../urgencias/urgencias-oculares-cuando-ir-ya/). En una emergencia, llama al **112**.
 
 ## Fuentes
 

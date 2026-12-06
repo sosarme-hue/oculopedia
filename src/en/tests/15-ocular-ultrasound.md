@@ -121,7 +121,7 @@ Diagnostic ultrasound is **very safe**. The main risks are:
 - **Mild corneal abrasion or keratitis** with contact techniques, and a theoretical risk of infection if the probe is not properly disinfected between patients.
 - **Acoustic energy**: the eye is especially sensitive to heating because the lens and vitreous have little blood supply. Regulators such as the **FDA** set much lower output limits for ophthalmic use than for other applications. That is why, when a general ultrasound machine is used, the **ophthalmic preset** must be selected and Doppler should not be prolonged over the eye.
 
-**Important**: ultrasound must never delay urgent care. If you have a curtain or shadow spreading across your vision, many [new floaters with flashes](../../sintomas/moscas-volantes-y-destellos/) or an injury with loss of vision, go to eye casualty or A&E **the same day**; they will decide whether ultrasound is needed. In an emergency call 112 in Europe, or your local emergency number. See [eye emergencies: when to go now](../../urgencias/urgencias-oculares-cuando-ir-ya/).
+**Important**: ultrasound must never delay urgent care. If you have a curtain or shadow spreading across your vision, many [new floaters with flashes](../../sintomas/moscas-volantes-y-destellos/) or an injury with loss of vision, go to eye casualty or A&E **immediately**; they will decide whether ultrasound is needed. In an emergency call 112 in Europe, or your local emergency number. See [eye emergencies: when to go now](../../urgencias/urgencias-oculares-cuando-ir-ya/).
 
 ## Questions to ask
 

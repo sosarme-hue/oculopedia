@@ -148,7 +148,7 @@ No hay forma conocida de evitar la hipertensión ocular, pero sí de **evitar qu
 
 ## Señales de alarma
 
-**Señales de alarma**: ojo rojo con **dolor intenso** y **visión borrosa o halos**; **pérdida brusca de visión**; cortina o sombra en el campo visual. Acude a **urgencias el mismo día** o llama al **112**. Notar que «choca» con objetos de un lado o que pierde parte del campo visual merece adelantar la cita.
+**Señales de alarma**: ojo rojo con **dolor intenso** y **visión borrosa o halos**; **pérdida brusca de visión**; cortina o sombra en el campo visual. Acude a **urgencias de inmediato** o llama al **112**. Notar que «choca» con objetos de un lado o que pierde parte del campo visual merece adelantar la cita.
 
 ## Mitos y realidades
 

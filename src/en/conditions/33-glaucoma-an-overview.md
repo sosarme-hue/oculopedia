@@ -63,7 +63,7 @@ To understand the role of pressure, it helps to recall how **aqueous humour** ci
 - **Open-angle glaucoma and chronic angle closure**: **no symptoms** in the early and intermediate stages. It does not hurt, the eye does not turn red and central vision is preserved. By the time the person notices something (bumping into things at the side, difficulty with stairs, letters "missing" when reading, poorer vision in dim light), a lot of visual field has usually been lost. See blurred vision.
 - **Acute angle closure**: severe eye pain, a **red eye**, blurred vision with **coloured halos** around lights, a mid-dilated pupil that does not react, headache, **nausea and vomiting**. It is an emergency: see acute angle-closure glaucoma and painful red eye with loss of vision.
 
-**Warning signs**: go to eye casualty or A&E **the same day** if you have a **red eye with severe pain and blurred vision**, **coloured halos** with headache and vomiting, or **sudden loss of vision**.
+**Warning signs**: go to eye casualty or A&E **immediately** if you have a **red eye with severe pain and blurred vision**, **coloured halos** with headache and vomiting, or **sudden loss of vision**.
 
 ## Diagnosis
 

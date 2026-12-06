@@ -14,7 +14,7 @@ rel: enfermedades/retinopatia-diabetica, tratamientos/fotocoagulacion-con-laser-
 - **Cuánto afecta:** El metaanálisis de Teo (*Ophthalmology*, 2021) estimó que un **6 %** de las personas con diabetes tiene una retinopatía que amenaza la visión (proliferativa o edema macular). En el estudio de Wisconsin, el **42 %** de las personas con diabetes tipo 1 desarrolló retinopatía proliferativa en 25 años de seguimiento (Klein, *Ophthalmology*, 2008).
 - **Síntomas o cómo se detecta:** Puede no dar síntomas hasta que sangra. Entonces aparecen **una lluvia de manchas o moscas**, una **telaraña o cortina** y una **pérdida brusca de visión**. Se detecta con retinografía de cribado, fondo de ojo dilatado y angiografía.
 - **Tratamiento y seguimiento:** **Fotocoagulación panretiniana con láser**, **inyecciones intravítreas anti-VEGF** (a menudo combinadas) y **vitrectomía** si hay hemorragia que no se reabsorbe o desprendimiento traccional. Requiere controles estrechos y no abandonar las revisiones.
-- **Cuándo consultar o ir a urgencias:** El mismo día ante **pérdida brusca de visión**, **muchas moscas nuevas**, **sombra o cortina**, o **ojo rojo y doloroso con visión borrosa**.
+- **Cuándo consultar o ir a urgencias:** De inmediato ante **pérdida brusca de visión**, **muchas moscas nuevas**, **sombra o cortina**, o **ojo rojo y doloroso con visión borrosa**.
 
 ## Qué es
 
@@ -155,7 +155,7 @@ Con tratamiento a tiempo, la mayoría de los ojos conserva una visión útil. El
 
 ## Señales de alarma
 
-**Acude a urgencias** el mismo día si tienes diabetes y notas: **pérdida brusca de visión**, una **lluvia de manchas o una nube roja**, una **sombra o cortina** que no se va, o **dolor ocular intenso con ojo rojo y visión borrosa**. Si además hay dolor torácico, falta de aire o debilidad de un lado del cuerpo, llama al **112**.
+**Acude a urgencias** de inmediato si tienes diabetes y notas: **pérdida brusca de visión**, una **lluvia de manchas o una nube roja**, una **sombra o cortina** que no se va, o **dolor ocular intenso con ojo rojo y visión borrosa**. Si además hay dolor torácico, falta de aire o debilidad de un lado del cuerpo, llama al **112**.
 
 ## Mitos y realidades
 

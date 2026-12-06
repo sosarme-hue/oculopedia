@@ -14,7 +14,7 @@ rel: enfermedades/uveitis-posterior-y-panuveitis, enfermedades/uveitis-vision-ge
 - **How common it is:** Rare: in British Columbia (Canada) the incidence has been estimated at about **0.047 cases per 100,000 people per year**, and rising (review by Sobolewska and colleagues, *Cancers*, 2021). It usually appears **from the age of 50-60**. Between **50% and 90%** of people with primary vitreoretinal lymphoma eventually develop brain involvement.
 - **Symptoms or how it is found:** **Floaters** and **blurred vision** without pain or redness, often in both eyes. The ophthalmologist sees cells in the vitreous ("like uveitis") and sometimes yellowish patches beneath the retina. The diagnosis is confirmed by a **diagnostic vitrectomy** (cytology, markers and genetic testing).
 - **Treatment and follow-up:** **Intravitreal injections** of chemotherapy (methotrexate) or antibodies (rituximab), ocular **radiotherapy** and, if there is brain or systemic disease, **chemotherapy** directed by haematology or oncology. Lifelong monitoring with brain MRI is needed.
-- **When to get help:** See an eye specialist soon if, over the age of 50, you have floaters and blurred vision that do not settle, especially if you have been told you have "uveitis" that does not improve with steroids. Go to A&E or eye casualty **the same day** if you have sudden loss of vision, a curtain across your vision or neurological symptoms (confusion, weakness, personality change, seizures).
+- **When to get help:** See an eye specialist soon if, over the age of 50, you have floaters and blurred vision that do not settle, especially if you have been told you have "uveitis" that does not improve with steroids. Go to A&E or eye casualty **immediately** if you have sudden loss of vision, a curtain across your vision or neurological symptoms (confusion, weakness, personality change, seizures).
 
 ## What it is
 
@@ -138,7 +138,7 @@ The GP does not diagnose it but can **suspect it** (an older person with persist
 
 | Situation | Referral |
 |---|---|
-| Sudden loss of vision, a curtain across the vision or new neurological symptoms (confusion, weakness, seizures) | **A&E, the same day** |
+| Sudden loss of vision, a curtain across the vision or new neurological symptoms (confusion, weakness, seizures) | **A&E, immediately** |
 | Person over 50 with persistent floaters and blurred vision without a clear cause | **Soon (urgent outpatient)** to ophthalmology |
 | "Uveitis" that does not respond or relapses when steroids are stopped | **Soon** to the uveitis or ocular oncology service (via ophthalmology) |
 | Person with known brain or systemic lymphoma who develops visual symptoms | **Soon** to ophthalmology, informing their haematologist |
@@ -155,7 +155,7 @@ There is no known prevention. What improves the outlook is **early diagnosis**: 
 - **Outlook for life**: depends above all on **brain involvement**, age and general health; published survival figures vary widely and are best discussed with the treating team.
 - **Follow-up**: frequent eye reviews with OCT, **regular brain MRI** and haematology monitoring, for years. Any new neurological symptom should be reported without delay.
 
-**Warning signs**: go to A&E **the same day** if you notice **sudden loss of vision**, a **shadow or curtain** spreading across your vision, **many new floaters with flashes** (see [sudden loss of vision](../../sintomas/perdida-subita-de-vision/)), or symptoms such as **confusion, personality change, weakness on one side, difficulty speaking or seizures** (in that case call **112 in Europe, or your local emergency number**; 999 in the UK).
+**Warning signs**: go to A&E **immediately** if you notice **sudden loss of vision**, a **shadow or curtain** spreading across your vision, **many new floaters with flashes** (see [sudden loss of vision](../../sintomas/perdida-subita-de-vision/)), or symptoms such as **confusion, personality change, weakness on one side, difficulty speaking or seizures** (in that case call **112 in Europe, or your local emergency number**; 999 in the UK).
 
 ## Myths and facts
 

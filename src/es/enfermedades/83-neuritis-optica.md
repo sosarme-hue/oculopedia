@@ -132,7 +132,7 @@ Si quedan secuelas, la valoración de **[baja visión](../../optometria/baja-vis
 
 - Ante una **pérdida de visión de un ojo con dolor al moverlo** en una persona joven, el médico de familia mide la **agudeza visual**, explora la **visión del color** (si dispone de láminas), busca el **defecto pupilar aferente** con una linterna, mira el **fondo de ojo** y explora los **campos visuales por confrontación**.
 - Pregunta por **síntomas neurológicos** previos (hormigueos, debilidad, inestabilidad, visión doble) y por rasgos de **arteritis** si es mayor de 50 años.
-- **Deriva el mismo día** a oftalmología o urgencias (ver [pérdida brusca de visión: actuación inmediata](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/)).
+- **Deriva de inmediato** a oftalmología o urgencias (ver [pérdida brusca de visión: actuación inmediata](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/)).
 - Acompaña a la persona en el **diagnóstico de esclerosis múltiple**, controla los efectos adversos de los corticoides (glucosa, tensión, ánimo, sueño) y de los tratamientos modificadores, y revisa vacunas y factores de riesgo (tabaco, vitamina D, peso).
 
 | Situación | Derivación |

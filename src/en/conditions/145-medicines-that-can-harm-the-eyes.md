@@ -14,7 +14,7 @@ rel: enfermedades/retinopatia-por-hidroxicloroquina, enfermedades/glaucoma-induc
 - **How common it is:** It depends on the medicine. For example, with **hydroxychloroquine** retinal toxicity occurs in around **7.5%** of long-term users and reaches nearly 20% after 20 years (Melles and Marmor, *JAMA Ophthalmology*, 2014); **amiodarone** causes corneal deposits in the great majority of patients; and in 2025 the European Medicines Agency concluded that **semaglutide** can cause ischaemic optic neuropathy in **up to 1 in 10,000** people treated.
 - **Symptoms or how it is found:** Blurred vision, haloes, glare, changes in colour vision, a painful red eye, loss of visual field or sudden loss of vision. Some damage **causes no symptoms** until it is advanced, which is why certain medicines require **scheduled eye checks**.
 - **Treatment and follow-up:** Know the risks, attend the **recommended checks**, tell your eye specialist which medicines you take and, if toxicity appears, decide with the prescriber whether to adjust or stop the drug. Never stop it on your own.
-- **When to get help:** Go to eye casualty or A&E **the same day** if, after starting a medicine, you have **severe eye pain with blurred vision, haloes and nausea**, a **sudden loss of vision** or a **painful red eye**.
+- **When to get help:** Go to eye casualty or A&E **immediately** if, after starting a medicine, you have **severe eye pain with blurred vision, haloes and nausea**, a **sudden loss of vision** or a **painful red eye**.
 
 ## What it is
 
@@ -140,7 +140,7 @@ GPs, practice nurses and pharmacists know all of a person's medicines, so they a
 | Situation | Referral |
 |---|---|
 | Severe eye pain, haloes, nausea and blurred vision after starting a medicine | **Urgent, same day** |
-| Sudden loss of vision in one eye (for example, on semaglutide) | **Urgent, same day** |
+| Sudden loss of vision in one eye (for example, on semaglutide) | **Immediate, do not wait** |
 | Blurred or altered colour vision on ethambutol or linezolid | **Urgent or soon**, depending on severity; inform the prescriber |
 | Starting hydroxychloroquine, vigabatrin, pentosan, ethambutol or fingolimod | **Scheduled** eye check according to protocol |
 | Long-term steroids and blurred vision | **Soon** (pressure and lens) |
@@ -166,7 +166,7 @@ The **optometrist** can detect changes in prescription (a sudden myopic shift), 
 
 Many effects are **reversible** when the medicine is stopped (dry eye, topiramate angle closure, fingolimod macular oedema, corneal deposits). Others are **permanent**: hydroxychloroquine retinopathy can even progress after stopping, and vigabatrin field loss does not recover. Hence the importance of screening before symptoms appear.
 
-**Warning signs**: go to eye casualty or A&E the same day if, after starting a medicine, you have **severe eye pain with blurred vision, coloured haloes, nausea or vomiting**, a **sudden loss of vision** or a **red, painful eye with light sensitivity**. For poisoning, call **112 in Europe, or your local emergency number**; in Spain, the **Toxicology Information Service (91 562 04 20)**; in the UK, NHS 111.
+**Warning signs**: go to eye casualty or A&E immediately if, after starting a medicine, you have **severe eye pain with blurred vision, coloured haloes, nausea or vomiting**, a **sudden loss of vision** or a **red, painful eye with light sensitivity**. For poisoning, call **112 in Europe, or your local emergency number**; in Spain, the **Toxicology Information Service (91 562 04 20)**; in the UK, NHS 111.
 
 ## Myths and facts
 

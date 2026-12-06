@@ -14,7 +14,7 @@ rel: pruebas/tomografia-de-coherencia-optica, tratamientos/terapia-fotodinamica,
 - **How common it is:** In Olmsted County (Minnesota, USA) the incidence was estimated at **9.9 cases per 100,000 men and 1.7 per 100,000 women per year** (Kitzmann and colleagues, *Ophthalmology*, 2008). It is one of the most frequent causes of visual loss from retinal disease in **young and middle-aged adults**, especially men aged 30 to 50.
 - **Symptoms or how it is found:** A grey or blurred central patch in one eye, objects looking smaller or distorted, washed-out colours and an apparent increase in long-sightedness. It is confirmed with **[OCT](../../pruebas/tomografia-de-coherencia-optica/)**, which shows the fluid.
 - **Treatment and follow-up:** The acute form settles on its own in most people within about **3-4 months**; the most important step is to **stop steroids** if they are being used (always with the doctor who prescribed them). If the fluid persists or becomes chronic, the treatment of choice is **half-dose [photodynamic therapy](../../tratamientos/terapia-fotodinamica/) with verteporfin**. It often recurs.
-- **When to get help:** See an ophthalmologist promptly (urgent referral) if you notice a central patch or distortion in one eye. Go to eye casualty **the same day** if vision loss is sudden and severe, if there is pain or a red eye, or if a **curtain or shadow** or many floaters with flashes appear.
+- **When to get help:** See an ophthalmologist promptly (urgent referral) if you notice a central patch or distortion in one eye. Go to eye casualty **immediately** if vision loss is sudden and severe, if there is pain or a red eye, or if a **curtain or shadow** or many floaters with flashes appear.
 
 ## What it is
 
@@ -129,7 +129,7 @@ The GP can suspect it in a young or middle-aged person with a central patch or d
 
 | Situation | Referral |
 |---|---|
-| Sudden severe loss of vision, curtain or shadow, pain or red eye | **Emergency, same day** |
+| Sudden severe loss of vision, curtain or shadow, pain or red eye | **Emergency, immediately** |
 | Recent central patch or distortion in one eye | **Urgent** (days to a few weeks) |
 | Known CSC with a new episode or worsening | **Urgent** to their ophthalmologist |
 | Resolved CSC without symptoms | Scheduled review by ophthalmology |
@@ -151,7 +151,7 @@ See [ophthalmology in primary care: referral criteria](../../guias/oftalmologia-
 
 The outlook for the acute form is **good**: most people recover good vision. However, **recurrences** are common (roughly a third to a half in the following years), and chronic forms can cause **permanent loss of vision** through atrophy of the pigment epithelium and photoreceptors, and sometimes choroidal new vessels. Follow-up is with OCT until resolution and then periodically or if symptoms return. If vision remains reduced, a [low vision assessment](../../optometria/baja-vision-evaluacion-funcional/) helps maintain reading and work.
 
-**Warning signs**: go to eye casualty or A&E **the same day** if you lose vision suddenly and severely, or notice a **curtain or shadow**, many **floaters with flashes**, or pain and a red eye with blurred vision.
+**Warning signs**: go to eye casualty or A&E **immediately** if you lose vision suddenly and severely, or notice a **curtain or shadow**, many **floaters with flashes**, or pain and a red eye with blurred vision.
 
 ## Myths and facts
 

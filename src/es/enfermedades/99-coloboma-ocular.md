@@ -14,7 +14,7 @@ rel: enfermedades/aniridia, pruebas/pruebas-geneticas-en-oftalmologia, enfermeda
 - **Cuánto afecta:** Es **poco frecuente**: los estudios poblacionales europeos describen en torno a **2 a 19 casos por cada 100.000 nacimientos**, según incluyan solo el coloboma o también la microftalmía y la anoftalmía (espectro MAC) (Morrison y colaboradores, *J Med Genet*, 2002; Shah y colaboradores, *Invest Ophthalmol Vis Sci*, 2011).
 - **Síntomas o cómo se detecta:** La pupila con forma de cerradura se ve a simple vista; los colobomas de la parte posterior **solo se ven en el fondo de ojo**. La visión puede ser **normal o muy reducida**, según si afectan a la mácula o al nervio óptico.
 - **Tratamiento y seguimiento:** No hay tratamiento que «cierre» el coloboma. Se corrigen la graduación y la **ambliopía**, se protege de la luz, se estudian la **genética** y otros órganos, y se vigila de por vida el **desprendimiento de retina**.
-- **Cuándo consultar o ir a urgencias:** Consulta **pronto** si ves una pupila de forma anómala o un reflejo extraño en un bebé. Ve a urgencias **el mismo día** si una persona con coloboma nota **destellos, muchas moscas volantes nuevas o una sombra o cortina** en la visión.
+- **Cuándo consultar o ir a urgencias:** Consulta **pronto** si ves una pupila de forma anómala o un reflejo extraño en un bebé. Ve a urgencias **de inmediato** si una persona con coloboma nota **destellos, muchas moscas volantes nuevas o una sombra o cortina** en la visión.
 
 ## Qué es
 
@@ -135,7 +135,7 @@ El **óptico-optometrista** puede detectar una pupila irregular o un defecto en 
 
 ## Señales de alarma
 
-**Acude a urgencias** el mismo día si una persona con coloboma nota **destellos de luz**, **muchas [moscas volantes](../../sintomas/moscas-volantes-y-destellos/) nuevas**, **una sombra o cortina** que avanza en la visión o una **pérdida brusca de visión**, y en un bebé si aparece una **pupila blanca**.
+**Acude a urgencias** de inmediato si una persona con coloboma nota **destellos de luz**, **muchas [moscas volantes](../../sintomas/moscas-volantes-y-destellos/) nuevas**, **una sombra o cortina** que avanza en la visión o una **pérdida brusca de visión**, y en un bebé si aparece una **pupila blanca**.
 
 ## Mitos y realidades
 

@@ -127,7 +127,7 @@ Prácticamente ninguno. Es una prueba **sin contacto** que usa luz visible o inf
 
 En atención primaria esta prueba no se realiza. El médico de familia y el óptico-optometrista son, sin embargo, quienes suelen detectar las pistas: un adolescente con alergia ocular que se **frota los ojos**, cambios frecuentes de graduación, astigmatismo creciente o mala agudeza visual pese a la corrección. Ante esa sospecha, el óptico-optometrista puede hacer una topografía y **derivar al oftalmólogo** de forma preferente. El oftalmólogo indica la tomografía completa, interpreta los hallazgos y decide el tratamiento. Más información sobre el reparto de tareas en [oftalmología, optometría y atención primaria: quién hace qué](../../ojo-y-vision/oftalmologia-optometria-y-atencion-primaria-quien-hace-que/).
 
-**Importante:** Una pérdida brusca de visión con ojo rojo, doloroso y una córnea que se vuelve blanca en una persona con queratocono puede ser un **hidrops agudo**: requiere valoración oftalmológica **el mismo día**, no una topografía programada.
+**Importante:** Una pérdida brusca de visión con ojo rojo, doloroso y una córnea que se vuelve blanca en una persona con queratocono puede ser un **hidrops agudo**: requiere valoración oftalmológica **de inmediato**, no una topografía programada.
 
 ## Preguntas para la consulta
 

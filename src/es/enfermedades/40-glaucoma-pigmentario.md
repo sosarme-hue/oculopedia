@@ -14,7 +14,7 @@ rel: enfermedades/glaucoma-vision-general, enfermedades/hipertension-ocular, pru
 - **Cuánto afecta:** Es poco frecuente, pero típico de **adultos jóvenes (20-45 años) miopes**. En el estudio poblacional de Olmsted County (Siddiqui y colaboradores, *Am J Ophthalmol*, 2003), alrededor del **10 %** de las personas con dispersión pigmentaria desarrollaron glaucoma a los 5 años y el **15 %** a los 15 años.
 - **Síntomas o cómo se detecta:** Casi siempre **no da síntomas** hasta fases avanzadas; a veces visión borrosa o **halos** tras el ejercicio intenso. Se descubre en una revisión al ver el pigmento en la córnea y en el ángulo, o una presión alta.
 - **Tratamiento y seguimiento:** Colirios hipotensores, **trabeculoplastia láser** (con precaución) y cirugía si no basta. Revisiones de por vida, porque la presión puede fluctuar mucho.
-- **Cuándo consultar o ir a urgencias:** Revisión oftalmológica si te han visto pigmento en el ojo o tienes miopía y antecedentes familiares de glaucoma. **El mismo día** si notas dolor ocular intenso, visión muy borrosa con halos o pérdida brusca de visión.
+- **Cuándo consultar o ir a urgencias:** Revisión oftalmológica si te han visto pigmento en el ojo o tienes miopía y antecedentes familiares de glaucoma. **De inmediato** si notas dolor ocular intenso, visión muy borrosa con halos o pérdida brusca de visión.
 
 ## Qué es
 
@@ -134,7 +134,7 @@ El pronóstico es **bueno si se detecta a tiempo**. Como empieza en edades jóve
 
 ## Señales de alarma
 
-**Señales de alarma**: acude **el mismo día** a urgencias si tienes **dolor ocular intenso**, **visión muy borrosa con halos de colores** que no ceden en una o dos horas, **ojo rojo con náuseas o vómitos**, **pérdida brusca de visión** o una **cortina o sombra** en el campo visual (los ojos miopes tienen más riesgo de desprendimiento de retina). Consulta pronto si notas que tropiezas con objetos situados a un lado.
+**Señales de alarma**: acude **de inmediato** a urgencias si tienes **dolor ocular intenso**, **visión muy borrosa con halos de colores** que no ceden en una o dos horas, **ojo rojo con náuseas o vómitos**, **pérdida brusca de visión** o una **cortina o sombra** en el campo visual (los ojos miopes tienen más riesgo de desprendimiento de retina). Consulta pronto si notas que tropiezas con objetos situados a un lado.
 
 ## Mitos y realidades
 

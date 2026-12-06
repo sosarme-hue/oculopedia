@@ -14,7 +14,7 @@ rel: tratamientos/cirugia-refractiva-lasik-prk-y-smile, enfermedades/queratocono
 - **Cuánto afecta:** Es rara. Una revisión sistemática (Moshirfar y colaboradores, *Ophthalmology and Therapy*, 2021) estimó unos 90 casos por 100.000 ojos operados con LASIK, 20 con PRK y 11 con SMILE en ojos sin factores de riesgo previos.
 - **Síntomas o cómo se detecta:** Tras un buen resultado inicial, la visión vuelve a empeorar, reaparecen la miopía y un astigmatismo irregular; se confirma comparando la tomografía corneal con la previa a la cirugía.
 - **Tratamiento y seguimiento:** Cross-linking para frenarla, lentes de contacto rígidas o esclerales para ver bien y, en casos avanzados, anillos intracorneales o trasplante de córnea. El seguimiento es de por vida.
-- **Cuándo consultar o ir a urgencias:** Consulta si, meses o años después de operarte, notas que vuelves a ver borroso o que la graduación cambia. Acude el mismo día ante dolor intenso, ojo rojo y pérdida brusca de visión.
+- **Cuándo consultar o ir a urgencias:** Consulta si, meses o años después de operarte, notas que vuelves a ver borroso o que la graduación cambia. Acude de inmediato ante dolor intenso, ojo rojo y pérdida brusca de visión.
 
 ## Qué es
 
@@ -110,7 +110,7 @@ El médico de familia, la enfermera y el óptico-optometrista ven a menudo a per
 
 | Situación | Derivación |
 |---|---|
-| Ojo operado con dolor intenso, ojo rojo, fotofobia o pérdida brusca de visión | **Urgente (el mismo día)** |
+| Ojo operado con dolor intenso, ojo rojo, fotofobia o pérdida brusca de visión | **Inmediata (sin esperar)** |
 | Pérdida progresiva de visión o aumento de miopía y astigmatismo tras cirugía refractiva | **Preferente** (semanas) |
 | Cambio leve y estable de graduación sin astigmatismo irregular | Normal, para valoración |
 
@@ -151,7 +151,7 @@ Ver también [¿puedo operarme de la vista para dejar las gafas?](../../pregunta
 | **Óptico-optometrista** | Detección en la revisión de la graduación, adaptación de lentes rígidas o esclerales, educación en el uso y la higiene de las lentes |
 | **Médico y enfermera de familia** | Preguntar por cirugías previas, detectar la pérdida de visión, tratar la alergia, derivar y apoyar al paciente |
 
-**Señales de alarma**: acude **el mismo día** si tras una cirugía ocular tienes **dolor intenso, ojo rojo, fotofobia o pérdida brusca de visión**. Pide cita pronto si notas que **vuelves a ver borroso** o que las luces tienen halos crecientes meses o años después de operarte.
+**Señales de alarma**: acude **de inmediato** si tras una cirugía ocular tienes **dolor intenso, ojo rojo, fotofobia o pérdida brusca de visión**. Pide cita pronto si notas que **vuelves a ver borroso** o que las luces tienen halos crecientes meses o años después de operarte.
 
 ## Mitos y realidades
 

@@ -114,7 +114,7 @@ El médico de familia ve a menudo a la persona que dice «me operé de catarata 
 
 | Situación | Derivación |
 |---|---|
-| Pérdida **brusca** de visión, cortina o sombra, moscas volantes nuevas con destellos, ojo rojo doloroso tras cirugía o láser | **Urgente (el mismo día)** |
+| Pérdida **brusca** de visión, cortina o sombra, moscas volantes nuevas con destellos, ojo rojo doloroso tras cirugía o láser | **Inmediata (sin esperar)** |
 | Visión borrosa en las primeras semanas tras la cirugía | **Preferente**, al servicio que operó (descartar edema macular o inflamación) |
 | Visión que empeora lentamente meses o años después de la cirugía | **Normal** |
 | Niño operado de catarata con peor visión, estrabismo o reflejo rojo alterado | **Preferente** (riesgo de [ambliopía](../ambliopia-u-ojo-vago/)) |
@@ -135,7 +135,7 @@ El pronóstico es **excelente**: tras el láser, la visión vuelve a la que se t
 
 ## Señales de alarma
 
-**Acude a urgencias** el mismo día si tras una cirugía de catarata o un láser YAG notas **pérdida brusca de visión**, una **cortina o sombra**, **muchas moscas volantes nuevas con destellos** (ver [moscas volantes y destellos](../../sintomas/moscas-volantes-y-destellos/)) o **dolor intenso con ojo rojo**. Más información en [complicaciones urgentes tras cirugía ocular](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
+**Acude a urgencias** de inmediato si tras una cirugía de catarata o un láser YAG notas **pérdida brusca de visión**, una **cortina o sombra**, **muchas moscas volantes nuevas con destellos** (ver [moscas volantes y destellos](../../sintomas/moscas-volantes-y-destellos/)) o **dolor intenso con ojo rojo**. Más información en [complicaciones urgentes tras cirugía ocular](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
 
 ## Mitos y realidades
 

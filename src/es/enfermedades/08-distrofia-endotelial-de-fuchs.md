@@ -14,7 +14,7 @@ rel: tratamientos/trasplante-de-cornea, pruebas/paquimetria, pruebas/topografia-
 - **Cuánto afecta:** Un metaanálisis estimó una prevalencia del **7,3 %** en adultos (Aiello, *Journal of Ophthalmology*, 2022), unos 300 millones de personas mayores de 30 años en 2020; es dos o tres veces más frecuente en mujeres y la causa más habitual de trasplante endotelial.
 - **Síntomas o cómo se detecta:** Visión **borrosa al despertar** que mejora a lo largo del día, **halos** y **deslumbramiento**; en fases avanzadas, dolor por ampollas en la córnea. Se ve en la lámpara de hendidura y se mide con microscopía especular, paquimetría y tomografía corneal.
 - **Tratamiento y seguimiento:** En fases iniciales, colirios o pomadas hipertónicas y medidas sencillas; cuando la visión se deteriora, **trasplante endotelial** (DMEK o DSAEK), con muy buenos resultados. Revisiones periódicas con el oftalmólogo.
-- **Cuándo consultar o ir a urgencias:** Consulta si notas visión borrosa matutina, halos o deslumbramiento; ve el mismo día si aparece dolor intenso, ojo rojo o pérdida brusca de visión, sobre todo tras una cirugía ocular.
+- **Cuándo consultar o ir a urgencias:** Consulta si notas visión borrosa matutina, halos o deslumbramiento; ve de inmediato si aparece dolor intenso, ojo rojo o pérdida brusca de visión, sobre todo tras una cirugía ocular.
 
 ## Qué es
 
@@ -118,7 +118,7 @@ El médico de familia y el óptico-optometrista sospechan la enfermedad ante **v
 
 | Situación | Derivación |
 |---|---|
-| Dolor intenso, ojo rojo o pérdida brusca de visión, sobre todo tras un trasplante o una cirugía reciente | **Urgente (el mismo día)** |
+| Dolor intenso, ojo rojo o pérdida brusca de visión, sobre todo tras un trasplante o una cirugía reciente | **Inmediata (sin esperar)** |
 | Visión borrosa que no mejora con gafas, con halos o deslumbramiento progresivos | **Preferente** |
 | Guttas descubiertas en una revisión, sin síntomas | **Normal**, para valoración y seguimiento |
 | Persona con Fuchs que va a operarse de catarata | Valoración endotelial **antes** de la cirugía |
@@ -141,7 +141,7 @@ La enfermedad progresa despacio y **muchas personas nunca necesitan cirugía**. 
 
 ## Señales de alarma
 
-**Acude a urgencias** el mismo día si tienes **dolor ocular intenso**, **ojo rojo**, **pérdida brusca de visión** o **mucha sensibilidad a la luz**, especialmente si te han operado de catarata o de un trasplante de córnea recientemente. Ver [complicaciones urgentes tras cirugía ocular](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
+**Acude a urgencias** de inmediato si tienes **dolor ocular intenso**, **ojo rojo**, **pérdida brusca de visión** o **mucha sensibilidad a la luz**, especialmente si te han operado de catarata o de un trasplante de córnea recientemente. Ver [complicaciones urgentes tras cirugía ocular](../../urgencias/complicaciones-urgentes-tras-cirugia-ocular/).
 
 ## Mitos y realidades
 

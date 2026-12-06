@@ -14,7 +14,7 @@ rel: enfermedades/desgarro-de-retina, enfermedades/desprendimiento-de-retina-reg
 - **Cuánto afecta:** Está presente en alrededor del **6-10 % de la población general** y es más frecuente en personas **miopes**; se encuentra en torno al **20-30 % de los ojos con desprendimiento de retina regmatógeno** (AAO, Preferred Practice Pattern 2025).
 - **Síntomas o cómo se detecta:** **No da síntomas.** Se descubre en un fondo de ojo con dilatación pupilar, a menudo en una revisión o al estudiar unas moscas volantes.
 - **Tratamiento y seguimiento:** En la mayoría **no se trata**, solo se vigila y se enseñan los síntomas de alarma. El **láser** profiláctico se reserva para casos seleccionados (desgarros sintomáticos, antecedente de desprendimiento en el otro ojo y algunas situaciones de alto riesgo).
-- **Cuándo consultar o ir a urgencias:** Ve **el mismo día** si notas **destellos de luz**, **muchas moscas volantes nuevas** o una **sombra o cortina** en la visión.
+- **Cuándo consultar o ir a urgencias:** Ve **de inmediato** si notas **destellos de luz**, **muchas moscas volantes nuevas** o una **sombra o cortina** en la visión.
 
 ## Qué es
 
@@ -130,7 +130,7 @@ El médico de familia no ve la empalizada (está en la periferia extrema), pero 
 
 | Situación | Derivación |
 |---|---|
-| Sombra o cortina, pérdida de campo visual o de agudeza | **Urgente (el mismo día)** |
+| Sombra o cortina, pérdida de campo visual o de agudeza | **Inmediata (sin esperar)** |
 | Destellos y moscas volantes nuevas de inicio reciente | **Urgente (el mismo día o en 24 horas)**, según el protocolo local |
 | Moscas volantes antiguas sin cambios, sin destellos | **Normal**, para exploración del fondo de ojo |
 | Miopía alta, Stickler o desprendimiento previo en el otro ojo, sin síntomas | **Normal**, con revisiones según el oftalmólogo |
@@ -160,7 +160,7 @@ El médico de familia no ve la empalizada (está en la periferia extrema), pero 
 - Tras un desgarro tratado con láser se revisa en las semanas siguientes para comprobar la cicatriz y descartar nuevas roturas.
 - Si se produce un desprendimiento, el pronóstico visual depende sobre todo de si la **mácula** estaba afectada y del tiempo transcurrido.
 
-**Señales de alarma**: acude **el mismo día** a urgencias si notas **destellos de luz nuevos**, una **lluvia de moscas volantes**, una **sombra o cortina** que avanza o una **pérdida brusca de visión**. Ver [pérdida brusca de visión: actuación inmediata](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/).
+**Señales de alarma**: acude **de inmediato** a urgencias si notas **destellos de luz nuevos**, una **lluvia de moscas volantes**, una **sombra o cortina** que avanza o una **pérdida brusca de visión**. Ver [pérdida brusca de visión: actuación inmediata](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/).
 
 ## Mitos y realidades
 

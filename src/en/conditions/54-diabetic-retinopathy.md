@@ -14,7 +14,7 @@ rel: pruebas/retinografia-y-cribado-de-retinopatia-diabetica, enfermedades/edema
 - **How common it is:** A meta-analysis (Teo, *Ophthalmology*, 2021) estimated that **22%** of people with diabetes have retinopathy, about **103 million** in 2020, and that **6%** have a sight-threatening form. In Spain, primary care screening programmes find retinopathy in around **1 in 6** people screened.
 - **Symptoms or how it is found:** For years it causes **no symptoms**. It is found with a screening **retinal photograph** or a dilated fundus examination. When symptoms appear (blurred vision, dark spots, floaters) it is usually advanced.
 - **Treatment and follow-up:** The best protection is good control of **blood glucose**, **blood pressure** and **lipids**, and not smoking. Advanced forms are treated with **laser**, **intravitreal injections** or **vitrectomy**. Lifelong regular check-ups.
-- **When to get help:** The same day if you have **sudden loss of vision**, a **shower of floaters** or a **shadow**. Book an appointment if you have not had your screening photograph when due or if your vision is slowly getting worse.
+- **When to get help:** Immediately if you have **sudden loss of vision**, a **shower of floaters** or a **shadow**. Book an appointment if you have not had your screening photograph when due or if your vision is slowly getting worse.
 
 ## What it is
 
@@ -115,7 +115,7 @@ Primary care is the hub: it diagnoses diabetes, manages glucose, blood pressure 
 
 | Finding | Referral |
 |---|---|
-| Sudden loss of vision, vitreous haemorrhage, suspected detachment, or a painful red eye with high pressure ([neovascular glaucoma](../glaucoma-neovascular/)) | **Urgent (same day)** |
+| Sudden loss of vision, vitreous haemorrhage, suspected detachment, or a painful red eye with high pressure ([neovascular glaucoma](../glaucoma-neovascular/)) | **Immediate (do not wait)** |
 | Proliferative retinopathy or centre-involving macular oedema | **Soon** (within days or a few weeks) |
 | Severe non-proliferative disease; macular oedema not involving the centre | Soon |
 | Moderate non-proliferative disease | Routine, according to protocol |
@@ -145,7 +145,7 @@ With early diagnosis and timely treatment, the risk of severe sight loss falls m
 
 ## Warning signs
 
-**Act immediately** and seek same-day care if you have diabetes and notice **sudden loss of vision**, a **shower of dark spots or floaters**, a **shadow or curtain**, or a **painful red eye with blurred vision**. In an emergency call 112 in Europe, or your local emergency number.
+**Act immediately** and seek immediate care if you have diabetes and notice **sudden loss of vision**, a **shower of dark spots or floaters**, a **shadow or curtain**, or a **painful red eye with blurred vision**. In an emergency call 112 in Europe, or your local emergency number.
 
 ## Myths and facts
 

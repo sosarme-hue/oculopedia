@@ -13,7 +13,7 @@ rel: ojo-y-vision/la-pelicula-lagrimal, enfermedades/ojo-seco, enfermedades/quer
 - **What it is:** The **cornea** is the clear dome at the front of the eye: just over 0.5 mm thick, with no blood vessels, it provides about **two thirds** of the eye's focusing power. With the **conjunctiva**, the **limbus** (home to its stem cells), the **tear film**, the **eyelids** and their glands and nerves, it forms the **ocular surface**, a system that keeps the cornea smooth, moist, transparent and protected.
 - **Why it matters:** Any irregularity of the surface means blurred vision, discomfort or pain. Dry eye affects between **5% and 50%** of adults depending on the study (TFOS DEWS II epidemiology report, 2017), and corneal opacities (injuries, infections, trachoma, vitamin A deficiency) remain an important cause of avoidable blindness worldwide.
 - **What the guidelines recommend:** Protect the surface: good contact lens hygiene, no anaesthetic or steroid drops without ophthalmic supervision, safety eyewear for risky work, and early treatment of eyelid disease.
-- **When to get help:** If you keep getting a gritty feeling, itching or redness; **the same day** if you have a red, painful eye with light sensitivity and blurred vision, especially if you wear contact lenses, or after a chemical splash (rinse first with plenty of water) or a foreign body that will not come out.
+- **When to get help:** If you keep getting a gritty feeling, itching or redness; **immediately** if you have a red, painful eye with light sensitivity and blurred vision, especially if you wear contact lenses, or after a chemical splash (rinse first with plenty of water) or a foreign body that will not come out.
 
 ## What the ocular surface is
 
@@ -91,7 +91,7 @@ Worldwide, trachoma still causes blindness or visual impairment in about **1.9 m
 
 | Situation | Where and when |
 |---|---|
-| Red eye with pain, light sensitivity and blurred vision; contact lens wearer with a painful red eye; chemical burn; foreign body that cannot be removed; wound | **Eye casualty or A&E the same day** |
+| Red eye with pain, light sensitivity and blurred vision; contact lens wearer with a painful red eye; chemical burn; foreign body that cannot be removed; wound | **Eye casualty or A&E immediately** |
 | Recurrent erosions, progressive distorted vision in a young person (suspected keratoconus), dry eye not improving with basic measures | Ophthalmologist, as a priority referral |
 | Mild dry eye or blepharitis symptoms, screen-related irritation | GP, pharmacist or optometrist; refer if no improvement |
 

@@ -3,7 +3,7 @@ title: Sudden loss of vision
 desc: Losing vision suddenly, even for a few minutes, is an emergency: it may be an "eye stroke", arteritis, a retinal detachment or a problem in the optic nerve or brain. What it may mean, warning signs, what to do now and who assesses it.
 img: sintom-perdida-subita-de-vision
 img_alt: Illustration of a visual field with a dark area
-img_pie: Sudden loss of vision, whether complete or partial, temporary or persistent, needs assessment the same day.
+img_pie: Sudden loss of vision, whether complete or partial, temporary or persistent, needs immediate care.
 health: si
 grupo: Common symptoms
 rel: urgencias/perdida-brusca-de-vision-actuacion-inmediata, enfermedades/oclusion-de-la-arteria-central-de-la-retina, enfermedades/arteritis-de-celulas-gigantes-y-el-ojo, enfermedades/desprendimiento-de-retina-regmatogeno, enfermedades/neuropatia-optica-isquemica, enfermedades/ictus-y-vision
@@ -39,7 +39,7 @@ Note the **exact time** it started or the last time you saw normally: some treat
 | Giant cell arteritis | Sudden loss, sometimes preceded by brief episodes | Over 50, new headache, jaw pain on chewing, tender temples, malaise, polymyalgia | **Emergency**: risk of losing the other eye |
 | Non-arteritic ischaemic optic neuropathy | On waking, one eye, often the lower or upper half of the field | Over 50, diabetes, high blood pressure, sleep apnoea, small optic disc | Urgent |
 | Central or branch retinal vein occlusion | Blurring that is sudden or develops over hours | High blood pressure, diabetes, glaucoma | Urgent (soon if mild) |
-| Retinal detachment | Shadow or curtain spreading, after flashes and floaters | Myopia, cataract surgery, injury | **Urgent, same day**, especially if the macula is not yet involved |
+| Retinal detachment | Shadow or curtain spreading, after flashes and floaters | Myopia, cataract surgery, injury | **Immediate, do not wait**, especially if the macula is not yet involved |
 | Vitreous haemorrhage | Shower of dots or "smoke" blocking vision | Diabetes, posterior vitreous detachment | Urgent |
 | Neovascular AMD | Central smudge and [distorted vision](../vision-distorsionada/) over days | Over 55-60 | Urgent (days) |
 | Optic neuritis | Over hours or days, one eye, pain on eye movement, washed-out colours | Age 20-45, women, multiple sclerosis | Urgent |
@@ -58,7 +58,7 @@ Sometimes a cataract, AMD or amblyopia is **noticed** suddenly on covering the g
 
 ## Warning signs
 
-**Act immediately**: any sudden loss of vision, even if it has recovered, must be assessed **the same day**. **Call 112 in Europe, or your local emergency number** (999 in the UK) if it comes with weakness or numbness on one side of the body, a drooping face, difficulty speaking or understanding, unsteadiness or a sudden, severe headache.
+**Act immediately**: any sudden loss of vision, even if it has recovered, must be assessed **immediately**. **Call 112 in Europe, or your local emergency number** (999 in the UK) if it comes with weakness or numbness on one side of the body, a drooping face, difficulty speaking or understanding, unsteadiness or a sudden, severe headache.
 
 **Warning signs** that make it even more urgent:
 
@@ -93,9 +93,9 @@ Sometimes a cataract, AMD or amblyopia is **noticed** suddenly on covering the g
 | Situation | Where and when |
 |---|---|
 | Sudden loss with neurological symptoms | **112/999 / stroke unit, immediately** |
-| Sudden loss in one eye, persistent or temporary, with no other symptoms | **Hospital emergency department the same day** (as a stroke if painless) |
+| Sudden loss in one eye, persistent or temporary, with no other symptoms | **Hospital emergency department immediately** (as a stroke if painless) |
 | Over 50 with visual loss and symptoms of arteritis | **Emergency the same day**; treatment without delay |
-| Curtain or shadow with flashes | **Urgent ophthalmology, same day** |
+| Curtain or shadow with flashes | **Urgent ophthalmology, immediately** |
 | Central blurring over days with distortion | **Ophthalmology within 24-72 hours** |
 
 ## What you can do in the meantime

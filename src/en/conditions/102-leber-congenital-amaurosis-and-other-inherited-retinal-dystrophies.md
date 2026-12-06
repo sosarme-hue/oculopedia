@@ -14,7 +14,7 @@ rel: enfermedades/retinosis-pigmentaria, pruebas/pruebas-geneticas-en-oftalmolog
 - **How common it is:** Taken together, inherited retinal dystrophies affect roughly 1 in 3,000-4,000 people; LCA affects about 2-3 in 100,000 newborns (den Hollander and colleagues, *Prog Retin Eye Res*, 2008). In England and Wales they are the leading cause of blindness certification in working-age adults (Liew and colleagues, *BMJ Open*, 2014).
 - **Symptoms or how it is found:** In LCA, a baby who does not fix and follow, with nystagmus before 6 months and who presses on their eyes. In other dystrophies, night blindness and loss of peripheral or central vision. It is confirmed with electroretinography, OCT and genetic testing.
 - **Treatment and follow-up:** For most there is no cure, but there is low vision rehabilitation and genetic counselling. For dystrophy caused by biallelic *RPE65* variants there is an approved gene therapy (voretigene neparvovec, EMA 2018).
-- **When to get help:** Seek advice soon if a baby older than 2-3 months does not fix on faces. Go to eye casualty the same day with sudden loss of vision, a curtain or a painful red eye.
+- **When to get help:** Seek advice soon if a baby older than 2-3 months does not fix on faces. Go to eye casualty immediately with sudden loss of vision, a curtain or a painful red eye.
 
 ## What it is
 
@@ -140,7 +140,7 @@ Paediatricians, GPs, health visitors and nurses pick up the signs at child healt
 | Baby not fixing from 2-3 months, nystagmus or oculodigital sign | **Soon** (within a few weeks) to paediatric ophthalmology |
 | Night blindness or field loss in a child or adult | **Routine-soon** to ophthalmology |
 | Relative with IRD who wants reproductive information | **Routine** to ophthalmology and clinical genetics |
-| Sudden loss of vision, curtain, painful red eye | **Same-day emergency** |
+| Sudden loss of vision, curtain, painful red eye | **Immediate emergency** |
 
 The **optometrist** suspects an IRD when acuity does not improve with lenses or the field is reduced, refers to an ophthalmologist and later fits low vision aids. **Nurses** support the family and coordinate early intervention and social resources. In the UK, the Certificate of Vision Impairment (CVI) opens access to local authority support.
 

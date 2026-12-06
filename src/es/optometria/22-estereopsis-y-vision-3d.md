@@ -118,7 +118,7 @@ En **pediatría y enfermería pediátrica**, los controles de salud infantil inc
 
 | Situación | Derivación |
 |---|---|
-| Visión doble brusca, pérdida brusca de visión de un ojo, síntomas neurológicos | **Urgente (el mismo día)** |
+| Visión doble brusca, pérdida brusca de visión de un ojo, síntomas neurológicos | **Inmediata (sin esperar)** |
 | Niño con ojo desviado, reflejo rojo asimétrico o ausente | **Preferente** a oftalmología pediátrica (el reflejo blanco es urgente: ver [pupila blanca](../../sintomas/pupila-blanca/)) |
 | Niño que falla un test de estereopsis o de agudeza visual en el cribado | **Normal-preferente**, según la edad y el resultado |
 | Adulto con molestias persistentes con 3D o realidad virtual | Óptico-optometrista (valoración binocular) |

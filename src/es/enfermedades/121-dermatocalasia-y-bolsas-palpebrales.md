@@ -161,7 +161,7 @@ No se puede evitar el envejecimiento, pero sí retrasarlo: **protección solar**
 
 Tras la blefaroplastia se aplica frío local los primeros días, pomada en la herida y se retiran los puntos hacia la primera semana. La hinchazón cede en 2-3 semanas y el resultado final se ve hacia los 3-6 meses. Los resultados son **duraderos**, aunque el envejecimiento continúa y algunas personas necesitan un retoque al cabo de los años. Si había campo visual reducido, mejora en la mayoría de los casos en que la piel era la causa. Las molestias de ojo seco suelen ceder con lubricantes ([lágrimas artificiales](../../farmacos/lagrimas-artificiales/)).
 
-**Señales de alarma**: pérdida brusca de visión, dolor intenso o ojo abultado tras la cirugía, párpado que cae de repente con visión doble, pupilas de distinto tamaño o dolor de cabeza intenso. En esos casos, a urgencias **el mismo día** o al **112**.
+**Señales de alarma**: pérdida brusca de visión, dolor intenso o ojo abultado tras la cirugía, párpado que cae de repente con visión doble, pupilas de distinto tamaño o dolor de cabeza intenso. En esos casos, a urgencias **de inmediato** o al **112**.
 
 ## Mitos y realidades
 

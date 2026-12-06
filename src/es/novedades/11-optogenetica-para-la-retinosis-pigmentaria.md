@@ -88,7 +88,7 @@ Desde atención primaria y desde la óptica, lo que más ayuda a una persona con
 - **Rehabilitación visual precoz**: ayudas de baja visión, adaptación del hogar y entrenamiento en movilidad. La ONCE ofrece servicios a sus afiliados (ver [del braille a la ONCE](../../historia/del-braille-a-la-once-historia-de-la-ceguera/)).
 - **Revisar la conducción**: la pérdida de campo visual puede impedir conducir legalmente (ver [visión y conducción](../../ojo-y-vision/vision-y-conduccion/)).
 
-**Señales de alarma**: una pérdida brusca de visión, dolor ocular o un ojo rojo tras cualquier inyección intraocular requieren valoración oftalmológica urgente el mismo día.
+**Señales de alarma**: una pérdida brusca de visión, dolor ocular o un ojo rojo tras cualquier inyección intraocular requieren valoración oftalmológica inmediata, sin esperar.
 
 ## Límites
 

@@ -13,7 +13,7 @@ rel: ojo-y-vision/campo-visual, pruebas/campimetria, enfermedades/neuritis-optic
 - **What it is:** The **optic nerve** is the cable linking the eye to the brain: it is made up of about **1.2 million axons** from the retinal ganglion cells. After partly crossing at the **chiasm**, the information travels along the optic tracts, the lateral geniculate nucleus and the optic radiations to the **visual cortex** in the occipital lobe.
 - **Why it matters:** Like the rest of the central nervous system, the optic nerve **does not regenerate**: damage from [glaucoma](../../enfermedades/glaucoma-vision-general/), [ischaemic optic neuropathy](../../enfermedades/neuropatia-optica-isquemica/) or compression is permanent. And each lesion along the pathway leaves a **characteristic visual field pattern** that helps to locate it.
 - **What the guidelines recommend:** Measuring eye pressure and examining the optic disc at routine eye tests from the age of 40, and earlier if there is a risk; investigating any field loss or abnormal disc with [perimetry](../../pruebas/campimetria/), OCT and, if needed, an MRI scan.
-- **When to get help:** **The same day** for sudden loss of vision or of part of the visual field, pain on eye movement with blurred vision, sudden double vision, or a newly dilated pupil with headache; **immediately** if someone over 50 has loss of vision with headache, jaw pain on chewing or scalp tenderness.
+- **When to get help:** **Immediately** for sudden loss of vision or of part of the visual field, pain on eye movement with blurred vision, sudden double vision, or a newly dilated pupil with headache; **immediately** if someone over 50 has loss of vision with headache, jaw pain on chewing or scalp tenderness.
 
 ## What the visual pathway is
 
@@ -111,7 +111,7 @@ Driving requires not only acuity but an adequate field. European rules (Directiv
 
 | Situation | Priority |
 |---|---|
-| Sudden loss of vision or field; suspected giant cell arteritis | **Urgent, same day** |
+| Sudden loss of vision or field; suspected giant cell arteritis | **Immediate, do not wait** |
 | Swollen optic discs, especially with headache | **Urgent, same day** |
 | Pain on eye movement with blurred vision | **Urgent or within 24-48 hours** |
 | Hemianopia found after a stroke already investigated | Soon: ophthalmology, orthoptics and vision rehabilitation |
@@ -119,7 +119,7 @@ Driving requires not only acuity but an adequate field. European rules (Directiv
 
 **Warning signs**
 
-Go to eye casualty or A&E **the same day** if you suddenly lose vision in one eye or half of your visual field, develop sudden double vision or a newly dilated pupil with headache, or, if you are over 50, have loss or dimming of vision with headache, jaw pain on chewing or scalp tenderness. Call **112 in Europe, or your local emergency number** (999 in the UK), if it comes with weakness, difficulty speaking or a drooping mouth: it may be a stroke.
+Go to eye casualty or A&E **immediately** if you suddenly lose vision in one eye or half of your visual field, develop sudden double vision or a newly dilated pupil with headache, or, if you are over 50, have loss or dimming of vision with headache, jaw pain on chewing or scalp tenderness. Call **112 in Europe, or your local emergency number** (999 in the UK), if it comes with weakness, difficulty speaking or a drooping mouth: it may be a stroke.
 
 ## Myths and facts
 

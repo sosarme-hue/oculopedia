@@ -148,7 +148,7 @@ There is no known way to prevent ocular hypertension, but there is a way to **st
 
 ## Warning signs
 
-**Warning signs**: a red eye with **severe pain** and **blurred vision or haloes**; **sudden loss of vision**; a curtain or shadow across your vision. Seek **same-day emergency care** or call **112 in Europe, or your local emergency number**. Bumping into things on one side or noticing part of your field missing warrants an earlier appointment.
+**Warning signs**: a red eye with **severe pain** and **blurred vision or haloes**; **sudden loss of vision**; a curtain or shadow across your vision. Seek **immediate emergency care** or call **112 in Europe, or your local emergency number**. Bumping into things on one side or noticing part of your field missing warrants an earlier appointment.
 
 ## Myths and facts
 

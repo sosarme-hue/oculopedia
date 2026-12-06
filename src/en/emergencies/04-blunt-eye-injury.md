@@ -161,7 +161,7 @@ The visual outlook depends mainly on initial visual acuity and on whether there 
 
 ## Warning signs
 
-**Warning signs**: loss or worsening of vision, **blood** inside the eye, **double vision**, a **misshapen pupil**, severe pain with nausea, **flashes, new floaters or a curtain**, or an eye that **bulges and feels hard** or, conversely, looks sunken. For any of these, seek emergency care **the same day**; for a serious head injury, call **112 in Europe, or your local emergency number**.
+**Warning signs**: loss or worsening of vision, **blood** inside the eye, **double vision**, a **misshapen pupil**, severe pain with nausea, **flashes, new floaters or a curtain**, or an eye that **bulges and feels hard** or, conversely, looks sunken. For any of these, seek emergency care **immediately**; for a serious head injury, call **112 in Europe, or your local emergency number**.
 
 ## Myths and facts
 

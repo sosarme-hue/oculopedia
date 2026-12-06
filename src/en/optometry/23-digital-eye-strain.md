@@ -125,7 +125,7 @@ The **GP** asks about symptoms and the work environment, reviews medicines that 
 | Red eye with pain, marked light sensitivity or loss of vision | **Urgent, same day** (eye casualty) |
 | Sudden or constant double vision | **Urgent** (see [double vision](../../sintomas/vision-doble/)) |
 
-**Warning signs**: digital eye strain does not cause loss of vision. If you notice **sudden loss of vision**, a **shadow or curtain**, **double vision that does not go away**, a **red eye with severe pain** or **wavy lines**, it is not tiredness: seek help the same day or go to A&E or eye casualty (see [eye emergencies: when to go now](../../urgencias/urgencias-oculares-cuando-ir-ya/)). In an emergency call 112 in Europe, or your local emergency number.
+**Warning signs**: digital eye strain does not cause loss of vision. If you notice **sudden loss of vision**, a **shadow or curtain**, **double vision that does not go away**, a **red eye with severe pain** or **wavy lines**, it is not tiredness: seek help immediately or go to A&E or eye casualty (see [eye emergencies: when to go now](../../urgencias/urgencias-oculares-cuando-ir-ya/)). In an emergency call 112 in Europe, or your local emergency number.
 
 ## Children and teenagers
 

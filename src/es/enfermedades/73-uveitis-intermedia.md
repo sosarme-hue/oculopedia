@@ -14,7 +14,7 @@ rel: enfermedades/uveitis-vision-general, enfermedades/esclerosis-multiple-y-vis
 - **Cuánto afecta:** Es una forma **minoritaria**: en las series de centros de referencia supone aproximadamente entre el **5 y el 15 %** de las uveítis. Es más frecuente en **niños, adolescentes y adultos jóvenes** y suele afectar a **los dos ojos**.
 - **Síntomas o cómo se detecta:** **[Moscas volantes](../../sintomas/moscas-volantes-y-destellos/)** y **visión borrosa** de instauración lenta, **sin dolor ni ojo rojo**. Se diagnostica con la exploración del fondo de ojo dilatado, la OCT y la angiografía; hay que descartar sarcoidosis, tuberculosis, sífilis, esclerosis múltiple y, en mayores, linfoma.
 - **Tratamiento y seguimiento:** Desde la **observación** (si la visión es buena y no hay edema macular) hasta **inyecciones o implantes de corticoide**, **corticoides orales**, **inmunosupresores** y **biológicos**; a veces **láser o crioterapia periférica** o **vitrectomía**. El seguimiento dura años.
-- **Cuándo consultar o ir a urgencias:** Consulta pronto si notas moscas nuevas o visión borrosa persistente; **el mismo día** si la pérdida de visión es brusca, aparece una **cortina o sombra**, muchas moscas nuevas con **destellos** o síntomas neurológicos.
+- **Cuándo consultar o ir a urgencias:** Consulta pronto si notas moscas nuevas o visión borrosa persistente; **de inmediato** si la pérdida de visión es brusca, aparece una **cortina o sombra**, muchas moscas nuevas con **destellos** o síntomas neurológicos.
 
 ## Qué es
 
@@ -129,7 +129,7 @@ La uveítis intermedia no se ve sin dilatar la pupila ni con una exploración r�
 
 | Situación | Derivación |
 |---|---|
-| Pérdida brusca de visión, cortina o sombra, muchas moscas nuevas con destellos | **Urgente (el mismo día)** |
+| Pérdida brusca de visión, cortina o sombra, muchas moscas nuevas con destellos | **Inmediata (sin esperar)** |
 | Moscas volantes con visión borrosa persistente en persona joven | **Preferente** (días) |
 | Niño con disminución de agudeza visual en una revisión | **Preferente** |
 | Uveítis conocida con empeoramiento de la visión | **Urgente o preferente**, según el protocolo de la unidad |
@@ -157,7 +157,7 @@ No hay medidas para evitar la uveítis intermedia. Sí se pueden prevenir sus **
 - En niños hay que vigilar la **ambliopía** y en todos, el **desarrollo de esclerosis múltiple**, que puede aparecer años después del primer episodio ocular.
 - Las revisiones incluyen agudeza visual, presión ocular, fondo de ojo y OCT, con una frecuencia que depende de la actividad.
 
-**Señales de alarma**: acude a urgencias **el mismo día** si notas una **pérdida brusca de visión**, una **cortina o sombra** en el campo visual, **muchas moscas volantes nuevas con destellos**, **dolor ocular intenso** o síntomas neurológicos nuevos (pérdida de fuerza, adormecimiento, visión doble). Ver [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/).
+**Señales de alarma**: acude a urgencias **de inmediato** si notas una **pérdida brusca de visión**, una **cortina o sombra** en el campo visual, **muchas moscas volantes nuevas con destellos**, **dolor ocular intenso** o síntomas neurológicos nuevos (pérdida de fuerza, adormecimiento, visión doble). Ver [pérdida súbita de visión](../../sintomas/perdida-subita-de-vision/).
 
 ## Mitos y realidades
 

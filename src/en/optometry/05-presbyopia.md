@@ -13,7 +13,7 @@ rel: optometria/gafas-lentes-monofocales-bifocales-y-progresivas, tratamientos/c
 - **What it is:** The gradual, age-related loss of the eye's ability to focus up close (accommodation), because the lens becomes stiffer. It is not a disease but a natural change that reaches almost everyone from 40-45 years of age.
 - **Why it matters:** It is the most common cause of poor near vision worldwide. Fricke and colleagues (*Ophthalmology*, 2018) estimated about **1.8 billion** people with presbyopia in 2015, and the Vision Loss Expert Group calculated about **510 million** with near vision impairment from **uncorrected** presbyopia in 2020, mostly in low- and middle-income countries. It limits reading, work and phone use.
 - **What the guidelines recommend:** A full eye examination (refraction and eye health) when symptoms appear, and regular checks from 40; correction with glasses, contact lenses or, in selected cases, surgery (AAO Refractive Errors *Preferred Practice Pattern*, 2022; WHO *World report on vision*, 2019).
-- **When to get help:** When you need to hold text further away or need more light to read, or reading brings tiredness and headache. Seek advice **promptly** if straight lines look wavy or there is a patch in the centre of your vision, and go to A&E or eye casualty **the same day** if you suddenly lose vision, see a curtain or shadow, or notice many new floaters with flashes: that is not presbyopia.
+- **When to get help:** When you need to hold text further away or need more light to read, or reading brings tiredness and headache. Seek advice **promptly** if straight lines look wavy or there is a patch in the centre of your vision, and go to A&E or eye casualty **immediately** if you suddenly lose vision, see a curtain or shadow, or notice many new floaters with flashes: that is not presbyopia.
 
 ## What it is
 
@@ -118,7 +118,7 @@ No technique restores natural accommodation, and surgery carries risks: the deci
 
 | Situation | Referral |
 |---|---|
-| Sudden loss of vision, curtain, many new floaters with flashes | **Urgent, same day** |
+| Sudden loss of vision, curtain, many new floaters with flashes | **Immediate, do not wait** |
 | Wavy lines, central patch, or worsening vision in one eye | Soon, to an ophthalmologist |
 | Distance vision not improving with glasses, increasing glare | Routine, to an ophthalmologist (possible cataract) |
 | Family history of glaucoma, diabetes, high myopia | Regular eye checks as advised |
@@ -130,7 +130,7 @@ No technique restores natural accommodation, and surgery carries risks: the deci
 
 The addition increases until about 60-65 years and then stabilises. It is sensible to have the prescription and eye health checked every 1-2 years from 40, or as advised, as explained in [eye checks throughout life](../../ojo-y-vision/revisiones-oculares-a-lo-largo-de-la-vida/). In the UK, NHS sight tests are free from age 60. Presbyopia does not cause blindness; once corrected, people can read and work normally.
 
-**Warning signs**: go to A&E or eye casualty **the same day** if you have sudden loss of vision, a shadow or curtain across your vision, flashes with many new floaters, or a red eye with severe pain.
+**Warning signs**: go to A&E or eye casualty **immediately** if you have sudden loss of vision, a shadow or curtain across your vision, flashes with many new floaters, or a red eye with severe pain.
 
 ## Myths and facts
 

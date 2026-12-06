@@ -14,7 +14,7 @@ rel: sintomas/moscas-volantes-y-destellos, enfermedades/desgarro-de-retina, enfe
 - **Cuánto afecta:** Es raro antes de los 40 años y está presente en **la mayoría de las personas mayores de 70-80 años**; ocurre antes en las personas con **miopía** y tras una **cirugía de catarata**. Cuando da síntomas bruscos, alrededor de **1 de cada 7 personas** (14 %) tiene ya un **desgarro de retina** (Hollands et al., *JAMA*, 2009).
 - **Síntomas o cómo se detecta:** Aparición repentina de **moscas volantes** (un anillo, una telaraña o puntos que se mueven con la mirada) y **destellos de luz** en la periferia, sobre todo en la oscuridad. Se diagnostica con un **fondo de ojo con la pupila dilatada**.
 - **Tratamiento y seguimiento:** El desprendimiento de vítreo **no necesita tratamiento**. Lo importante es **descartar un desgarro** (que sí se trata con láser) y volver a revisar si cambian los síntomas.
-- **Cuándo consultar o ir a urgencias:** Ve a urgencias de oftalmología **el mismo día** si notas **muchas moscas volantes nuevas**, **destellos**, una **lluvia de puntos negros**, una **sombra o cortina** que avanza desde un lado, o **pérdida de visión**.
+- **Cuándo consultar o ir a urgencias:** Ve a urgencias de oftalmología **de inmediato** si notas **muchas moscas volantes nuevas**, **destellos**, una **lluvia de puntos negros**, una **sombra o cortina** que avanza desde un lado, o **pérdida de visión**.
 
 ## Qué es
 
@@ -121,7 +121,7 @@ En atención primaria se puede hacer la **anamnesis**, medir la **agudeza visual
 | Situación | Derivación |
 |---|---|
 | Moscas volantes y/o destellos de **inicio reciente** (días o pocas semanas) | **Urgente, en 24 horas como máximo** (lo ideal, el mismo día) a oftalmología o urgencias oftalmológicas |
-| Además: sombra o cortina, pérdida de visión, lluvia de puntos, miopía alta o cirugía ocular reciente | **Urgente, el mismo día** |
+| Además: sombra o cortina, pérdida de visión, lluvia de puntos, miopía alta o cirugía ocular reciente | **Inmediata, sin esperar** |
 | Moscas antiguas, estables, sin destellos, ya exploradas | Revisión **normal**; educar sobre los signos de alarma |
 | DVP ya diagnosticado con aumento claro de moscas o aparición de sombra | **Urgente, el mismo día** |
 
@@ -143,7 +143,7 @@ No se puede evitar el DVP, que forma parte del envejecimiento normal del ojo. S�
 - El pronóstico del DVP no complicado es **excelente**: no deja secuelas en la visión, aunque algunas moscas persisten.
 - Con un desgarro tratado a tiempo, el pronóstico también es muy bueno.
 
-**Señales de alarma**: **muchas moscas volantes nuevas**, **destellos**, **lluvia de puntos negros**, una **sombra o cortina** en una parte de la visión o una **pérdida brusca de visión**. Ve a urgencias de oftalmología **el mismo día** (ver [pérdida brusca de visión: actuación inmediata](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/)).
+**Señales de alarma**: **muchas moscas volantes nuevas**, **destellos**, **lluvia de puntos negros**, una **sombra o cortina** en una parte de la visión o una **pérdida brusca de visión**. Ve a urgencias de oftalmología **de inmediato** (ver [pérdida brusca de visión: actuación inmediata](../../urgencias/perdida-brusca-de-vision-actuacion-inmediata/)).
 
 ## Mitos y realidades
 
