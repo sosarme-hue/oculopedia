@@ -151,7 +151,7 @@ In **Spain**, phakic lenses are implanted in **private practice**: they are not 
 6. American Academy of Ophthalmology. [Refractive Errors Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). Current edition.
 7. Royal College of Ophthalmologists. [Professional standards for refractive surgery](https://www.rcophth.ac.uk/). Current edition.
 8. American Academy of Ophthalmology. EyeWiki: [Phakic Intraocular Lenses](https://eyewiki.org/Main_Page).
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 10. Spanish Society of Implant-Refractive Ocular Surgery (SECOIR). [secoir.org](https://www.secoir.org/).
 
 *Sources reviewed in December 2026.*

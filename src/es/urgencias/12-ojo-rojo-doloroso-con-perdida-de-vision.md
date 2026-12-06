@@ -180,6 +180,6 @@ El pronóstico depende sobre todo de la **causa** y del **tiempo hasta el tratam
 9. García-Aparicio Á, et al. Prevalence and incidence of uveitis in Castilla-La Mancha, Spain (UveCAM). *Ophthalmic Epidemiol*. 2021.
 10. ESCRS Endophthalmitis Study Group. Prophylaxis of postoperative endophthalmitis following cataract surgery: results of the ESCRS multicenter study. *J Cataract Refract Surg*. 2007;33:978-88.
 11. College of Optometrists. [Clinical Management Guidelines](https://www.college-optometrists.org/clinical-guidance/clinical-management-guidelines). Edición vigente.
-12. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+12. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

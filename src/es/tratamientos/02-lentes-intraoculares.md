@@ -174,7 +174,7 @@ En el **Reino Unido**, la guía NICE NG77 sobre catarata recomienda no ofrecer l
 7. Ursell PG, Dhariwal M, Majirska K, et al. Three-year incidence of Nd:YAG capsulotomy and posterior capsule opacification and its relationship to monofocal acrylic IOL biomaterial: a UK Real World Evidence study. *Eye*. 2018;32:1579-89.
 8. Organización Mundial de la Salud. [Informe mundial sobre la visión](https://www.who.int/publications/i/item/9789241516570). 2019.
 9. American Academy of Ophthalmology. EyeWiki: [Intraocular Lens](https://eyewiki.org/Main_Page).
-10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 11. American Academy of Ophthalmology. *Basic and Clinical Science Course, Section 11: Lens and Cataract*. Edición vigente.
 12. Sociedad Española de Cirugía Ocular Implanto-Refractiva (SECOIR). [secoir.org](https://www.secoir.org/).
 

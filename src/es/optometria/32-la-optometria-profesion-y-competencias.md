@@ -92,7 +92,7 @@ En el **Reino Unido**, desde 2008 los optometristas con formación adicional pue
 ## La profesión en España
 
 - **Regulación.** Es una **profesión sanitaria titulada y regulada**, con **colegiación obligatoria** en los colegios autonómicos, coordinados por el **Consejo General de Colegios de Ópticos-Optometristas**. Los establecimientos de óptica son **centros sanitarios** autorizados por las comunidades autónomas y deben contar con un óptico-optometrista responsable. Las gafas graduadas y las lentes de contacto son **productos sanitarios**, sujetos a la normativa europea y española.
-- **Cuántos son.** Según la estadística de profesionales sanitarios colegiados del INE, en España hay **más de 15.000 ópticos-optometristas colegiados**, con mayoría de mujeres en las promociones recientes.
+- **Cuántos son.** Según la estadística de profesionales sanitarios colegiados del INE, en España había unos **19.500 ópticos-optometristas colegiados** en 2023 (19.469, cifra que incluye a los jubilados), con mayoría de mujeres en las promociones recientes.
 - **Dónde trabajan.** Sobre todo en ópticas; también en clínicas y servicios hospitalarios de oftalmología (donde hacen biometrías, topografías, OCT, campimetrías y adaptaciones complejas), en la universidad, en la industria y en entidades de baja visión.
 - **Sistema público.** Su presencia en el Sistema Nacional de Salud es **limitada** y desigual entre comunidades: hay ópticos-optometristas en algunos hospitales y experiencias piloto de colaboración con atención primaria, pero la revisión de la graduación de los adultos se hace casi siempre en la óptica privada.
 
@@ -122,10 +122,10 @@ Si dudas a quién acudir, lee [oftalmólogo, óptico-optometrista o médico de f
 
 1. Ley 44/2003, de 21 de noviembre, de ordenación de las profesiones sanitarias. *Boletín Oficial del Estado*, 22 de noviembre de 2003.
 2. Organización Mundial de la Salud. [Informe mundial sobre la visión](https://www.who.int/publications/i/item/9789241516570). Ginebra: OMS; 2019.
-3. World Health Organization. Report of the 2030 targets on effective coverage of eye care. Ginebra: WHO; 2022.
+3. World Health Organization. [Report of the 2030 targets on effective coverage of eye care](https://www.who.int/publications/i/item/9789240058002). Ginebra: WHO; 2022.
 4. Consejo General de Colegios de Ópticos-Optometristas. [Código deontológico y documentos profesionales](https://www.cgcoo.es/).
 5. World Council of Optometry. A global competency-based model of scope of practice in optometry.
-6. General Optical Council. Requirements for approved qualifications in optometry. Londres: GOC; 2021.
+6. General Optical Council. [Requirements for approved qualifications in optometry or dispensing optics](https://optical.org/en/publications/qualifications-in-optometry-or-dispensing-optics/). Londres: GOC; 2021 (en vigor desde el 1 de marzo de 2021; revisiones posteriores).
 7. College of Optometrists. [Guidance for Professional Practice](https://guidance.college-optometrists.org/) (versión vigente).
 8. European Council of Optometry and Optics (ECOO). European Diploma in Optometry.
 9. Instituto Nacional de Estadística. Estadística de profesionales sanitarios colegiados (último año disponible).

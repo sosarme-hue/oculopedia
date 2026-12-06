@@ -150,7 +150,7 @@ En España, la cirugía de la presbicia con fines refractivos (láser o cambio d
 5. National Institute for Health and Care Excellence. [Cataracts in adults: management (NG77)](https://www.nice.org.uk/guidance/ng77). 2017.
 6. European Society of Cataract and Refractive Surgeons (ESCRS). Guías y documentos clínicos sobre cirugía de catarata y refractiva. [escrs.org](https://www.escrs.org/).
 7. American Academy of Ophthalmology. EyeWiki: Presbyopia y Refractive lens exchange. [eyewiki.org](https://eyewiki.org/).
-8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, edición vigente.
+8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 9. Sociedad Española de Cirugía Ocular Implanto-Refractiva (SECOIR). Información y documentos para pacientes. [secoir.org](https://www.secoir.org/).
 
 *Fuentes revisadas en diciembre de 2026. Algunas cifras no se pudieron volver a comprobar en línea en esta revisión.*

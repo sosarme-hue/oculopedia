@@ -87,7 +87,7 @@ Las [lesiones cerebrales que afectan al campo visual](../../enfermedades/defecto
 | **Compresión** | Adultos | Pérdida lenta, a veces bitemporal | Adenomas de hipófisis, meningiomas: resonancia |
 | **Neuropatías hereditarias y tóxicas** | Jóvenes (Leber), cualquier edad | Pérdida central bilateral, indolora | Mitocondriales; tabaco y alcohol, metanol, etambutol, déficit de vitamina B12 |
 
-En la neuritis óptica, el **Optic Neuritis Treatment Trial** (Beck y colaboradores, *N Engl J Med*, 1992) mostró que los corticoides intravenosos aceleran la recuperación pero no cambian la visión final, y que la prednisona oral sola a dosis bajas no es recomendable. En su seguimiento a 15 años, el riesgo de desarrollar esclerosis múltiple fue de alrededor del 50 % en conjunto, mucho más alto si la resonancia inicial mostraba lesiones de sustancia blanca. Las [hereditarias](../../enfermedades/neuropatias-opticas-hereditarias/) y la relación con fármacos se tratan en sus fichas.
+En la neuritis óptica, el **Optic Neuritis Treatment Trial** (Beck y colaboradores, *N Engl J Med*, 1992) mostró que los corticoides intravenosos aceleran la recuperación pero no cambian la visión final, y que la prednisona oral sola a dosis bajas no es recomendable. En su seguimiento a 15 años, el riesgo de desarrollar esclerosis múltiple fue de alrededor del 50 % en conjunto: del 25 % si la resonancia inicial no mostraba lesiones de sustancia blanca y del 72 % si mostraba al menos una (Optic Neuritis Study Group, *Arch Neurol*, 2008). Las [hereditarias](../../enfermedades/neuropatias-opticas-hereditarias/) y la relación con fármacos se tratan en sus fichas.
 
 ## Cómo se explora
 

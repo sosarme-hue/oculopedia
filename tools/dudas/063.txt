@@ -58,3 +58,6 @@ GENERAL (las cuatro fichas)
 - Riesgo «muy bajo» de cierre angular al dilatar: sin cifra.
 - EN: programa NHS de Inglaterra (desde los 12 años, anual; paso a cribado bienal en bajo riesgo tras dos cribados sin retinopatía): no verifiqué el calendario de implantación ni su estado actual. «Más de 4 millones» de personas con diabetes diagnosticada en el Reino Unido: de memoria (Diabetes UK). La equivalencia entre la escala británica R/M y la ICDR se presenta como aproximada.
 - URL del programa NHS (gov.uk/topic/population-screening-programmes/diabetic-eye): supuesta, no comprobada.
+
+NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
+- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.

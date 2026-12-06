@@ -118,4 +118,4 @@ En atención primaria no suele haber OCT: el médico de familia mide la agudeza 
 6. Sadda SR, Guymer R, Holz FG, et al. Consensus definition for atrophy associated with age-related macular degeneration on OCT: Classification of Atrophy Report 3. *Ophthalmology*. 2018;125(4):537-548.
 7. European Glaucoma Society. [Terminology and Guidelines for Glaucoma](https://www.eugs.org/), edición vigente.
 8. American Academy of Ophthalmology. [EyeWiki](https://eyewiki.org/): Optical Coherence Tomography.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, edición vigente.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.

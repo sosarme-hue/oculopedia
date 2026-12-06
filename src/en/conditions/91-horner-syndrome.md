@@ -184,6 +184,6 @@ These tests confirm the diagnosis but **must not delay urgent imaging** when dis
 7. Lam BL, Thompson HS, Corbett JJ. The prevalence of simple anisocoria. *Am J Ophthalmol*. 1987;104(1):69-73.
 8. American Academy of Ophthalmology. *Basic and Clinical Science Course, Section 5: Neuro-Ophthalmology*. Current edition. San Francisco: AAO.
 9. American Academy of Ophthalmology. EyeWiki: Horner Syndrome. Accessed December 2026.
-10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed and updated in December 2026.*

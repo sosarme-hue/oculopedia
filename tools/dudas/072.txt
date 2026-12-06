@@ -49,3 +49,6 @@ GENERAL (las cuatro fichas)
 - Periodos de suministro limitado de verteporfina en los últimos años: recuerdo un desabastecimiento internacional hacia 2019-2022; no comprobado, por eso el texto no da fechas.
 - Real Decreto 1015/2009 (medicamentos en situaciones especiales): de memoria.
 - Disponibilidad de TFD en el NHS (versión inglesa): afirmación general no comprobada.
+
+NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
+- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.

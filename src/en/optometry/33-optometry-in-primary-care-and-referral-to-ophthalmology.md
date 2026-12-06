@@ -138,4 +138,4 @@ Some people benefit from regular checks that include more than a prescription up
 6. Ministerio de Sanidad. [Waiting list information system of the Spanish National Health System (SISLE-SNS)](https://www.sanidad.gob.es/) (latest data).
 7. Ley 44/2003, de 21 de noviembre, de ordenación de las profesiones sanitarias (Spanish law on the regulation of the health professions). *Boletín Oficial del Estado*, 22 November 2003.
 8. Consejo General de Colegios de Ópticos-Optometristas. [Professional documents](https://www.cgcoo.es/).
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.

@@ -145,6 +145,6 @@ In general, **low-risk** grafts (keratoconus, Fuchs) remain clear in a large maj
 9. American Academy of Ophthalmology. [Corneal Edema and Opacification Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). Current edition.
 10. Australian Corneal Graft Registry (Williams KA, et al.). Periodic registry reports. Flinders University.
 11. American Academy of Ophthalmology. [EyeWiki: Penetrating keratoplasty; Descemet membrane endothelial keratoplasty](https://eyewiki.org/).
-12. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier. Current edition.
+12. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed in December 2026.*

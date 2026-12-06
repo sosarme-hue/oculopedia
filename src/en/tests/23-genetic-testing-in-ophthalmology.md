@@ -161,4 +161,4 @@ In Spain, clinically indicated genetic studies are part of the **common service 
 7. Ley 14/2007, de 3 de julio, de Investigación Biomédica (Spanish Law on Biomedical Research). *Boletín Oficial del Estado*.
 8. University of Texas Health Science Center. [RetNet: Retinal Information Network](https://sph.uth.edu/retnet/).
 9. AAO EyeWiki. [Genetic Testing in Ophthalmology](https://eyewiki.org/).
-10. Bowling B. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, current edition.
+10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.

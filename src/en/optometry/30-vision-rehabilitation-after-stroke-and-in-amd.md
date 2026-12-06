@@ -11,7 +11,7 @@ rel: enfermedades/ictus-y-vision, enfermedades/defectos-del-campo-visual-por-les
 **In brief**
 
 - **What it is:** **Vision rehabilitation** is a set of training, aids and adaptations that helps people **make the most of the vision they still have** when the damage cannot be reversed. After a **stroke**, it focuses on compensating for visual field loss (hemianopia), spatial neglect and eye movement problems; in **age-related macular degeneration (AMD)**, on learning to look with the healthy peripheral retina and to read with magnification.
-- **Why it matters:** In systematic screening on UK stroke units (Rowe and colleagues, 2019), around **six in ten people** with acute stroke had some visual problem. AMD affected about **196 million people** worldwide in 2020, with **288 million** projected by 2040 (Wong and colleagues, *Lancet Global Health*, 2014), and it is the leading cause of low vision in older people in Europe.
+- **Why it matters:** In systematic screening on UK stroke units (Rowe and colleagues, 2019), around **three in four people** (73%) with acute stroke had some visual problem, and **six in ten survivors** had a new-onset visual problem. AMD affected about **196 million people** worldwide in 2020, with **288 million** projected by 2040 (Wong and colleagues, *Lancet Global Health*, 2014), and it is the leading cause of low vision in older people in Europe.
 - **What the guidelines recommend:** UK stroke guidance (the 2023 National Clinical Guideline for Stroke and NICE) asks for **vision to be assessed** in everyone with stroke and for specific interventions to be offered; the American Academy of Ophthalmology and the WHO recommend **low vision rehabilitation** as soon as sight loss limits daily life, without waiting for blindness and without stopping treatment of the disease.
 - **When to get help:** If after a stroke you bump into things on one side, skip words when reading or see double; if with AMD you can no longer read or recognise faces. **The same day**: new stroke symptoms (call **112 in Europe, or 999 in the UK**), or sudden loss of central vision, a new blank patch or wavy lines in AMD.
 
@@ -139,7 +139,7 @@ The GP and practice nurse **spot** the difficulty (asking about reading, falls, 
 9. Gaffney AJ, Margrain TH, Bunce CV, Binns AM. How effective is eccentric viewing training? A systematic literature review. *Ophthalmic Physiol Opt*. 2014;34(4):427-37.
 10. Rovner BW, Casten RJ, Hegel MT, et al. Low vision depression prevention trial in age-related macular degeneration: a randomized clinical trial. *Ophthalmology*. 2014;121(11):2204-11.
 11. van Nispen RM, Virgili G, Hoeben M, et al. Low vision rehabilitation for better quality of life in visually impaired adults. *Cochrane Database Syst Rev*. 2020;1:CD006543.
-12. American Academy of Ophthalmology. [Vision Rehabilitation Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). Current edition.
+12. American Academy of Ophthalmology. [Vision Rehabilitation Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). 2022 edition (Jackson ML, Virgili G, Shepherd JD, et al.; published in *Ophthalmology*, 2023).
 13. World Health Organization. [World report on vision](https://www.who.int/publications/i/item/9789241516570). Geneva: WHO; 2019.
 
 *Sources reviewed in December 2026.*

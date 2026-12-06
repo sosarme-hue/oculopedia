@@ -196,6 +196,6 @@ El médico de familia o el servicio de urgencias de atención primaria **sospech
 5. Yu-Wai-Man P, Griffiths PG. Steroids for traumatic optic neuropathy. *Cochrane Database Syst Rev*. 2013;(6):CD006032.
 6. American Academy of Ophthalmology. EyeWiki: Orbital floor fracture. Consultado en diciembre de 2026.
 7. American Academy of Ophthalmology. *Basic and Clinical Science Course, Section 7: Oculofacial Plastic and Orbital Surgery*. Edición vigente.
-8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

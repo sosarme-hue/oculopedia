@@ -143,7 +143,7 @@ La rejilla de Amsler es útil por ser barata y accesible, pero sus límites son 
 5. American Academy of Ophthalmology. *Age-Related Macular Degeneration Preferred Practice Pattern*. Edición vigente.
 6. National Institute for Health and Care Excellence. [Age-related macular degeneration (NG82)](https://www.nice.org.uk/guidance/ng82). 2018.
 7. Marmor MF, Kellner U, Lai TY, Melles RB, Mieler WF; American Academy of Ophthalmology. Recommendations on screening for chloroquine and hydroxychloroquine retinopathy (2016 revision). *Ophthalmology*. 2016;123(6):1386-94.
-8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, edición vigente.
+8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 9. National Eye Institute. [Age-related macular degeneration](https://www.nei.nih.gov/).
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -126,7 +126,7 @@ La OMS fijó en 2021 una meta mundial para 2030: aumentar **30 puntos porcentual
 8. Bassnett S, Shi Y, Vrensen GFJM. Biological glass: structural determinants of eye lens transparency. *Philos Trans R Soc Lond B Biol Sci*. 2011;366(1568):1250-64.
 9. Glasser A, Campbell MCW. Presbyopia and the optical changes in the human crystalline lens with age. *Vision Res*. 1998;38(2):209-29.
 10. Liu YC, Wilkins M, Kim T, Malyugin B, Mehta JS. Cataracts. *Lancet*. 2017;390(10094):600-12.
-11. Levin LA, Nilsson SFE, Ver Hoeve J, Wu SM, Kaufman PL, Alm A. *Adler's Physiology of the Eye*. 11.ª ed. Elsevier; 2011.
-12. World Health Organization. Report of the 2030 targets on effective coverage of eye care. Ginebra: OMS; 2022.
+11. Levin LA, Kaufman PL, Hartnett ME, eds. *Adler's Physiology of the Eye*. 12.ª ed. Elsevier; 2024.
+12. World Health Organization. [Report of the 2030 targets on effective coverage of eye care](https://www.who.int/publications/i/item/9789240058002). Ginebra: OMS; 2022.
 
 *Fuentes revisadas en diciembre de 2026.*

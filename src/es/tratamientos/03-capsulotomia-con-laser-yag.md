@@ -146,7 +146,7 @@ La capsulotomía YAG está incluida en la atención oftalmológica del **Sistema
 6. Findl O, Buehl W, Bauer P, Sycha T. Interventions for preventing posterior capsule opacification. *Cochrane Database Syst Rev*. 2010;(2):CD003738.
 7. Aron-Rosa D, Aron JJ, Griesemann M, Thyzel R. Use of the neodymium-YAG laser to open the posterior capsule after lens implant surgery: a preliminary report. *J Am Intraocul Implant Soc*. 1980;6:352-4.
 8. American Academy of Ophthalmology. EyeWiki: [Posterior Capsular Opacification](https://eyewiki.org/Posterior_Capsular_Opacification).
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 10. American Academy of Ophthalmology. *Basic and Clinical Science Course, Section 11: Lens and Cataract*. Edición vigente.
 
 *Fuentes revisadas en diciembre de 2026.*

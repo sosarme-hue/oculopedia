@@ -194,6 +194,6 @@ The GP or nurse **recognises** the hyphaema with a pen torch (a red level at the
 3. Read J, Goldberg MF. Comparison of medical treatment for traumatic hyphema. *Trans Am Acad Ophthalmol Otolaryngol*. 1974;78:799-815.
 4. Kuhn F, Morris R, Witherspoon CD, et al. A standardized classification of ocular trauma. *Ophthalmology*. 1996;103:240-3.
 5. American Academy of Ophthalmology. EyeWiki: Hyphema. Accessed December 2026.
-6. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+6. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed and updated in December 2026.*

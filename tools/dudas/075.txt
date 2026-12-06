@@ -39,3 +39,6 @@ AVISO GENERAL: el cupo de búsquedas web estaba agotado (límite compartido) y n
 - Indicación europea del nepafenaco en la reducción del riesgo de edema macular tras catarata en diabéticos, concentraciones 0,1 % y 0,3 %, bromfenaco 0,09 %, flurbiprofeno 0,03 %, indometacina 0,1 %: de memoria, no comprobado en CIMA.
 - Ketorolaco + fenilefrina intracamerular «autorizado en la UE; disponibilidad variable»: de memoria.
 - PPP de catarata de la AAO (2022) y NICE NG77 (2017): copiados de otras fichas; no verifiqué si hay actualización.
+
+NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
+- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.

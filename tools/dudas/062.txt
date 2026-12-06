@@ -51,3 +51,6 @@ GENERAL (las cuatro fichas)
 - Directiva 2009/113/CE (120° horizontal, 50° a cada lado, 20° arriba y abajo, sin defectos en los 20° centrales): de memoria; no comprobé el texto del anexo IV del RD 818/2009 en su redacción vigente.
 - DVLA (ficha inglesa): estándar de 120° y Esterman binocular, de memoria; URL de GOV.UK no comprobada.
 - Duración de 3-7 minutos por ojo con estrategias rápidas: orientativa.
+
+NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
+- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.

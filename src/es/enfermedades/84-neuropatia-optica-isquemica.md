@@ -185,6 +185,6 @@ No hay una forma segura de prevenir la NOIA-NA, pero sí de reducir el riesgo, s
 8. Hathaway JT, et al. Risk of nonarteritic anterior ischemic optic neuropathy in patients prescribed semaglutide. *JAMA Ophthalmol*. 2024;142:732-9.
 9. Postoperative Visual Loss Study Group. Risk factors associated with ischemic optic neuropathy after spinal fusion surgery. *Anesthesiology*. 2012;116:15-24.
 10. American Academy of Ophthalmology. EyeWiki: Non-Arteritic Anterior Ischemic Optic Neuropathy. Consultado en diciembre de 2026.
-11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

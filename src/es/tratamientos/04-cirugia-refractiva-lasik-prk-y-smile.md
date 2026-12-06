@@ -156,7 +156,7 @@ La cirugía refractiva por motivos estéticos o de comodidad **no está financia
 8. Royal College of Ophthalmologists. [Professional standards for refractive surgery](https://www.rcophth.ac.uk/). Edición vigente.
 9. Pallikaris IG, Papatzanaki ME, Stathi EZ, Frenschock O, Georgiadis A. Laser in situ keratomileusis. *Lasers Surg Med*. 1990;10:463-8.
 10. American Academy of Ophthalmology. EyeWiki: [LASIK](https://eyewiki.org/Main_Page).
-11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 12. Sociedad Española de Cirugía Ocular Implanto-Refractiva (SECOIR). [secoir.org](https://www.secoir.org/).
 
 *Fuentes revisadas en diciembre de 2026.*

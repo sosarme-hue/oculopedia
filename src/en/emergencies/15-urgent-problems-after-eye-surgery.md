@@ -169,6 +169,6 @@ Most complications treated promptly **have a good outlook**: TASS, high pressure
 8. Baumal CR, Spaide RF, Vajzovic L, et al. Retinal vasculitis and intraocular inflammation after intravitreal injection of brolucizumab. *Ophthalmology*. 2020;127:1345-59.
 9. National Institute for Health and Care Excellence. [Cataracts in adults: management (NG77)](https://www.nice.org.uk/guidance/ng77). 2017.
 10. Miller KM, Oetting TA, Tweeten JP, et al. Cataract in the Adult Eye Preferred Practice Pattern. *Ophthalmology*. 2022;129:P1-P126.
-11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed in December 2026.*

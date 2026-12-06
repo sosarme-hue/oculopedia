@@ -169,7 +169,7 @@ In **Spain**, DCR and other tear duct surgery are included in the national healt
 4. Pediatric Eye Disease Investigator Group. Primary treatment of nasolacrimal duct obstruction with probing in children younger than 4 years. *Ophthalmology*. 2008;115(3):577-84.
 5. MacEwen CJ, Young JD. Epiphora during the first year of life. *Eye (Lond)*. 1991;5(Pt 5):596-600.
 6. American Academy of Ophthalmology. *Basic and Clinical Science Course*, section 7: Oculofacial Plastic and Orbital Surgery. Current edition.
-7. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, current edition (lacrimal chapter).
+7. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024 (lacrimal chapter).
 8. American Academy of Ophthalmology. EyeWiki: [Dacryocystorhinostomy](https://eyewiki.org/) and [Nasolacrimal duct obstruction](https://eyewiki.org/). Accessed December 2026.
 9. Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud. *BOE* (Spain).
 

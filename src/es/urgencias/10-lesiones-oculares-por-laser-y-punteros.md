@@ -169,6 +169,6 @@ El pronóstico depende de la **potencia**, la **duración** y, sobre todo, de **
 6. U.S. Food and Drug Administration. [Laser products and instruments](https://www.fda.gov/radiation-emitting-products/home-business-and-entertainment-products/laser-products-and-instruments).
 7. American Academy of Ophthalmology. EyeWiki: Laser pointer maculopathy / Laser-induced retinal injury. Consultado en diciembre de 2026.
 8. Directiva 2006/25/CE sobre radiaciones ópticas artificiales y Real Decreto 486/2010.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

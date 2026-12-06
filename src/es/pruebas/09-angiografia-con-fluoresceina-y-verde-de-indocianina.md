@@ -133,4 +133,4 @@ Es una prueba hospitalaria. El médico de familia y la enfermera ayudan a entend
 6. Spaide RF, Fujimoto JG, Waheed NK, Sadda SR, Staurenghi G. Optical coherence tomography angiography. *Prog Retin Eye Res*. 2018;64:1-55.
 7. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: Centro de Información de Medicamentos](https://cima.aemps.es/) (fichas técnicas de fluoresceína inyectable).
 8. American Academy of Ophthalmology. [EyeWiki: Fluorescein Angiography](https://eyewiki.org/).
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, edición vigente.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.

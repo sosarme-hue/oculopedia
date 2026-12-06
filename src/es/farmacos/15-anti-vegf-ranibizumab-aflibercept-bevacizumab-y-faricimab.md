@@ -26,7 +26,7 @@ El concepto de que los tumores y los tejidos isquémicos «piden» vasos lo prop
 | Fármaco | Qué es | Diana | Ensayos clave | Particularidades |
 |---|---|---|---|---|
 | **Ranibizumab** | Fragmento de anticuerpo humanizado | VEGF-A | MARINA y ANCHOR (DMAE, 2006); RESTORE, RISE/RIDE (EMD); BRAVO y CRUISE (oclusiones); RAINBOW (retinopatía del prematuro) | El primero en demostrar ganancia de visión; hay **biosimilares** |
-| **Bevacizumab** | Anticuerpo completo, desarrollado para el cáncer de colon | VEGF-A | CATT (2011) e IVAN (2013) en DMAE; Protocol T (EMD); SCORE2 (oclusión central) | Eficacia similar con un coste muy inferior; en muchos países se usa **fuera de ficha técnica**, fraccionado por farmacia hospitalaria; existe una formulación oftálmica autorizada en la UE |
+| **Bevacizumab** | Anticuerpo completo, desarrollado para el cáncer de colon | VEGF-A | CATT (2011) e IVAN (2013) en DMAE; Protocol T (EMD); SCORE2 (oclusión central) | Eficacia similar con un coste muy inferior; en muchos países se usa **fuera de ficha técnica**, fraccionado por farmacia hospitalaria; existe una formulación oftálmica autorizada en la UE (bevacizumab gamma, EMA, 2024) |
 | **Aflibercept 2 mg** | Proteína de fusión «trampa» | VEGF-A, VEGF-B y PlGF | VIEW 1 y 2 (DMAE, 2012); VIVID/VISTA y Protocol T (EMD); COPERNICUS y GALILEO (oclusión central) | Dosis cada 8 semanas tras la carga; hay **biosimilares** autorizados por la EMA |
 | **Aflibercept 8 mg** | Igual, a dosis cuatro veces mayor | Igual | PULSAR (DMAE) y PHOTON (EMD), *Lancet* 2024 | Intervalos de hasta 16 semanas o más en muchos pacientes |
 | **Brolucizumab** | Fragmento de anticuerpo de cadena única | VEGF-A | HAWK y HARRIER (DMAE, 2020); KESTREL y KITE (EMD) | Intervalos largos, pero más **inflamación intraocular y vasculitis retiniana oclusiva**; uso más restringido |
@@ -144,11 +144,11 @@ Ranibizumab, aflibercept (2 mg y 8 mg), brolucizumab y faricimab están autoriza
 11. Lanzetta P, et al. Intravitreal aflibercept 8 mg in neovascular age-related macular degeneration (PULSAR). *Lancet*. 2024;403:1141-52.
 12. Brown DM, Boyer DS, Do DV, et al. Intravitreal aflibercept 8 mg in diabetic macular oedema (PHOTON). *Lancet*. 2024;403:1153-63.
 13. Dugel PU, et al. HAWK and HARRIER: phase 3, multicenter, randomized, double-masked trials of brolucizumab for neovascular AMD. *Ophthalmology*. 2020;127:72-84.
-14. Tadayoni R, Paris LP, Danzig CJ, et al. Efficacy and safety of faricimab for macular edema due to retinal vein occlusion: 24-week results from the BALATON and COMINO trials. *Ophthalmology*. 2024.
+14. Tadayoni R, Paris LP, Danzig CJ, et al. Efficacy and safety of faricimab for macular edema due to retinal vein occlusion: 24-week results from the BALATON and COMINO trials. *Ophthalmology*. 2024;131(8):950-60.
 15. Stahl A, et al. Ranibizumab versus laser therapy for the treatment of very low birthweight infants with retinopathy of prematurity (RAINBOW). *Lancet*. 2019;394:1551-9.
 16. Rofagha S, et al. Seven-year outcomes in ranibizumab-treated patients in ANCHOR, MARINA, and HORIZON (SEVEN-UP). *Ophthalmology*. 2013;120:2292-9.
 17. Solomon SD, Lindsley K, Vedula SS, Krzystolik MG, Hawkins BS. Anti-vascular endothelial growth factor for neovascular age-related macular degeneration. *Cochrane Database Syst Rev*. 2019;(3):CD005139.
-18. EURETINA. Updated guidelines for the management of neovascular age-related macular degeneration. *Ophthalmologica*. 2025.
+18. EURETINA. Updated guidelines for the management of neovascular age-related macular degeneration by the European Society of Retina Specialists (EURETINA). *Ophthalmologica*. [Karger](https://karger.com/oph).
 19. Schmidt-Erfurth U, Garcia-Arumi J, Bandello F, et al. Guidelines for the management of diabetic macular edema by the European Society of Retina Specialists (EURETINA). *Ophthalmologica*. 2017;237(4):185-222.
 20. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de ranibizumab, aflibercept, brolucizumab y faricimab](https://cima.aemps.es/) e informes de posicionamiento terapéutico.
 

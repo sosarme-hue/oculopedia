@@ -117,8 +117,8 @@ The axons of the retinal **ganglion cells** (about **1-1.2 million**) converge o
 5. DelMonte DW, Kim T. Anatomy and physiology of the cornea. *J Cataract Refract Surg*. 2011;37(3):588-98.
 6. Goel M, Picciani RG, Lee RK, Bhattacharya SK. Aqueous humor dynamics: a review. *Open Ophthalmol J*. 2010;4:52-9.
 7. American Academy of Ophthalmology. *Basic and Clinical Science Course, Section 2: Fundamentals and Principles of Ophthalmology*. San Francisco: AAO (current edition).
-8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
-9. Levin LA, Nilsson SFE, Ver Hoeve J, Wu SM, Kaufman PL, Alm A. *Adler's Physiology of the Eye*. 11th ed. Elsevier; 2011.
+8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
+9. Levin LA, Kaufman PL, Hartnett ME, eds. *Adler's Physiology of the Eye*. 12th ed. Elsevier; 2024.
 10. American Academy of Ophthalmology. [Comprehensive Adult Medical Eye Evaluation Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern) (current edition).
 11. American Academy of Ophthalmology. [EyeWiki](https://eyewiki.aao.org/).
 

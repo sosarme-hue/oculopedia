@@ -141,6 +141,6 @@ Es una duda muy frecuente. **No hay pruebas de que el parto vaginal ni los pujos
 5. Magee LA, Brown MA, Hall DR, et al. The 2021 International Society for the Study of Hypertension in Pregnancy classification, diagnosis & management recommendations for international practice. *Pregnancy Hypertens*. 2022;27:148-69.
 6. American Academy of Ophthalmology. Pregnancy and the eye. [EyeWiki](https://eyewiki.org/).
 7. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas](https://cima.aemps.es/).
-8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas en diciembre de 2026.*

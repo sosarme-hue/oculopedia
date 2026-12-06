@@ -154,7 +154,7 @@ See also [contrast, lighting and adapting the home](../contraste-iluminacion-y-a
 3. Stelmack JA, Tang XC, Reda DJ, et al. Outcomes of the Veterans Affairs Low Vision Intervention Trial (LOVIT). *Arch Ophthalmol*. 2008;126(5):608-17.
 4. Deemer AD, Bradley CK, Ross NC, et al. Low vision enhancement with head-mounted video display systems: are we there yet? *Optom Vis Sci*. 2018;95(9):694-703.
 5. van Nispen RM, Virgili G, Hoeben M, et al. Low vision rehabilitation for better quality of life in visually impaired adults. *Cochrane Database Syst Rev*. 2020;1:CD006543.
-6. American Academy of Ophthalmology. [Vision Rehabilitation Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). Current edition.
+6. American Academy of Ophthalmology. [Vision Rehabilitation Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). 2022 edition (Jackson ML, Virgili G, Shepherd JD, et al.; published in *Ophthalmology*, 2023).
 7. Directive (EU) 2019/882 of the European Parliament and of the Council of 17 April 2019 on the accessibility requirements for products and services. *Official Journal of the European Union*.
 8. Real Decreto 1112/2018, de 7 de septiembre, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público. *Boletín Oficial del Estado*.
 9. W3C. [Web Content Accessibility Guidelines (WCAG) 2.2](https://www.w3.org/TR/WCAG22/). 2023.

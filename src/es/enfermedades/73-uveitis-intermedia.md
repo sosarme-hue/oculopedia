@@ -101,7 +101,7 @@ No toda uveítis intermedia necesita tratamiento. La decisión depende de la **a
 | Escalón | Cuándo se plantea | Qué se sabe |
 |---|---|---|
 | **Observación** | Visión buena, sin edema macular, inflamación leve | Muchos casos leves se mantienen estables |
-| **Corticoide periocular o intravítreo** (triamcinolona) e **[implantes intravítreos de corticoide](../../farmacos/implantes-intravitreos-de-corticoide/)** (dexametasona, fluocinolona) | Afectación de un solo ojo o edema macular | En el ensayo **POINT** (Thorne, *Ophthalmology*, 2019), la triamcinolona intravítrea y el implante de dexametasona redujeron el edema macular uveítico más que la inyección periocular; en **MERIT** (Thorne, *Ophthalmology*, 2023), el implante de dexametasona fue más eficaz a corto plazo que el metotrexato o el ranibizumab intravítreos |
+| **Corticoide periocular o intravítreo** (triamcinolona) e **[implantes intravítreos de corticoide](../../farmacos/implantes-intravitreos-de-corticoide/)** (dexametasona, fluocinolona) | Afectación de un solo ojo o edema macular | En el ensayo **POINT** (Thorne, *Ophthalmology*, 2019), la triamcinolona intravítrea y el implante de dexametasona redujeron el edema macular uveítico más que la inyección periocular; en **MERIT** (Acharya, *Ophthalmology*, 2023), el implante de dexametasona fue más eficaz a corto plazo que el metotrexato o el ranibizumab intravítreos |
 | **Corticoides orales** | Afectación bilateral o grave | Rápidos, pero con efectos adversos si se prolongan; se usan como puente |
 | **Inmunosupresores** (metotrexato, micofenolato, azatioprina, ciclosporina) | Necesidad prolongada de corticoides, recaídas | En **FAST** (Rathinam, *JAMA*, 2019), el micofenolato no superó al metotrexato en uveítis no infecciosas, incluidas las intermedias |
 | **Biológicos** (adalimumab; infliximab fuera de indicación) | Fracaso o intolerancia a lo anterior | El adalimumab tiene indicación en la UE para la uveítis no infecciosa intermedia, posterior y panuveítis del adulto (ensayos **VISUAL I y II**, 2016). **Se evitan los anti-TNF en la esclerosis múltiple** |
@@ -176,17 +176,17 @@ No hay medidas para evitar la uveítis intermedia. Sí se pueden prevenir sus **
 ## Fuentes
 
 1. Jabs DA, Nussenblatt RB, Rosenbaum JT; Standardization of Uveitis Nomenclature (SUN) Working Group. Standardization of uveitis nomenclature for reporting clinical data. *Am J Ophthalmol*. 2005;140:509-16.
-2. Standardization of Uveitis Nomenclature (SUN) Working Group. Classification criteria for pars planitis. *Am J Ophthalmol*. 2021;228.
+2. Standardization of Uveitis Nomenclature (SUN) Working Group. Classification criteria for pars planitis. *Am J Ophthalmol*. 2021;228:268-74.
 3. Nussenblatt RB, Palestine AG, Chan CC, Roberge F. Standardization of vitreal inflammatory activity in intermediate and posterior uveitis. *Ophthalmology*. 1985;92:467-71.
 4. Babu BM, Rathinam SR. Intermediate uveitis. *Indian J Ophthalmol*. 2010;58:21-7.
 5. Donaldson MJ, Pulido JS, Herman DC, Diehl N, Hodge D. Pars planitis: a 20-year study of incidence, clinical features, and outcomes. *Am J Ophthalmol*. 2007;144:812-7.
 6. García-Aparicio Á, et al. Epidemiology of uveitis in a Spanish region: prevalence and etiology (UveCAM). *Ophthalmic Epidemiol*. 2021.
 7. Thorne JE, et al. Periocular triamcinolone vs. intravitreal triamcinolone vs. intravitreal dexamethasone implant for the treatment of uveitic macular edema (POINT). *Ophthalmology*. 2019;126:283-95.
-8. Thorne JE, et al. Methotrexate, ranibizumab or dexamethasone implant for uveitic macular edema (MERIT). *Ophthalmology*. 2023.
+8. Acharya NR, et al.; MUST Research Group. Intravitreal therapy for uveitic macular edema: ranibizumab versus methotrexate versus the dexamethasone implant. The MERIT trial results. *Ophthalmology*. 2023;130:914-23.
 9. Rathinam SR, et al. Effect of corticosteroid-sparing treatment with mycophenolate mofetil vs methotrexate on inflammation in patients with uveitis (FAST). *JAMA*. 2019;322:936-45.
 10. Jaffe GJ, et al. Adalimumab in patients with active noninfectious uveitis (VISUAL I). *N Engl J Med*. 2016;375:932-43.
 11. Writing Committee for the MUST Trial and Follow-up Study Research Group. Association between long-lasting intravitreous fluocinolone acetonide implant vs systemic anti-inflammatory therapy and visual acuity at 7 years. *JAMA*. 2017;317:1993-2005.
 12. American Academy of Ophthalmology. EyeWiki. [Intermediate uveitis](https://eyewiki.org/). Consultado en diciembre de 2026.
-13. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+13. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

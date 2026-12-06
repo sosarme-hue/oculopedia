@@ -118,4 +118,4 @@ GP surgeries do not usually have OCT: the GP checks visual acuity, examines the 
 6. Sadda SR, Guymer R, Holz FG, et al. Consensus definition for atrophy associated with age-related macular degeneration on OCT: Classification of Atrophy Report 3. *Ophthalmology*. 2018;125(4):537-548.
 7. European Glaucoma Society. [Terminology and Guidelines for Glaucoma](https://www.eugs.org/), current edition.
 8. American Academy of Ophthalmology. [EyeWiki](https://eyewiki.org/): Optical Coherence Tomography.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, current edition.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.

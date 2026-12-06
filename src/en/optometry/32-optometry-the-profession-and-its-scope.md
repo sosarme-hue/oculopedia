@@ -92,7 +92,7 @@ In the **United Kingdom**, since 2008 optometrists with additional training can 
 ## The profession in Spain
 
 - **Regulation.** It is a **regulated health profession** with **compulsory membership** of regional professional colleges, coordinated by the **General Council of Colleges of Optometrists** (*Consejo General de Colegios de Ópticos-Optometristas*). Optician practices are **licensed health establishments** authorised by the regional governments and must have a responsible optometrist. Prescription spectacles and contact lenses are **medical devices**, subject to European and Spanish regulation.
-- **How many.** According to the Spanish National Statistics Institute (INE) statistics on registered health professionals, Spain has **more than 15,000 registered optometrists**, most of them women in recent cohorts.
+- **How many.** According to the Spanish National Statistics Institute (INE) statistics on registered health professionals, Spain had about **19,500 registered optometrists** in 2023 (19,469, a figure that includes retired members), most of them women in recent cohorts.
 - **Where they work.** Mainly in optician practices; also in eye clinics and hospital ophthalmology departments (performing biometry, topography, OCT, visual fields and complex lens fittings), in universities, industry and low vision organisations.
 - **Public health system.** Their presence in the Spanish National Health System is **limited** and varies between regions: some hospitals employ optometrists and there are pilot schemes with primary care, but adult sight tests almost always take place in private practices. In the UK, by contrast, community optometrists deliver NHS sight tests and enhanced services under contract.
 
@@ -122,10 +122,10 @@ If you are unsure whom to see, read [ophthalmologist, optometrist or GP?](../../
 
 1. Ley 44/2003, de 21 de noviembre, de ordenación de las profesiones sanitarias (Spanish law on the regulation of the health professions). *Boletín Oficial del Estado*, 22 November 2003.
 2. World Health Organization. [World report on vision](https://www.who.int/publications/i/item/9789241516570). Geneva: WHO; 2019.
-3. World Health Organization. Report of the 2030 targets on effective coverage of eye care. Geneva: WHO; 2022.
+3. World Health Organization. [Report of the 2030 targets on effective coverage of eye care](https://www.who.int/publications/i/item/9789240058002). Geneva: WHO; 2022.
 4. Consejo General de Colegios de Ópticos-Optometristas. [Code of ethics and professional documents](https://www.cgcoo.es/).
 5. World Council of Optometry. A global competency-based model of scope of practice in optometry.
-6. General Optical Council. Requirements for approved qualifications in optometry. London: GOC; 2021.
+6. General Optical Council. [Requirements for approved qualifications in optometry or dispensing optics](https://optical.org/en/publications/qualifications-in-optometry-or-dispensing-optics/). London: GOC; 2021 (in force from 1 March 2021; later revisions).
 7. College of Optometrists. [Guidance for Professional Practice](https://guidance.college-optometrists.org/) (current version).
 8. European Council of Optometry and Optics (ECOO). European Diploma in Optometry.
 9. Instituto Nacional de Estadística. Statistics on registered health professionals (latest year available).

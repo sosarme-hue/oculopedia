@@ -207,9 +207,9 @@ Ver también [pérdida brusca de visión: actuación inmediata](../../urgencias/
 7. Nguyen QD, et al. Adalimumab for prevention of uveitic flare in patients with inactive non-infectious uveitis controlled by corticosteroids (VISUAL II). *Lancet*. 2016;388:1183-92.
 8. Rathinam SR, et al. Effect of corticosteroid-sparing treatment with mycophenolate mofetil vs methotrexate on inflammation in patients with uveitis (FAST). *JAMA*. 2019;322:936-45.
 9. Lowder C, et al. Dexamethasone intravitreal implant for noninfectious intermediate or posterior uveitis (HURON). *Arch Ophthalmol*. 2011;129:545-53.
-10. Jaffe GJ, et al. Fluocinolone acetonide intravitreal insert for the prevention of recurrence of noninfectious uveitis affecting the posterior segment. *Ophthalmology*. 2019.
+10. Jaffe GJ, et al. Effect of an injectable fluocinolone acetonide insert on recurrence rates in chronic noninfectious uveitis affecting the posterior segment: twelve-month results. *Ophthalmology*. 2019;126:601-10.
 11. Writing Committee for the MUST Trial and Follow-up Study Research Group. Association between long-lasting intravitreous fluocinolone acetonide implant vs systemic anti-inflammatory therapy and visual acuity at 7 years. *JAMA*. 2017;317:1993-2005.
 12. European Centre for Disease Prevention and Control (ECDC). [Syphilis: annual epidemiological report](https://www.ecdc.europa.eu/en/syphilis). Consultado en diciembre de 2026.
-13. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+13. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

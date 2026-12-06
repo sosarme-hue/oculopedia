@@ -78,7 +78,7 @@ Cuando el recto lateral no funciona, el **recto medio** (III par) tira sin oposi
 
 - **Análisis** en mayores de 50 años: glucemia y hemoglobina glicada, perfil lipídico y **VSG y PCR** (arteritis de células gigantes).
 - **Resonancia magnética cerebral con contraste**, con secuencias de la base del cráneo y del seno cavernoso; si se sospecha trombosis venosa, **venografía por RM**. Ver [resonancia y TAC](../../pruebas/resonancia-y-tac-de-orbita/).
-- La indicación de imagen es **inmediata** en niños, jóvenes, personas con antecedente de cáncer, papiledema, otros signos neurológicos, parálisis bilateral o progresiva. En **mayores de 50 años con factores de riesgo vascular**, muchos especialistas también la hacen de entrada: en el estudio prospectivo de **Tamhankar y colaboradores** (*Ophthalmology*, 2013), alrededor de **1 de cada 6** parálisis aisladas de los pares III, IV y VI en este grupo tenía otra causa.
+- La indicación de imagen es **inmediata** en niños, jóvenes, personas con antecedente de cáncer, papiledema, otros signos neurológicos, parálisis bilateral o progresiva. En **mayores de 50 años con factores de riesgo vascular**, muchos especialistas también la hacen de entrada: en el estudio prospectivo de **Tamhankar y colaboradores** (*Ophthalmology*, 2013), alrededor de **1 de cada 6** parálisis aisladas de los pares III, IV y VI en mayores de 50 años tenía otra causa (1 de cada 10 entre quienes solo tenían factores de riesgo vascular).
 - **Punción lumbar** con medición de la presión de apertura cuando hay papiledema con imagen sin lesión, o sospecha de meningitis o infiltración tumoral.
 
 ### Diagnóstico diferencial
@@ -186,6 +186,6 @@ Ver los [criterios de derivación en oftalmología](../../guias/oftalmologia-en-
 6. American Academy of Ophthalmology. *Basic and Clinical Science Course, Section 5: Neuro-Ophthalmology*. Edición vigente. San Francisco: AAO.
 7. American Academy of Ophthalmology. EyeWiki: Abducens Nerve Palsy (Sixth Nerve Palsy). Consultado en diciembre de 2026.
 8. Liu GT, Volpe NJ, Galetta SL. *Liu, Volpe, and Galetta's Neuro-Ophthalmology: Diagnosis and Management*. 3.ª ed. Elsevier; 2019.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

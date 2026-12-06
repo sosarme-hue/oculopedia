@@ -183,6 +183,6 @@ The **optometrist** often picks up new deviations in practice: if the diplopia i
 7. Bartalena L, Kahaly GJ, Baldeschi L, et al. The 2021 European Group on Graves' orbitopathy (EUGOGO) clinical practice guidelines for the medical management of Graves' orbitopathy. *Eur J Endocrinol*. 2021;185:G43-G67.
 8. Mackie SL, Dejaco C, Appenzeller S, et al. British Society for Rheumatology guideline on diagnosis and treatment of giant cell arteritis. *Rheumatology (Oxford)*. 2020;59:e1-e23.
 9. Real Decreto 818/2009, de 8 de mayo, por el que se aprueba el Reglamento General de Conductores (annex IV, fitness to drive). *BOE*.
-10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed in December 2026.*

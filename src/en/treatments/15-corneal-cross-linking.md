@@ -152,6 +152,6 @@ In Europe cross-linking has been used since the mid-2000s with CE-marked light s
 9. National Institute for Health and Care Excellence. [Corneal cross-linking using riboflavin and ultraviolet A for keratoconus and keratectasia (interventional procedures guidance)](https://www.nice.org.uk/).
 10. American Academy of Ophthalmology. [Corneal Ectasia Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). Current edition.
 11. American Academy of Ophthalmology. [EyeWiki: Corneal collagen cross-linking](https://eyewiki.org/).
-12. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier. Current edition.
+12. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed in December 2026.*

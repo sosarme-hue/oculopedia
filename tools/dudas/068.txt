@@ -54,3 +54,6 @@ GENERAL (las cuatro fichas)
 - Güell JL et al. y Kohnen T et al., J Cataract Refract Surg 2010 (partes 1 y 2): volumen y páginas de memoria.
 - Afirmación de que España ha sido uno de los países con más experiencia y publicaciones: valoración general, no cuantificada.
 - Reino Unido: inclusión de las lentes fáquicas en los estándares del RCOphth: no comprobado.
+
+NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
+- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.

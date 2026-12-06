@@ -156,7 +156,7 @@ In **Spain**, refractive surgery for cosmetic or convenience reasons is **not fu
 8. Royal College of Ophthalmologists. [Professional standards for refractive surgery](https://www.rcophth.ac.uk/). Current edition.
 9. Pallikaris IG, Papatzanaki ME, Stathi EZ, Frenschock O, Georgiadis A. Laser in situ keratomileusis. *Lasers Surg Med*. 1990;10:463-8.
 10. American Academy of Ophthalmology. EyeWiki: [LASIK](https://eyewiki.org/Main_Page).
-11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 12. Spanish Society of Implant-Refractive Ocular Surgery (SECOIR). [secoir.org](https://www.secoir.org/).
 
 *Sources reviewed in December 2026.*

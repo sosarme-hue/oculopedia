@@ -151,7 +151,7 @@ In **Spain**, custom ocular prostheses are part of the National Health System's 
 3. Custer PL, et al. Enucleation: past, present, and future. *Ophthal Plast Reconstr Surg*. 2000;16:316-21.
 4. Kilmartin DJ, Dick AD, Forrester JV. Prospective surveillance of sympathetic ophthalmia in the UK and Republic of Ireland. *Br J Ophthalmol*. 2000;84:259-63.
 5. American Academy of Ophthalmology. Basic and Clinical Science Course, Section 7: Oculofacial Plastic and Orbital Surgery. Current edition.
-6. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Current edition. Elsevier.
+6. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 7. American Academy of Ophthalmology. [EyeWiki: enucleation, evisceration and exenteration](https://eyewiki.org/).
 8. Spanish General Directorate of Traffic. [General Drivers' Regulations, annex IV (fitness to drive)](https://www.boe.es/). Royal Decree 818/2009 and amendments (in Spanish).
 9. Spanish Ministry of Health. [NHS common services portfolio: orthoprosthetic benefit](https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/CarteraDeServicios/home.htm) (in Spanish).

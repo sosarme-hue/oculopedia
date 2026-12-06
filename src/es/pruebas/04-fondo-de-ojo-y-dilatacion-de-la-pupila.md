@@ -141,4 +141,4 @@ El médico de familia usa el **oftalmoscopio directo** para buscar papiledema, s
 6. American Academy of Ophthalmology. Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration Preferred Practice Pattern (edición vigente). [AAO](https://www.aao.org/education/preferred-practice-pattern).
 7. The College of Optometrists. Guidance for Professional Practice: uso de fármacos midriáticos y consejo sobre conducción. [College of Optometrists](https://guidance.college-optometrists.org/).
 8. Agencia Española de Medicamentos y Productos Sanitarios. Fichas técnicas de tropicamida, fenilefrina y ciclopentolato colirio. [CIMA](https://cima.aemps.es/).
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.

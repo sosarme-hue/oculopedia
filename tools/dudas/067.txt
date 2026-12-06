@@ -55,3 +55,7 @@ GENERAL (las cuatro fichas)
 - Financiación en España de lentes multifocales/tóricas «variable según la comunidad»: afirmación general; autorización de la cefuroxima intracameral (Aprokam) por la AEMPS: de memoria.
 - Requisito visual para conducir en España (0,5 binocular, grupo 1) y en el Reino Unido (matrícula a 20 m y 6/12): de memoria.
 - URL del NOD (nodaudit.org.uk): de memoria.
+
+NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
+- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.
+- Añadida la URL verificada del informe OMS «Report of the 2030 targets on effective coverage of eye care» (2022).

@@ -168,7 +168,7 @@ In Spain, retinal detachment surgery is performed in public hospital ophthalmolo
 7. American Academy of Ophthalmology. [Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). Current edition.
 8. American Academy of Ophthalmology. [EyeWiki: Retinal Detachment](https://eyewiki.org/Retinal_Detachment).
 9. American Academy of Ophthalmology. *Basic and Clinical Science Course, Section 12: Retina and Vitreous*. Current edition.
-10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 11. Sociedad Española de Retina y Vítreo. [SERV clinical practice guidelines](https://serv.es/).
 
 *Sources reviewed in December 2026.*

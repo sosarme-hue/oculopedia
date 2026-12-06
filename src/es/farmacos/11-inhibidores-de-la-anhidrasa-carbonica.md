@@ -155,4 +155,4 @@ La dorzolamida, la brinzolamida y sus combinaciones fijas con timolol o brimonid
 6. National Institute for Health and Care Excellence. [Glaucoma: diagnosis and management (NG81)](https://www.nice.org.uk/guidance/ng81). 2017, actualizada en 2022.
 7. Mollan SP, Davies B, Silver NC, et al. Idiopathic intracranial hypertension: consensus guidelines on management. *J Neurol Neurosurg Psychiatry*. 2018;89(10):1088-1100.
 8. AEMPS. [CIMA: fichas técnicas de dorzolamida, brinzolamida y acetazolamida](https://cima.aemps.es/).
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.

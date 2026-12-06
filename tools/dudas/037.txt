@@ -42,3 +42,5 @@ GENERAL (las cuatro fichas)
 - «El espectro MAC explica una parte relevante de la ceguera infantil»: formulado sin cifra porque no pude verificar el porcentaje.
 - Genes y síndromes (CHD7/CHARGE, PAX2/renal-coloboma, síndrome de ojo de gato, teratógenos como isotretinoína y micofenolato): conocimiento general.
 - Referencias Gregory-Evans 2004, Onwochei 2000, Skalicky 2013, Williamson y FitzPatrick 2014: de memoria.
+
+NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado. Único cambio aplicado: Kanski actualizado a la 10.ª ed. (Salmon, Elsevier 2024), edición ya confirmada en dudas/007.txt.

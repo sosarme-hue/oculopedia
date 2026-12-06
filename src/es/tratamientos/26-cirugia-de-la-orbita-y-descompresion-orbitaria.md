@@ -173,7 +173,7 @@ La cirugía orbitaria se hace en servicios de oftalmología con unidad de órbit
 6. Douglas RS, Kahaly GJ, Patel A, et al. Teprotumumab for the treatment of active thyroid eye disease (OPTIC). *N Engl J Med*. 2020;382(4):341-352.
 7. American Academy of Ophthalmology. *Basic and Clinical Science Course, Section 7: Oculofacial Plastic and Orbital Surgery* (edición vigente).
 8. American Academy of Ophthalmology. [EyeWiki: Orbital decompression; Orbital fractures](https://eyewiki.org/).
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach* (edición vigente). Elsevier.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 10. Sociedad Española de Cirugía Plástica Ocular y Orbitaria (SECPOO). [secpoo.com](https://www.secpoo.com/).
 
 *Fuentes revisadas en diciembre de 2026.*

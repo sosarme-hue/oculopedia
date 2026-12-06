@@ -176,7 +176,7 @@ Its onset cannot be prevented, but **flare-ups** can be reduced: tell every clin
 8. Epidemiological study of myasthenia gravis in the province of Ourense, Spain (2009-2018). *Neurología*. 2022. [PubMed 35249845](https://pubmed.ncbi.nlm.nih.gov/35249845/).
 9. Epidemiology of myasthenia gravis in Denmark, Finland and Sweden: a population-based observational study. 2024. [PubMed 38538059](https://pubmed.ncbi.nlm.nih.gov/38538059/).
 10. American Academy of Ophthalmology. EyeWiki: [Myasthenia Gravis](https://eyewiki.org/Myasthenia_Gravis).
-11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 12. Driver and Vehicle Licensing Agency. [Assessing fitness to drive: a guide for medical professionals](https://www.gov.uk/government/publications/assessing-fitness-to-drive-a-guide-for-medical-professionals).
 
 *Sources reviewed in December 2026.*

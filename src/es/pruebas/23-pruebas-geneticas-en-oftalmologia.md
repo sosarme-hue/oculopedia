@@ -161,4 +161,4 @@ En España los estudios genéticos con indicación clínica forman parte de la *
 7. Ley 14/2007, de 3 de julio, de Investigación Biomédica. *Boletín Oficial del Estado*.
 8. University of Texas Health Science Center. [RetNet: Retinal Information Network](https://sph.uth.edu/retnet/).
 9. AAO EyeWiki. [Genetic Testing in Ophthalmology](https://eyewiki.org/).
-10. Bowling B. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, edición vigente.
+10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.

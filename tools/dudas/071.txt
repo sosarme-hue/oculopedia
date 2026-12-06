@@ -56,3 +56,6 @@ GENERAL (las cuatro fichas)
 - Que la cirugía del estrabismo esté en la cartera de servicios del SNS: afirmación general, no comprobada en el texto de la norma.
 - SEEOP: se cita sin URL porque no pude confirmar su web.
 - Complicaciones (perforación escleral, isquemia del segmento anterior, endoftalmitis): descritas sin frecuencias para no inventarlas.
+
+NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
+- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.

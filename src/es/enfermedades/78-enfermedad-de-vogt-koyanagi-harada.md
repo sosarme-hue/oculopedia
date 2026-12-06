@@ -40,7 +40,7 @@ Se asocia a determinados genes del sistema HLA, sobre todo **HLA-DR4** (en parti
 
 ## Cuánto afecta
 
-- La VKH tiene una **distribución étnica** muy marcada. En **Japón** es una de las tres causas más frecuentes de uveítis, con alrededor del **7-8 %** de los casos en las encuestas nacionales; en **China** y en **Latinoamérica** (Brasil, México, Colombia) también es de las más habituales.
+- La VKH tiene una **distribución étnica** muy marcada. En **Japón** es una de las tres causas más frecuentes de uveítis, con alrededor del **7-8 %** de los casos con diagnóstico específico en las encuestas nacionales (7,0 % en 2009 y 8,1 % en 2016); en **China** y en **Latinoamérica** (Brasil, México, Colombia) también es de las más habituales.
 - En **Estados Unidos y Europa** representa una pequeña proporción de las uveítis atendidas en centros de referencia; en **España** es **poco frecuente** y se ve más en personas de origen latinoamericano, asiático o norteafricano, aunque también aparece en población autóctona.
 - Afecta sobre todo a adultos de **20 a 50 años**; en la mayoría de las series hay **más mujeres** que hombres. En niños es rara, pero puede ser más agresiva.
 - Las revisiones de referencia (Du y colaboradores, *Prog Retin Eye Res*, 2016; Lavezzo y colaboradores, *Orphanet J Rare Dis*, 2016) coinciden en que el **tratamiento precoz y suficiente** es el principal factor modificable del pronóstico.
@@ -179,13 +179,13 @@ La enfermedad no se puede prevenir, pero sí sus secuelas: **diagnóstico precoz
 ## Fuentes
 
 1. Read RW, et al. Revised diagnostic criteria for Vogt-Koyanagi-Harada disease: report of an international committee on nomenclature. *Am J Ophthalmol*. 2001;131:647-52.
-2. Standardization of Uveitis Nomenclature (SUN) Working Group. Classification criteria for Vogt-Koyanagi-Harada disease. *Am J Ophthalmol*. 2021;228.
+2. Standardization of Uveitis Nomenclature (SUN) Working Group. Classification criteria for Vogt-Koyanagi-Harada disease. *Am J Ophthalmol*. 2021;228:205-11.
 3. Du L, Kijlstra A, Yang P. Vogt-Koyanagi-Harada disease: novel insights into pathophysiology, diagnosis and treatment. *Prog Retin Eye Res*. 2016;52:84-111.
 4. Lavezzo MM, et al. Vogt-Koyanagi-Harada disease: review of a rare autoimmune disease targeting antigens of melanocytes. *Orphanet J Rare Dis*. 2016;11:29.
 5. Jabs DA, et al.; SUN Working Group. Standardization of uveitis nomenclature for reporting clinical data. *Am J Ophthalmol*. 2005;140:509-16.
 6. Jaffe GJ, et al. Adalimumab in patients with active noninfectious uveitis (VISUAL I). *N Engl J Med*. 2016;375:932-43.
 7. Nguyen QD, et al. Adalimumab for prevention of uveitic flare in patients with inactive non-infectious uveitis controlled by corticosteroids (VISUAL II). *Lancet*. 2016;388:1183-92.
-8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 9. American Academy of Ophthalmology. *Basic and Clinical Science Course, Section 9: Uveitis and Ocular Inflammation*. San Francisco: AAO (edición vigente).
 10. American Academy of Ophthalmology. [EyeWiki: enciclopedia oftalmológica](https://eyewiki.org/). Consultado en diciembre de 2026.
 

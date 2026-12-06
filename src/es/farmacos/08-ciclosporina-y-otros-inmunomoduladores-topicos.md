@@ -141,7 +141,7 @@ En España están autorizados Ikervis® y Verkazia® (ciclosporina 0,1 % en emul
 
 1. Craig JP, Nichols KK, Akpek EK, et al. TFOS DEWS II Definition and Classification Report. *Ocul Surf*. 2017;15(3):276-283.
 2. Jones L, Downie LE, Korb D, et al. TFOS DEWS II Management and Therapy Report. *Ocul Surf*. 2017;15(3):575-628.
-3. Tear Film and Ocular Surface Society. [TFOS DEWS III](https://www.tearfilm.org/). 2025.
+3. Perez VL, Chen W, Craig JP, et al. TFOS DEWS III: Executive Summary. *Am J Ophthalmol*. 2026;282:135-45 (publicado en línea en 2025; informes completos en [tearfilm.org](https://www.tearfilm.org/)).
 4. American Academy of Ophthalmology. [Dry Eye Syndrome Preferred Practice Pattern](https://www.aao.org/preferred-practice-pattern). Edición vigente.
 5. Sall K, Stevenson OD, Mundorf TK, Reis BL. Two multicenter, randomized studies of the efficacy and safety of cyclosporine ophthalmic emulsion in moderate to severe dry eye disease. *Ophthalmology*. 2000;107(4):631-639.
 6. Leonardi A, Van Setten G, Amrane M, et al. Efficacy and safety of 0.1% cyclosporine A cationic emulsion in the treatment of severe dry eye disease: a multicenter randomized trial (SANSIKA). *Eur J Ophthalmol*. 2016;26(4):287-296.
@@ -150,4 +150,4 @@ En España están autorizados Ikervis® y Verkazia® (ciclosporina 0,1 % en emul
 9. Kunert KS, Tisdale AS, Gipson IK. Goblet cell numbers and epithelial proliferation in the conjunctiva of patients with dry eye syndrome treated with cyclosporine. *Arch Ophthalmol*. 2002;120(3):330-337.
 10. Agencia Europea del Medicamento. [Informes públicos de evaluación (EPAR) de Ikervis y Verkazia](https://www.ema.europa.eu/).
 11. AEMPS. [CIMA: fichas técnicas de Ikervis y Verkazia](https://cima.aemps.es/).
-12. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+12. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.

@@ -142,5 +142,5 @@ Después de usar anestésico, **no te frotes el ojo** durante unos 20-30 minutos
 5. Bron AJ, Evans VE, Smith JA. Grading of corneal and conjunctival staining in the context of other dry eye tests. *Cornea*. 2003;22(7):640-650.
 6. Wolffsohn JS, Arita R, Chalmers R, et al. TFOS DEWS II Diagnostic Methodology report. *Ocul Surf*. 2017;15(3):539-574.
 7. American Academy of Ophthalmology. Comprehensive Adult Medical Eye Evaluation Preferred Practice Pattern (edición vigente). [AAO](https://www.aao.org/education/preferred-practice-pattern).
-8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 9. The College of Optometrists. Guidance for Professional Practice. [College of Optometrists](https://guidance.college-optometrists.org/).

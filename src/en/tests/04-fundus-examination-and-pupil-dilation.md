@@ -141,4 +141,4 @@ GPs use the **direct ophthalmoscope** to look for papilloedema, signs of hyperte
 6. American Academy of Ophthalmology. Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration Preferred Practice Pattern (current edition). [AAO](https://www.aao.org/education/preferred-practice-pattern).
 7. The College of Optometrists. Guidance for Professional Practice: use of mydriatics and advice on driving. [College of Optometrists](https://guidance.college-optometrists.org/).
 8. Agencia Española de Medicamentos y Productos Sanitarios. Summaries of product characteristics for tropicamide, phenylephrine and cyclopentolate eye drops. [CIMA](https://cima.aemps.es/).
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.

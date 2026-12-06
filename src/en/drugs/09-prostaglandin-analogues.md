@@ -138,4 +138,4 @@ Latanoprost, travoprost, bimatoprost and tafluprost, and their combinations with
 8. Tham YC, Li X, Wong TY, et al. Global prevalence of glaucoma and projections of glaucoma burden through 2040. *Ophthalmology*. 2014;121(11):2081-2090.
 9. Weinreb RN, Aung T, Medeiros FA. The pathophysiology and treatment of glaucoma: a review. *JAMA*. 2014;311(18):1901-1911.
 10. AEMPS. [CIMA: product information for latanoprost, travoprost, bimatoprost and tafluprost](https://cima.aemps.es/).
-11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.

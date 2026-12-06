@@ -149,7 +149,7 @@ No tiene riesgos. Si se usan gotas para dilatar la pupila o para la cicloplejía
 6. Donahue SP, Baker CN; Committee on Practice and Ambulatory Medicine, AAP; Section on Ophthalmology, AAP; AAPOS; AAO. Procedures for the evaluation of the visual system by pediatricians. *Pediatrics*. 2016;137(1):e20153597.
 7. PrevInfad (AEPap). Cribado de alteraciones visuales en la infancia. Recomendaciones vigentes. [previnfad.aepap.org](https://previnfad.aepap.org/).
 8. Convergence Insufficiency Treatment Trial Study Group. Randomized clinical trial of treatments for symptomatic convergence insufficiency in children. *Arch Ophthalmol*. 2008;126(10):1336-49.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, edición vigente.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 10. American Academy of Ophthalmology. EyeWiki: Cover test; Hirschberg test. [eyewiki.org](https://eyewiki.org/).
 
 *Fuentes revisadas en diciembre de 2026.*

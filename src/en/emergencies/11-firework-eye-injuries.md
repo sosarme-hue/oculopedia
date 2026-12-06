@@ -159,6 +159,6 @@ The outlook ranges from excellent (superficial debris and mild burns, which heal
 6. Kuhn F, Maisiak R, Mann L, Mester V, Morris R, Witherspoon CD. The Ocular Trauma Score (OTS). *Ophthalmol Clin North Am*. 2002;15:163-5.
 7. Spanish Royal Decree 989/2015 (Regulation on pyrotechnic articles and cartridges); Directive 2013/29/EU; UK Fireworks Act 2003 and Fireworks Regulations 2004.
 8. American Academy of Ophthalmology. EyeWiki: Open globe injuries. Accessed December 2026.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed and updated in December 2026.*

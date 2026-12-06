@@ -167,6 +167,6 @@ The **optometrist** assesses the anterior chamber (Van Herick) and pressure, and
 7. NICE. [Glaucoma: diagnosis and management (NG81)](https://www.nice.org.uk/guidance/ng81). 2017, updated 2022.
 8. Van Herick W, Shaffer RN, Schwartz A. Estimation of width of angle of anterior chamber. Incidence and significance of the narrow angle. *Am J Ophthalmol*. 1969;68(4):626-629.
 9. American Academy of Ophthalmology. [EyeWiki: Gonioscopy](https://eyewiki.org/Gonioscopy).
-10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed in December 2026.*

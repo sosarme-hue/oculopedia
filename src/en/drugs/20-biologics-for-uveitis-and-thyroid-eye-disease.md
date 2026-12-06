@@ -45,7 +45,7 @@ It is the only biologic with a **licensed indication** for non-infectious interm
 | **SYCAMORE** (Ramanan, *NEJM*, 2017) | 90 children with JIA uveitis already on methotrexate | Treatment failure in **27%** with adalimumab versus **60%** with placebo; the trial was stopped early for efficacy |
 | **ADJUVITE** (Quartier, *Ann Rheum Dis*, 2018) | Children with JIA anterior uveitis | More responses at 2 months with adalimumab than with placebo |
 
-The big follow-up question is **when to stop it**. The **ADJUST** trial (Acharya and colleagues, *Lancet*, 2024) compared continuing or stopping adalimumab in children whose JIA uveitis had been controlled for at least a year: relapses were clearly more frequent after stopping, although most were brought back under control when it was restarted. Stopping is therefore decided case by case, after a long period of inactivity.
+The big follow-up question is **when to stop it**. The **ADJUST** trial (Acharya and colleagues, *Lancet*, 2025) compared continuing or stopping adalimumab in children whose JIA uveitis had been controlled for at least a year: relapses were clearly more frequent after stopping, although most were brought back under control when it was restarted. Stopping is therefore decided case by case, after a long period of inactivity.
 
 ### Infliximab and other anti-TNF drugs
 
@@ -78,7 +78,7 @@ The **EUGOGO 2021** guidelines (Bartalena, *Eur J Endocrinol*, 2021) recommend *
 - Worsening of pre-existing **inflammatory bowel disease**.
 - **Risk to the foetus**: effective contraception is needed during treatment and for some months afterwards.
 
-Teprotumumab has received marketing authorisation in the European Union, but its availability and funding in each Spanish hospital, and its status in the NHS, should be checked at the time of treatment. Under investigation are other anti-IGF-1R antibodies, an oral inhibitor (linsitinib), subcutaneous antibodies against the IL-6 receptor and FcRn receptor blockers, which reduce autoantibodies.
+Teprotumumab received marketing authorisation in the European Union on 19 June 2025, but its availability and funding in each Spanish hospital, and its status in the NHS, should be checked at the time of treatment. Under investigation are other anti-IGF-1R antibodies, an oral inhibitor (linsitinib), subcutaneous antibodies against the IL-6 receptor and FcRn receptor blockers, which reduce autoantibodies.
 
 ## Before starting and monitoring during treatment
 
@@ -116,7 +116,7 @@ The **GP** spots infections early, reviews vaccinations (flu, pneumococcus, COVI
 2. Nguyen QD, Merrill PT, Jaffe GJ, et al. Adalimumab for prevention of uveitic flare in patients with inactive non-infectious uveitis controlled by corticosteroids (VISUAL II). *Lancet*. 2016;388:1183-92.
 3. Ramanan AV, Dick AD, Jones AP, et al. Adalimumab plus methotrexate for uveitis in juvenile idiopathic arthritis (SYCAMORE). *N Engl J Med*. 2017;376:1637-46.
 4. Quartier P, Baptiste A, Despert V, et al. ADJUVITE: a double-blind, randomised, placebo-controlled trial of adalimumab in early onset, chronic, juvenile idiopathic arthritis-associated anterior uveitis. *Ann Rheum Dis*. 2018;77:1003-11.
-5. Acharya NR, et al. Discontinuing adalimumab in patients with controlled juvenile idiopathic arthritis-associated uveitis (ADJUST). *Lancet*. 2024.
+5. Acharya NR, et al. Stopping of adalimumab in juvenile idiopathic arthritis-associated uveitis (ADJUST): a multicentre, double-masked, randomised controlled trial. *Lancet*. 2025;405(10475):303-13.
 6. Dick AD, Rosenbaum JT, Al-Dhibi HA, et al. Guidance on noncorticosteroid systemic immunomodulatory therapy in noninfectious uveitis: Fundamentals Of Care for UveitiS (FOCUS) Initiative. *Ophthalmology*. 2018;125:757-73.
 7. Constantin T, Foeldvari I, Anton J, et al. Consensus-based recommendations for the management of uveitis associated with juvenile idiopathic arthritis: the SHARE initiative. *Ann Rheum Dis*. 2018;77:1107-17.
 8. Douglas RS, Kahaly GJ, Patel A, et al. Teprotumumab for the treatment of active thyroid eye disease (OPTIC). *N Engl J Med*. 2020;382:341-52.

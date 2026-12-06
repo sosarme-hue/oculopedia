@@ -173,7 +173,7 @@ The alternative to an intraocular lens after removing the natural lens would be 
 7. Ursell PG, Dhariwal M, Majirska K, et al. Three-year incidence of Nd:YAG capsulotomy and posterior capsule opacification and its relationship to monofocal acrylic IOL biomaterial: a UK Real World Evidence study. *Eye*. 2018;32:1579-89.
 8. World Health Organization. [World report on vision](https://www.who.int/publications/i/item/9789241516570). 2019.
 9. American Academy of Ophthalmology. EyeWiki: [Intraocular Lens](https://eyewiki.org/Main_Page).
-10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 11. American Academy of Ophthalmology. *Basic and Clinical Science Course, Section 11: Lens and Cataract*. Current edition.
 12. Spanish Society of Implant-Refractive Ocular Surgery (SECOIR). [secoir.org](https://www.secoir.org/).
 

@@ -136,7 +136,7 @@ It is often the GP or practice nurse who first notices that a person has stopped
 
 1. World Health Organization. [World report on vision](https://www.who.int/publications/i/item/9789241516570). Geneva: WHO; 2019.
 2. GBD 2019 Blindness and Vision Impairment Collaborators; Vision Loss Expert Group. Trends in prevalence of blindness and distance and near vision impairment over 30 years: an analysis for the Global Burden of Disease Study. *Lancet Glob Health*. 2021;9(2):e130-43.
-3. American Academy of Ophthalmology. [Vision Rehabilitation Preferred Practice Pattern](https://www.aao.org/preferred-practice-pattern) (current edition).
+3. American Academy of Ophthalmology. [Vision Rehabilitation Preferred Practice Pattern](https://www.aao.org/preferred-practice-pattern). 2022 edition (Jackson ML, Virgili G, Shepherd JD, et al.; published in *Ophthalmology*, 2023).
 4. Wiener WR, Welsh RL, Blasch BB, eds. *Foundations of Orientation and Mobility*. 3rd ed. New York: AFB Press; 2010.
 5. ONCE. [Social services for members and ONCE Guide Dog Foundation](https://www.once.es/).
 6. International Guide Dog Federation. Standards.

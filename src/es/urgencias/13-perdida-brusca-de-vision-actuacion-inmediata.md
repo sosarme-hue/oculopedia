@@ -176,6 +176,6 @@ Después, el seguimiento incluye revisiones oftalmológicas (en las oclusiones, 
 10. Mitry D, Charteris DG, Fleck BW, Campbell H, Singh J. The epidemiology of rhegmatogenous retinal detachment: geographical variation and clinical associations. *Br J Ophthalmol*. 2010;94:678-84.
 11. Optic Neuritis Study Group. Beck RW, et al. A randomized, controlled trial of corticosteroids in the treatment of acute optic neuritis. *N Engl J Med*. 1992;326:581-8.
 12. Agencia Europea de Medicamentos (EMA). Reunión del PRAC de junio de 2025: semaglutida y neuropatía óptica isquémica anterior no arterítica (efecto adverso muy raro).
-13. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+13. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas en diciembre de 2026.*

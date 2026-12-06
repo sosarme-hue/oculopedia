@@ -133,7 +133,7 @@ La ecografía diagnóstica es **muy segura**. Los riesgos principales son:
 ## Fuentes
 
 1. American Academy of Ophthalmology. *Basic and Clinical Science Course* (BCSC), sección 12 (Retina y vítreo) y sección 4 (Patología ocular y tumores intraoculares). Edición vigente.
-2. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, edición vigente.
+2. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 3. Byrne SF, Green RL. *Ultrasound of the Eye and Orbit*. 2.ª ed. St. Louis: Mosby; 2002.
 4. Pavlin CJ, Harasiewicz K, Sherar MD, Foster FS. Clinical use of ultrasound biomicroscopy. *Ophthalmology*. 1991;98(3):287-95.
 5. Collaborative Ocular Melanoma Study Group. Accuracy of diagnosis of choroidal melanomas in the Collaborative Ocular Melanoma Study. COMS report no. 1. *Arch Ophthalmol*. 1990;108(9):1268-73.

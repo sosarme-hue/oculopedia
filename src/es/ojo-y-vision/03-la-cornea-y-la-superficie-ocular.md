@@ -81,7 +81,7 @@ Los **párpados** extienden la lágrima con cada parpadeo, la empujan hacia los 
 
 El riesgo de queratitis infecciosa con lentillas blandas es bajo con el uso diario, pero se multiplica por varias veces si se duerme con ellas, según el estudio australiano de Stapleton y colaboradores (*Ophthalmology*, 2008). Los errores más frecuentes (agua del grifo, piscina, ducha, reutilizar líquido, alargar el reemplazo) están en [higiene y complicaciones de las lentillas](../../optometria/higiene-y-complicaciones-de-las-lentillas/).
 
-En el mundo, el tracoma sigue causando ceguera o discapacidad visual a cerca de **1,9 millones de personas**, según la OMS, y la cicatrización corneal tras infecciones y traumatismos es una de las grandes causas de ceguera evitable en los países de renta baja. Una encuesta mundial de Gain y colaboradores (*JAMA Ophthalmology*, 2016) contabilizó unos **185.000 trasplantes de córnea** en 2012 y estimó que más de la mitad de la población mundial no tenía acceso a ellos. España, gracias al modelo de donación de la ONT, es autosuficiente en córneas; más información en [¿se puede donar la córnea?](../../preguntas-frecuentes/se-puede-donar-la-cornea/).
+En el mundo, el tracoma sigue causando ceguera o discapacidad visual a cerca de **1,9 millones de personas**, según la OMS, y la cicatrización corneal tras infecciones y traumatismos es una de las grandes causas de ceguera evitable en los países de renta baja. Una encuesta mundial de Gain y colaboradores (*JAMA Ophthalmology*, 2016) contabilizó unos **185.000 trasplantes de córnea** en 2012 y estimó que más de la mitad de la población mundial no tenía acceso a ellos. España, con el modelo de donación coordinado por la ONT, tiene una de las tasas de donación más altas del mundo (52,6 donantes fallecidos por millón de habitantes en 2024), y las córneas figuran entre los tejidos más donados; más información en [¿se puede donar la córnea?](../../preguntas-frecuentes/se-puede-donar-la-cornea/).
 
 ## Cómo se explora
 
@@ -117,7 +117,7 @@ En el mundo, el tracoma sigue causando ceguera o discapacidad visual a cerca de 
 1. Craig JP, Nichols KK, Akpek EK, et al. TFOS DEWS II definition and classification report. *Ocul Surf*. 2017;15(3):276-83.
 2. Stapleton F, Alves M, Bunya VY, et al. TFOS DEWS II epidemiology report. *Ocul Surf*. 2017;15(3):334-65.
 3. Willcox MDP, Argüeso P, Georgiev GA, et al. TFOS DEWS II tear film report. *Ocul Surf*. 2017;15(3):366-403.
-4. Tear Film & Ocular Surface Society. [TFOS DEWS III](https://www.tearfilm.org/) (2025).
+4. Perez VL, Chen W, Craig JP, et al. TFOS DEWS III: Executive Summary. *Am J Ophthalmol*. 2026;282:135-45 (publicado en línea en 2025; informes completos en [tearfilm.org](https://www.tearfilm.org/)).
 5. DelMonte DW, Kim T. Anatomy and physiology of the cornea. *J Cataract Refract Surg*. 2011;37(3):588-98.
 6. Müller LJ, Marfurt CF, Kruse F, Tervo TMT. Corneal nerves: structure, contents and function. *Exp Eye Res*. 2003;76(5):521-42.
 7. Bourne WM, Nelson LR, Hodge DO. Central corneal endothelial cell changes over a ten-year period. *Invest Ophthalmol Vis Sci*. 1997;38(3):779-82.

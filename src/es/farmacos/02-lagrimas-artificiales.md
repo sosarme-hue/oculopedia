@@ -138,7 +138,7 @@ En España, la mayoría de las lágrimas artificiales se venden sin receta y, co
 1. Craig JP, Nichols KK, Akpek EK, et al. TFOS DEWS II Definition and Classification Report. *Ocul Surf*. 2017;15(3):276-283.
 2. Jones L, Downie LE, Korb D, et al. TFOS DEWS II Management and Therapy Report. *Ocul Surf*. 2017;15(3):575-628.
 3. Stapleton F, Alves M, Bunya VY, et al. TFOS DEWS II Epidemiology Report. *Ocul Surf*. 2017;15(3):334-365.
-4. Tear Film & Ocular Surface Society. [TFOS DEWS III](https://www.tearfilm.org/). *Ocul Surf*. 2025.
+4. Perez VL, Chen W, Craig JP, et al. TFOS DEWS III: Executive Summary. *Am J Ophthalmol*. 2026;282:135-45 (publicado en línea en 2025; informes completos en [tearfilm.org](https://www.tearfilm.org/)).
 5. Pucker AD, Ng SM, Nichols JJ. Over the counter (OTC) artificial tear drops for dry eye syndrome. *Cochrane Database Syst Rev*. 2016;2:CD009729.
 6. Tauber J, Berdy GJ, Wirta DL, et al. NOV03 for dry eye disease associated with meibomian gland dysfunction: results of the randomized phase 3 GOBI study. *Ophthalmology*. 2023;130(5):516-524.
 7. Sheppard JD, Kurata F, Epitropoulos AT, et al. NOV03 for signs and symptoms of dry eye disease associated with meibomian gland dysfunction: the randomized phase 3 MOJAVE study. *Am J Ophthalmol*. 2023;252:265-274.

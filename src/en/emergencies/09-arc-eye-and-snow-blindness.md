@@ -171,6 +171,6 @@ The outlook is **excellent**. The corneal epithelium renews itself in 24 to 72 h
 6. Directive 2006/25/EC of the European Parliament and of the Council on the exposure of workers to artificial optical radiation; Spanish Royal Decree 486/2010; Control of Artificial Optical Radiation at Work Regulations 2010 (Great Britain).
 7. Instituto Nacional de Seguridad y Salud en el Trabajo (INSST). Technical guide for the assessment and prevention of risks related to artificial optical radiation. Current edition.
 8. Willmann G. Ultraviolet keratitis: from the pathophysiological basis to prevention and clinical management. *High Alt Med Biol*. 2015;16:277-82.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed and updated in December 2026.*

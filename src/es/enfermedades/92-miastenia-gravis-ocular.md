@@ -176,7 +176,7 @@ No se puede prevenir su aparición, pero sí las **descompensaciones**: avisar d
 8. Estudio epidemiológico de la miastenia gravis en la provincia de Ourense (2009-2018). *Neurología*. 2022. [PubMed 35249845](https://pubmed.ncbi.nlm.nih.gov/35249845/).
 9. Epidemiology of myasthenia gravis in Denmark, Finland and Sweden: a population-based observational study. 2024. [PubMed 38538059](https://pubmed.ncbi.nlm.nih.gov/38538059/).
 10. American Academy of Ophthalmology. EyeWiki: [Myasthenia Gravis](https://eyewiki.org/Myasthenia_Gravis).
-11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 12. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA](https://cima.aemps.es/) (fichas técnicas de piridostigmina, corticoides y biológicos).
 
 *Fuentes revisadas en diciembre de 2026.*

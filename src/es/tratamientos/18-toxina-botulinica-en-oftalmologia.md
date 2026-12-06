@@ -158,7 +158,7 @@ Los preparados de toxina botulínica para uso terapéutico están autorizados po
 5. American Academy of Ophthalmology. EyeWiki: [Botulinum toxin](https://eyewiki.org/) y [Benign essential blepharospasm](https://eyewiki.org/). Consultado en diciembre de 2026.
 6. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de onabotulinumtoxinA, abobotulinumtoxinA e incobotulinumtoxinA](https://cima.aemps.es/).
 7. European Medicines Agency / U.S. Food and Drug Administration. Comunicaciones de seguridad sobre la difusión a distancia de la toxina botulínica (2009).
-8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, edición vigente.
+8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 9. American Academy of Ophthalmology. *Basic and Clinical Science Course*, sección 6 (Pediatric Ophthalmology and Strabismus) y sección 7 (Oculofacial Plastic and Orbital Surgery). Edición vigente.
 
 *Fuentes revisadas en diciembre de 2026.*

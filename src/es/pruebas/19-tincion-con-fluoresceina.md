@@ -146,7 +146,7 @@ La tinción tópica con fluoresceína es **muy segura**. Los riesgos son mínimo
 6. Morgan PB, Maldonado-Codina C. Corneal staining: do we really understand what we are seeing? *Cont Lens Anterior Eye*. 2009;32(2):48-54.
 7. College of Optometrists. Clinical Management Guidelines: Corneal abrasion; Herpes simplex keratitis. Edición vigente.
 8. National Institute for Health and Care Excellence. Clinical Knowledge Summaries: Corneal superficial injury. Edición vigente.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, edición vigente.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 10. American Academy of Ophthalmology. EyeWiki: Seidel test; Corneal abrasion. [eyewiki.org](https://eyewiki.org/).
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -48,3 +48,6 @@ GENERAL (las cuatro fichas)
 - Revisión reciente de los criterios de McDonald con el nervio óptico como localización: descrita de forma genérica, sin año ni detalle (no comprobado).
 - En inglés: Yusuf IH, Foot B, Lotery AJ. RCOphth hydroxychloroquine recommendations (2020 revision). Eye 2021;35(6):1532-7: paginación de memoria; también la afirmación de que la guía británica se basa sobre todo en OCT y campos.
 - Disponibilidad en España (servicios de oftalmología y neurofisiología clínica de hospitales de referencia) y en el Reino Unido (número limitado de unidades del NHS): afirmaciones generales no comprobadas.
+
+NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
+- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.

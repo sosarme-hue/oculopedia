@@ -45,7 +45,7 @@ Es el único biológico con **indicación aprobada en ficha técnica** para la u
 | **SYCAMORE** (Ramanan, *NEJM*, 2017) | 90 niños con uveítis de la AIJ que ya tomaban metotrexato | Fracaso del tratamiento en el **27 %** con adalimumab frente al **60 %** con placebo; el ensayo se detuvo antes de tiempo por eficacia |
 | **ADJUVITE** (Quartier, *Ann Rheum Dis*, 2018) | Niños con uveítis anterior de la AIJ | Más respuestas a los 2 meses con adalimumab que con placebo |
 
-La gran pregunta posterior es **cuándo retirarlo**. El ensayo **ADJUST** (Acharya y colaboradores, *Lancet*, 2024) comparó en niños con la uveítis de la AIJ controlada al menos un año continuar o suspender el adalimumab: las recaídas fueron claramente más frecuentes al suspenderlo, aunque la mayoría se controlaron al reanudarlo. Por eso la retirada se decide caso a caso, tras un periodo largo de inactividad.
+La gran pregunta posterior es **cuándo retirarlo**. El ensayo **ADJUST** (Acharya y colaboradores, *Lancet*, 2025) comparó en niños con la uveítis de la AIJ controlada al menos un año continuar o suspender el adalimumab: las recaídas fueron claramente más frecuentes al suspenderlo, aunque la mayoría se controlaron al reanudarlo. Por eso la retirada se decide caso a caso, tras un periodo largo de inactividad.
 
 ### Infliximab y otros anti-TNF
 
@@ -78,7 +78,7 @@ Las guías **EUGOGO 2021** (Bartalena, *Eur J Endocrinol*, 2021) proponen como p
 - Empeoramiento de una **enfermedad inflamatoria intestinal** previa.
 - **Riesgo fetal**: exige anticoncepción eficaz durante el tratamiento y unos meses después.
 
-En la Unión Europea el teprotumumab ha recibido autorización de comercialización, pero su disponibilidad y financiación en cada hospital español deben comprobarse en el momento de la consulta. En investigación hay otros anticuerpos anti-IGF-1R, un inhibidor oral (linsitinib), anticuerpos frente al receptor de la IL-6 de administración subcutánea y bloqueadores del receptor FcRn, que reducen los autoanticuerpos.
+En la Unión Europea el teprotumumab recibió la autorización de comercialización el 19 de junio de 2025, pero su disponibilidad y financiación en cada hospital español deben comprobarse en el momento de la consulta. En investigación hay otros anticuerpos anti-IGF-1R, un inhibidor oral (linsitinib), anticuerpos frente al receptor de la IL-6 de administración subcutánea y bloqueadores del receptor FcRn, que reducen los autoanticuerpos.
 
 ## Antes de empezar y controles durante el tratamiento
 
@@ -116,7 +116,7 @@ El **médico de familia** detecta las infecciones a tiempo, revisa las vacunas (
 2. Nguyen QD, Merrill PT, Jaffe GJ, et al. Adalimumab for prevention of uveitic flare in patients with inactive non-infectious uveitis controlled by corticosteroids (VISUAL II). *Lancet*. 2016;388:1183-92.
 3. Ramanan AV, Dick AD, Jones AP, et al. Adalimumab plus methotrexate for uveitis in juvenile idiopathic arthritis (SYCAMORE). *N Engl J Med*. 2017;376:1637-46.
 4. Quartier P, Baptiste A, Despert V, et al. ADJUVITE: a double-blind, randomised, placebo-controlled trial of adalimumab in early onset, chronic, juvenile idiopathic arthritis-associated anterior uveitis. *Ann Rheum Dis*. 2018;77:1003-11.
-5. Acharya NR, et al. Discontinuing adalimumab in patients with controlled juvenile idiopathic arthritis-associated uveitis (ADJUST). *Lancet*. 2024.
+5. Acharya NR, et al. Stopping of adalimumab in juvenile idiopathic arthritis-associated uveitis (ADJUST): a multicentre, double-masked, randomised controlled trial. *Lancet*. 2025;405(10475):303-13.
 6. Dick AD, Rosenbaum JT, Al-Dhibi HA, et al. Guidance on noncorticosteroid systemic immunomodulatory therapy in noninfectious uveitis: Fundamentals Of Care for UveitiS (FOCUS) Initiative. *Ophthalmology*. 2018;125:757-73.
 7. Constantin T, Foeldvari I, Anton J, et al. Consensus-based recommendations for the management of uveitis associated with juvenile idiopathic arthritis: the SHARE initiative. *Ann Rheum Dis*. 2018;77:1107-17.
 8. Douglas RS, Kahaly GJ, Patel A, et al. Teprotumumab for the treatment of active thyroid eye disease (OPTIC). *N Engl J Med*. 2020;382:341-52.

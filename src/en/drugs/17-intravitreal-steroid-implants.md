@@ -12,7 +12,7 @@ rel: enfermedades/edema-macular-diabetico, enfermedades/oclusion-de-la-vena-cent
 
 - **What it is:** Tiny devices injected into the vitreous that **release a corticosteroid slowly and continuously** inside the eye. The main ones are the **dexamethasone implant** (biodegradable, works for about 3 to 6 months) and **fluocinolone acetonide implants** (non-biodegradable, releasing drug for up to about 3 years).
 - **What it is used for:** [Diabetic macular oedema](../../enfermedades/edema-macular-diabetico/), macular oedema from [central](../../enfermedades/oclusion-de-la-vena-central-de-la-retina/) or [branch](../../enfermedades/oclusion-de-rama-venosa-retiniana/) retinal vein occlusion, and [non-infectious uveitis](../../enfermedades/uveitis-posterior-y-panuveitis/) affecting the back of the eye, especially when anti-VEGF drugs are not enough or not suitable.
-- **Benefits and risks:** They reduce oedema and inflammation with **far fewer injections** than anti-VEGF. In exchange, almost all eyes with their natural lens eventually develop **cataract**, and between a quarter and a third need **drops to lower eye pressure**; a few need glaucoma surgery.
+- **Benefits and risks:** They reduce oedema and inflammation with **far fewer injections** than anti-VEGF. In exchange, almost all eyes with their natural lens eventually develop **cataract**, and around two in five need **drops to lower eye pressure**; a few need glaucoma surgery.
 - **Alternatives:** [Anti-VEGF](../anti-vegf-ranibizumab-aflibercept-bevacizumab-y-faricimab/), [laser](../../tratamientos/fotocoagulacion-con-laser-de-la-retina/), intravitreal or periocular triamcinolone, systemic immunosuppressants or [biologics](../farmacos-biologicos-en-uveitis-y-orbitopatia-tiroidea/) in uveitis and, in selected cases, [vitrectomy](../../tratamientos/vitrectomia/).
 
 ## What they are and how they work
@@ -57,8 +57,8 @@ The injectable implants (dexamethasone and fluocinolone) are given with a **pre-
 | Complication | Approximate frequency in trials | What is done |
 |---|---|---|
 | **Cataract** | In MEAD, about **two thirds** of phakic eyes treated with dexamethasone developed or needed surgery for cataract within 3 years; with fluocinolone, **over 80%** | [Cataract surgery](../../tratamientos/cirugia-de-catarata/), generally with good results |
-| **Raised intraocular pressure** | With dexamethasone, about **a third** needed pressure-lowering drops in MEAD; with fluocinolone, around **35-40%** in FAME | Monitoring with [tonometry](../../pruebas/tonometria-y-presion-intraocular/) and drops (see [steroid-induced glaucoma](../../enfermedades/glaucoma-inducido-por-corticoides/)) |
-| **Glaucoma surgery** | Rare with dexamethasone (under 1% in MEAD); about **5%** with low-dose fluocinolone in FAME | Trabeculectomy or drainage devices |
+| **Raised intraocular pressure** | With dexamethasone, about **42%** needed pressure-lowering drops in MEAD (versus 10% with sham); with fluocinolone, around **35-40%** in FAME | Monitoring with [tonometry](../../pruebas/tonometria-y-presion-intraocular/) and drops (see [steroid-induced glaucoma](../../enfermedades/glaucoma-inducido-por-corticoides/)) |
+| **Glaucoma surgery** | Rare with dexamethasone (0.3% in MEAD); about **5%** with low-dose fluocinolone in FAME | Trabeculectomy or drainage devices |
 | **Endophthalmitis** | Very rare (in the order of 1 in several thousand injections) | Eye emergency |
 | **Migration of the implant into the anterior chamber** | Rare; almost always in eyes **without an intact posterior capsule** or with an anterior chamber or iris-fixated lens | Can damage the corneal endothelium and cause corneal oedema; the implant must be removed |
 | **Reactivation of infections** | Herpes, toxoplasmosis or cytomegalovirus in predisposed people | Infection is ruled out before treating uveitis |

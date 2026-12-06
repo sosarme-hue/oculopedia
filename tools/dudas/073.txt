@@ -59,3 +59,6 @@ GENERAL (las cuatro fichas)
 - Conducción con visión monocular en España (RGC, anexo IV): no doy cifras (recuerdo AV ≥0,5 en el ojo sano y periodo de adaptación de 6 meses para grupo 1; no comprobado). DVLA (Reino Unido): descrito de forma general.
 - Prótesis oculares dentro de la prestación ortoprotésica del SNS con variaciones autonómicas: no comprobado en el catálogo vigente. URL de cartera de servicios genérica.
 - Prótesis oculares del NHS a través de servicios hospitalarios: afirmación general.
+
+NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
+- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.

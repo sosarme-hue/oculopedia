@@ -57,7 +57,7 @@ La lágrima se evapora en parte y el resto drena por dos pequeños orificios en 
 
 ## Cuando la película lagrimal falla
 
-La TFOS definió en 2017 (**DEWS II**) el ojo seco como una **enfermedad multifactorial de la superficie ocular** caracterizada por la **pérdida de la homeostasis de la película lagrimal**, con síntomas oculares, en la que intervienen la inestabilidad y la hiperosmolaridad de la lágrima, la inflamación y el daño de la superficie y las alteraciones neurosensoriales. El informe **DEWS III** (2025) mantiene este marco y actualiza el diagnóstico y el tratamiento (ver [TFOS DEWS III](../../guias/tfos-dews-iii-ojo-seco/)).
+La TFOS definió en 2017 (**DEWS II**) el ojo seco como una **enfermedad multifactorial de la superficie ocular** caracterizada por la **pérdida de la homeostasis de la película lagrimal**, con síntomas oculares, en la que intervienen la inestabilidad y la hiperosmolaridad de la lágrima, la inflamación y el daño de la superficie y las alteraciones neurosensoriales. El informe **DEWS III** (2025) revisa la definición: el ojo seco es una enfermedad multifactorial y **siempre sintomática** en la que se pierde la homeostasis de la película lagrimal **y/o de la superficie ocular**, con los mismos factores causales; además actualiza el diagnóstico y el tratamiento (ver [TFOS DEWS III](../../guias/tfos-dews-iii-ojo-seco/)).
 
 En España, el estudio poblacional de O Salnés (Viso y colaboradores, *Ophthalmic Epidemiology*, 2009), en adultos de 40 años o más de Galicia, confirmó que los síntomas de ojo seco son frecuentes y aumentan con la edad y en las mujeres.
 
@@ -137,7 +137,7 @@ Acude **el mismo día** si el ojo seco o el lagrimeo se acompañan de **dolor in
 2. Willcox MDP, Argüeso P, Georgiev GA, et al. TFOS DEWS II Tear Film Report. *Ocul Surf*. 2017;15(3):366-403.
 3. Wolffsohn JS, Arita R, Chalmers R, et al. TFOS DEWS II Diagnostic Methodology report. *Ocul Surf*. 2017;15(3):539-74.
 4. Stapleton F, Alves M, Bunya VY, et al. TFOS DEWS II Epidemiology Report. *Ocul Surf*. 2017;15(3):334-65.
-5. Tear Film & Ocular Surface Society. [TFOS DEWS III](https://www.tearfilm.org/) (2025).
+5. Perez VL, Chen W, Craig JP, et al. TFOS DEWS III: Executive Summary. *Am J Ophthalmol*. 2026;282:135-45 (publicado en línea en 2025; informes completos en [tearfilm.org](https://www.tearfilm.org/)).
 6. King-Smith PE, Fink BA, Hill RM, Koelling KW, Tiffany JM. The thickness of the tear film. *Curr Eye Res*. 2004;29(4-5):357-68.
 7. Stern ME, Beuerman RW, Fox RI, et al. The pathology of dry eye: the interaction between the ocular surface and lacrimal glands. *Cornea*. 1998;17(6):584-9.
 8. Dry Eye Assessment and Management Study Research Group. n-3 fatty acid supplementation for the treatment of dry eye disease. *N Engl J Med*. 2018;378(18):1681-90.

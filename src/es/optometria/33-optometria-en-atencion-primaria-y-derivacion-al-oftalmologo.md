@@ -138,4 +138,4 @@ Algunas personas se benefician de revisiones periódicas que incluyan algo más 
 6. Ministerio de Sanidad. [Sistema de Información sobre Listas de Espera en el SNS](https://www.sanidad.gob.es/) (último corte disponible).
 7. Ley 44/2003, de 21 de noviembre, de ordenación de las profesiones sanitarias. *Boletín Oficial del Estado*, 22 de noviembre de 2003.
 8. Consejo General de Colegios de Ópticos-Optometristas. [Documentos profesionales](https://www.cgcoo.es/).
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.

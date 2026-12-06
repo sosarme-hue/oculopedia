@@ -1,55 +1,19 @@
-Encargo 077. Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
-No pude hacer ninguna búsqueda web porque el cupo compartido ya estaba agotado en la primera consulta. Todo lo que sigue está citado de memoria. Algunos datos coinciden con citas ya publicadas en otras fichas de Oculopedia (EGS 6.ª ed. 2025, MARINA, ANCHOR, CATT, VIEW, Protocol T, TENAYA, YOSEMITE, PULSAR, PHOTON, HAWK, BALATON, RAINBOW, SEVEN-UP, EURETINA y LoGTS): los reutilicé tal como aparecen allí, pero tampoco los he comprobado en línea.
+Verificado con búsqueda el 6-12-2026
 
-GENERAL (las cuatro fichas)
-- Kanski, AAO BCSC, guías del RCOphth y del College of Optometrists: citados como «edición vigente», sin año ni páginas.
-- Recuento: check.py da entre 2.145 y 2.821 palabras. Sin las fuentes ni las rutas de los enlaces, la prosa queda entre 1.830 y 2.400 palabras. La ficha 12 ES (unas 2.400) y la 12 EN (unas 2.230) superan algo el máximo de la guía (2.000). La 13 ES (unas 2.200) también lo supera un poco.
-- Enlaces internos: recorté a 18 por ficha. El primer borrador tenía entre 24 y 28.
-- Uso de midriáticos y anestésicos por ópticos-optometristas en España: lo describo como «más limitado/restringido que en el Reino Unido», sin citar la norma concreta. No lo he comprobado.
+CORREGIDO
+- 13 Midriáticos (ES/EN): el estudio de Rotterdam (Wolfs, IOVS 1997;38(12):2683-7) no tuvo «ningún cierre agudo»: de 6.760 personas ≥55 años dilatadas, 2 (0,03 %) tuvieron un cierre angular agudo, resuelto con iridotomía. Texto corregido.
+- 14 Anestésicos (ES/EN): Waldman 2014 usó tetracaína al 1 % (no «diluida»). Corregido.
+- 15 Anti-VEGF (ES/EN): referencia BALATON/COMINO completada (Ophthalmology 2024;131(8):950-60). Referencia EURETINA DMAE: no se confirmó el año 2025; se cita sin año con enlace a Karger. Se añade que la formulación oftálmica de bevacizumab es bevacizumab gamma (Lytenava), autorizada por la EMA el 27-5-2024.
 
-12 AGONISTAS ALFA E INHIBIDORES ROCK
-- Fechas de autorización: netarsudil (FDA, diciembre de 2017; EMA, 2019 como Rhokiinsa) y netarsudil/latanoprost (FDA, 2019; EMA, 2021 como Roclanda). No comprobadas. Tampoco comprobé si hoy se comercializan y financian en España ni su situación en el NHS. Por eso remito a CIMA y al BNF.
-- Ripasudil autorizado en Japón en 2014: de memoria.
-- Descenso de la PIO con brimonidina (20-25 % en el pico) y aporte adicional de 2-4 mmHg al añadirla: cifras orientativas, de memoria.
-- Alergia a la brimonidina en el 10-25 % de los pacientes, hiperemia por netarsudil en más del 50 % y córnea verticilata en torno al 20 %: rangos de memoria.
-- ROCKET-1/2 (Serle, Am J Ophthalmol 2018;186:116-27) y la no inferioridad frente a timolol con PIO basal <25 mmHg: paginación de memoria.
-- MERCURY: en la tabla cito «Asrani y col., Am J Ophthalmol, 2019» para MERCURY-1, y en las fuentes el análisis agrupado de Adv Ther 2020;37:1620-31. Las dos referencias son de memoria y no comprobé sus datos bibliográficos. MERCURY-3 (frente a bimatoprost/timolol) está descrito de forma cualitativa.
-- LoGTS (Krupin, Am J Ophthalmol 2011;151:671-81): paginación de memoria. No di las cifras de progresión (recuerdo 9,1 % frente a 39,2 %).
-- Cochrane de neuroprotección (Sena y Lindsley 2017, CD006539): de memoria.
-- Brimonidina 0,025 % (Lumify) de venta libre en EE. UU.: sin año (recuerdo 2017).
-- Contraindicación de la brimonidina en menores de 2 años y precaución con IMAO: según las fichas técnicas europeas que recuerdo, no comprobadas en CIMA.
-- Que en el Reino Unido haya optometristas con prescripción independiente que llevan glaucoma estable en esquemas de atención compartida (ficha EN): afirmación general.
+CONFIRMADO
+- 12: ROCKET-1/2 (Serle, Am J Ophthalmol 2018;186:116-27; hiperemia 50-53 %); análisis agrupado MERCURY-1/2 (Asrani, Adv Ther 2020;37(4):1620-31); LoGTS (Krupin, Am J Ophthalmol 2011;151(4):671-81); Rhokiinsa autorizado por la EMA el 19-11-2019 y Roclanda el 7-1-2021; ficha técnica FDA de Rhopressa: hiperemia 53 % y córnea verticilata ~20 %.
+- 13: AAO Pediatric Eye Evaluations PPP, Ophthalmology 2023;130(3):P222-P270.
+- 14: Waldman (Acad Emerg Med 2014;21(4):374-82); Guay y Sales, Cochrane 2015 CD006291 (algo más de dolor intraoperatorio con tópica, ~1,1/10; evidencia insuficiente sobre complicaciones).
+- 15: Lytenava (CHMP 21-3-2024, autorización 27-5-2024).
 
-13 MIDRIÁTICOS Y CICLOPLÉJICOS
-- Tiempos de inicio y duración de cada fármaco (tabla): valores habituales de los libros de texto, de memoria.
-- Wolfs RC et al., IOVS 1997;38:2683-7 (Rotterdam): ningún cierre agudo entre «varios miles» de personas dilatadas. Recuerdo unas 6.760, pero no puse la cifra.
-- AAO Pediatric Eye Evaluations PPP, Ophthalmology 2023;130(3):P222-P270: año y paginación no comprobados.
-- PEDIG, atropina frente a parche (Arch Ophthalmol 2002;120:268-78): de memoria.
-- Chang y Campbell, J Cataract Refract Surg 2005;31:664-73 (iris flácido intraoperatorio): de memoria.
-- Guía británica de cribado de ROP (RCPCH/RCOphth) y guía del College of Optometrists sobre midriasis: títulos aproximados, sin año.
-- Colirio de fentolamina para revertir la midriasis, aprobado por la FDA en 2023: el año es de memoria. No comprobé que no esté disponible en España ni en el Reino Unido.
-- Ficha EN: que el programa inglés de cribado de retinopatía diabética (NHS DESP) dilate de rutina con tropicamida y a veces fenilefrina, y que los optometristas británicos usen midriáticos al amparo de las Human Medicines Regulations. Lo describo en términos generales.
-- Código de colores de los tapones (rojo para antimuscarínicos, verde para mióticos): convención de la AAO, que presento como «no universal».
-
-14 ANESTÉSICOS TÓPICOS
-- Composición de los productos españoles (tetracaína + oxibuprocaína; fluoresceína + oxibuprocaína): de memoria. No di marcas.
-- Duraciones (10-20 min) y concentraciones: valores habituales, de memoria.
-- Waldman N et al., Acad Emerg Med 2014;21:374-82: de memoria. La «revisión sistemática posterior» con conclusiones parecidas no lleva cita porque no recuerdo con seguridad ni autores ni revista.
-- Rosenwasser GO et al., Ophthalmology 1990;97:967-72 y McGee y Fraunfelder, Expert Opin Drug Saf 2007;6:637-40: de memoria.
-- Zhao LQ et al., Br J Ophthalmol 2012;96:656-63 y Guay y Sales, Cochrane 2015 (CD006291, subtenoniana frente a tópica): de memoria. La conclusión («algo más de dolor con la tópica, sin diferencias en complicaciones ni en visión») es un resumen general.
-- Koller, Wien Med Wochenschr 1884: paginación de memoria.
-- Documentos «Local anaesthesia in ophthalmic surgery» (RCOphth) y CMG «corneal abrasion» (College of Optometrists): títulos aproximados, sin año.
-- Ficha EN: servicios MECS/CUES en el Reino Unido, mencionados de forma general.
-
-15 ANTI-VEGF
-- MARINA: «alrededor del 95 % frente al 62 %», «+7 letras frente a más de −10». Cifras de memoria y redondeadas.
-- Endoftalmitis «1 por cada 2.000-3.000 inyecciones»: orden de magnitud de memoria.
-- Formulación oftálmica de bevacizumab autorizada en la UE: recuerdo bevacizumab gamma (Lytenava), autorizado en 2024. No lo comprobé y no di nombre ni fecha.
-- Biosimilares de ranibizumab y aflibercept autorizados por la EMA: los cito sin nombres ni fechas.
-- Reservorio implantable de ranibizumab (Port Delivery System), solo en EE. UU.: no comprobé su situación comercial actual.
-- Pegaptanib, autorizado en 2004: de memoria.
-- Ensayos citados solo por su nombre, sin referencia completa: RESTORE, RISE/RIDE, BRAVO, CRUISE, COPERNICUS, GALILEO, VIVID/VISTA, VIBRANT, KESTREL/KITE y SCORE2.
-- Protocol S (JAMA 2015;314:2137-46), Protocol V (Baker, JAMA 2019;321:1880-94), IVAN (Chakravarthy, Lancet 2013;382:1258-67) y Cochrane de Solomon 2019 (CD005139): datos bibliográficos de memoria.
-- España: que los anti-VEGF citados se administren en el hospital, financiados según IPT, y que se use bevacizumab fuera de ficha técnica en muchos hospitales. Es una descripción general. No comprobé la financiación concreta de aflibercept 8 mg ni de brolucizumab.
-- Reino Unido (ficha EN): que NICE recomiende ranibizumab, aflibercept, brolucizumab y faricimab mediante technology appraisals, y las vías rápidas de derivación por sospecha de DMAE húmeda. Lo describo en términos generales, sin números de TA.
-- No di la fecha de aislamiento del VEGF por Ferrara (1989) como dato comprobado: también es de memoria.
+SIN CONFIRMAR (sin cambios o ya redactado con prudencia)
+- 12: cifras de 9,1 % frente a 39,2 % del LoGTS (no se usan en la ficha); alergia a brimonidina 10-25 %; ripasudil en Japón 2014; Lumify 2017; MERCURY-1 en Am J Ophthalmol 2019 (no buscado); Cochrane Sena y Lindsley 2017 (no buscado).
+- 13: tiempos de inicio y duración de la tabla; PEDIG atropina frente a parche 2002 y Chang y Campbell 2005 (no buscados, datos coherentes); fentolamina FDA 2023.
+- 14: composición de productos españoles; Rosenwasser 1990, McGee 2007, Zhao 2012 y Koller 1884 (no buscados).
+- 15: endoftalmitis 1/2.000-3.000 (orden de magnitud habitual); resto de referencias de ensayos tomadas de otras fichas sin buscarlas de nuevo; situación de financiación en España y TA de NICE.
+- General: ediciones «vigentes» de Kanski, BCSC, RCOphth y College of Optometrists.

@@ -211,6 +211,6 @@ El pronóstico depende de la **visión inicial**, la **zona**, el **desprendimie
 6. Organización Mundial de la Salud. *World report on vision*. Ginebra: OMS; 2019.
 7. American Academy of Ophthalmology. EyeWiki: Open globe injuries. Consultado en diciembre de 2026.
 8. Real Decreto 773/1997, de 30 de mayo, sobre disposiciones mínimas de seguridad y salud relativas a la utilización por los trabajadores de equipos de protección individual. *BOE*. 1997.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

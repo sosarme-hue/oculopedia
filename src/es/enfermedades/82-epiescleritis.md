@@ -32,7 +32,7 @@ En la **epiescleritis** se inflama esta capa y se dilatan sus **vasos superficia
 ## Cuánto afecta
 
 - **Incidencia.** En el estudio del norte de California, derivado del Northern California Epidemiology of Uveitis Study, la incidencia fue de **41,0 casos por 100.000 personas y año** y la prevalencia anual de **52,6 por 100.000**, unas diez veces más que la escleritis (Honik, *Cornea*, 2013). Un estudio en una cohorte de Hawái comunicó una incidencia de **21,7 por 100.000 personas y año**. La cifra real probablemente es mayor: muchos casos leves se curan sin consultar.
-- **España.** En la serie de Barcelona de Sainz de la Maza y colaboradores (*Ophthalmology*, 2012), que reunió pacientes con escleritis y epiescleritis atendidos en un centro de referencia, la epiescleritis fue sobre todo **simple**, frecuentemente **recurrente** y asociada a enfermedad sistémica en una minoría de casos. No hay datos poblacionales en España ni en el Reino Unido.
+- **España.** En la serie de Barcelona de Sainz de la Maza y colaboradores (*Ophthalmology*, 2012), que reunió 500 pacientes con escleritis y 85 con epiescleritis atendidos en dos centros de referencia, la epiescleritis fue sobre todo **simple**, frecuentemente **recurrente** y asociada a enfermedad sistémica en una minoría de casos (27,1 %). No hay datos poblacionales en España ni en el Reino Unido.
 - **Edad y sexo.** Es más frecuente en **mujeres** y en **adultos jóvenes y de mediana edad**; es rara en niños.
 - **Recurrencias.** Muchas personas tienen varios episodios a lo largo de los años, en el mismo ojo o alternando.
 
@@ -174,6 +174,6 @@ La epiescleritis típica **puede valorarse y seguirse en atención primaria**. E
 5. College of Optometrists. [Clinical Management Guidelines: Episcleritis](https://www.college-optometrists.org/clinical-guidance/clinical-management-guidelines). Consultado en diciembre de 2026.
 6. American Academy of Ophthalmology. EyeWiki: Episcleritis. Consultado en diciembre de 2026.
 7. National Institute for Health and Care Excellence (NICE). [Clinical Knowledge Summaries: Red eye](https://cks.nice.org.uk/topics/red-eye/). Consultado en diciembre de 2026.
-8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

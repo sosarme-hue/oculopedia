@@ -162,7 +162,7 @@ Ocular toxoplasmosis is diagnosed and treated by ophthalmology, but the GP is of
 - **Cook meat thoroughly** (no pink in the centre) or freeze it for several days before eating; wash hands and utensils after handling raw meat.
 - **Wash fruit and vegetables well**, drink **treated water** and wear gloves for gardening.
 - **Cat litter**: change it daily (oocysts need at least a day to become infective), wearing gloves, and ideally not by a seronegative pregnant woman. There is no need to give up the cat.
-- **Pregnancy**: seronegative women should take particular care. **Antibody screening** varies between countries: France and Austria screen routinely; in the UK routine antenatal screening is not recommended, and in Spain practice has varied between regions and professional societies.
+- **Pregnancy**: seronegative women should take particular care. **Antibody screening** varies between countries: France and Austria screen routinely; in the UK routine antenatal screening is not recommended, and in Spain it is not part of the national health service's common benefits package, there is no single official recommendation and practice varies widely between hospitals and regions (REIV-TOXO network survey, 2024).
 - **Immunosuppressed people**: co-trimoxazole prophylaxis in HIV with very low CD4 counts.
 
 ## Follow-up and outlook
@@ -199,8 +199,8 @@ Ocular toxoplasmosis is diagnosed and treated by ophthalmology, but the GP is of
 8. Soheilian M, et al. Prospective randomized trial of trimethoprim/sulfamethoxazole versus pyrimethamine and sulfadiazine in the treatment of ocular toxoplasmosis. *Ophthalmology*. 2011;118:134-41.
 9. Silveira C, et al. The effect of long-term intermittent trimethoprim/sulfamethoxazole treatment on recurrences of toxoplasmic retinochoroiditis. *Am J Ophthalmol*. 2002;134:41-6.
 10. Felix JP, et al. Trimethoprim-sulfamethoxazole versus placebo to reduce the risk of recurrences of *Toxoplasma gondii* retinochoroiditis: randomized controlled clinical trial. *Am J Ophthalmol*. 2014;157:762-6.
-11. Standardization of Uveitis Nomenclature (SUN) Working Group. Classification criteria for toxoplasmic retinitis. *Am J Ophthalmol*. 2021;228.
-12. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+11. Standardization of Uveitis Nomenclature (SUN) Working Group. Classification criteria for toxoplasmic retinitis. *Am J Ophthalmol*. 2021;228:134-41.
+12. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 13. American Academy of Ophthalmology. [EyeWiki](https://eyewiki.org/). Accessed December 2026.
 
 *Sources reviewed and updated in December 2026.*

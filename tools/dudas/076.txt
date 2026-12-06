@@ -43,3 +43,7 @@ GENERAL (las cuatro fichas)
 - Mollan 2018 (J Neurol Neurosurg Psychiatry 89:1088-100): paginación de memoria.
 - Contraindicación de los colirios en insuficiencia renal grave (aclaramiento <30 ml/min): de memoria de la ficha técnica.
 - Ficha EN: acetazolamida en cápsulas de liberación modificada en el Reino Unido: de memoria.
+
+NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
+- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.
+- TFOS DEWS III citado como Perez VL et al., Executive Summary, Am J Ophthalmol 2026;282:135-45 (en línea 2025), confirmado con búsqueda.

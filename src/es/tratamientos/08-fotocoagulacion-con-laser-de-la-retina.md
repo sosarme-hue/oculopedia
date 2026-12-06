@@ -147,6 +147,6 @@ La fotocoagulación láser forma parte de la cartera de servicios del Sistema Na
 8. American Academy of Ophthalmology. Diabetic Retinopathy Preferred Practice Pattern y Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration Preferred Practice Pattern (ediciones vigentes). [aao.org](https://www.aao.org/education/preferred-practice-patterns).
 9. Royal College of Ophthalmologists. [Diabetic Retinopathy Guidelines](https://www.rcophth.ac.uk/). Edición vigente.
 10. Sociedad Española de Retina y Vítreo (SERV). [Guía de manejo de las complicaciones oculares de la diabetes](https://serv.es/). Edición vigente.
-11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, edición vigente.
+11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas en diciembre de 2026. Algunas cifras no se pudieron volver a comprobar en línea en esta revisión.*

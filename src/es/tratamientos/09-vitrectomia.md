@@ -150,6 +150,6 @@ La vitrectomía está incluida en la cartera de servicios del Sistema Nacional d
 8. Royal College of Ophthalmologists. [Guidance on vitreoretinal surgery and gas tamponade](https://www.rcophth.ac.uk/). Edición vigente.
 9. Sociedad Española de Retina y Vítreo (SERV). [Guías de práctica clínica: desprendimiento de retina y agujero macular](https://serv.es/). Ediciones vigentes.
 10. American Academy of Ophthalmology. EyeWiki: Pars plana vitrectomy. [eyewiki.org](https://eyewiki.org/).
-11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, edición vigente.
+11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas en diciembre de 2026. Algunas cifras no se pudieron volver a comprobar en línea en esta revisión.*

@@ -138,7 +138,7 @@ La mayor parte de la ceguera evitable se detecta con medios sencillos, y ahí la
 2. GBD 2019 Blindness and Vision Impairment Collaborators; Vision Loss Expert Group of the Global Burden of Disease Study. Causes of blindness and vision impairment in 2020 and trends over 30 years, and prevalence of avoidable blindness in relation to VISION 2020: the Right to Sight. *Lancet Glob Health*. 2021;9(2):e144-e160.
 3. GBD 2019 Blindness and Vision Impairment Collaborators; Vision Loss Expert Group of the Global Burden of Disease Study. Trends in prevalence of blindness and distance and near vision impairment over 30 years: an analysis for the Global Burden of Disease Study. *Lancet Glob Health*. 2021;9(2):e130-e143.
 4. Burton MJ, Ramke J, Marques AP, et al. The Lancet Global Health Commission on Global Eye Health: vision beyond 2020. *Lancet Glob Health*. 2021;9(4):e489-e551.
-5. Organización Mundial de la Salud. Report of the 2030 targets on effective coverage of eye care. Ginebra: OMS; 2022.
+5. Organización Mundial de la Salud. [Report of the 2030 targets on effective coverage of eye care](https://www.who.int/publications/i/item/9789240058002). Ginebra: OMS; 2022.
 6. International Agency for the Prevention of Blindness. [Vision Atlas](https://www.iapb.org/learn/vision-atlas/).
 7. Holden BA, Fricke TR, Wilson DA, et al. Global prevalence of myopia and high myopia and temporal trends from 2000 through 2050. *Ophthalmology*. 2016;123(5):1036-1042.
 8. Fricke TR, Tahhan N, Resnikoff S, et al. Global prevalence of presbyopia and vision impairment from uncorrected presbyopia: systematic review, meta-analysis, and modelling. *Ophthalmology*. 2018;125(10):1492-1499.

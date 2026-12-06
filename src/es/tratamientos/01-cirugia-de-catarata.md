@@ -157,7 +157,7 @@ La cirugía de catarata está **incluida en la cartera de servicios del Sistema 
 1. National Institute for Health and Care Excellence. [Cataracts in adults: management (NG77)](https://www.nice.org.uk/guidance/ng77). 2017.
 2. Miller KM, Oetting TA, Tweeten JP, et al. Cataract in the Adult Eye Preferred Practice Pattern. *Ophthalmology*. 2022;129(1):P1-P126.
 3. GBD 2019 Blindness and Vision Impairment Collaborators; Vision Loss Expert Group. Causes of blindness and vision impairment in 2020 and trends over 30 years. *Lancet Glob Health*. 2021;9(2):e144-e160.
-4. Organización Mundial de la Salud. Report of the 2030 targets on effective coverage of eye care. 2022.
+4. Organización Mundial de la Salud. [Report of the 2030 targets on effective coverage of eye care](https://www.who.int/publications/i/item/9789240058002). 2022.
 5. ESCRS Endophthalmitis Study Group. Prophylaxis of postoperative endophthalmitis following cataract surgery: results of the ESCRS multicenter study and identification of risk factors. *J Cataract Refract Surg*. 2007;33(6):978-988.
 6. Day AC, Burr JM, Bennett K, et al. Femtosecond laser-assisted cataract surgery versus phacoemulsification cataract surgery (FACT): a randomized noninferiority trial. *Ophthalmology*. 2020;127(8):1012-1019.
 7. Schweitzer C, Brezin A, Cochener B, et al. Femtosecond laser-assisted versus phacoemulsification cataract surgery (FEMCAT): a multicentre participant-masked randomised superiority and cost-effectiveness trial. *Lancet*. 2020;395(10219):212-224.

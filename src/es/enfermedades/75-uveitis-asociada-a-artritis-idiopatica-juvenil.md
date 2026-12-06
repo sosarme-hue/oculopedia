@@ -106,7 +106,7 @@ El objetivo es **cero células** en la cámara anterior (o casi), con el **míni
 |---|---|---|
 | **Corticoides tópicos** (prednisolona, dexametasona) y **ciclopléjicos** | Primera línea en el brote | Eficaces, pero su uso prolongado causa **catarata** y **aumento de la presión**; en un estudio, usar más de tres gotas al día se asoció a más catarata (Thorne, *Ophthalmology*, 2010). Ver [corticoides oculares](../../farmacos/corticoides-oculares/) |
 | **Metotrexato** (oral o subcutáneo) | Primer tratamiento sistémico si la inflamación persiste o recae al bajar el colirio | Base del tratamiento en todas las guías; controla también la artritis |
-| **Adalimumab** (anti-TNF) | Si fracasa o no se tolera el metotrexato | En **SYCAMORE** (Ramanan, *NEJM*, 2017), con 90 niños, añadir adalimumab al metotrexato redujo el fracaso del tratamiento a menos de la mitad (27 % frente a 60 %); el ensayo francés **ADJUVITE** (Quartier, *Arthritis Rheumatol*, 2018) mostró mayor respuesta precoz que el placebo. En la UE está autorizado desde los **2 años** para la uveítis anterior crónica no infecciosa |
+| **Adalimumab** (anti-TNF) | Si fracasa o no se tolera el metotrexato | En **SYCAMORE** (Ramanan, *NEJM*, 2017), con 90 niños, añadir adalimumab al metotrexato redujo el fracaso del tratamiento a menos de la mitad (27 % frente a 60 %); el ensayo francés **ADJUVITE** (Quartier, *Ann Rheum Dis*, 2018) mostró mayor respuesta precoz que el placebo. En la UE está autorizado desde los **2 años** para la uveítis anterior crónica no infecciosa |
 | **Infliximab** y otros anti-TNF monoclonales | Alternativa si falla el adalimumab | El **etanercept** no es eficaz para la uveítis |
 | **Tocilizumab, abatacept, inhibidores de JAK (baricitinib)** | Casos refractarios | Datos de series y ensayos pequeños; algunos en investigación |
 | **Corticoides sistémicos** | Puente breve en brotes graves | Se evitan a largo plazo por su efecto sobre el crecimiento y el hueso |
@@ -186,9 +186,9 @@ No se puede evitar la aparición de la uveítis, pero la **detección precoz** m
 2. Constantin T, et al. Development of minimum standards of care for juvenile idiopathic arthritis-associated uveitis: the SHARE initiative. *Ann Rheum Dis*. 2018;77:1107-17.
 3. Heiligenhaus A, Niewerth M, Ganser G, Heinz C, Minden K. Prevalence and complications of uveitis in juvenile idiopathic arthritis in a population-based nation-wide study in Germany. *Rheumatology (Oxford)*. 2007;46:1015-9.
 4. Ravelli A, Martini A. Juvenile idiopathic arthritis. *Lancet*. 2007;369:767-78.
-5. Standardization of Uveitis Nomenclature (SUN) Working Group. Classification criteria for juvenile idiopathic arthritis-associated chronic anterior uveitis. *Am J Ophthalmol*. 2021;228.
+5. Standardization of Uveitis Nomenclature (SUN) Working Group. Classification criteria for juvenile idiopathic arthritis-associated chronic anterior uveitis. *Am J Ophthalmol*. 2021;228:192-7.
 6. Ramanan AV, et al. Adalimumab plus methotrexate for uveitis in juvenile idiopathic arthritis (SYCAMORE). *N Engl J Med*. 2017;376:1637-46.
-7. Quartier P, et al. Adalimumab efficacy and safety in children with juvenile idiopathic arthritis-associated uveitis (ADJUVITE). *Arthritis Rheumatol*. 2018.
+7. Quartier P, et al.; ADJUVITE Study Group. Efficacy and safety of adalimumab in early onset, chronic anterior uveitis associated with juvenile idiopathic arthritis: a randomised, double-blind, placebo-controlled trial (ADJUVITE). *Ann Rheum Dis*. 2018;77:1003-11.
 8. Thorne JE, Woreta FA, Dunn JP, Jabs DA. Risk of cataract development among children with juvenile idiopathic arthritis-related uveitis treated with topical corticosteroids. *Ophthalmology*. 2010;117:1436-41.
 9. García-Aparicio Á, et al. Epidemiology of uveitis in a Spanish region: prevalence and etiology (UveCAM). *Ophthalmic Epidemiol*. 2021.
 10. Royal College of Ophthalmologists, British Society for Paediatric and Adolescent Rheumatology. Guidelines for screening for uveitis in juvenile idiopathic arthritis. 2006.

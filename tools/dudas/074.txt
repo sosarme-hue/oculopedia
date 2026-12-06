@@ -45,3 +45,7 @@ GENERAL (las cuatro fichas)
 - Disponibilidad del ácido fusídico y de la azitromicina en colirio en España: no comprobada (se dice «variable según país»).
 - Ficha inglesa: venta de cloranfenicol en farmacia en el Reino Unido para mayores de 2 años y servicios de «minor eye conditions» de optometristas: de memoria.
 - URL de la nota descriptiva de la OMS sobre tracoma: construida de memoria, no comprobada.
+
+NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
+- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.
+- TFOS DEWS III citado como Perez VL et al., Executive Summary, Am J Ophthalmol 2026;282:135-45 (en línea 2025), confirmado con búsqueda.

@@ -159,6 +159,6 @@ El pronóstico va de excelente (restos superficiales y quemaduras leves, que se 
 6. Kuhn F, Maisiak R, Mann L, Mester V, Morris R, Witherspoon CD. The Ocular Trauma Score (OTS). *Ophthalmol Clin North Am*. 2002;15:163-5.
 7. Real Decreto 989/2015, de 30 de octubre, por el que se aprueba el Reglamento de artículos pirotécnicos y cartuchería (BOE); Directiva 2013/29/UE.
 8. American Academy of Ophthalmology. EyeWiki: Open globe injuries. Consultado en diciembre de 2026.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

@@ -35,3 +35,5 @@ GENERAL (las cuatro fichas)
 - NICE CKS «Corneal superficial injury» (cloranfenicol) y College of Optometrists CMG «Corneal abrasion»: existencia y contenido de memoria; sin URL.
 - Ausencia de beneficio claro de los ciclopléjicos, curación en 24-48 h y epitelio de 5-7 capas: conocimiento general.
 - Servicios comunitarios de optometría del NHS para molestias oculares menores (MECS/CUES): de memoria, sin fuente citada.
+
+NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado. Único cambio aplicado: Kanski actualizado a la 10.ª ed. (Salmon, Elsevier 2024), edición ya confirmada en dudas/007.txt.

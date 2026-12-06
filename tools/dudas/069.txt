@@ -42,3 +42,6 @@ GENERAL (las cuatro fichas)
 - Catarata tras vitrectomía en la mayoría de los ojos fáquicos en 1-2 años: sin cifra exacta.
 - Diabetic Retinopathy Vitrectomy Study (años ochenta), beneficio de la vitrectomía precoz en diabetes tipo 1: citado sin referencia.
 - RCOphth «Guidance on vitreoretinal surgery and gas tamponade»: título aproximado; no verificado.
+
+NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
+- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.

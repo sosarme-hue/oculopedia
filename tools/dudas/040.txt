@@ -49,3 +49,5 @@ GENERAL (las cuatro fichas)
 - NICE CKS «Red eye» (URL cks.nice.org.uk/topics/red-eye/): URL supuesta, fecha de revisión no comprobada.
 - Factores de riesgo del cierre angular (mujeres, edad, hipermetropía, origen asiático oriental) y no dar cifra de incidencia en Europa: conocimiento general; omití la cifra por no poder verificarla.
 - No cito el porcentaje de consultas de atención primaria por ojo rojo (la cifra habitual del 2-3 % no la pude verificar).
+
+NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado. Único cambio aplicado: Kanski actualizado a la 10.ª ed. (Salmon, Elsevier 2024), edición ya confirmada en dudas/007.txt.

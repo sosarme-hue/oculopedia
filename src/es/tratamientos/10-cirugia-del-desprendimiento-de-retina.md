@@ -168,7 +168,7 @@ La cirugía del desprendimiento de retina se realiza en los servicios de oftalmo
 7. American Academy of Ophthalmology. [Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). Edición vigente.
 8. American Academy of Ophthalmology. [EyeWiki: Retinal Detachment](https://eyewiki.org/Retinal_Detachment).
 9. American Academy of Ophthalmology. *Basic and Clinical Science Course, Section 12: Retina and Vitreous*. Edición vigente.
-10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 11. Sociedad Española de Retina y Vítreo. [Guías de práctica clínica de la SERV](https://serv.es/).
 
 *Fuentes revisadas en diciembre de 2026.*

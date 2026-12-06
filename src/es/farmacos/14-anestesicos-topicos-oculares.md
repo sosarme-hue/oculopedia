@@ -81,7 +81,7 @@ Se ha descrito en personas que trabajan con soldadura o en laboratorios con acce
 
 ### ¿Y en dosis diluidas durante uno o dos días?
 
-Algunos ensayos pequeños en servicios de urgencias (por ejemplo, Waldman y colaboradores en Nueva Zelanda, *Acad Emerg Med*, 2014) dieron tetracaína diluida durante 24 horas para erosiones corneales y no encontraron más complicaciones que con placebo. Una revisión sistemática posterior llegó a conclusiones parecidas, pero con **pocos pacientes** y seguimientos cortos, insuficientes para detectar complicaciones raras pero graves. La mayoría de las guías (Royal College of Ophthalmologists, College of Optometrists, AAO) y los textos de referencia **siguen desaconsejando** que el paciente se lleve el anestésico a casa. Oculopedia se ajusta a esa recomendación.
+Algunos ensayos pequeños en servicios de urgencias (por ejemplo, Waldman y colaboradores en Nueva Zelanda, *Acad Emerg Med*, 2014) dieron tetracaína al 1 % durante 24 horas para erosiones corneales y no encontraron más complicaciones que con placebo. Una revisión sistemática posterior llegó a conclusiones parecidas, pero con **pocos pacientes** y seguimientos cortos, insuficientes para detectar complicaciones raras pero graves. La mayoría de las guías (Royal College of Ophthalmologists, College of Optometrists, AAO) y los textos de referencia **siguen desaconsejando** que el paciente se lleve el anestésico a casa. Oculopedia se ajusta a esa recomendación.
 
 ## Contraindicaciones y precauciones
 

@@ -41,7 +41,7 @@ Under the international **SUN** (*Standardization of Uveitis Nomenclature*, 2005
 - **United Kingdom:** there is no single national figure; UK series agree with the rest of Europe that anterior uveitis is the predominant form, and it is one of the commonest diagnoses in eye casualty.
 - **In the spondyloarthritides:** a systematic review estimated that uveitis affects **33%** of people with ankylosing spondylitis, and fewer of those with psoriatic arthritis, reactive arthritis or inflammatory bowel disease (Zeboulon, Dougados and Gossec, *Annals of the Rheumatic Diseases*, 2008). The risk rises with disease duration.
 - **Age and sex:** it usually starts between **20 and 50**, during working life; HLA-B27-associated disease is somewhat more common in men.
-- **Uveitis as the first sign:** in an Irish cohort of apparently "idiopathic" acute anterior uveitis, nearly **40%** had undiagnosed spondyloarthritis, detectable with a simple rheumatology referral algorithm (the DUET study; Haroon and colleagues, *Ann Rheum Dis*, 2015).
+- **Uveitis as the first sign:** in an Irish cohort of apparently "idiopathic" acute anterior uveitis, more than **40%** (41.6%) had undiagnosed spondyloarthritis, detectable with a simple rheumatology referral algorithm (the DUET study; Haroon and colleagues, *Ann Rheum Dis*, 2015).
 
 ## Causes and risk factors
 
@@ -117,7 +117,7 @@ A large proportion of people with HLA-B27 anterior uveitis have **repeated attac
 
 | Option | What is known | Comments |
 |---|---|---|
-| **Sulfasalazine** | A Spanish trial in recurrent acute anterior uveitis showed fewer attacks during treatment (Benítez-del-Castillo and colleagues, *Br J Ophthalmol*, 2000) | Especially useful with peripheral arthritis |
+| **Sulfasalazine** | A small Spanish randomised trial (22 patients with ankylosing spondylitis, 3 years of follow-up) showed fewer recurrences of anterior uveitis with sulfasalazine (Benítez-del-Castillo and colleagues, *Eye*, 2000) | Especially useful with peripheral arthritis |
 | **Methotrexate** | Case series and observational studies report fewer relapses | Needs blood monitoring and avoiding pregnancy |
 | **Monoclonal anti-TNF drugs** (adalimumab, infliximab, golimumab, certolizumab) | Clearly reduce uveitis flares in spondyloarthritis; the 2022 ASAS-EULAR recommendations favour them when uveitis recurs (Ramiro, *Ann Rheum Dis*, 2023) | Prior screening for tuberculosis and hepatitis; see [biologics in uveitis](../../farmacos/farmacos-biologicos-en-uveitis-y-orbitopatia-tiroidea/) |
 | **Etanercept** | Less effective at preventing uveitis than the monoclonal antibodies | Avoided if uveitis is the main problem |
@@ -195,15 +195,15 @@ You cannot avoid carrying HLA-B27, but you can limit the damage:
 ## Sources
 
 1. Jabs DA, Nussenblatt RB, Rosenbaum JT; Standardization of Uveitis Nomenclature (SUN) Working Group. Standardization of uveitis nomenclature for reporting clinical data. *Am J Ophthalmol*. 2005;140:509-16.
-2. Standardization of Uveitis Nomenclature (SUN) Working Group. Classification criteria for spondyloarthritis/HLA-B27-associated anterior uveitis. *Am J Ophthalmol*. 2021;228.
+2. Standardization of Uveitis Nomenclature (SUN) Working Group. Classification criteria for spondyloarthritis/HLA-B27-associated anterior uveitis. *Am J Ophthalmol*. 2021;228:117-25.
 3. Chang JH, McCluskey PJ, Wakefield D. Acute anterior uveitis and HLA-B27. *Surv Ophthalmol*. 2005;50:364-88.
 4. Zeboulon N, Dougados M, Gossec L. Prevalence and characteristics of uveitis in the spondyloarthropathies: a systematic literature review. *Ann Rheum Dis*. 2008;67:955-9.
 5. Haroon M, O'Rourke M, Ramasamy P, Murphy CC, FitzGerald O. A novel evidence-based detection of undiagnosed spondyloarthritis in patients presenting with acute anterior uveitis: the DUET (Dublin Uveitis Evaluation Tool). *Ann Rheum Dis*. 2015;74:1990-5.
 6. García-Aparicio Á, et al. Epidemiology of uveitis in a Spanish region: prevalence and etiology (UveCAM). *Ophthalmic Epidemiol*. 2021.
-7. Benítez-del-Castillo JM, García-Sánchez J, Iradier T, Bañares A. Sulfasalazine in the prevention of anterior uveitis associated with ankylosing spondylitis. *Br J Ophthalmol*. 2000;84:1003-6.
+7. Benítez-del-Castillo JM, García-Sánchez J, Iradier T, Bañares A. Sulfasalazine in the prevention of anterior uveitis associated with ankylosing spondylitis. *Eye*. 2000;14:340-3.
 8. Ramiro S, et al. ASAS-EULAR recommendations for the management of axial spondyloarthritis: 2022 update. *Ann Rheum Dis*. 2023;82:19-34.
 9. Dick AD, et al. Secukinumab in the treatment of noninfectious uveitis: results of three randomized, controlled clinical trials. *Ophthalmology*. 2013;120:777-87.
 10. American Academy of Ophthalmology. EyeWiki. [Acute anterior uveitis](https://eyewiki.org/). Accessed December 2026.
-11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed and updated in December 2026.*

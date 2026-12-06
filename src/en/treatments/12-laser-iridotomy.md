@@ -138,6 +138,6 @@ In Spain, laser iridotomy is performed in National Health System ophthalmology d
 7. American Academy of Ophthalmology. [Primary Angle Closure Disease Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). 2020.
 8. American Academy of Ophthalmology. [EyeWiki: Laser Peripheral Iridotomy](https://eyewiki.org/Laser_Peripheral_Iridotomy).
 9. NICE. [Glaucoma: diagnosis and management (NG81)](https://www.nice.org.uk/guidance/ng81). 2017, updated 2022.
-10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed in December 2026.*

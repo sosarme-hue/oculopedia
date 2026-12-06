@@ -85,7 +85,7 @@ Low vision telescopes increase the **angular size** of distant objects: bus numb
 
 ### Telescopes and driving
 
-Some US states and other countries allow driving with **bioptic telescopes** under strict conditions. In **Spain**, the General Drivers' Regulations set minimum standards of acuity and visual field measured with conventional correction and **do not allow telescopes** to meet them; in the **UK**, the DVLA standards likewise do not accept bioptic telescopes. See [vision and driving](../../ojo-y-vision/vision-y-conduccion/) and [minimum visual acuity for driving in Spain](../../guias/agudeza-visual-minima-para-conducir-en-espana/).
+Some US states and other countries allow driving with **bioptic telescopes** under strict conditions. In **Spain**, the General Drivers' Regulations set minimum standards of acuity and visual field measured with conventional correction and **make no provision for telescopes** as a way of meeting them; in the **UK**, the DVLA standards likewise do not accept bioptic telescopes. See [vision and driving](../../ojo-y-vision/vision-y-conduccion/) and [minimum visual acuity for driving in Spain](../../guias/agudeza-visual-minima-para-conducir-en-espana/).
 
 ### The implantable telescope
 
@@ -152,7 +152,7 @@ The history of these aids is linked to [the invention of spectacles](../../histo
 4. Stelmack JA, Tang XC, Reda DJ, et al. Outcomes of the Veterans Affairs Low Vision Intervention Trial (LOVIT). *Arch Ophthalmol*. 2008;126(5):608-17.
 5. van Nispen RM, Virgili G, Hoeben M, et al. Low vision rehabilitation for better quality of life in visually impaired adults. *Cochrane Database Syst Rev*. 2020;1:CD006543.
 6. Kestenbaum A, Sturman RM. Reading glasses for patients with very poor vision. *Arch Ophthalmol*. 1956;56(3):451-70.
-7. American Academy of Ophthalmology. [Vision Rehabilitation Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). Current edition.
+7. American Academy of Ophthalmology. [Vision Rehabilitation Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). 2022 edition (Jackson ML, Virgili G, Shepherd JD, et al.; published in *Ophthalmology*, 2023).
 8. Hudson HL, Lane SS, Heier JS, et al. Implantable miniature telescope for the treatment of visual acuity loss resulting from end-stage age-related macular degeneration: 1-year results. *Ophthalmology*. 2006;113(11):1987-2001.
 9. Dickinson C. *Low Vision: Principles and Practice*. Oxford: Butterworth-Heinemann; 1998.
 10. Jackson AJ, Wolffsohn JS, eds. *Low Vision Manual*. Edinburgh: Butterworth-Heinemann Elsevier; 2007.

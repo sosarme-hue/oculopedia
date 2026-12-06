@@ -123,7 +123,7 @@ El reflejo rojo con oftalmoscopio **no tiene riesgos**: la luz es suave y la exp
 5. Rahi JS, Dezateux C; British Congenital Cataract Interest Group. Measuring and interpreting the incidence of congenital ocular anomalies: lessons from a national study of congenital cataract in the UK. *Invest Ophthalmol Vis Sci*. 2001;42(7):1444-8.
 6. Dimaras H, Kimani K, Dimba EA, et al. Retinoblastoma. *Lancet*. 2012;379(9824):1436-46.
 7. Global Retinoblastoma Study Group. Global retinoblastoma presentation and analysis by national income level. *JAMA Oncol*. 2020;6(5):685-95.
-8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, edición vigente.
+8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 9. American Academy of Ophthalmology. EyeWiki: Red reflex examination; Leukocoria. [eyewiki.org](https://eyewiki.org/).
 
 *Fuentes revisadas en diciembre de 2026.*

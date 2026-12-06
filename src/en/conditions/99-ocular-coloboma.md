@@ -162,6 +162,6 @@ The **optometrist** may detect an irregular pupil or a fundus defect, corrects r
 6. Williamson KA, FitzPatrick DR. The genetic architecture of microphthalmia, anophthalmia and coloboma. *Eur J Med Genet*. 2014;57(8):369-80.
 7. American Academy of Ophthalmology. [EyeWiki: Coloboma](https://eyewiki.aao.org/). Accessed December 2026.
 8. National Eye Institute. [Coloboma](https://www.nei.nih.gov/). Accessed December 2026.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed and updated in December 2026.*

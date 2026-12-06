@@ -44,3 +44,5 @@ GENERAL (las cuatro fichas)
 - Jawaheer et al., Cochrane 2017 (DCR endonasal frente a externa): conclusión resumida («sin pruebas sólidas de superioridad clara») de memoria.
 - PEDIG 2012 y Petris 2017 (Cochrane sondaje): referencias tomadas de la ficha 97; en el texto solo se dice que el sondaje se reserva para los casos persistentes.
 - Estenosis canalicular por quimioterápicos, prueba de desaparición del colorante a los 5 minutos, dacriocele neonatal: conocimiento clínico general.
+
+NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado ni corregido.

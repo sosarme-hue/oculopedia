@@ -166,7 +166,7 @@ These are **safe** tests. They can cause:
 7. Halliday AM, McDonald WI, Mushin J. Delayed visual evoked response in optic neuritis. *Lancet*. 1972;1(7758):982-5.
 8. Marmor MF, Kellner U, Lai TY, Melles RB, Mieler WF; American Academy of Ophthalmology. Recommendations on screening for chloroquine and hydroxychloroquine retinopathy (2016 revision). *Ophthalmology*. 2016;123(6):1386-94.
 9. Yusuf IH, Foot B, Lotery AJ. The Royal College of Ophthalmologists recommendations on monitoring for hydroxychloroquine and chloroquine users in the United Kingdom (2020 revision): executive summary. *Eye (Lond)*. 2021;35(6):1532-7.
-10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, current edition.
+10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 11. International Society for Clinical Electrophysiology of Vision (ISCEV). Current standards and guidelines, published in *Documenta Ophthalmologica*.
 
 *Sources reviewed in December 2026.*

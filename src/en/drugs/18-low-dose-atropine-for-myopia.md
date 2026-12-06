@@ -39,7 +39,7 @@ At low strengths, the effect on the pupil and accommodation is small, so the dro
 | **LAMP**, phase 1 (Yam and colleagues, *Ophthalmology*, 2019) | Hong Kong, 438 children aged 4-12 | 0.05%, 0.025%, 0.01% and placebo | Progression at one year: **−0.27 D** with 0.05%, −0.46 D with 0.025%, −0.59 D with 0.01% and **−0.81 D** with placebo. Effect depended on concentration, including on **axial length** |
 | **LAMP**, phases 2 and 3 (Yam and colleagues, 2020 and 2022) | Same cohort, 2 and 3 years | Same | 0.05% remained the most effective. Rebound was greater in **younger** children and with higher strengths on stopping |
 | **LAMP2** (Yam and colleagues, *JAMA*, 2023) | Hong Kong, 474 **non-myopic** children aged 4-9 | 0.05%, 0.01% and placebo | With 0.05%, the 2-year incidence of myopia was **28%** compared with **53%** with placebo: a possible **preventive** role |
-| **CHAMP** (Zadnik and colleagues, *JAMA Ophthalmol*, 2023) | USA and Europe, 576 children aged 3-17 | 0.01%, 0.02% and placebo | 0.01% met the primary outcome (more children progressing less than 0.50 D a year: **28.5% vs 17.5%**); the effect on axial length was small |
+| **CHAMP** (Zadnik and colleagues, *JAMA Ophthalmol*, 2023) | USA and Europe, about 570 children aged 3-17 | 0.01%, 0.02% and placebo | 0.01% met the primary outcome (more children progressing less than 0.50 D a year: **28.5% vs 17.5%**); the effect on axial length was small |
 | **PEDIG MTS1** (Repka and colleagues, *JAMA Ophthalmol*, 2023) | USA, 187 children aged 5-12 | 0.01% vs placebo | **No difference** at 2 years in progression or axial length |
 | **WA-ATOM** (Lee and colleagues, *Clin Exp Ophthalmol*, 2022) | Australia, 153 children | 0.01% vs placebo | **Modest** effect on prescription and little on axial length |
 
@@ -101,7 +101,7 @@ The **optometrist** plays a key role: detecting myopia, measuring its progressio
 ## Availability in Spain, Europe and the UK
 
 - For years, low-dose atropine has been prescribed in Spain as a **compounded preparation**, made by pharmacies able to produce sterile eye drops.
-- A **licensed 0.01% atropine product** for slowing myopia in children has since been authorised in the European Union. Check its availability and product information on [CIMA (AEMPS)](https://cima.aemps.es/).
+- A **licensed 0.01% atropine product** (Ryjunea®, EMA authorisation of 2 June 2025) for slowing myopia in children aged 3 and over has since been authorised in the European Union. Check its availability and product information on [CIMA (AEMPS)](https://cima.aemps.es/).
 - In Spain the treatment is generally **not funded** by the National Health System; families usually pay.
 - In the **UK**, low-dose atropine is mostly provided privately or in specialist clinics, often as an unlicensed or imported product; NHS provision is limited and varies by area. Check with your ophthalmologist and the current BNF.
 - It is prescribed by an **ophthalmologist** (or, in some UK services, a suitably qualified prescriber), ideally after cycloplegic refraction and biometry.

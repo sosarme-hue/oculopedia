@@ -171,6 +171,6 @@ Consulta los criterios generales en [oftalmología en atención primaria: criter
 4. National Institute for Health and Care Excellence. Clinical Knowledge Summaries: Corneal superficial injury. Consultado en diciembre de 2026.
 5. College of Optometrists. Clinical Management Guidelines: Corneal abrasion. Consultado en diciembre de 2026.
 6. American Academy of Ophthalmology. EyeWiki: Corneal abrasion. Consultado en diciembre de 2026.
-7. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+7. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

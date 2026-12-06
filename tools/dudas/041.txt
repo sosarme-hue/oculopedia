@@ -37,3 +37,5 @@ GENERAL (las cuatro fichas)
 - Michaelides et al., Eye 2001;15:148-51 (eclipse de 1999 en el Reino Unido) y Begaj y Schaal, Surv Ophthalmol 2018;63:174-92: de memoria.
 - URL de EyeWiki «Solar_Retinopathy»: supuesta por el patrón del sitio, no comprobada.
 - AV típica de 0,3-0,8 (6/9-6/18 en la versión inglesa), recuperación parcial en 3-6 meses, vidrio de soldador de grado 14, mecanismo fotoquímico: conocimiento general sin fuente concreta verificada.
+
+NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado. Único cambio aplicado: Kanski actualizado a la 10.ª ed. (Salmon, Elsevier 2024), edición ya confirmada en dudas/007.txt.

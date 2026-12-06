@@ -162,6 +162,6 @@ El **óptico-optometrista** puede detectar una pupila irregular o un defecto en 
 6. Williamson KA, FitzPatrick DR. The genetic architecture of microphthalmia, anophthalmia and coloboma. *Eur J Med Genet*. 2014;57(8):369-80.
 7. American Academy of Ophthalmology. [EyeWiki: Coloboma](https://eyewiki.aao.org/). Consultada en diciembre de 2026.
 8. National Eye Institute. [Coloboma](https://www.nei.nih.gov/). Consultado en diciembre de 2026.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

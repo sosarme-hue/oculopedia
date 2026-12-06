@@ -211,6 +211,6 @@ The outlook depends on **initial vision**, the **zone**, **retinal detachment**,
 6. World Health Organization. *World report on vision*. Geneva: WHO; 2019.
 7. American Academy of Ophthalmology. EyeWiki: Open globe injuries. Accessed December 2026.
 8. Real Decreto 773/1997, de 30 de mayo, on minimum health and safety requirements for the use of personal protective equipment by workers. *BOE*. 1997.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed and updated in December 2026.*

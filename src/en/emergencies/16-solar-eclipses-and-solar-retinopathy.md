@@ -166,6 +166,6 @@ The outlook is usually **better than feared**: in published series, many people 
 5. Wu CY, Jansen ME, Andrade J, et al. Acute solar retinopathy imaged with adaptive optics, optical coherence tomography angiography, and en face optical coherence tomography. *JAMA Ophthalmol*. 2018;136:82-5.
 6. Begaj T, Schaal S. Sunlight and ultraviolet radiation: pertinent retinal implications and current management. *Surv Ophthalmol*. 2018;63:174-92.
 7. American Academy of Ophthalmology. [EyeWiki: Solar Retinopathy](https://eyewiki.org/Solar_Retinopathy). Accessed December 2026.
-8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed in December 2026.*

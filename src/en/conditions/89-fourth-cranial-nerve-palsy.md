@@ -183,6 +183,6 @@ In **children** with congenital palsy, a long-standing head tilt can lead to **f
 6. American Academy of Ophthalmology. EyeWiki: Fourth Nerve Palsy (Trochlear Nerve Palsy). Accessed December 2026.
 7. Wright KW, Strube YNJ. *Pediatric Ophthalmology and Strabismus*. 3rd ed. Oxford University Press; 2012.
 8. Liu GT, Volpe NJ, Galetta SL. *Liu, Volpe, and Galetta's Neuro-Ophthalmology: Diagnosis and Management*. 3rd ed. Elsevier; 2019.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed and updated in December 2026.*

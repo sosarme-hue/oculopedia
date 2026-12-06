@@ -81,7 +81,7 @@ The **eyelids** spread the tears with each blink, push them towards the puncta a
 
 The risk of infectious keratitis with soft contact lenses is low with daily wear but rises several-fold with overnight wear, according to the Australian study by Stapleton and colleagues (*Ophthalmology*, 2008). The most common mistakes (tap water, swimming pools, showering, topping up solution, stretching the replacement schedule) are covered in [contact lens hygiene and complications](../../optometria/higiene-y-complicaciones-de-las-lentillas/).
 
-Worldwide, trachoma still causes blindness or visual impairment in about **1.9 million people**, according to the WHO, and corneal scarring after infection and injury is one of the major causes of avoidable blindness in low-income countries. A global survey by Gain and colleagues (*JAMA Ophthalmology*, 2016) counted about **185,000 corneal transplants** in 2012 and estimated that more than half of the world's population had no access to them. Spain, thanks to the national transplant organisation (ONT) donation model, is self-sufficient in corneas; in the UK, eye donation is coordinated by NHS Blood and Transplant. More in [can I donate my corneas?](../../preguntas-frecuentes/se-puede-donar-la-cornea/).
+Worldwide, trachoma still causes blindness or visual impairment in about **1.9 million people**, according to the WHO, and corneal scarring after infection and injury is one of the major causes of avoidable blindness in low-income countries. A global survey by Gain and colleagues (*JAMA Ophthalmology*, 2016) counted about **185,000 corneal transplants** in 2012 and estimated that more than half of the world's population had no access to them. Spain, with the donation model coordinated by its national transplant organisation (ONT), has one of the highest donation rates in the world (52.6 deceased donors per million population in 2024), and corneas are among the most frequently donated tissues; in the UK, eye donation is coordinated by NHS Blood and Transplant. More in [can I donate my corneas?](../../preguntas-frecuentes/se-puede-donar-la-cornea/).
 
 ## How it is examined
 
@@ -117,7 +117,7 @@ Worldwide, trachoma still causes blindness or visual impairment in about **1.9 m
 1. Craig JP, Nichols KK, Akpek EK, et al. TFOS DEWS II definition and classification report. *Ocul Surf*. 2017;15(3):276-83.
 2. Stapleton F, Alves M, Bunya VY, et al. TFOS DEWS II epidemiology report. *Ocul Surf*. 2017;15(3):334-65.
 3. Willcox MDP, Argüeso P, Georgiev GA, et al. TFOS DEWS II tear film report. *Ocul Surf*. 2017;15(3):366-403.
-4. Tear Film & Ocular Surface Society. [TFOS DEWS III](https://www.tearfilm.org/) (2025).
+4. Perez VL, Chen W, Craig JP, et al. TFOS DEWS III: Executive Summary. *Am J Ophthalmol*. 2026;282:135-45 (published online 2025; full reports at [tearfilm.org](https://www.tearfilm.org/)).
 5. DelMonte DW, Kim T. Anatomy and physiology of the cornea. *J Cataract Refract Surg*. 2011;37(3):588-98.
 6. Müller LJ, Marfurt CF, Kruse F, Tervo TMT. Corneal nerves: structure, contents and function. *Exp Eye Res*. 2003;76(5):521-42.
 7. Bourne WM, Nelson LR, Hodge DO. Central corneal endothelial cell changes over a ten-year period. *Invest Ophthalmol Vis Sci*. 1997;38(3):779-82.

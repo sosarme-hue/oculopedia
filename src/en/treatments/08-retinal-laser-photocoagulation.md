@@ -147,6 +147,6 @@ Laser photocoagulation is part of the Spanish national health system's service p
 8. American Academy of Ophthalmology. Diabetic Retinopathy Preferred Practice Pattern and Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration Preferred Practice Pattern (current editions). [aao.org](https://www.aao.org/education/preferred-practice-patterns).
 9. Royal College of Ophthalmologists. [Diabetic Retinopathy Guidelines](https://www.rcophth.ac.uk/). Current edition.
 10. Spanish Retina and Vitreous Society (SERV). [Guidelines on the ocular complications of diabetes](https://serv.es/). Current edition.
-11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, current edition.
+11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed in December 2026. Some figures could not be rechecked online for this review.*

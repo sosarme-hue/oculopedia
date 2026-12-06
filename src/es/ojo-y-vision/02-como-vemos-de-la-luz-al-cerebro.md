@@ -138,7 +138,7 @@ Al pasar de un lugar soleado a uno oscuro, al principio no vemos casi nada: los 
 8. Goodale MA, Milner AD. Separate visual pathways for perception and action. *Trends Neurosci*. 1992;15(1):20-5.
 9. Felleman DJ, Van Essen DC. Distributed hierarchical processing in the primate cerebral cortex. *Cereb Cortex*. 1991;1(1):1-47.
 10. Thorpe S, Fize D, Marlot C. Speed of processing in the human visual system. *Nature*. 1996;381(6582):520-2.
-11. Levin LA, Nilsson SFE, Ver Hoeve J, Wu SM, Kaufman PL, Alm A. *Adler's Physiology of the Eye*. 11.ª ed. Elsevier; 2011.
+11. Levin LA, Kaufman PL, Hartnett ME, eds. *Adler's Physiology of the Eye*. 12.ª ed. Elsevier; 2024.
 12. Kandel ER, Koester JD, Mack SH, Siegelbaum SA, eds. *Principles of Neural Science*. 6.ª ed. McGraw Hill; 2021.
 13. Organización Mundial de la Salud. [Informe mundial sobre la visión](https://www.who.int/publications/i/item/9789241516570). Ginebra: OMS; 2019.
 

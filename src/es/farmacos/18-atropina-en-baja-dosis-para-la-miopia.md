@@ -39,7 +39,7 @@ A concentraciones bajas, el efecto sobre la pupila y la acomodación es pequeño
 | **LAMP**, fase 1 (Yam y colaboradores, *Ophthalmology*, 2019) | Hong Kong, 438 niños de 4 a 12 años | 0,05 %, 0,025 %, 0,01 % y placebo | Progresión al año: **−0,27 D** con 0,05 %, −0,46 D con 0,025 %, −0,59 D con 0,01 % y **−0,81 D** con placebo. Efecto dependiente de la concentración, también sobre la **longitud axial** |
 | **LAMP**, fases 2 y 3 (Yam y colaboradores, 2020 y 2022) | Misma cohorte, 2 y 3 años | Igual | El 0,05 % siguió siendo el más eficaz. El rebote fue mayor en niños **más pequeños** y con concentraciones más altas al suspender |
 | **LAMP2** (Yam y colaboradores, *JAMA*, 2023) | Hong Kong, 474 niños **no miopes** de 4 a 9 años | 0,05 %, 0,01 % y placebo | Con 0,05 %, la incidencia de miopía a 2 años fue del **28 %** frente al **53 %** con placebo: posible papel **preventivo** |
-| **CHAMP** (Zadnik y colaboradores, *JAMA Ophthalmol*, 2023) | EE. UU. y Europa, 576 niños de 3 a 17 años | 0,01 %, 0,02 % y placebo | La de 0,01 % alcanzó la variable principal (más niños con progresión menor de 0,50 D al año: **28,5 % frente a 17,5 %**); el efecto sobre la longitud axial fue pequeño |
+| **CHAMP** (Zadnik y colaboradores, *JAMA Ophthalmol*, 2023) | EE. UU. y Europa, unos 570 niños de 3 a 17 años | 0,01 %, 0,02 % y placebo | La de 0,01 % alcanzó la variable principal (más niños con progresión menor de 0,50 D al año: **28,5 % frente a 17,5 %**); el efecto sobre la longitud axial fue pequeño |
 | **PEDIG MTS1** (Repka y colaboradores, *JAMA Ophthalmol*, 2023) | EE. UU., 187 niños de 5 a 12 años | 0,01 % frente a placebo | **Sin diferencias** a 2 años en la progresión ni en la longitud axial |
 | **WA-ATOM** (Lee y colaboradores, *Clin Exp Ophthalmol*, 2022) | Australia, 153 niños | 0,01 % frente a placebo | Efecto **modesto** sobre la graduación y escaso sobre la longitud axial |
 
@@ -101,7 +101,7 @@ El papel del **óptico-optometrista** es clave: detecta la miopía, mide su prog
 ## Situación en España y en Europa
 
 - Durante años, la atropina en baja dosis se ha prescrito en España como **fórmula magistral**, preparada en farmacias con capacidad para elaborar colirios estériles.
-- En la Unión Europea se ha autorizado después un **medicamento industrial de atropina al 0,01 %** para frenar la miopía en niños. Comprueba su disponibilidad, su ficha técnica y su precio en [CIMA (AEMPS)](https://cima.aemps.es/).
+- En la Unión Europea se ha autorizado después un **medicamento industrial de atropina al 0,01 %** (Ryjunea®, autorización de la EMA del 2 de junio de 2025) para frenar la miopía en niños a partir de los 3 años. Comprueba su disponibilidad, su ficha técnica y su precio en [CIMA (AEMPS)](https://cima.aemps.es/).
 - El tratamiento **no está financiado** de forma general por el Sistema Nacional de Salud; las familias suelen pagarlo.
 - Lo indica el **oftalmólogo**, idealmente tras una refracción con cicloplejía y una biometría.
 

@@ -151,7 +151,7 @@ Las lentes fáquicas se implantan en la **sanidad privada**: no están incluidas
 6. American Academy of Ophthalmology. [Refractive Errors Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). Edición vigente.
 7. Royal College of Ophthalmologists. [Professional standards for refractive surgery](https://www.rcophth.ac.uk/). Edición vigente.
 8. American Academy of Ophthalmology. EyeWiki: [Phakic Intraocular Lenses](https://eyewiki.org/Main_Page).
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 10. Sociedad Española de Cirugía Ocular Implanto-Refractiva (SECOIR). [secoir.org](https://www.secoir.org/).
 
 *Fuentes revisadas en diciembre de 2026.*

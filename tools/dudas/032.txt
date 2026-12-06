@@ -1,53 +1,20 @@
-Encargo 032. Datos que no se han podido verificar o que solo se han verificado en parte.
-IMPORTANTE: no se pudo hacer ninguna búsqueda web. El cupo de búsquedas compartido ya estaba agotado y la herramienta las rechazó. Todo lo que sigue está citado de memoria. Antes de publicar hay que comprobarlo, sobre todo los volúmenes y las páginas de las referencias.
+Verificado con búsqueda el 6-12-2026
+(Lote 032: fichas 76-79, toxoplasmosis ocular, Behçet ocular, VKH, sarcoidosis ocular.)
 
-GENERAL (las cuatro fichas)
-- Kanski's Clinical Ophthalmology: se cita la 9.ª edición (Salmon, Elsevier, 2020). No he comprobado si ya hay una 10.ª edición.
-- Los criterios de clasificación SUN de 2021 se citan sin páginas: Am J Ophthalmol 2021;228 (toxoplasmosis, Behçet, VKH y sarcoidosis). No recuerdo con seguridad las páginas de cada artículo.
-- AAO BCSC Section 9 (uveítis): se cita como «edición vigente», sin año.
-- EyeWiki: se enlaza solo a la portada (https://eyewiki.org/), no a artículos concretos.
-- Se citan de memoria VISUAL I (NEJM 2016;375:932-43), VISUAL II (Lancet 2016;388:1183-92), POINT (Ophthalmology 2019;126:283-95) y FAST (JAMA 2019;322:936-45). Coinciden con lo que cita la ficha 71 ya publicada.
-- Por la situación en España se remite a CIMA y a la EMA (Humira EPAR). No he comprobado la financiación concreta de cada biológico en uveítis.
+CORREGIDO
+- Kanski: actualizado a la 10.ª ed. (Salmon, Elsevier 2024) en ES y EN.
+- Criterios SUN 2021 (Am J Ophthalmol 2021;228): añadidas las páginas verificadas: toxoplasmosis 134-41; Behçet 80-88; VKH 205-11; sarcoidosis 220-30.
+- 76: cribado de toxoplasmosis en el embarazo en España: precisado que no forma parte de la cartera común de servicios del SNS, que no hay recomendación oficial única y que la práctica varía entre hospitales (encuesta REIV-TOXO, Enferm Infecc Microbiol Clin 2024).
+- 77: Atienza-Mateo et al., Arthritis Rheumatol 2019;71:2081-9 (177 casos) confirmado; se añade que el adalimumab tuvo resultados algo mejores y mayor permanencia al año.
+- 78: Japón: VKH 7,0 % (encuesta 2009) y 8,1 % (encuesta 2016, Sonoda, Jpn J Ophthalmol 2021) de los casos con diagnóstico específico; precisado en el texto.
 
-76 TOXOPLASMOSIS OCULAR
-- «Un tercio o entre un cuarto y un tercio de la población mundial es seropositivo»: es una estimación clásica que no he verificado.
-- Glasner PD et al., Am J Ophthalmol 1992;114:136-44 (Erechim, 17,7 %): de memoria.
-- Holland GN, Am J Ophthalmol 2003;136:973-88 (parte I) y 2004;137:1-17 (parte II): de memoria. La idea de que la mayoría de los casos oculares son adquiridos y no congénitos procede de esta revisión.
-- Bosch-Driessen LE et al., Ophthalmology 2002;109:869-78 (154 pacientes): en la ficha pongo «la mayoría tuvo al menos una recidiva». Recuerdo un 79 %, pero no lo he verificado y no lo cito.
-- Holland GN et al., Am J Ophthalmol 2008;145:1007-13 (más riesgo de recidiva en el primer año): de memoria.
-- Pradhan E et al., Cochrane 2016, CD002218 (no hay pruebas sólidas de beneficio visual): de memoria. No he comprobado el número de la revista ni si existe una actualización posterior.
-- Soheilian M et al., Ophthalmology 2005;112:1876-82 y 2011;118:134-41; Silveira C et al., Am J Ophthalmol 2002;134:41-6; Felix JP et al., Am J Ophthalmol 2014;157:762-6: todos de memoria. Los resultados se describen sin cifras.
-- Cribado de toxoplasmosis en el embarazo: según la ficha, Francia y Austria hacen cribado sistemático, el Reino Unido no recomienda el cribado universal y en España las pautas han variado. No lo he comprobado con documentos vigentes.
-- Seroprevalencia en España: no doy ninguna cifra porque no pude verificar el estudio de seroprevalencia más reciente. Solo digo que ha descendido.
-- Datos prácticos: tiempo de cicatrización de 4 a 8 semanas, revisión a las 1-2 semanas, evitar la pirimetamina en el primer trimestre y que los ooquistes tardan de 1 a 5 días en ser infectantes. Son conocimientos generales sin una fuente concreta verificada.
+CONFIRMADO
+- Pradhan E, Bhandari S, Gilbert RE, Stanford M. Cochrane 2016, número 5, CD002218.pub2: no hay pruebas de que los antibióticos eviten la pérdida visual; el tratamiento prolongado reduce recidivas en estudios brasileños. Sin actualización posterior encontrada.
+- Atienza-Mateo 2019 (título, volumen, páginas).
 
-77 ENFERMEDAD DE BEHÇET OCULAR
-- Prevalencia en Turquía de 20 a más de 400 por 100.000: es un rango clásico de las revisiones, de memoria.
-- España: «unos pocos casos por 100.000 habitantes en estudios regionales». No he verificado ni el estudio ni la cifra exacta, que podrían ser los estudios de Galicia o de Cataluña.
-- Afectación ocular en el 50-70 % de los pacientes y HLA-B51 en la mitad o dos tercios: rangos de las revisiones, de memoria. La primera cifra se atribuye a EULAR 2018, pero no he comprobado que aparezca literalmente en ese documento.
-- Tugal-Tutkun I et al., Am J Ophthalmol 2004;138:373-80 (880 pacientes): de memoria. No doy los porcentajes de pérdida de visión útil porque no estoy seguro de ellos.
-- Atienza-Mateo B et al., Arthritis Rheumatol 2019;71:2081-9 (estudio español de infliximab frente a adalimumab, 177 casos): de memoria. Hay que comprobar el título, el volumen y las páginas.
-- Hatemi G et al., EULAR 2018, Ann Rheum Dis 2018;77:808-18: de memoria. No he comprobado si hay una actualización posterior a 2018.
-- Yazici H et al., NEJM 1990;322:281-5; ISG, Lancet 1990;335:1078-80; ICBD, J Eur Acad Dermatol Venereol 2014;28:338-47; RELIEF, NEJM 2019;381:1918-28; Chapel Hill 2012, Arthritis Rheum 2013;65:1-11: todos de memoria.
-- Centros de excelencia del NHS para el Behçet en Inglaterra (solo en la versión inglesa): de memoria, sin nombrar las ciudades.
-- «Dejar de fumar puede empeorar las aftas»: es una observación clínica descrita, sin fuente concreta citada.
-
-78 ENFERMEDAD DE VOGT-KOYANAGI-HARADA
-- Japón, alrededor del 7-8 % de las uveítis según las encuestas nacionales: de memoria. No he comprobado qué encuesta ni de qué año.
-- No doy porcentajes de España, Estados Unidos ni el Reino Unido, solo que es poco frecuente. Hay series españolas que no he podido consultar.
-- Read RW et al., Am J Ophthalmol 2001;131:647-52 (criterios revisados): de memoria. El resumen de los cinco criterios y de las categorías completa, incompleta y probable se ha hecho de memoria.
-- Du L, Kijlstra A, Yang P, Prog Retin Eye Res 2016;52:84-111; Lavezzo MM et al., Orphanet J Rare Dis 2016;11:29: de memoria.
-- La afirmación de que las pautas de corticoides de menos de 6 meses se asocian a más recidivas, y de que los inmunosupresores precoces reducen la cronificación y el fondo en puesta de sol, procede de estudios observacionales que no cito uno a uno porque no los he podido verificar.
-- Los cuadros «tipo Harada» por inhibidores de puntos de control y de BRAF/MEK están descritos en series de casos, que no se citan.
-- No se dan cifras sobre la agudeza final porque no las he podido verificar. Solo digo que «la mayoría recupera una buena visión».
-
-79 SARCOIDOSIS OCULAR
-- Afectación ocular en el 25-50 % de los pacientes: se atribuye a Rothova A, Br J Ophthalmol 2000;84:110-6, de memoria.
-- Suecia, 11-12 por 100.000 adultos y año: se atribuye a Arkema EV et al., Eur Respir J 2016;48:1690-9. Cifra y cita de memoria.
-- España: «incidencia inferior a la del norte de Europa», sin cifra. Reino Unido (solo en la versión inglesa): «en un punto intermedio, más alta en personas de origen afrocaribeño». Ninguna de las dos afirmaciones está verificada.
-- Uveítis como primera manifestación «en una parte importante de los casos», sin porcentaje. Distribución bimodal por edades (25-45 años y más de 50): conocimiento general.
-- Mochizuki M et al., Br J Ophthalmol 2019;103:1418-22 (IWOS revisados) y Herbort CP et al., Ocul Immunol Inflamm 2009;17:160-9: de memoria. La lista de siete signos y siete pruebas sistémicas y las categorías definida, presunta y probable se han resumido de memoria y conviene cotejarlas con el original.
-- Baughman RP et al., guía de la ERS, Eur Respir J 2021;58:2004079: de memoria. No he comprobado si esta guía trata de forma específica la afectación ocular.
-- Dana MR et al., Ophthalmology 1996;103:1846-53 (factores pronósticos): de memoria.
-- «El etanercept no se recomienda en la uveítis»: es conocimiento general, sin una cita específica en la ficha.
-- Receptor soluble de la IL-2 como marcador: conocimiento general, sin fuente citada.
+SIN CONFIRMAR (sin cambios)
+- Seroprevalencia mundial de toxoplasma (un cuarto a un tercio), Glasner 1992 (17,7 %), Holland 2003/2004 y 2008, Bosch-Driessen 2002 (sin cifra en la ficha), Soheilian 2005 y 2011, Silveira 2002, Felix 2014.
+- Behçet: prevalencia en Turquía, cifras españolas regionales, afectación ocular 50-70 %, HLA-B51, Tugal-Tutkun 2004, Hatemi (EULAR 2018), ICBD 2014, RELIEF 2019, Chapel Hill 2012, centros del NHS.
+- VKH: Read 2001, Du 2016, Lavezzo 2016; afirmaciones sobre duración de corticoides e inmunosupresión precoz (observacionales).
+- Sarcoidosis: Rothova 2000, Arkema 2016 (Suecia ~11/100.000), Mochizuki 2019 (IWOS), Herbort 2009, Baughman (ERS 2021), Dana 1996.
+- AAO BCSC Section 9 sin año; EyeWiki a la portada; financiación de biológicos en España.

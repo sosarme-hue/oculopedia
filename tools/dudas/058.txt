@@ -57,3 +57,6 @@ GENERAL (las cuatro fichas)
 - NIPE (exploración neonatal y a las 6-8 semanas): seguro en lo esencial; cita del documento de estándares sin año.
 - Calendario de revisiones del Programa de Salud Infantil (1-2, 4, 6, 9-12 meses): orientativo; varía entre comunidades autónomas.
 - Cartera de servicios del SNS (atención a la infancia): citada como «edición vigente».
+
+NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
+- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.

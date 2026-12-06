@@ -169,7 +169,7 @@ La DCR y el resto de la cirugía de vías lagrimales están incluidos en la cart
 4. Pediatric Eye Disease Investigator Group. Primary treatment of nasolacrimal duct obstruction with probing in children younger than 4 years. *Ophthalmology*. 2008;115(3):577-84.
 5. MacEwen CJ, Young JD. Epiphora during the first year of life. *Eye (Lond)*. 1991;5(Pt 5):596-600.
 6. American Academy of Ophthalmology. *Basic and Clinical Science Course*, sección 7: Oculofacial Plastic and Orbital Surgery. Edición vigente.
-7. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, edición vigente (capítulo de sistema lagrimal).
+7. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024 (capítulo de sistema lagrimal).
 8. American Academy of Ophthalmology. EyeWiki: [Dacryocystorhinostomy](https://eyewiki.org/) y [Nasolacrimal duct obstruction](https://eyewiki.org/). Consultado en diciembre de 2026.
 9. Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud. *BOE*.
 

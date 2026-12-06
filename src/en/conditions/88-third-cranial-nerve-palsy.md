@@ -32,7 +32,7 @@ When the palsy is **complete**, the eye sits **"down and out"**: only the latera
 
 ## How common it is
 
-- **Incidence**: in Olmsted County (Minnesota, USA), the population-based study by **Fang and colleagues** (*JAMA Ophthalmology*, 2017) found an annual incidence of about **4 cases per 100,000 people**, rising sharply after the age of 60. In that series, around **40%** of cases were **microvascular**, followed by trauma, tumours, complications of neurosurgery and, in about **6%**, **aneurysms**.
+- **Incidence**: in Olmsted County (Minnesota, USA), the population-based study by **Fang and colleagues** (*JAMA Ophthalmology*, 2017) found an annual incidence of about **4 cases per 100,000 people**, rising sharply after the age of 60. In that series, **42%** of cases were **microvascular**, followed by trauma (12%), tumours (11%), complications of neurosurgery (10%) and, in about **6%**, **aneurysms**.
 - **Spain, the UK and Europe**: there are no published population-based incidence data for Spain, the UK or Europe as a whole. The figures above are the best available and are generally extrapolated.
 - **Children**: it is rare; in childhood **congenital** and **traumatic** forms predominate, and aneurysms are exceptional.
 
@@ -91,7 +91,7 @@ Factors that increase the risk of the microvascular form: **diabetes**, **high b
 - **Blood tests**: glucose and HbA1c, lipid profile, blood pressure and, in people over 50, **ESR and CRP** to exclude giant cell arteritis; depending on the case, serology or myasthenia antibodies.
 - **Lumbar puncture** if meningitis, subarachnoid haemorrhage with negative imaging or tumour infiltration is suspected.
 
-The trend today is to **image almost everyone** with an isolated third nerve palsy. The prospective study by **Tamhankar and colleagues** (*Ophthalmology*, 2013) of isolated third, fourth and sixth nerve palsies in people over 50 found that about **1 in 6** had a cause other than microvascular disease despite having vascular risk factors, and the proportion was higher for the third nerve.
+The trend today is to **image almost everyone** with an isolated third nerve palsy. The prospective study by **Tamhankar and colleagues** (*Ophthalmology*, 2013) of isolated third, fourth and sixth nerve palsies in people over 50 found that about **1 in 6** (16.5%) had a cause other than microvascular disease; even among those whose only feature was vascular risk factors, 1 in 10 had another cause, and the proportion was higher for the third nerve.
 
 ### Differential diagnosis
 
@@ -175,7 +175,7 @@ Congenital aneurysms and many tumours cannot be prevented, but the risk of the c
 ## Myths and facts
 
 - **"If the pupil is fine, it cannot be an aneurysm."** False: the pupil rule helps, but some aneurysms present with an initially normal pupil, especially with partial palsies. That is why imaging is done.
-- **"I'm diabetic, so it must be the sugar."** Not necessarily: about 1 in 6 isolated palsies in people over 50 with risk factors has another cause.
+- **"I'm diabetic, so it must be the sugar."** Not necessarily: about 1 in 6 isolated palsies in people over 50 has another cause, and 1 in 10 even when the person has vascular risk factors.
 - **"Pain means something serious and no pain is reassuring."** False: microvascular palsies also hurt, and absence of pain does not exclude compression.
 - **"If I don't see double, it isn't important."** False: a complete ptosis can cover the eye and hide the diplopia.
 
@@ -198,6 +198,6 @@ Congenital aneurysms and many tumours cannot be prevented, but the risk of the c
 6. American Academy of Ophthalmology. *Basic and Clinical Science Course, Section 5: Neuro-Ophthalmology*. Current edition. San Francisco: AAO.
 7. American Academy of Ophthalmology. EyeWiki: Third Nerve Palsy (Oculomotor Nerve Palsy). Accessed December 2026.
 8. Liu GT, Volpe NJ, Galetta SL. *Liu, Volpe, and Galetta's Neuro-Ophthalmology: Diagnosis and Management*. 3rd ed. Elsevier; 2019.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed and updated in December 2026.*

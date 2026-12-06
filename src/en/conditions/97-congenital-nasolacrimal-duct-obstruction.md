@@ -165,6 +165,6 @@ Congenital obstruction cannot be prevented. Complications can be **avoided**:
 5. Pediatric Eye Disease Investigator Group. Resolution of congenital nasolacrimal duct obstruction with nonsurgical management. *Arch Ophthalmol*. 2012;130(6):730-4.
 6. American Academy of Ophthalmology. [EyeWiki: Congenital Nasolacrimal Duct Obstruction](https://eyewiki.aao.org/). Accessed December 2026.
 7. American Academy of Ophthalmology. *Basic and Clinical Science Course, Section 6: Pediatric Ophthalmology and Strabismus*. Current edition.
-8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed and updated in December 2026.*

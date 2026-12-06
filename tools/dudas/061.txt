@@ -50,3 +50,6 @@ GENERAL (las cuatro fichas)
 - Tabla de interpretación de graduaciones (umbrales de +3,00 D y cilindro 1,50 D en niños como riesgo de ambliopía): orientativos, basados en criterios habituales (AAO/AAPOS), no en una tabla concreta citada.
 - Reino Unido: grupos con revisión gratuita del NHS, obligación de entregar la receta (Opticians Act 1989 y Sight Testing Regulations 1989) y periodicidad de 2 años: de memoria.
 - Efectos de las gotas (atropina «días», reacciones en niños pequeños): generales, sin fuente concreta citada.
+
+NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
+- Añadida la URL verificada del informe OMS «Report of the 2030 targets on effective coverage of eye care» (2022).

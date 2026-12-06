@@ -57,7 +57,7 @@ Some tears evaporate and the rest drain through two tiny openings at the inner e
 
 ## When the tear film fails
 
-In 2017 TFOS (**DEWS II**) defined dry eye as a **multifactorial disease of the ocular surface** characterised by a **loss of homeostasis of the tear film**, accompanied by ocular symptoms, in which tear film instability and hyperosmolarity, ocular surface inflammation and damage, and neurosensory abnormalities play a role. The **DEWS III** report (2025) keeps this framework and updates diagnosis and treatment (see [TFOS DEWS III](../../guias/tfos-dews-iii-ojo-seco/)).
+In 2017 TFOS (**DEWS II**) defined dry eye as a **multifactorial disease of the ocular surface** characterised by a **loss of homeostasis of the tear film**, accompanied by ocular symptoms, in which tear film instability and hyperosmolarity, ocular surface inflammation and damage, and neurosensory abnormalities play a role. The **DEWS III** report (2025) revises the definition: dry eye is a multifactorial and **always symptomatic** disease with loss of homeostasis of the tear film **and/or the ocular surface**, with the same causal factors; it also updates diagnosis and treatment (see [TFOS DEWS III](../../guias/tfos-dews-iii-ojo-seco/)).
 
 In Spain, the population-based O Salnés study (Viso and colleagues, *Ophthalmic Epidemiology*, 2009), in adults aged 40 and over in Galicia, confirmed that dry eye symptoms are common and increase with age and in women.
 
@@ -137,7 +137,7 @@ Seek help **the same day** if dry or watery eyes come with **severe pain**, **lo
 2. Willcox MDP, Argüeso P, Georgiev GA, et al. TFOS DEWS II Tear Film Report. *Ocul Surf*. 2017;15(3):366-403.
 3. Wolffsohn JS, Arita R, Chalmers R, et al. TFOS DEWS II Diagnostic Methodology report. *Ocul Surf*. 2017;15(3):539-74.
 4. Stapleton F, Alves M, Bunya VY, et al. TFOS DEWS II Epidemiology Report. *Ocul Surf*. 2017;15(3):334-65.
-5. Tear Film & Ocular Surface Society. [TFOS DEWS III](https://www.tearfilm.org/) (2025).
+5. Perez VL, Chen W, Craig JP, et al. TFOS DEWS III: Executive Summary. *Am J Ophthalmol*. 2026;282:135-45 (published online 2025; full reports at [tearfilm.org](https://www.tearfilm.org/)).
 6. King-Smith PE, Fink BA, Hill RM, Koelling KW, Tiffany JM. The thickness of the tear film. *Curr Eye Res*. 2004;29(4-5):357-68.
 7. Stern ME, Beuerman RW, Fox RI, et al. The pathology of dry eye: the interaction between the ocular surface and lacrimal glands. *Cornea*. 1998;17(6):584-9.
 8. Dry Eye Assessment and Management Study Research Group. n-3 fatty acid supplementation for the treatment of dry eye disease. *N Engl J Med*. 2018;378(18):1681-90.

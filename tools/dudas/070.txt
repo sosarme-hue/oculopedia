@@ -49,3 +49,6 @@ GENERAL (las cuatro fichas)
 - Uso de mitomicina C fuera de ficha técnica en España: afirmación general, no comprobada en CIMA.
 - «Tradición especialmente arraigada» de la EPNP en España: apreciación general, sin fuente.
 - Riesgo de infección de la ampolla: descrito solo cualitativamente (de por vida), sin cifras.
+
+NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
+- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.

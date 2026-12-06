@@ -50,3 +50,5 @@ GENERAL (las cuatro fichas)
 - URL de la nota descriptiva OMS sobre radiación ultravioleta y de la página EyeSmart de la AAO sobre luz azul: supuestas por el patrón del sitio.
 - Fotocromáticas que se activan con luz visible y comportamiento con la temperatura: conocimiento general.
 - Versión inglesa: marcado UKCA y adopción BS EN ISO: conocimiento general.
+
+NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado ni corregido.

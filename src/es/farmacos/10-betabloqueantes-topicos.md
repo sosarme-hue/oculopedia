@@ -154,4 +154,4 @@ Timolol, carteolol y betaxolol están autorizados y comercializados en España, 
 8. Li T, Lindsley K, Rouse B, et al. Comparative effectiveness of first-line medications for primary open-angle glaucoma: a systematic review and network meta-analysis. *Ophthalmology*. 2016;123(1):129-140.
 9. Gazzard G, Konstantakopoulou E, Garway-Heath D, et al. Selective laser trabeculoplasty versus eye drops for first-line treatment of ocular hypertension and glaucoma (LiGHT). *Lancet*. 2019;393(10180):1505-1516.
 10. AEMPS. [CIMA: fichas técnicas de timolol, carteolol y betaxolol](https://cima.aemps.es/).
-11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.

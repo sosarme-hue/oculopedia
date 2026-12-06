@@ -81,7 +81,7 @@ It has been described in welders and laboratory workers with access to the drug,
 
 ### What about dilute drops for one or two days?
 
-Some small emergency department trials (for example Waldman and colleagues in New Zealand, *Acad Emerg Med*, 2014) gave dilute tetracaine for 24 hours for corneal abrasions and found no more complications than with placebo. A later systematic review reached similar conclusions, but with **few patients** and short follow-up, not enough to detect rare but serious complications. Most guidance (Royal College of Ophthalmologists, College of Optometrists, AAO) and standard textbooks **still advise against** sending patients home with anaesthetic drops. Oculopedia follows that advice.
+Some small emergency department trials (for example Waldman and colleagues in New Zealand, *Acad Emerg Med*, 2014) gave tetracaine 1% for 24 hours for corneal abrasions and found no more complications than with placebo. A later systematic review reached similar conclusions, but with **few patients** and short follow-up, not enough to detect rare but serious complications. Most guidance (Royal College of Ophthalmologists, College of Optometrists, AAO) and standard textbooks **still advise against** sending patients home with anaesthetic drops. Oculopedia follows that advice.
 
 ## Contraindications and precautions
 

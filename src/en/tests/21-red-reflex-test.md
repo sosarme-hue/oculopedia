@@ -124,7 +124,7 @@ The red reflex test with an ophthalmoscope **carries no risk**: the light is gen
 6. Rahi JS, Dezateux C; British Congenital Cataract Interest Group. Measuring and interpreting the incidence of congenital ocular anomalies: lessons from a national study of congenital cataract in the UK. *Invest Ophthalmol Vis Sci*. 2001;42(7):1444-8.
 7. Dimaras H, Kimani K, Dimba EA, et al. Retinoblastoma. *Lancet*. 2012;379(9824):1436-46.
 8. Global Retinoblastoma Study Group. Global retinoblastoma presentation and analysis by national income level. *JAMA Oncol*. 2020;6(5):685-95.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, current edition.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 10. American Academy of Ophthalmology. EyeWiki: Red reflex examination; Leukocoria. [eyewiki.org](https://eyewiki.org/).
 
 *Sources reviewed in December 2026.*

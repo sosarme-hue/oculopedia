@@ -151,7 +151,7 @@ Las prótesis oculares a medida forman parte de la **prestación ortoprotésica*
 3. Custer PL, et al. Enucleation: past, present, and future. *Ophthal Plast Reconstr Surg*. 2000;16:316-21.
 4. Kilmartin DJ, Dick AD, Forrester JV. Prospective surveillance of sympathetic ophthalmia in the UK and Republic of Ireland. *Br J Ophthalmol*. 2000;84:259-63.
 5. American Academy of Ophthalmology. Basic and Clinical Science Course, Section 7: Oculofacial Plastic and Orbital Surgery. Edición vigente.
-6. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Edición vigente. Elsevier.
+6. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 7. American Academy of Ophthalmology. [EyeWiki: enucleation, evisceration and exenteration](https://eyewiki.org/).
 8. Dirección General de Tráfico. [Reglamento General de Conductores, anexo IV (aptitudes psicofísicas)](https://www.boe.es/). Real Decreto 818/2009 y modificaciones.
 9. Ministerio de Sanidad. [Cartera común de servicios del SNS: prestación ortoprotésica](https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/CarteraDeServicios/home.htm).

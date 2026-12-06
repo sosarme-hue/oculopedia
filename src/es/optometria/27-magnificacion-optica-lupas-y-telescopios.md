@@ -152,7 +152,7 @@ La historia de estas ayudas enlaza con la de [la invención de las gafas](../../
 4. Stelmack JA, Tang XC, Reda DJ, et al. Outcomes of the Veterans Affairs Low Vision Intervention Trial (LOVIT). *Arch Ophthalmol*. 2008;126(5):608-17.
 5. van Nispen RM, Virgili G, Hoeben M, et al. Low vision rehabilitation for better quality of life in visually impaired adults. *Cochrane Database Syst Rev*. 2020;1:CD006543.
 6. Kestenbaum A, Sturman RM. Reading glasses for patients with very poor vision. *Arch Ophthalmol*. 1956;56(3):451-70.
-7. American Academy of Ophthalmology. [Vision Rehabilitation Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). Edición vigente.
+7. American Academy of Ophthalmology. [Vision Rehabilitation Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). Edición de 2022 (Jackson ML, Virgili G, Shepherd JD, et al.; publicada en *Ophthalmology*, 2023).
 8. Hudson HL, Lane SS, Heier JS, et al. Implantable miniature telescope for the treatment of visual acuity loss resulting from end-stage age-related macular degeneration: 1-year results. *Ophthalmology*. 2006;113(11):1987-2001.
 9. Dickinson C. *Low Vision: Principles and Practice*. Oxford: Butterworth-Heinemann; 1998.
 10. Jackson AJ, Wolffsohn JS, eds. *Low Vision Manual*. Edimburgo: Butterworth-Heinemann Elsevier; 2007.

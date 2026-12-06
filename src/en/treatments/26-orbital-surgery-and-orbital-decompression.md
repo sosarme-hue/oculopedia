@@ -173,7 +173,7 @@ In Spain, orbital surgery is carried out in ophthalmology departments with an or
 6. Douglas RS, Kahaly GJ, Patel A, et al. Teprotumumab for the treatment of active thyroid eye disease (OPTIC). *N Engl J Med*. 2020;382(4):341-352.
 7. American Academy of Ophthalmology. *Basic and Clinical Science Course, Section 7: Oculofacial Plastic and Orbital Surgery* (current edition).
 8. American Academy of Ophthalmology. [EyeWiki: Orbital decompression; Orbital fractures](https://eyewiki.org/).
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach* (current edition). Elsevier.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 10. Sociedad Española de Cirugía Plástica Ocular y Orbitaria (SECPOO). [secpoo.com](https://www.secpoo.com/).
 
 *Sources reviewed in December 2026.*

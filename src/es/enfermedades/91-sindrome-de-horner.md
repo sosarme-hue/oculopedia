@@ -184,6 +184,6 @@ Estas pruebas confirman el diagnóstico pero **no deben retrasar la imagen urgen
 7. Lam BL, Thompson HS, Corbett JJ. The prevalence of simple anisocoria. *Am J Ophthalmol*. 1987;104(1):69-73.
 8. American Academy of Ophthalmology. *Basic and Clinical Science Course, Section 5: Neuro-Ophthalmology*. Edición vigente. San Francisco: AAO.
 9. American Academy of Ophthalmology. EyeWiki: Horner Syndrome. Consultado en diciembre de 2026.
-10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

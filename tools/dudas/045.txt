@@ -34,3 +34,5 @@ GENERAL (las cuatro fichas)
 - Versión inglesa: «la DMAE es la primera causa de certificación de discapacidad visual en mayores en el Reino Unido»: conocimiento general, no comprobado con un estudio concreto.
 - Retiré el plazo concreto de «dos semanas» para los circuitos rápidos de DMAE húmeda porque no pude comprobar lo que dicen NICE NG82 ni los protocolos españoles; queda como «en pocos días» / «circuitos de derivación rápida».
 - Síndrome de Alicia en el País de las Maravillas, macropsia en membranas y micropsia en CSC: conocimiento general (Kanski).
+
+NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado ni corregido.

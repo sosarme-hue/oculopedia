@@ -87,7 +87,7 @@ The [visual field](../campo-visual/) is the map that locates the lesion. The gen
 | **Compression** | Adults | Slow loss, sometimes bitemporal | Pituitary adenomas, meningiomas: MRI |
 | **Hereditary and toxic neuropathies** | Young people (Leber), any age | Painless bilateral central loss | Mitochondrial; tobacco and alcohol, methanol, ethambutol, vitamin B12 deficiency |
 
-In optic neuritis, the **Optic Neuritis Treatment Trial** (Beck and colleagues, *N Engl J Med*, 1992) showed that intravenous steroids speed recovery but do not change final vision, and that low-dose oral prednisone alone is not advisable. At 15-year follow-up the overall risk of developing multiple sclerosis was about 50%, much higher if the initial MRI showed white matter lesions. [Hereditary optic neuropathies](../../enfermedades/neuropatias-opticas-hereditarias/) and drug-related damage are covered in their own entries.
+In optic neuritis, the **Optic Neuritis Treatment Trial** (Beck and colleagues, *N Engl J Med*, 1992) showed that intravenous steroids speed recovery but do not change final vision, and that low-dose oral prednisone alone is not advisable. At 15-year follow-up the overall risk of developing multiple sclerosis was about 50% overall: 25% if the initial MRI showed no white matter lesions and 72% if it showed at least one (Optic Neuritis Study Group, *Arch Neurol*, 2008). [Hereditary optic neuropathies](../../enfermedades/neuropatias-opticas-hereditarias/) and drug-related damage are covered in their own entries.
 
 ## How it is examined
 

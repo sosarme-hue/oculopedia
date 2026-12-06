@@ -51,3 +51,5 @@ GENERAL (las cuatro fichas)
 - Prevalencia en Reino Unido «2-3 de cada 100 niños» y cribado ortóptico a los 4-5 años (UK NSC): de memoria; URL del UK NSC genérica.
 - PrevInfad: se cita la recomendación vigente sin año (la última actualización que recuerdo es de 2016).
 - Definición de ambliopía (diferencia ≥2 líneas) y umbrales de anisometropía (1-1,5 D): conocimiento general.
+
+NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado. Único cambio aplicado: Kanski actualizado a la 10.ª ed. (Salmon, Elsevier 2024), edición ya confirmada en dudas/007.txt.

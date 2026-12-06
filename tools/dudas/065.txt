@@ -48,3 +48,7 @@ GENERAL (las cuatro fichas)
 - Escalas Oxford (0-V), NEI (0-15), van Bijsterveld (0-9), SICCA OSS (0-12): de memoria.
 - Esperar una hora antes de volver a poner lentillas blandas tras fluoresceína y 2 horas sin colirios antes de las pruebas: práctica habitual, no extraída de un documento concreto.
 - Inglés: «muchos optometristas comunitarios del Reino Unido ofrecen servicios de afecciones oculares menores»: afirmación general.
+
+NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
+- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.
+- TFOS DEWS III citado como Perez VL et al., Executive Summary, Am J Ophthalmol 2026;282:135-45 (en línea 2025), confirmado con búsqueda.

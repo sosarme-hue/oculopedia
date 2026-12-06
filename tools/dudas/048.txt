@@ -45,3 +45,5 @@ GENERAL (las cuatro fichas)
 - Regla de 1-1,5 % de aniseiconía por dioptría con gafas, tolerancia hasta un 3-5 %, ley de Knapp y distancia de ~15 mm: datos clásicos de óptica fisiológica, no verificados en una fuente concreta.
 - PrevInfad (previnfad.aepap.org): se enlaza a la página principal; no comprobé la fecha de la recomendación vigente de cribado visual.
 - Versión inglesa: cribado ortóptico a los 4-5 años recomendado por el UK National Screening Committee: conocimiento general, no verificado.
+
+NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado ni corregido.

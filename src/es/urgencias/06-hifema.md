@@ -194,6 +194,6 @@ El médico de familia o la enfermera **reconocen** el hifema con una linterna (n
 3. Read J, Goldberg MF. Comparison of medical treatment for traumatic hyphema. *Trans Am Acad Ophthalmol Otolaryngol*. 1974;78:799-815.
 4. Kuhn F, Morris R, Witherspoon CD, et al. A standardized classification of ocular trauma. *Ophthalmology*. 1996;103:240-3.
 5. American Academy of Ophthalmology. EyeWiki: Hyphema. Consultado en diciembre de 2026.
-6. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+6. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

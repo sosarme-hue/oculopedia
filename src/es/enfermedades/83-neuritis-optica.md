@@ -45,7 +45,7 @@ Las **definiciones internacionales de 2022** (Petzold y colaboradores, *Lancet N
 - **Incidencia.** Se estima entre **1 y 5 casos por 100.000 habitantes y año**, más alta en latitudes alejadas del ecuador y en poblaciones de origen europeo, en paralelo a la esclerosis múltiple.
 - **Edad y sexo.** Predomina en **mujeres** (tres de cada cuatro) de **20 a 45 años**. En el ONTT, con 457 pacientes, el 77 % eran mujeres y la edad media 32 años (Beck, *NEJM*, 1992).
 - **Relación con la esclerosis múltiple.** La neuritis óptica es la **primera manifestación** de la esclerosis múltiple en alrededor de una de cada cinco personas y aparece en algún momento en la mitad de quienes la padecen (ver [esclerosis múltiple y visión](../esclerosis-multiple-y-vision/)).
-- **España.** La Sociedad Española de Neurología estima que unas **55.000 personas** tienen esclerosis múltiple en España, con unos 2.000 diagnósticos nuevos al año. No hay registros nacionales específicos de neuritis óptica.
+- **España.** La Sociedad Española de Neurología estima que unas **55.000 personas** tienen esclerosis múltiple en España, con entre 2.000 y 2.500 diagnósticos nuevos al año según sus comunicados recientes. No hay registros nacionales específicos de neuritis óptica.
 - **Formas atípicas.** La **neuromielitis óptica** (NMOSD) y la **enfermedad asociada a anticuerpos contra la MOG** (MOGAD) son raras (en torno a 1-10 casos por 100.000 la NMOSD, con más frecuencia en personas de origen asiático y africano), pero explican una proporción mayor de neuritis graves, bilaterales o en niños.
 
 ## Causas y factores de riesgo
@@ -201,6 +201,6 @@ No hay forma de prevenir un primer episodio, pero sí de reducir el riesgo de nu
 7. Bennett JL, et al. Optic neuritis and autoimmune optic neuropathies: advances in diagnosis and treatment. *Lancet Neurol*. 2023;22:89-100.
 8. Sociedad Española de Neurología. [Esclerosis múltiple: datos en España](https://www.sen.es/). Consultado en diciembre de 2026.
 9. American Academy of Ophthalmology. EyeWiki: Optic Neuritis. Consultado en diciembre de 2026.
-10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

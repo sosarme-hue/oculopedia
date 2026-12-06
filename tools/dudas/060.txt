@@ -47,3 +47,6 @@ GENERAL (las cuatro fichas)
 - Champú infantil «hoy se prefieren productos específicos»: opinión extendida; sin cita concreta.
 - Kohl con plomo: advertencias conocidas de FDA y otras agencias; sin cita concreta.
 - AEMPS como autoridad competente en cosméticos y cosmetovigilancia en España: de memoria, razonablemente seguro.
+
+NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
+- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.

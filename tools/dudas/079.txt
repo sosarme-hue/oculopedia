@@ -1,56 +1,17 @@
-Encargo 079. Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
-El cupo compartido de búsquedas web ya estaba agotado en la primera consulta, así que no pude hacer ninguna búsqueda. Todo lo que sigue está citado de memoria. Reutilicé tal cual la cita de la EGS 6.ª ed. (Br J Ophthalmol 2025;109 Suppl 1) que ya aparece en otras fichas de Oculopedia, pero tampoco la he comprobado.
+Verificado con búsqueda el 6-12-2026
 
-GENERAL
-- Paginación, volúmenes y autores de todas las referencias: de memoria. No añadí ningún DOI.
-- AAO PPP de DMAE y guías de la SERV: citados como «edición vigente», sin año.
-- Recuento: check.py da 1.908-2.376 palabras en los fármacos y 1.516-1.575 en la guía. Sin las fuentes ni las URL de los enlaces, la prosa queda así: fármacos ES 1.686-1.847 y EN 1.563-1.746; guía ES unas 1.250.
+CORREGIDO
+- 20 Biológicos (ES/EN): ADJUST se publicó en 2025, no en 2024. Referencia completa: Acharya NR et al. Stopping of adalimumab in juvenile idiopathic arthritis-associated uveitis (ADJUST): a multicentre, double-masked, randomised controlled trial. Lancet 2025;405(10475):303-13. Se añade la fecha de autorización del teprotumumab en la UE (Tepezza, 19-6-2025).
+- 21 AREDS (ES/EN): la revisión Cochrane CD000254 tiene actualización de 2023 (Evans y Lawrenson, 13-9-2023, pub5); referencia actualizada y texto «2017 y 2023». La conclusión (los antioxidantes con zinc pueden retrasar la progresión, certeza moderada) sigue siendo coherente.
+- 01 SEO (ES/EN): se añade el origen comprobado: Sociedad Oftalmológica Hispano-Americana, inaugurada en Madrid en 1903, primera asamblea en abril de 1904; Archivos de Oftalmología Hispanoamericanos como órgano oficial en 1932; nombre de Sociedad Española de Oftalmología desde 1941.
 
-20 BIOLÓGICOS EN UVEÍTIS Y ORBITOPATÍA TIROIDEA
-- VISUAL I (24 frente a 13 semanas, HR 0,50, n=217) y VISUAL II (>18 frente a 8,3 meses, HR 0,57, n=226): cifras de memoria.
-- SYCAMORE: 27 % frente a 60 % de fracasos y n=90. De memoria.
-- ADJUVITE: cité Ann Rheum Dis 2018;77:1003-11, también de memoria. Tengo dudas sobre la revista y las páginas.
-- ADJUST (Acharya, Lancet 2024): no recuerdo con seguridad ni el año, ni el volumen, ni las cifras de recaída, así que lo describo sin cifras.
-- APTITUDE (tocilizumab en la uveítis de la AIJ, Ramanan 2020): sin revista en el texto. No comprobado.
-- Etanercept poco eficaz e incluso asociado a brotes de uveítis: dato clásico, no comprobado ahora.
-- Indicación de adalimumab en ficha técnica (EMA/FDA 2016; uveítis de la AIJ desde los 2 años): de memoria.
-- OPTIC: 83 % frente a 10 %. Coincide con la ficha ya publicada de orbitopatía tiroidea.
-- Aprobación del teprotumumab por la FDA en enero de 2020 y advertencia sobre la audición en 2023: de memoria.
-- Autorización del teprotumumab en la UE: la doy por hecha porque así lo afirma la ficha de orbitopatía tiroidea, pero no he comprobado ni la fecha ni la situación de precio y financiación en España. No lo he afirmado para el NHS.
-- Pérez-Moreiras (Am J Ophthalmol 2018;195:181-90), Salvi y Stan (JCEM 2015;100:422-31 y 432-41): paginación de memoria. Doy los resultados solo de forma cualitativa.
-- EUGOGO 2021 (Eur J Endocrinol 2021;185:G43-G67) y ATA/ETA 2022 (Thyroid 2022;32:1439-70): referencias de memoria.
-- Fármacos en investigación (linsitinib, otros anti-IGF-1R, anti-IL-6R subcutáneos, bloqueadores de FcRn): nombres de memoria y sin fases ni fechas.
-- FOCUS (Dick, Ophthalmology 2018;125:757-73) y SHARE (Constantin, Ann Rheum Dis 2018;77:1107-17): referencias de memoria.
-- EN: la mención a las «NICE technology appraisals» y a las «NHS England commissioning policies» para el adalimumab y el infliximab en la uveítis es genérica. No cito el número de la TA.
+CONFIRMADO
+- 20: VISUAL I (217 pacientes; 24 frente a 13 semanas; HR 0,50); VISUAL II HR 0,57; SYCAMORE (90 pacientes; 27 % frente a 60 %); ADJUVITE (Ann Rheum Dis 2018;77:1003-11).
+- 21: Chew et al., JAMA Ophthalmol 2022;140(7):692-8 (cáncer de pulmón casi el doble con betacaroteno en exfumadores; OR 1,82).
+- 22: Leung et al., J Glaucoma 2008;17:350-5 (existe; la cifra del 59 % no apareció en la búsqueda, se mantiene «alrededor de 6 de cada 10»); Jaenen et al., Eur J Ophthalmol 2007;17(3):341-9 (9.658 pacientes); Pisella 2002 (más de 4.000 pacientes).
 
-21 SUPLEMENTOS AREDS
-- AREDS: n=3.640, seguimiento medio de 6,3 años, −25 % de progresión (20 % frente a 28 %) y −19 % de pérdida de visión moderada. De memoria.
-- Composición de las fórmulas (500 mg de vitamina C, 400 UI de vitamina E, 15 mg de betacaroteno, 80 mg de zinc, 2 mg de cobre; 10 mg de luteína y 2 mg de zeaxantina): de memoria. Las presento como la composición de las fórmulas estudiadas, no como pauta.
-- AREDS2: n=4.203 y edades de 50 a 85 años. De memoria.
-- Seguimiento a 10 años (Chew, JAMA Ophthalmol 2022;140:692-8): describo el aumento del cáncer de pulmón con el betacaroteno en exfumadores como «casi el doble», sin el HR exacto.
-- Aumento de los ingresos genitourinarios con el zinc en AREDS: dato que recuerdo, sin cifras.
-- Cochrane (Evans y Lawrenson 2017, CD000254 y CD000253): puede haber una actualización de 2023 que no pude comprobar.
-- Postura de la AAO contra las pruebas genéticas para decidir los suplementos: de memoria. No cito el documento concreto.
-- NICE NG82 (2018): solo la cito como guía de la DMAE. No le atribuyo ninguna recomendación concreta sobre suplementos.
-- En España, los preparados como complementos alimenticios (AESAN) no financiados: dato general, no comprobado producto por producto.
-
-22 CONSERVANTES EN COLIRIOS
-- Concentraciones de BAK del 0,004 al 0,02 %: rango habitual, de memoria.
-- Leung (J Glaucoma 2008;17:350-5), unos 6 de cada 10 pacientes: de memoria.
-- Pisella (Br J Ophthalmol 2002;86:418-23): lo describo de forma cualitativa («claramente más frecuentes, en varios casos más del doble»).
-- Jaenen (Eur J Ophthalmol 2007;17:341-9), más de 9.000 pacientes: de memoria.
-- Broadway (Arch Ophthalmol 1994;112:1446-54), Baudouin (Prog Retin Eye Res 2010;29:312-34), Gomes (TFOS DEWS II iatrogénico, Ocul Surf 2017;15:511-38) y Jones (DEWS II, tratamiento, 2017;15:575-628): paginación de memoria.
-- Revisión de la EMA de 2017 sobre el benzalconio (advertencia de quitar las lentillas y esperar 15 minutos): de memoria. No cito la URL exacta, solo ema.europa.eu.
-- Nombres comerciales de conservantes y envases (Polyquad, Purite, GenAqua, SofZia, ABAK, COMOD, Novelia, 3K): de memoria. No comprobé qué productos los usan hoy en España.
-- Umbral de «más de 4-6 veces al día» de lágrimas para usar preparados sin conservante: es orientativo, no lo he comprobado en DEWS II/III.
-- Enlace a EyeWiki sin URL concreta de la página (eyewiki.org).
-
-01 SOCIEDAD ESPAÑOLA DE OFTALMOLOGÍA
-- Historia: hablo de «más de un siglo de historia» y de «raíces a comienzos del siglo XX» (recuerdo una Sociedad Oftalmológica Hispano-Americana de 1904), pero no doy año de fundación ni número de congreso porque no pude comprobarlos.
-- Sede en Madrid, gobierno por una junta directiva elegida por los socios y requisitos para ser socio: de memoria.
-- Archivos de la SEO (mensual, Elsevier, ediciones en castellano e inglés, indexada en PubMed): de memoria. El enlace de PubMed es una búsqueda por revista.
-- Congreso anual con sede itinerante, ponencia oficial anual y modelos de consentimiento informado: de memoria. No comprobé el título de la ponencia vigente.
-- Recomendaciones de la SEO para el eclipse de agosto de 2026: me baso en que otra ficha de Oculopedia enlaza un PDF de oftalmoseo.com sobre el eclipse.
-- Pertenencia de la SEO a la SOE y al ICO: no la afirmo de forma explícita, pero la tabla las presenta como referentes. No comprobado.
-- URL de icoph.org y rcophth.ac.uk: dominios conocidos. No comprobé las páginas concretas.
-- Ley 41/2002 (BOE núm. 274): de memoria.
+SIN CONFIRMAR
+- 20: medianas de VISUAL II (>18 frente a 8,3 meses; una fuente secundaria usa el percentil 40); APTITUDE; Pérez-Moreiras 2018, Salvi y Stan 2015, EUGOGO 2021 y ATA/ETA 2022 (paginación de memoria); FOCUS y SHARE.
+- 21: cifras de AREDS y AREDS2 (clásicas, no buscadas de nuevo); postura de la AAO sobre pruebas genéticas; situación de los complementos en España.
+- 22: rango de concentraciones de BAK; revisión de la EMA de 2017; nombres comerciales de sistemas de conservación; umbral de 4-6 instilaciones al día.
+- 01: sede, gobierno, características de Archivos de la SEO, ponencia vigente y relación con SOE e ICO.

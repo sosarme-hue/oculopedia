@@ -145,6 +145,6 @@ En términos generales, los injertos de **bajo riesgo** (queratocono, Fuchs) sig
 9. American Academy of Ophthalmology. [Corneal Edema and Opacification Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). Edición vigente.
 10. Australian Corneal Graft Registry (Williams KA, et al.). Informes periódicos del registro. Flinders University.
 11. American Academy of Ophthalmology. [EyeWiki: Penetrating keratoplasty; Descemet membrane endothelial keratoplasty](https://eyewiki.org/).
-12. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier. Edición vigente.
+12. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas en diciembre de 2026.*

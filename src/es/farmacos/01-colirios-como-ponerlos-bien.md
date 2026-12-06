@@ -140,6 +140,6 @@ Es normal un **escozor breve** al aplicar algunos colirios y una visión algo bo
 5. American Academy of Ophthalmology. [EyeSmart: How to put in eye drops](https://www.aao.org/eye-health).
 6. National Eye Institute. [Glaucoma medicines and eye drops](https://www.nei.nih.gov/).
 7. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas y prospectos de colirios](https://cima.aemps.es/).
-8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach* (edición vigente). Elsevier.
+8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas en diciembre de 2026.*

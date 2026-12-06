@@ -196,6 +196,6 @@ The GP or urgent care service **suspects** the fracture and **refers**; it is no
 5. Yu-Wai-Man P, Griffiths PG. Steroids for traumatic optic neuropathy. *Cochrane Database Syst Rev*. 2013;(6):CD006032.
 6. American Academy of Ophthalmology. EyeWiki: Orbital floor fracture. Accessed December 2026.
 7. American Academy of Ophthalmology. *Basic and Clinical Science Course, Section 7: Oculofacial Plastic and Orbital Surgery*. Current edition.
-8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed and updated in December 2026.*

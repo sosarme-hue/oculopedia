@@ -132,7 +132,7 @@ Long-term steroids cause side effects in most older people: osteoporosis and fra
 | Drug | How it works | Main evidence |
 |---|---|---|
 | **Tocilizumab** (subcutaneous or intravenous) | Blocks the IL-6 receptor | **GiACTA** (Stone and colleagues, *N Engl J Med*, 2017): sustained remission at 52 weeks in **56%** with the weekly dose and **53%** every other week, compared with **14%** and **18%** with placebo and a 26- or 52-week steroid taper |
-| **Upadacitinib** (oral) | JAK inhibitor | **SELECT-GCA** (Blockmans and colleagues, *N Engl J Med*, 2025): 15 mg with a 26-week steroid taper was superior to placebo with a 52-week taper in maintaining remission. Approved by the European Commission in **April 2025** and by the FDA the same month |
+| **Upadacitinib** (oral) | JAK inhibitor | **SELECT-GCA** (Blockmans and colleagues, *N Engl J Med*, 2025): 15 mg with a 26-week steroid taper was superior to placebo with a 52-week taper in maintaining sustained remission at 52 weeks (46% vs 29%). Approved by the European Commission in **April 2025** and by the FDA the same month |
 | **Methotrexate** (oral or subcutaneous) | Immunosuppressant | Meta-analysis of trials (Mahr and colleagues, *Arthritis Rheum*, 2007): fewer relapses and lower cumulative steroid dose; modest effect |
 
 With tocilizumab, CRP is no longer useful for detecting relapse because the drug itself normalises it; symptoms and imaging must be relied on. Both tocilizumab and upadacitinib increase the risk of infection; upadacitinib, like other JAK inhibitors, carries EMA warnings about cardiovascular events, thrombosis and cancer in people over 65 or with risk factors. In the UK, NICE has appraised tocilizumab for GCA.
@@ -205,7 +205,7 @@ The disease cannot be prevented, but **blindness** can: by recognising the sympt
 4. Mackie SL, et al. British Society for Rheumatology guideline on diagnosis and treatment of giant cell arteritis. *Rheumatology (Oxford)*. 2020;59:e1-e23.
 5. Maz M, et al. 2021 American College of Rheumatology/Vasculitis Foundation guideline for the management of giant cell arteritis and Takayasu arteritis. *Arthritis Care Res*. 2021;73:1071-87.
 6. Stone JH, et al. Trial of tocilizumab in giant-cell arteritis (GiACTA). *N Engl J Med*. 2017;377:317-28.
-7. Blockmans D, et al. A phase 3 trial of upadacitinib for giant-cell arteritis (SELECT-GCA). *N Engl J Med*. 2025. [PubMed 40174237](https://pubmed.ncbi.nlm.nih.gov/40174237/).
+7. Blockmans D, et al. A phase 3 trial of upadacitinib for giant-cell arteritis (SELECT-GCA). *N Engl J Med*. 2025;392:2013-24. [PubMed 40174237](https://pubmed.ncbi.nlm.nih.gov/40174237/).
 8. Li KJ, et al. A meta-analysis of the epidemiology of giant cell arteritis across time and space. *Arthritis Res Ther*. 2021;23:82.
 9. González-Gay MA, et al. Epidemiology of giant cell arteritis and polymyalgia rheumatica. *Arthritis Rheum*. 2009;61:1454-61.
 10. Diamantopoulos AP, et al. The fast-track ultrasound clinic for early diagnosis of giant cell arteritis significantly reduces permanent visual impairment. *Rheumatology (Oxford)*. 2016;55:66-70.

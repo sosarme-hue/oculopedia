@@ -78,7 +78,7 @@ When the lateral rectus does not work, the **medial rectus** (third nerve) pulls
 
 - **Blood tests** in people over 50: glucose and HbA1c, lipids and **ESR and CRP** (giant cell arteritis).
 - **MRI of the brain with contrast**, including sequences of the skull base and cavernous sinus; if venous thrombosis is suspected, **MR venography**. See [MRI and CT](../../pruebas/resonancia-y-tac-de-orbita/).
-- Imaging is **immediate** in children, young adults, people with a history of cancer, papilloedema, other neurological signs, or bilateral or progressive palsy. In **people over 50 with vascular risk factors**, many specialists also image from the start: in the prospective study by **Tamhankar and colleagues** (*Ophthalmology*, 2013), about **1 in 6** isolated third, fourth and sixth nerve palsies in this group had another cause.
+- Imaging is **immediate** in children, young adults, people with a history of cancer, papilloedema, other neurological signs, or bilateral or progressive palsy. In **people over 50 with vascular risk factors**, many specialists also image from the start: in the prospective study by **Tamhankar and colleagues** (*Ophthalmology*, 2013), about **1 in 6** isolated third, fourth and sixth nerve palsies in people over 50 had another cause (1 in 10 among those whose only feature was vascular risk factors).
 - **Lumbar puncture** with opening pressure when there is papilloedema with normal imaging, or suspected meningitis or tumour infiltration.
 
 ### Differential diagnosis
@@ -186,6 +186,6 @@ See the [referral criteria in ophthalmology](../../guias/oftalmologia-en-atencio
 6. American Academy of Ophthalmology. *Basic and Clinical Science Course, Section 5: Neuro-Ophthalmology*. Current edition. San Francisco: AAO.
 7. American Academy of Ophthalmology. EyeWiki: Abducens Nerve Palsy (Sixth Nerve Palsy). Accessed December 2026.
 8. Liu GT, Volpe NJ, Galetta SL. *Liu, Volpe, and Galetta's Neuro-Ophthalmology: Diagnosis and Management*. 3rd ed. Elsevier; 2019.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed and updated in December 2026.*

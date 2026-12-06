@@ -155,4 +155,4 @@ Dorzolamide, brinzolamide and their fixed combinations with timolol or brimonidi
 6. National Institute for Health and Care Excellence. [Glaucoma: diagnosis and management (NG81)](https://www.nice.org.uk/guidance/ng81). 2017, updated 2022.
 7. Mollan SP, Davies B, Silver NC, et al. Idiopathic intracranial hypertension: consensus guidelines on management. *J Neurol Neurosurg Psychiatry*. 2018;89(10):1088-1100.
 8. British National Formulary. [Acetazolamide; Dorzolamide; Brinzolamide](https://bnf.nice.org.uk/). Current edition.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.

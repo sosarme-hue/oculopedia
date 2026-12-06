@@ -101,7 +101,7 @@ Not every case of intermediate uveitis needs treatment. The decision depends on 
 | Step | When it is considered | What is known |
 |---|---|---|
 | **Observation** | Good vision, no macular oedema, mild inflammation | Many mild cases remain stable |
-| **Periocular or intravitreal steroid** (triamcinolone) and **[intravitreal steroid implants](../../farmacos/implantes-intravitreos-de-corticoide/)** (dexamethasone, fluocinolone) | One eye involved or macular oedema | In the **POINT** trial (Thorne, *Ophthalmology*, 2019), intravitreal triamcinolone and the dexamethasone implant reduced uveitic macular oedema more than periocular injection; in **MERIT** (Thorne, *Ophthalmology*, 2023), the dexamethasone implant was more effective in the short term than intravitreal methotrexate or ranibizumab |
+| **Periocular or intravitreal steroid** (triamcinolone) and **[intravitreal steroid implants](../../farmacos/implantes-intravitreos-de-corticoide/)** (dexamethasone, fluocinolone) | One eye involved or macular oedema | In the **POINT** trial (Thorne, *Ophthalmology*, 2019), intravitreal triamcinolone and the dexamethasone implant reduced uveitic macular oedema more than periocular injection; in **MERIT** (Acharya, *Ophthalmology*, 2023), the dexamethasone implant was more effective in the short term than intravitreal methotrexate or ranibizumab |
 | **Oral steroids** | Both eyes or severe disease | Fast-acting, but with side effects if prolonged; used as a bridge |
 | **Immunosuppressants** (methotrexate, mycophenolate, azathioprine, ciclosporin) | Long-term steroid need, relapses | In **FAST** (Rathinam, *JAMA*, 2019), mycophenolate was not superior to methotrexate in non-infectious uveitis, including intermediate uveitis |
 | **Biologics** (adalimumab; infliximab off-label) | Failure of or intolerance to the above | Adalimumab is licensed in the EU and UK for non-infectious intermediate, posterior and panuveitis in adults (**VISUAL I and II** trials, 2016; NICE TA460 in England). **Anti-TNF drugs are avoided in multiple sclerosis** |
@@ -176,18 +176,18 @@ There is no way to prevent intermediate uveitis itself. Its **after-effects** ca
 ## Sources
 
 1. Jabs DA, Nussenblatt RB, Rosenbaum JT; Standardization of Uveitis Nomenclature (SUN) Working Group. Standardization of uveitis nomenclature for reporting clinical data. *Am J Ophthalmol*. 2005;140:509-16.
-2. Standardization of Uveitis Nomenclature (SUN) Working Group. Classification criteria for pars planitis. *Am J Ophthalmol*. 2021;228.
+2. Standardization of Uveitis Nomenclature (SUN) Working Group. Classification criteria for pars planitis. *Am J Ophthalmol*. 2021;228:268-74.
 3. Nussenblatt RB, Palestine AG, Chan CC, Roberge F. Standardization of vitreal inflammatory activity in intermediate and posterior uveitis. *Ophthalmology*. 1985;92:467-71.
 4. Babu BM, Rathinam SR. Intermediate uveitis. *Indian J Ophthalmol*. 2010;58:21-7.
 5. Donaldson MJ, Pulido JS, Herman DC, Diehl N, Hodge D. Pars planitis: a 20-year study of incidence, clinical features, and outcomes. *Am J Ophthalmol*. 2007;144:812-7.
 6. García-Aparicio Á, et al. Epidemiology of uveitis in a Spanish region: prevalence and etiology (UveCAM). *Ophthalmic Epidemiol*. 2021.
 7. Thorne JE, et al. Periocular triamcinolone vs. intravitreal triamcinolone vs. intravitreal dexamethasone implant for the treatment of uveitic macular edema (POINT). *Ophthalmology*. 2019;126:283-95.
-8. Thorne JE, et al. Methotrexate, ranibizumab or dexamethasone implant for uveitic macular edema (MERIT). *Ophthalmology*. 2023.
+8. Acharya NR, et al.; MUST Research Group. Intravitreal therapy for uveitic macular edema: ranibizumab versus methotrexate versus the dexamethasone implant. The MERIT trial results. *Ophthalmology*. 2023;130:914-23.
 9. Rathinam SR, et al. Effect of corticosteroid-sparing treatment with mycophenolate mofetil vs methotrexate on inflammation in patients with uveitis (FAST). *JAMA*. 2019;322:936-45.
 10. Jaffe GJ, et al. Adalimumab in patients with active noninfectious uveitis (VISUAL I). *N Engl J Med*. 2016;375:932-43.
 11. Writing Committee for the MUST Trial and Follow-up Study Research Group. Association between long-lasting intravitreous fluocinolone acetonide implant vs systemic anti-inflammatory therapy and visual acuity at 7 years. *JAMA*. 2017;317:1993-2005.
 12. National Institute for Health and Care Excellence. Adalimumab and dexamethasone for treating non-infectious uveitis (TA460). 2017.
 13. American Academy of Ophthalmology. EyeWiki. [Intermediate uveitis](https://eyewiki.org/). Accessed December 2026.
-14. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+14. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed and updated in December 2026.*

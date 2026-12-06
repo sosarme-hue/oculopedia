@@ -148,6 +148,6 @@ La verteporfina está autorizada en la Unión Europea desde 2000 y su uso es **h
 7. Wolf S, Balciuniene VJ, Laganovska G, et al. RADIANCE: a randomized controlled study of ranibizumab in patients with choroidal neovascularization secondary to pathologic myopia. *Ophthalmology*. 2014;121(3):682-92.
 8. European Medicines Agency. [Visudyne (verteporfina): ficha técnica y EPAR](https://www.ema.europa.eu/). Consultado en diciembre de 2026.
 9. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: ficha técnica de verteporfina](https://cima.aemps.es/).
-10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, edición vigente.
+10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas en diciembre de 2026.*

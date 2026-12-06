@@ -146,6 +146,6 @@ Pachymetry is not usually done in general practice. GPs and practice nurses can 
 7. American Academy of Ophthalmology. [Primary Open-Angle Glaucoma Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). 2020.
 8. NICE. [Glaucoma: diagnosis and management (NG81)](https://www.nice.org.uk/guidance/ng81). 2017, updated 2022.
 9. Sun SY, Wacker K, Baratz KH, Patel SV. Determining subclinical edema in Fuchs endothelial corneal dystrophy: revised classification using Scheimpflug tomography for preoperative assessment. *Ophthalmology*. 2019;126(2):195-204.
-10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed in December 2026.*

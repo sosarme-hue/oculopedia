@@ -142,7 +142,7 @@ In general practice, the clinician asks about symptoms, measures visual acuity, 
 5. Kerrigan-Baumrind LA, Quigley HA, Pease ME, Kerrigan DF, Mitchell RS. Number of ganglion cells in glaucoma eyes compared with threshold visual field tests in the same persons. *Invest Ophthalmol Vis Sci*. 2000;41:741-8.
 6. Chauhan BC, Garway-Heath DF, Goñi FJ, et al. Practical recommendations for measuring rates of visual field change in glaucoma. *Br J Ophthalmol*. 2008;92:569-73.
 7. American Academy of Ophthalmology. *Basic and Clinical Science Course*, section 5: Neuro-Ophthalmology. San Francisco: AAO; current edition.
-8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier; current edition.
+8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 9. Spain. Royal Decree 818/2009 of 8 May approving the General Driver Regulations (annex IV, physical and mental fitness). [BOE](https://www.boe.es/).
 10. Commission Directive 2009/113/EC of 25 August 2009 amending Directive 2006/126/EC on driving licences (vision standards).
 11. Driver and Vehicle Licensing Agency. [Assessing fitness to drive: a guide for medical professionals](https://www.gov.uk/government/publications/assessing-fitness-to-drive-a-guide-for-medical-professionals), chapter on visual disorders. Current edition.

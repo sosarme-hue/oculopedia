@@ -11,7 +11,7 @@ rel: enfermedades/ictus-y-vision, enfermedades/defectos-del-campo-visual-por-les
 **En resumen**
 
 - **Qué es:** La **rehabilitación visual** es un conjunto de entrenamientos, ayudas y adaptaciones que ayuda a la persona a **aprovechar la visión que conserva** cuando una lesión no se puede revertir. Tras un **ictus**, se centra en compensar la pérdida de campo visual (hemianopsia), la negligencia espacial y los problemas de movimiento ocular; en la **degeneración macular asociada a la edad (DMAE)**, en aprender a mirar con la retina periférica sana y a leer con aumento.
-- **Por qué importa:** En los estudios de cribado sistemático en unidades de ictus del Reino Unido (Rowe y colaboradores, 2019), alrededor de **seis de cada diez personas** con ictus agudo tenían algún problema visual. La DMAE afectaba a unos **196 millones de personas** en el mundo en 2020, con una previsión de **288 millones en 2040** (Wong y colaboradores, *Lancet Global Health*, 2014), y es la primera causa de baja visión en las personas mayores de Europa.
+- **Por qué importa:** En los estudios de cribado sistemático en unidades de ictus del Reino Unido (Rowe y colaboradores, 2019), alrededor de **tres de cada cuatro personas** (73 %) con ictus agudo tenían algún problema visual, y en **seis de cada diez supervivientes** apareció un problema visual nuevo. La DMAE afectaba a unos **196 millones de personas** en el mundo en 2020, con una previsión de **288 millones en 2040** (Wong y colaboradores, *Lancet Global Health*, 2014), y es la primera causa de baja visión en las personas mayores de Europa.
 - **Qué recomiendan las guías:** Las guías de ictus del Reino Unido (guía clínica nacional de 2023 y NICE) piden **valorar la visión** de todas las personas con ictus y ofrecer intervenciones específicas; la Academia Americana de Oftalmología y la OMS recomiendan **rehabilitación de baja visión** en cuanto la pérdida limita la vida diaria, sin esperar a la ceguera y sin abandonar el tratamiento de la enfermedad.
 - **Cuándo consultar:** Si tras un ictus tropiezas con cosas de un lado, te saltas palabras al leer o ves doble; si con DMAE ya no puedes leer o reconocer caras. **El mismo día**: síntomas nuevos de ictus (llama al **112**), o pérdida brusca de visión central, mancha nueva o líneas torcidas en la DMAE.
 
@@ -139,7 +139,7 @@ El médico y la enfermera de familia **detectan** la dificultad (preguntando por
 9. Gaffney AJ, Margrain TH, Bunce CV, Binns AM. How effective is eccentric viewing training? A systematic literature review. *Ophthalmic Physiol Opt*. 2014;34(4):427-37.
 10. Rovner BW, Casten RJ, Hegel MT, et al. Low vision depression prevention trial in age-related macular degeneration: a randomized clinical trial. *Ophthalmology*. 2014;121(11):2204-11.
 11. van Nispen RM, Virgili G, Hoeben M, et al. Low vision rehabilitation for better quality of life in visually impaired adults. *Cochrane Database Syst Rev*. 2020;1:CD006543.
-12. American Academy of Ophthalmology. [Vision Rehabilitation Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). Edición vigente.
+12. American Academy of Ophthalmology. [Vision Rehabilitation Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). Edición de 2022 (Jackson ML, Virgili G, Shepherd JD, et al.; publicada en *Ophthalmology*, 2023).
 13. Organización Mundial de la Salud. [Informe mundial sobre la visión](https://www.who.int/publications/i/item/9789241516570). Ginebra: OMS; 2019.
 
 *Fuentes revisadas en diciembre de 2026.*

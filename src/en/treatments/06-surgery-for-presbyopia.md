@@ -150,7 +150,7 @@ In Spain, presbyopia surgery for refractive purposes (laser or clear lens exchan
 5. National Institute for Health and Care Excellence. [Cataracts in adults: management (NG77)](https://www.nice.org.uk/guidance/ng77). 2017.
 6. European Society of Cataract and Refractive Surgeons (ESCRS). Clinical guidance on cataract and refractive surgery. [escrs.org](https://www.escrs.org/).
 7. American Academy of Ophthalmology. EyeWiki: Presbyopia and Refractive lens exchange. [eyewiki.org](https://eyewiki.org/).
-8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, current edition.
+8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 9. Royal College of Ophthalmologists. [Patient information on cataract and refractive surgery](https://www.rcophth.ac.uk/).
 
 *Sources reviewed in December 2026. Some figures could not be rechecked online for this review.*

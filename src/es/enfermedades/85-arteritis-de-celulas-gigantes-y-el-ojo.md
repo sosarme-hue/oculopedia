@@ -132,7 +132,7 @@ Los corticoides prolongados causan efectos adversos en la mayoría de las person
 | Fármaco | Cómo actúa | Evidencia principal |
 |---|---|---|
 | **Tocilizumab** (subcutáneo o intravenoso) | Bloquea el receptor de la IL-6 | **GiACTA** (Stone y colaboradores, *N Engl J Med*, 2017): remisión mantenida a 52 semanas en el **56 %** con la dosis semanal y el **53 %** cada dos semanas, frente al **14 %** y el **18 %** con placebo y reducción de corticoides de 26 o 52 semanas |
-| **Upadacitinib** (oral) | Inhibidor de la cinasa JAK | **SELECT-GCA** (Blockmans y colaboradores, *N Engl J Med*, 2025): la dosis de 15 mg con reducción de corticoides en 26 semanas fue superior al placebo con reducción en 52 semanas para mantener la remisión. Autorizado por la Comisión Europea en **abril de 2025** y por la FDA ese mismo mes |
+| **Upadacitinib** (oral) | Inhibidor de la cinasa JAK | **SELECT-GCA** (Blockmans y colaboradores, *N Engl J Med*, 2025): la dosis de 15 mg con reducción de corticoides en 26 semanas fue superior al placebo con reducción en 52 semanas para mantener la remisión sostenida a las 52 semanas (46 % frente a 29 %). Autorizado por la Comisión Europea en **abril de 2025** y por la FDA ese mismo mes |
 | **Metotrexato** (oral o subcutáneo) | Inmunosupresor | Metaanálisis de ensayos (Mahr y colaboradores, *Arthritis Rheum*, 2007): menos recaídas y menor dosis acumulada de corticoides; efecto modesto |
 
 Con el tocilizumab, la PCR deja de ser útil para detectar recaídas porque se normaliza por el propio fármaco; hay que fiarse de los síntomas y la imagen. Tanto el tocilizumab como el upadacitinib aumentan el riesgo de infecciones; el upadacitinib, como otros inhibidores de JAK, tiene advertencias de la EMA sobre episodios cardiovasculares, trombosis y cáncer en mayores de 65 años o con factores de riesgo.
@@ -205,7 +205,7 @@ No hay forma de prevenir la enfermedad, pero sí la **ceguera**: reconocer pront
 4. Mackie SL, et al. British Society for Rheumatology guideline on diagnosis and treatment of giant cell arteritis. *Rheumatology (Oxford)*. 2020;59:e1-e23.
 5. Maz M, et al. 2021 American College of Rheumatology/Vasculitis Foundation guideline for the management of giant cell arteritis and Takayasu arteritis. *Arthritis Care Res*. 2021;73:1071-87.
 6. Stone JH, et al. Trial of tocilizumab in giant-cell arteritis (GiACTA). *N Engl J Med*. 2017;377:317-28.
-7. Blockmans D, et al. A phase 3 trial of upadacitinib for giant-cell arteritis (SELECT-GCA). *N Engl J Med*. 2025. [PubMed 40174237](https://pubmed.ncbi.nlm.nih.gov/40174237/).
+7. Blockmans D, et al. A phase 3 trial of upadacitinib for giant-cell arteritis (SELECT-GCA). *N Engl J Med*. 2025;392:2013-24. [PubMed 40174237](https://pubmed.ncbi.nlm.nih.gov/40174237/).
 8. Li KJ, et al. A meta-analysis of the epidemiology of giant cell arteritis across time and space. *Arthritis Res Ther*. 2021;23:82.
 9. González-Gay MA, et al. Epidemiology of giant cell arteritis and polymyalgia rheumatica. *Arthritis Rheum*. 2009;61:1454-61.
 10. Diamantopoulos AP, et al. The fast-track ultrasound clinic for early diagnosis of giant cell arteritis significantly reduces permanent visual impairment. *Rheumatology (Oxford)*. 2016;55:66-70.

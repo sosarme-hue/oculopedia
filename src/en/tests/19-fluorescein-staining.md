@@ -146,7 +146,7 @@ Topical fluorescein staining is **very safe**. Risks are minimal:
 6. Morgan PB, Maldonado-Codina C. Corneal staining: do we really understand what we are seeing? *Cont Lens Anterior Eye*. 2009;32(2):48-54.
 7. College of Optometrists. Clinical Management Guidelines: Corneal abrasion; Herpes simplex keratitis. Current edition.
 8. National Institute for Health and Care Excellence. Clinical Knowledge Summaries: Corneal superficial injury. Current edition.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, current edition.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 10. American Academy of Ophthalmology. EyeWiki: Seidel test; Corneal abrasion. [eyewiki.org](https://eyewiki.org/).
 
 *Sources reviewed in December 2026.*

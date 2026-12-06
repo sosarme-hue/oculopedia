@@ -142,7 +142,7 @@ En la consulta del médico de familia se pregunta por los síntomas, se mide la 
 5. Kerrigan-Baumrind LA, Quigley HA, Pease ME, Kerrigan DF, Mitchell RS. Number of ganglion cells in glaucoma eyes compared with threshold visual field tests in the same persons. *Invest Ophthalmol Vis Sci*. 2000;41:741-8.
 6. Chauhan BC, Garway-Heath DF, Goñi FJ, et al. Practical recommendations for measuring rates of visual field change in glaucoma. *Br J Ophthalmol*. 2008;92:569-73.
 7. American Academy of Ophthalmology. *Basic and Clinical Science Course*, sección 5: Neuro-Ophthalmology. San Francisco: AAO; edición vigente.
-8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier; edición vigente.
+8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 9. España. Real Decreto 818/2009, de 8 de mayo, por el que se aprueba el Reglamento General de Conductores (anexo IV, aptitudes psicofísicas). [BOE](https://www.boe.es/).
 10. Directiva 2009/113/CE de la Comisión, de 25 de agosto de 2009, que modifica la Directiva 2006/126/CE sobre el permiso de conducción (requisitos de visión).
 11. Organización Mundial de la Salud. [Informe mundial sobre la visión](https://www.who.int/publications/i/item/9789241516570). Ginebra: OMS; 2019.

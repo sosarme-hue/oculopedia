@@ -148,6 +148,6 @@ En atención primaria esta prueba no se realiza. El médico de familia y el ópt
 7. Sun SY, Wacker K, Baratz KH, Patel SV. Determining subclinical edema in Fuchs endothelial corneal dystrophy: revised classification using Scheimpflug tomography for preoperative assessment. *Ophthalmology*. 2019;126(2):195-204.
 8. American Academy of Ophthalmology. [Corneal Ectasia Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). Edición vigente.
 9. American Academy of Ophthalmology. [EyeWiki: Corneal Topography](https://eyewiki.org/Corneal_Topography).
-10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -111,7 +111,7 @@ El objetivo es **suprimir rápidamente cada brote** y **evitar nuevos brotes**, 
 | **Ciclosporina** | Eficaz en la uveítis | Tensión arterial y riñón; **evitar en el neuro-Behçet** |
 | **Interferón alfa** | Altas tasas de respuesta y remisiones mantenidas en series europeas | Síntomas gripales, depresión, alteraciones tiroideas |
 | **Infliximab** (anti-TNF intravenoso) | Rápido y muy eficaz en la panuveítis refractaria | Infecciones (tuberculosis), reacciones a la infusión |
-| **Adalimumab** (anti-TNF subcutáneo) | Autorizado para la uveítis no infecciosa intermedia, posterior y panuveítis (ensayos VISUAL); un estudio multicéntrico español de 177 pacientes con uveítis refractaria por Behçet mostró buena respuesta con infliximab y con adalimumab (Atienza-Mateo, *Arthritis Rheumatol*, 2019) | Infecciones, cribado previo de tuberculosis y hepatitis B |
+| **Adalimumab** (anti-TNF subcutáneo) | Autorizado para la uveítis no infecciosa intermedia, posterior y panuveítis (ensayos VISUAL); un estudio multicéntrico español de 177 pacientes con uveítis refractaria por Behçet mostró buena respuesta con infliximab y con adalimumab, con resultados algo mejores y mayor permanencia del tratamiento con adalimumab al año (Atienza-Mateo, *Arthritis Rheumatol*, 2019) | Infecciones, cribado previo de tuberculosis y hepatitis B |
 
 Puntos clave:
 
@@ -193,8 +193,8 @@ No se puede prevenir la enfermedad, pero sí **el daño ocular**: diagnóstico p
 7. Jaffe GJ, et al. Adalimumab in patients with active noninfectious uveitis (VISUAL I). *N Engl J Med*. 2016;375:932-43.
 8. Hatemi G, et al. Trial of apremilast for oral ulcers in Behçet's syndrome (RELIEF). *N Engl J Med*. 2019;381:1918-28.
 9. Jennette JC, et al. 2012 revised International Chapel Hill Consensus Conference nomenclature of vasculitides. *Arthritis Rheum*. 2013;65:1-11.
-10. Standardization of Uveitis Nomenclature (SUN) Working Group. Classification criteria for Behçet disease uveitis. *Am J Ophthalmol*. 2021;228.
-11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+10. Standardization of Uveitis Nomenclature (SUN) Working Group. Classification criteria for Behçet disease uveitis. *Am J Ophthalmol*. 2021;228:80-88.
+11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 12. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de adalimumab e infliximab](https://cima.aemps.es/). Consultado en diciembre de 2026.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

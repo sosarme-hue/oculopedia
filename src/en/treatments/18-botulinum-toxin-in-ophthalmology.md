@@ -158,7 +158,7 @@ Therapeutic botulinum toxin products are authorised by the European Medicines Ag
 5. American Academy of Ophthalmology. EyeWiki: [Botulinum toxin](https://eyewiki.org/) and [Benign essential blepharospasm](https://eyewiki.org/). Accessed December 2026.
 6. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: SmPCs of onabotulinumtoxinA, abobotulinumtoxinA and incobotulinumtoxinA](https://cima.aemps.es/).
 7. European Medicines Agency / U.S. Food and Drug Administration. Safety communications on distant spread of botulinum toxin (2009).
-8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, current edition.
+8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 9. American Academy of Ophthalmology. *Basic and Clinical Science Course*, section 6 (Pediatric Ophthalmology and Strabismus) and section 7 (Oculofacial Plastic and Orbital Surgery). Current edition.
 
 *Sources reviewed in December 2026.*

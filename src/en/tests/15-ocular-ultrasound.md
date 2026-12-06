@@ -133,7 +133,7 @@ Diagnostic ultrasound is **very safe**. The main risks are:
 ## Sources
 
 1. American Academy of Ophthalmology. *Basic and Clinical Science Course* (BCSC), Section 12 (Retina and Vitreous) and Section 4 (Ophthalmic Pathology and Intraocular Tumors). Current edition.
-2. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, current edition.
+2. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 3. Byrne SF, Green RL. *Ultrasound of the Eye and Orbit*. 2nd ed. St. Louis: Mosby; 2002.
 4. Pavlin CJ, Harasiewicz K, Sherar MD, Foster FS. Clinical use of ultrasound biomicroscopy. *Ophthalmology*. 1991;98(3):287-95.
 5. Collaborative Ocular Melanoma Study Group. Accuracy of diagnosis of choroidal melanomas in the Collaborative Ocular Melanoma Study. COMS report no. 1. *Arch Ophthalmol*. 1990;108(9):1268-73.

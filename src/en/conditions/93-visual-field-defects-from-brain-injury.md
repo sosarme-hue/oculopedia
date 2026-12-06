@@ -187,7 +187,7 @@ The best prevention is **stroke prevention**: control **blood pressure**, diabet
 6. Driver and Vehicle Licensing Agency. [Assessing fitness to drive: a guide for medical professionals](https://www.gov.uk/government/publications/assessing-fitness-to-drive-a-guide-for-medical-professionals).
 7. Royal College of Physicians. *National Clinical Guideline for Stroke for the UK and Ireland*. 2023 (vision section).
 8. American Academy of Ophthalmology. EyeWiki: [Homonymous Hemianopia](https://eyewiki.org/Homonymous_Hemianopia).
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020 (neuro-ophthalmology chapter).
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024 (neuro-ophthalmology chapter).
 10. Real Decreto 818/2009, Reglamento General de Conductores (Spanish General Driver Regulations), Annex IV. [BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481).
 
 *Sources reviewed in December 2026.*

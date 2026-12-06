@@ -177,10 +177,10 @@ There is no known way to prevent sarcoidosis, but its eye consequences can be li
 4. Arkema EV, et al. Sarcoidosis incidence and prevalence: a nationwide register-based assessment in Sweden. *Eur Respir J*. 2016;48:1690-9.
 5. Baughman RP, et al. ERS clinical practice guidelines on treatment of sarcoidosis. *Eur Respir J*. 2021;58:2004079.
 6. Dana MR, et al. Prognosticators for visual outcome in sarcoid uveitis. *Ophthalmology*. 1996;103:1846-53.
-7. Standardization of Uveitis Nomenclature (SUN) Working Group. Classification criteria for sarcoidosis-associated uveitis. *Am J Ophthalmol*. 2021;228.
+7. Standardization of Uveitis Nomenclature (SUN) Working Group. Classification criteria for sarcoidosis-associated uveitis. *Am J Ophthalmol*. 2021;228:220-30.
 8. Thorne JE, et al. Periocular triamcinolone vs. intravitreal triamcinolone vs. intravitreal dexamethasone implant for the treatment of uveitic macular edema (POINT). *Ophthalmology*. 2019;126:283-95.
 9. Rathinam SR, et al. Effect of corticosteroid-sparing treatment with mycophenolate mofetil vs methotrexate on inflammation in patients with uveitis (FAST). *JAMA*. 2019;322:936-45.
 10. Jaffe GJ, et al. Adalimumab in patients with active noninfectious uveitis (VISUAL I). *N Engl J Med*. 2016;375:932-43.
-11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed and updated in December 2026.*

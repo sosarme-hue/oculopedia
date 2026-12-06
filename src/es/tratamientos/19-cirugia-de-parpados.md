@@ -160,7 +160,7 @@ El **médico de familia** explora la posición del párpado y la pupila, pregunt
 ## Fuentes
 
 1. American Academy of Ophthalmology. *Basic and Clinical Science Course*, sección 7: Oculofacial Plastic and Orbital Surgery. Edición vigente.
-2. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, edición vigente (capítulo de párpados).
+2. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024 (capítulo de párpados).
 3. Hass AN, Penne RB, Stefanyszyn MA, Flanagan JC. Incidence of postblepharoplasty orbital hemorrhage and associated visual loss. *Ophthal Plast Reconstr Surg*. 2004;20(6):426-32.
 4. Anderson RL, Gordy DD. The tarsal strip procedure. *Arch Ophthalmol*. 1979;97(11):2192-6.
 5. Real Decreto 1030/2006, de 15 de septiembre, por el que se establece la cartera de servicios comunes del Sistema Nacional de Salud. *BOE*.

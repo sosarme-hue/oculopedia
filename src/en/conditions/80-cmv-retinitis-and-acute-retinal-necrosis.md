@@ -213,6 +213,6 @@ The GP plays a decisive role in **early suspicion** and **prevention**:
 11. UNAIDS. [Fact sheet: global HIV statistics](https://www.unaids.org/en/resources/fact-sheet).
 12. Ministerio de Sanidad (Spain). Epidemiological surveillance of HIV and AIDS in Spain: new HIV diagnoses information system. Annual update.
 13. American Academy of Ophthalmology. EyeWiki: Acute Retinal Necrosis; Cytomegalovirus Retinitis. Accessed December 2026.
-14. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+14. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed and updated in December 2026.*

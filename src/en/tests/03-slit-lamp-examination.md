@@ -142,5 +142,5 @@ After an anaesthetic drop, **do not rub your eye** for about 20-30 minutes, beca
 5. Bron AJ, Evans VE, Smith JA. Grading of corneal and conjunctival staining in the context of other dry eye tests. *Cornea*. 2003;22(7):640-650.
 6. Wolffsohn JS, Arita R, Chalmers R, et al. TFOS DEWS II Diagnostic Methodology report. *Ocul Surf*. 2017;15(3):539-574.
 7. American Academy of Ophthalmology. Comprehensive Adult Medical Eye Evaluation Preferred Practice Pattern (current edition). [AAO](https://www.aao.org/education/preferred-practice-pattern).
-8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 9. The College of Optometrists. Guidance for Professional Practice. [College of Optometrists](https://guidance.college-optometrists.org/).

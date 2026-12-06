@@ -150,6 +150,6 @@ Vitrectomy is part of the Spanish national health system's service portfolio and
 8. Royal College of Ophthalmologists. [Guidance on vitreoretinal surgery and gas tamponade](https://www.rcophth.ac.uk/). Current edition.
 9. Spanish Retina and Vitreous Society (SERV). [Clinical practice guidelines: retinal detachment and macular hole](https://serv.es/). Current editions.
 10. American Academy of Ophthalmology. EyeWiki: Pars plana vitrectomy. [eyewiki.org](https://eyewiki.org/).
-11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, current edition.
+11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed in December 2026. Some figures could not be rechecked online for this review.*

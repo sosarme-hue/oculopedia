@@ -187,7 +187,7 @@ La mejor prevención es la del **ictus**: controlar la **tensión arterial**, la
 6. Real Decreto 818/2009, Reglamento General de Conductores, anexo IV. [BOE](https://www.boe.es/buscar/act.php?id=BOE-A-2009-9481).
 7. Royal College of Physicians. *National Clinical Guideline for Stroke for the UK and Ireland*. 2023 (apartado de visión).
 8. American Academy of Ophthalmology. EyeWiki: [Homonymous Hemianopia](https://eyewiki.org/Homonymous_Hemianopia).
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020 (capítulo de neuroftalmología).
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024 (capítulo de neuroftalmología).
 10. Sociedad Española de Neurología. [Información sobre el ictus](https://www.sen.es/).
 
 *Fuentes revisadas en diciembre de 2026.*

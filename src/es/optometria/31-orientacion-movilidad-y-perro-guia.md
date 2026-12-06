@@ -136,7 +136,7 @@ A menudo es el médico o la enfermera de familia quien primero nota que la perso
 
 1. Organización Mundial de la Salud. [Informe mundial sobre la visión](https://www.who.int/publications/i/item/9789241516570). Ginebra: OMS; 2019.
 2. GBD 2019 Blindness and Vision Impairment Collaborators; Vision Loss Expert Group. Trends in prevalence of blindness and distance and near vision impairment over 30 years: an analysis for the Global Burden of Disease Study. *Lancet Glob Health*. 2021;9(2):e130-43.
-3. American Academy of Ophthalmology. [Vision Rehabilitation Preferred Practice Pattern](https://www.aao.org/preferred-practice-pattern) (edición vigente).
+3. American Academy of Ophthalmology. [Vision Rehabilitation Preferred Practice Pattern](https://www.aao.org/preferred-practice-pattern). Edición de 2022 (Jackson ML, Virgili G, Shepherd JD, et al.; publicada en *Ophthalmology*, 2023).
 4. Wiener WR, Welsh RL, Blasch BB, eds. *Foundations of Orientation and Mobility*. 3.ª ed. Nueva York: AFB Press; 2010.
 5. ONCE. [Servicios sociales para afiliados y Fundación ONCE del Perro Guía](https://www.once.es/).
 6. International Guide Dog Federation. Standards.

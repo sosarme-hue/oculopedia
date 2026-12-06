@@ -171,6 +171,6 @@ El pronóstico es **excelente**. El epitelio corneal se renueva en 24 a 72 horas
 6. Directiva 2006/25/CE del Parlamento Europeo y del Consejo sobre exposición de los trabajadores a radiaciones ópticas artificiales; Real Decreto 486/2010, de 23 de abril (BOE).
 7. Instituto Nacional de Seguridad y Salud en el Trabajo (INSST). Guía técnica para la evaluación y prevención de los riesgos relacionados con las radiaciones ópticas artificiales. Edición vigente.
 8. Willmann G. Ultraviolet keratitis: from the pathophysiological basis to prevention and clinical management. *High Alt Med Biol*. 2015;16:277-82.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

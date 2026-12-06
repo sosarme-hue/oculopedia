@@ -39,7 +39,7 @@ La clasificación clásica de Watson y Hayreh (*Br J Ophthalmol*, 1976) sigue en
 ## Cuánto afecta
 
 - **Incidencia.** En el estudio del norte de California, derivado del Northern California Epidemiology of Uveitis Study, la incidencia fue de **3,4 por 100.000 personas y año** y la prevalencia anual de **5,2 por 100.000**, mayor en mujeres y en personas de más edad (Honik, *Cornea*, 2013). Otros estudios poblacionales dan cifras del mismo orden (unos 4 por 100.000 personas y año).
-- **España.** Una de las mayores series publicadas procede de Barcelona: Sainz de la Maza y colaboradores describieron a varios centenares de pacientes con escleritis y epiescleritis atendidos en un centro de referencia (*Ophthalmology*, 2012). En esa cohorte, la escleritis anterior difusa fue el tipo más frecuente y una proporción importante de pacientes tenía una enfermedad sistémica asociada. No hay datos poblacionales de incidencia en España.
+- **España.** Una de las mayores series publicadas procede de Barcelona: Sainz de la Maza y colaboradores describieron a 500 pacientes con escleritis y 85 con epiescleritis atendidos en dos centros de referencia (*Ophthalmology*, 2012). En esa cohorte, la escleritis anterior difusa fue el tipo más frecuente, el **35,8 %** de los pacientes con escleritis tenía una enfermedad sistémica asociada (sobre todo enfermedades del tejido conectivo y vasculitis) y en cerca de cuatro de cada diez la escleritis precedió al diagnóstico sistémico; la forma necrosante fue la que más complicaciones y asociaciones sistémicas tuvo. No hay datos poblacionales de incidencia en España.
 - **Edad y sexo.** Es más frecuente en **mujeres** (alrededor de dos tercios) y entre los **40 y 60 años**; es rara en niños.
 - **Bilateralidad.** Afecta a **los dos ojos** en alrededor de un tercio a la mitad de los casos, a la vez o de forma sucesiva.
 
@@ -194,6 +194,6 @@ No se puede prevenir la escleritis en sí, pero sí reducir sus consecuencias:
 6. Okhravi N, et al. Scleritis. *Surv Ophthalmol*. 2005;50:351-63.
 7. American Academy of Ophthalmology. EyeWiki: Scleritis. Consultado en diciembre de 2026.
 8. College of Optometrists. [Clinical Management Guidelines: Scleritis](https://www.college-optometrists.org/clinical-guidance/clinical-management-guidelines). Consultado en diciembre de 2026.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

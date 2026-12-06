@@ -45,7 +45,7 @@ The **2022 international definitions** (Petzold and colleagues, *Lancet Neurolog
 - **Incidence.** Estimated at **1 to 5 cases per 100,000 people per year**, higher at latitudes far from the equator and in populations of European origin, in parallel with multiple sclerosis.
 - **Age and sex.** It predominantly affects **women** (three in four) aged **20 to 45**. In the ONTT, with 457 patients, 77% were women and the mean age was 32 (Beck, *NEJM*, 1992).
 - **Link with multiple sclerosis.** Optic neuritis is the **first manifestation** of multiple sclerosis in about one in five people and occurs at some point in half of those with the disease (see [multiple sclerosis and vision](../esclerosis-multiple-y-vision/)).
-- **Spain.** The Spanish Society of Neurology estimates that about **55,000 people** have multiple sclerosis in Spain, with around 2,000 new diagnoses a year. There is no national register of optic neuritis. In the **UK**, the MS Society estimates that more than 150,000 people live with MS.
+- **Spain.** The Spanish Society of Neurology estimates that about **55,000 people** have multiple sclerosis in Spain, with 2,000 to 2,500 new diagnoses a year according to its recent statements. There is no national register of optic neuritis. In the **UK**, the MS Society estimates that more than 150,000 people live with MS.
 - **Atypical forms.** **Neuromyelitis optica spectrum disorder** (NMOSD) and **MOG antibody-associated disease** (MOGAD) are rare (around 1-10 cases per 100,000 for NMOSD, more common in people of Asian and African origin), but account for a larger share of severe, bilateral or childhood neuritis.
 
 ## Causes and risk factors
@@ -201,6 +201,6 @@ There is no way to prevent a first episode, but the risk of further multiple scl
 7. Bennett JL, et al. Optic neuritis and autoimmune optic neuropathies: advances in diagnosis and treatment. *Lancet Neurol*. 2023;22:89-100.
 8. Sociedad Española de Neurología. [Multiple sclerosis: data for Spain](https://www.sen.es/). Accessed December 2026.
 9. American Academy of Ophthalmology. EyeWiki: Optic Neuritis. Accessed December 2026.
-10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed and updated in December 2026.*

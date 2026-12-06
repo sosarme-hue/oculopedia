@@ -159,6 +159,6 @@ En atención primaria no se hace biometría. El médico de familia participa **a
 8. Tideman JWL, Polling JR, Vingerling JR, et al. Axial length growth and the risk of developing myopia in European children. *Acta Ophthalmol*. 2018;96(3):301-309.
 9. Wolffsohn JS, Kollbaum PS, Berntsen DA, et al. IMI – Clinical myopia control trials and instrumentation report. *Invest Ophthalmol Vis Sci*. 2019;60(3):M132-M160.
 10. Royal College of Ophthalmologists. [Cataract surgery guidelines and commissioning guidance](https://www.rcophth.ac.uk/).
-11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -133,4 +133,4 @@ Angiography is a hospital test. GPs and practice nurses help explain why it has 
 6. Spaide RF, Fujimoto JG, Waheed NK, Sadda SR, Staurenghi G. Optical coherence tomography angiography. *Prog Retin Eye Res*. 2018;64:1-55.
 7. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA](https://cima.aemps.es/) (summaries of product characteristics for injectable fluorescein).
 8. American Academy of Ophthalmology. [EyeWiki: Fluorescein Angiography](https://eyewiki.org/).
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, current edition.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.

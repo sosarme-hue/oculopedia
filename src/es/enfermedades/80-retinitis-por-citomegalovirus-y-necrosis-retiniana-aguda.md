@@ -213,6 +213,6 @@ El médico de familia tiene un papel decisivo en la **sospecha precoz** y en la 
 11. ONUSIDA. [Hoja informativa: estadísticas mundiales sobre el VIH](https://www.unaids.org/es/resources/fact-sheet).
 12. Ministerio de Sanidad. Vigilancia epidemiológica del VIH y sida en España: Sistema de Información sobre Nuevos Diagnósticos de VIH. Actualización anual.
 13. American Academy of Ophthalmology. EyeWiki: Acute Retinal Necrosis; Cytomegalovirus Retinitis. Consultado en diciembre de 2026.
-14. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+14. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

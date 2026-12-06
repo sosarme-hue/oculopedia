@@ -170,6 +170,6 @@ The outlook depends on the **power**, the **duration** and above all on **whethe
 7. Laser Misuse (Vehicles) Act 2018 (United Kingdom).
 8. American Academy of Ophthalmology. EyeWiki: Laser pointer maculopathy / Laser-induced retinal injury. Accessed December 2026.
 9. Directive 2006/25/EC on artificial optical radiation; Control of Artificial Optical Radiation at Work Regulations 2010.
-10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed and updated in December 2026.*

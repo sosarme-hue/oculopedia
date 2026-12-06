@@ -153,6 +153,6 @@ En España la cirugía del glaucoma se realiza en los servicios de oftalmología
 9. European Glaucoma Society. [Terminology and Guidelines for Glaucoma, 6.ª ed.](https://www.eugs.org/eng/guidelines.asp) 2025.
 10. NICE. [Glaucoma: diagnosis and management (NG81)](https://www.nice.org.uk/guidance/ng81). 2017, actualizada en 2022.
 11. American Academy of Ophthalmology. [EyeWiki: Trabeculectomy](https://eyewiki.org/Trabeculectomy).
-12. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+12. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas en diciembre de 2026.*

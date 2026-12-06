@@ -183,6 +183,6 @@ En **niños** con parálisis congénita, la tortícolis mantenida puede producir
 6. American Academy of Ophthalmology. EyeWiki: Fourth Nerve Palsy (Trochlear Nerve Palsy). Consultado en diciembre de 2026.
 7. Wright KW, Strube YNJ. *Pediatric Ophthalmology and Strabismus*. 3.ª ed. Oxford University Press; 2012.
 8. Liu GT, Volpe NJ, Galetta SL. *Liu, Volpe, and Galetta's Neuro-Ophthalmology: Diagnosis and Management*. 3.ª ed. Elsevier; 2019.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

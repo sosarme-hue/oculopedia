@@ -140,6 +140,6 @@ A **brief sting** with some drops and slightly blurred vision for a few seconds 
 5. American Academy of Ophthalmology. [EyeSmart: How to put in eye drops](https://www.aao.org/eye-health).
 6. National Eye Institute. [Glaucoma medicines and eye drops](https://www.nei.nih.gov/).
 7. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: summaries of product characteristics and leaflets](https://cima.aemps.es/).
-8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach* (current edition). Elsevier.
+8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed in December 2026.*

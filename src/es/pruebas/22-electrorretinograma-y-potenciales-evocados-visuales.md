@@ -165,7 +165,7 @@ Son pruebas **seguras**. Pueden producir:
 6. Robson AG, Nilsson J, Li S, et al. ISCEV guide to visual electrodiagnostic procedures. *Doc Ophthalmol*. 2018;136(1):1-26.
 7. Halliday AM, McDonald WI, Mushin J. Delayed visual evoked response in optic neuritis. *Lancet*. 1972;1(7758):982-5.
 8. Marmor MF, Kellner U, Lai TY, Melles RB, Mieler WF; American Academy of Ophthalmology. Recommendations on screening for chloroquine and hydroxychloroquine retinopathy (2016 revision). *Ophthalmology*. 2016;123(6):1386-94.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, edición vigente.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 10. International Society for Clinical Electrophysiology of Vision (ISCEV). Normas y guías vigentes, publicadas en *Documenta Ophthalmologica*.
 
 *Fuentes revisadas en diciembre de 2026.*

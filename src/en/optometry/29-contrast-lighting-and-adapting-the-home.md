@@ -142,10 +142,10 @@ See also [low vision: functional assessment](../baja-vision-evaluacion-funcional
 3. Gillespie LD, Robertson MC, Gillespie WJ, et al. Interventions for preventing falls in older people living in the community. *Cochrane Database Syst Rev*. 2012;(9):CD007146.
 4. Haran MJ, Cameron ID, Ivers RQ, et al. Effect on falls of providing single lens distance vision glasses to multifocal glasses wearers: VISIBLE randomised controlled trial. *BMJ*. 2010;340:c2265.
 5. Pelli DG, Robson JG, Wilkins AJ. The design of a new letter chart for measuring contrast sensitivity. *Clin Vis Sci*. 1988;2(3):187-99.
-6. American Academy of Ophthalmology. [Vision Rehabilitation Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). Current edition.
+6. American Academy of Ophthalmology. [Vision Rehabilitation Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). 2022 edition (Jackson ML, Virgili G, Shepherd JD, et al.; published in *Ophthalmology*, 2023).
 7. van Nispen RM, Virgili G, Hoeben M, et al. Low vision rehabilitation for better quality of life in visually impaired adults. *Cochrane Database Syst Rev*. 2020;1:CD006543.
 8. EN 12464-1. Light and lighting. Lighting of work places. Part 1: Indoor work places. Current edition.
-9. Thomas Pocklington Trust. [Good housing design and lighting guidance for people with sight loss](https://www.pocklington.org.uk/). Current information.
+9. Thomas Pocklington Trust. [Lighting in and around the home: a guide to better lighting for people with sight loss](https://www.pocklington-trust.org.uk/). London: Thomas Pocklington Trust; 2018.
 10. Dickinson C. *Low Vision: Principles and Practice*. Oxford: Butterworth-Heinemann; 1998.
 11. ONCE. [Personal autonomy and adapting the environment](https://www.once.es/). Current information.
 

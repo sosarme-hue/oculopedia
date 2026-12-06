@@ -153,6 +153,6 @@ In Spain, glaucoma surgery is carried out in public ophthalmology departments, w
 9. European Glaucoma Society. [Terminology and Guidelines for Glaucoma, 6th ed.](https://www.eugs.org/eng/guidelines.asp) 2025.
 10. NICE. [Glaucoma: diagnosis and management (NG81)](https://www.nice.org.uk/guidance/ng81). 2017, updated 2022.
 11. American Academy of Ophthalmology. [EyeWiki: Trabeculectomy](https://eyewiki.org/Trabeculectomy).
-12. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+12. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed in December 2026.*

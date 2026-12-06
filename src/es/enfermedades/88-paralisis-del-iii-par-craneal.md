@@ -32,7 +32,7 @@ Cuando la parálisis es **completa**, el ojo queda **«hacia abajo y hacia fuera
 
 ## Cuánto afecta
 
-- **Incidencia**: en el condado de Olmsted (Minnesota, EE. UU.), el estudio poblacional de **Fang y colaboradores** (*JAMA Ophthalmology*, 2017) encontró una incidencia anual de unos **4 casos por 100.000 habitantes**, con un fuerte aumento a partir de los 60 años. En esa serie, alrededor del **40 %** de los casos fueron **microvasculares**, seguidos de traumatismos, tumores, complicaciones de neurocirugía y, en torno al **6 %**, **aneurismas**.
+- **Incidencia**: en el condado de Olmsted (Minnesota, EE. UU.), el estudio poblacional de **Fang y colaboradores** (*JAMA Ophthalmology*, 2017) encontró una incidencia anual de unos **4 casos por 100.000 habitantes**, con un fuerte aumento a partir de los 60 años. En esa serie, el **42 %** de los casos fueron **microvasculares**, seguidos de traumatismos (12 %), tumores (11 %), complicaciones de neurocirugía (10 %) y, en torno al **6 %**, **aneurismas**.
 - **España y Europa**: no hay datos poblacionales publicados de incidencia en España ni en el conjunto de Europa. Las cifras anteriores son las mejores disponibles y se suelen extrapolar.
 - **Niños**: es rara; en la infancia predominan las formas **congénitas** y **traumáticas**, y los aneurismas son excepcionales.
 
@@ -91,7 +91,7 @@ Factores que aumentan el riesgo de la forma microvascular: **diabetes**, **hiper
 - **Análisis**: glucemia y hemoglobina glicada, perfil lipídico, tensión arterial y, en mayores de 50 años, **VSG y PCR** para descartar arteritis de células gigantes; según el caso, serologías o estudio de anticuerpos de miastenia.
 - **Punción lumbar** si se sospecha meningitis, hemorragia subaracnoidea con imagen negativa o infiltración tumoral.
 
-Hoy la tendencia es **hacer imagen a casi todas las personas** con parálisis del III par aislada. El estudio prospectivo de **Tamhankar y colaboradores** (*Ophthalmology*, 2013) con parálisis aisladas de los pares III, IV y VI en mayores de 50 años encontró que alrededor de **1 de cada 6** tenía una causa distinta de la microvascular, a pesar de tener factores de riesgo vascular, y que la proporción era mayor en el III par.
+Hoy la tendencia es **hacer imagen a casi todas las personas** con parálisis del III par aislada. El estudio prospectivo de **Tamhankar y colaboradores** (*Ophthalmology*, 2013) con parálisis aisladas de los pares III, IV y VI en mayores de 50 años encontró que alrededor de **1 de cada 6** (16,5 %) tenía una causa distinta de la microvascular; incluso entre quienes solo tenían factores de riesgo vascular, 1 de cada 10 tenía otra causa, y la proporción era mayor en el III par.
 
 ### Diagnóstico diferencial
 
@@ -175,7 +175,7 @@ No se pueden prevenir los aneurismas congénitos ni todos los tumores, pero sí 
 ## Mitos y realidades
 
 - **«Si la pupila está bien, no puede ser un aneurisma.»** Falso: la regla de la pupila ayuda, pero hay aneurismas con pupila inicialmente normal, sobre todo en parálisis parciales. Por eso se hace imagen.
-- **«Si soy diabético, seguro que es por el azúcar.»** No necesariamente: alrededor de 1 de cada 6 parálisis aisladas en mayores de 50 años con factores de riesgo tiene otra causa.
+- **«Si soy diabético, seguro que es por el azúcar.»** No necesariamente: alrededor de 1 de cada 6 parálisis aisladas en mayores de 50 años tiene otra causa, y 1 de cada 10 incluso cuando la persona tiene factores de riesgo vascular.
 - **«El dolor indica algo grave y su ausencia tranquiliza.»** Falso: las formas microvasculares también duelen, y la ausencia de dolor no descarta compresión.
 - **«Si no veo doble, no es importante.»** Falso: una ptosis completa puede tapar el ojo y ocultar la diplopía.
 
@@ -198,6 +198,6 @@ No se pueden prevenir los aneurismas congénitos ni todos los tumores, pero sí 
 6. American Academy of Ophthalmology. *Basic and Clinical Science Course, Section 5: Neuro-Ophthalmology*. Edición vigente. San Francisco: AAO.
 7. American Academy of Ophthalmology. EyeWiki: Third Nerve Palsy (Oculomotor Nerve Palsy). Consultado en diciembre de 2026.
 8. Liu GT, Volpe NJ, Galetta SL. *Liu, Volpe, and Galetta's Neuro-Ophthalmology: Diagnosis and Management*. 3.ª ed. Elsevier; 2019.
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9.ª ed. Elsevier; 2020.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas y actualizadas en diciembre de 2026.*

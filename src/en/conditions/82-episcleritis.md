@@ -32,7 +32,7 @@ In **episcleritis** this layer becomes inflamed and its **superficial vessels** 
 ## How common it is
 
 - **Incidence.** In the Northern California study, derived from the Northern California Epidemiology of Uveitis Study, incidence was **41.0 cases per 100,000 person-years** and annual prevalence **52.6 per 100,000**, about ten times that of scleritis (Honik, *Cornea*, 2013). A cohort study in Hawaii reported an incidence of **21.7 per 100,000 person-years**. The true figure is probably higher: many mild cases clear up without a consultation.
-- **Spain.** In the Barcelona series of Sainz de la Maza and colleagues (*Ophthalmology*, 2012), which included patients with scleritis and episcleritis seen at a referral centre, episcleritis was mostly **simple**, frequently **recurrent** and associated with systemic disease in a minority. There are no population data for Spain or the UK.
+- **Spain.** In the Barcelona series of Sainz de la Maza and colleagues (*Ophthalmology*, 2012), which included 500 patients with scleritis and 85 with episcleritis seen at two referral centres, episcleritis was mostly **simple**, frequently **recurrent** and associated with systemic disease in a minority (27.1%). There are no population data for Spain or the UK.
 - **Age and sex.** It is more common in **women** and in **young and middle-aged adults**; it is rare in children.
 - **Recurrences.** Many people have several episodes over the years, in the same eye or alternating.
 
@@ -176,6 +176,6 @@ In the UK, many areas have **minor eye conditions services** run by community op
 5. College of Optometrists. [Clinical Management Guidelines: Episcleritis](https://www.college-optometrists.org/clinical-guidance/clinical-management-guidelines). Accessed December 2026.
 6. American Academy of Ophthalmology. EyeWiki: Episcleritis. Accessed December 2026.
 7. National Institute for Health and Care Excellence (NICE). [Clinical Knowledge Summaries: Red eye](https://cks.nice.org.uk/topics/red-eye/). Accessed December 2026.
-8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 9th ed. Elsevier; 2020.
+8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed and updated in December 2026.*
