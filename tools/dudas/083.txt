@@ -1,0 +1,53 @@
+Encargo 083. Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web porque el cupo compartido ya estaba agotado desde la primera consulta. Todo lo que sigue está citado de memoria. Algunos datos coinciden con lo ya publicado en otras fichas de Oculopedia: el rechazo de la EMA al pegcetacoplán en junio de 2024, confirmado en el reexamen de septiembre de 2024, y la retirada de la solicitud del avacincaptad en octubre de 2024 (ficha enfermedades/atrofia-geografica); la autorización del teprotumumab por la Comisión Europea en junio de 2025 (ficha enfermedades/orbitopatia-tiroidea); y las fechas de voretigén, BRILLIANCE y la retirada de lenadogén nolparvovec ante la EMA en 2023 (ficha tratamientos/terapia-genica-ocular). Los reutilicé tal como aparecen en esas fichas, pero tampoco los he comprobado en línea.
+
+GENERAL
+- Recuento: check.py da entre 1.724 y 2.156 palabras. Sin las fuentes ni la cabecera, la prosa queda entre unas 1.530 y 1.850 palabras. La ficha 02 (unas 1.850 en ES) supera algo el máximo de la guía para novedades (1.600). Las demás quedan cerca de ese máximo.
+- Situación en el Reino Unido (fichas EN): MHRA, NICE y NHS se describen en términos generales, salvo NICE HST11 (2019) para voretigén y NG82 para la DMAE.
+
+02 PEGCETACOPLÁN Y AVACINCAPTAD PEGOL
+- OAKS y DERBY: las cifras a 12 meses (21 %/16 % en OAKS; 12 %/11 % en DERBY) y a 24 meses (22 %/18 % y 19 %/16 %) son de memoria. La paginación del Lancet 2023 (402:1434-48) también.
+- La conversión a forma neovascular («en torno al 12 % con la pauta mensual frente al 3 % con la simulada a 24 meses») es una cifra aproximada.
+- FILLY (29 %, Ophthalmology 2020;127:186-95), GATHER1 (27 %, Ophthalmology 2021;128:576-86) y GATHER2 (14 % en raíz cuadrada y 18 % observado, Lancet 2023;402:1449-58): cifras y paginación de memoria.
+- No di la fecha exacta de la FDA para el avacincaptad (recuerdo el 4 de agosto de 2023), ni la ampliación posterior de la ficha estadounidense que quitó el límite de 12 meses (creo que en 2025).
+- Vasculitis retiniana oclusiva con pegcetacoplán (comunicaciones de la ASRS en 2023): descrita sin cifras.
+- Análisis exploratorio de GATHER2 sobre la pérdida persistente de 15 letras: lo cito de forma cualitativa.
+- Unos «5 millones» de personas con atrofia geográfica en el mundo, y un crecimiento de 1,5-2 mm² al año: estimaciones habituales en las revisiones, sin una cita concreta.
+- Fotobiomodulación autorizada en EE. UU. para la DMAE seca (2024; recuerdo noviembre de 2024, Valeda): no comprobado.
+- ANX007, inhibidores de los factores D y B, y la terapia génica del complemento interrumpida: los describo de forma genérica.
+- Fleckenstein, Schmitz-Valckenberg y Chakravarthy, JAMA 2024;331:147-57: paginación de memoria.
+- Ficha EN: que no estén disponibles en el NHS es una afirmación general. No comprobé la decisión de la MHRA.
+
+03 BIOSIMILARES ANTI-VEGF
+- Fechas: Byooviz en la UE (agosto de 2021) y la FDA (septiembre de 2021); Yesafili en la UE (septiembre de 2023); Yesafili y Opuviz en la FDA como intercambiables (mayo de 2024); Lytenava (bevacizumab gamma) en la UE (mayo de 2024). Todas de memoria.
+- La lista de marcas (Ranivisio, Ximluci, Cimerli, Ahzantive, Afqlir, Pavblu) y la de los programas de aflibercept (SB15, MYL-1701P, ABP 938, FYB203, SOK583) son de memoria. No comprobé cuáles están autorizados hoy en la UE.
+- Woo SJ et al., JAMA Ophthalmol 2021;139:68-76 (SB11, unas 700 personas): de memoria.
+- Holz FG et al., COLUMBUS-AMD, Ophthalmology 2022;129:54-63 (unas 480 personas): ni la referencia ni la paginación están comprobadas.
+- Los márgenes de equivalencia («±3-4 letras») son orientativos.
+- Declaración EMA/HMA sobre intercambiabilidad (2022): fecha de memoria (recuerdo septiembre de 2022).
+- No di cifras de ahorro, ni en España ni en el NHS. La compra nacional de NHS England se describe de forma genérica.
+- Situación de financiación en España: genérica (concursos hospitalarios). No comprobé BIFIMED.
+
+04 VORETIGÉN NEPARVOVEC Y TERAPIAS GÉNICAS DE RETINA
+- Ensayo de fase 3 (Russell, Lancet 2017;390:849-60): 31 participantes, 1,8 frente a 0,2 niveles de luz, y unos 2/3 que superaron el MLMT a 1 lux. Coincide con la ficha de terapia génica, pero es de memoria.
+- Maguire AM et al., Ophthalmology 2019;126:1273-85 (durabilidad) y efecto mantenido más de 7 años en la fase 1: de memoria.
+- Ensayos de 2008 en NEJM (Maguire 358:2240-8; Bainbridge 358:2231-9) y Acland, Nat Genet 2001;28:92-5: paginación de memoria.
+- BRILLIANCE (Pierce EA et al., NEJM 2024;390:1972-84): paginación de memoria.
+- Precio en EE. UU. («unos 850.000 dólares» por los dos ojos, 2018): de memoria.
+- Registro PERCEIVE y atrofia coriorretiniana: lo describo sin cifras ni cita bibliográfica.
+- Fracasos en fase 3: STAR en coroideremia (2021); un ensayo en RPGR (XIRIUS, 2021); sepofarsén (2022). Los resultados más recientes de otros programas en RPGR (recuerdo un fallo de LUMEOS en 2025) y los ensayos de fase 3 de terapia génica anti-VEGF (ABBV-RGX-314, 4D-150, ixo-vec) los describo sin nombres ni fechas.
+- España: la existencia y las condiciones de financiación en BIFIMED, sin comprobar. Ficha EN: NICE HST11 (2019), de memoria.
+- Documento de la AAO sobre el estudio genético en las distrofias de retina: título aproximado, sin año.
+
+05 TEPROTUMUMAB EN ORBITOPATÍA TIROIDEA
+- Fase 2 (Smith, NEJM 2017;376:1748-61; 69 % frente a 20 %) y OPTIC (Douglas, NEJM 2020;382:341-52; 83 % frente a 10 %, −2,8 frente a −0,5 mm, diplopía 68 % frente a 29 %): cifras de memoria.
+- OPTIC-X (Ophthalmology 2022;129:438-49): paginación y autores de memoria.
+- Ensayo de fase 4 en enfermedad crónica o poco activa: cito el año (2023-2024) sin revista ni cifras. Recuerdo −2,41 frente a −0,92 mm.
+- OPTIC-J: sin cita ni cifras.
+- FDA: aprobación el 21 de enero de 2020 y cambio de ficha en 2023 (ampliación con independencia de la actividad, que recuerdo en abril de 2023, y refuerzo de la advertencia auditiva): de memoria.
+- Comisión Europea: «2025» (la ficha de orbitopatía dice junio de 2025). No comprobé la indicación exacta en la UE.
+- Hipoacusia: alrededor del 10 % en OPTIC, y «bastante más» en series reales con audiometría (no di cifras). La proporción de recaídas («un tercio o más» en algunas series) es aproximada.
+- Pérez-Moreiras JV et al., Am J Ophthalmol 2018;195:181-90 (tocilizumab): de memoria.
+- Posición del consenso ATA/ETA 2022 (teprotumumab como alternativa de primera línea si predominan la proptosis o la diplopía): resumen de memoria.
+- Anti-IGF-1R de nueva generación (veligrotug y otros, fase 3 positivos en 2024-2025), linsitinib, inhibidores de FcRn y anti-IL-6R subcutáneos: los describo sin nombres comerciales ni fechas exactas.
+- España (IPT o financiación) y Reino Unido (evaluación NICE): no comprobados. Los describo de forma condicional.

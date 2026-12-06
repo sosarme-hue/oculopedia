@@ -1,0 +1,53 @@
+Encargo 086. Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web: el cupo compartido ya estaba agotado en la primera consulta. Todo lo que sigue está citado de memoria y conviene comprobarlo.
+
+GENERAL (las cuatro fichas)
+- Recuento de check.py: entre 1.830 y 2.121 palabras. Sin las fuentes ni las rutas de los enlaces, la prosa queda entre 1.520 y 1.845. La novedad 14 ES (unas 1.640) supera un poco el máximo de la guía (1.600). Las de historia quedan dentro del rango de 1.200 a 1.900.
+- Paginación y años de los libros de historia: Hirschberg (trad. Blodi, Wayenborgh, vol. 1 en 1982 y vol. 2 en 1985), Albert y Edwards (1996), Nunn (1996), Jackson (1988), Lindberg (1976), Pormann y Savage-Smith (2007), Savage-Smith en Rashed (1996), Sabra (Warburg, 1989) e Ilardi (2007). Los cito de memoria.
+- Leffler CT et al., Ann Transl Med 2020;8:1551 (historia de la cirugía de catarata): existencia y datos bibliográficos de memoria.
+
+14 LENTES EDOF Y AJUSTABLES POR LUZ
+- Fechas FDA: Symfony en julio de 2016, Vivity en febrero de 2020 y Light Adjustable Lens el 22 de noviembre de 2017. No comprobadas. Tampoco comprobé el año de aprobación de LAL+ (no lo doy).
+- Ensayo pivotal de la LAL: unos 600 pacientes, aleatorizado frente a una monofocal, y «aproximadamente el doble» de ojos con 20/20 sin corrección. Recuerdo un 92 % de ojos dentro de ±0,50 D, pero no lo puse. Cito el expediente de la FDA sin el número de PMA (recuerdo P160055).
+- Disponibilidad de la LAL en Europa y en España («muy limitada», «uso excepcional»), marcado CE y uso previo fuera de EE. UU.: no comprobado.
+- ANSI Z80.35-2018 y el criterio de ≥0,5 D de profundidad de foco adicional: de memoria.
+- IC-8 (AcuFocus) como lente de pequeña apertura: la cito sin fecha (recuerdo una aprobación de la FDA en 2022). Tecnis Eyhance la cito sin fecha.
+- Referencias de memoria: Cochener (Concerto), JCRS 2016;42:1268-75; Kohnen y Suryakumar, JCRS 2020;46:298-304; Rampat y Gatinel, Ophthalmology 2021;128:e164-e185; Bala et al., JCRS 2022;48:136-43; AAO Cataract PPP, Ophthalmology 2022;129:P1-P126.
+- Que NICE NG77 (2017) desaconseje las lentes multifocales en el NHS: de memoria. También es de memoria que en el SNS no se cubran de rutina las EDOF y multifocales (coincide con la ficha de lentes intraoculares).
+- Contraindicaciones de la LAL (fármacos fotosensibilizantes, enfermedad macular, necesidad de buena midriasis) y efectos (eritropsia): descritos de forma general.
+
+01 LA OFTALMOLOGÍA EN LA ANTIGÜEDAD
+- Código de Hammurabi (leyes 215-220): honorarios de 10 siclos, amputación de la mano y la interpretación actual (absceso o lesión del párpado o la sien, no catarata). De memoria.
+- Papiro Ebers: «una sección dedicada a los ojos» y el hígado para la ceguera nocturna. Correcto según lo que recuerdo; no doy el número de recetas.
+- Tapsoba et al., Anal Chem 2010;82:457-60 (kohl y óxido nítrico): de memoria.
+- Herodoto (libro II) sobre médicos especializados en Egipto, y títulos traducidos como «médico de los ojos»: de memoria.
+- Súsruta: «unas 76 enfermedades de los ojos» y la datación discutida. De memoria.
+- Herófilo y la retina como «red», y la etimología de «retina» a través del árabe y el latín: es la versión habitual, no comprobada.
+- Sellos de oculistas romanos: «varios centenares» (recuerdo más de 300), sobre todo en la Galia, Germania y Britania.
+- Celso, De Medicina (libros VI y VII), detalles de la técnica del abatimiento: de memoria.
+- Nerón y la esmeralda (Plinio, Historia natural, libro XXXVII): de memoria. La interpretación como filtro y no como lente correctora es la más aceptada, según recuerdo.
+- Etimologías (pupila, «muñequita»; córnea; iris): las habituales.
+
+02 OFTALMOLOGÍA ÁRABE MEDIEVAL
+- Fechas: Hunayn (809-873) y al-Kindi (c. 801-873). En el título de la edición de Meyerhof aparece «809-877»: hay que comprobar cuál es la fecha de la muerte. Meyerhof, El Cairo, 1928.
+- Que el esquema del ojo de los Diez tratados esté en una copia posterior (siglo XII, según recuerdo) y sea «uno de los más antiguos».
+- Al-Razi y la primera descripción de la reacción pupilar a la luz: atribución habitual, no comprobada.
+- Ali ibn Isa: unas 130 enfermedades; Ammar al-Mawsili y la aguja hueca de aspiración: de memoria.
+- Fechas de Alhacén (c. 965-c. 1040) y del Kitab al-Manazir (c. 1011-1021), y la traducción latina De aspectibus a finales del siglo XII o comienzos del XIII.
+- Abulcasis, «más de un centenar» de instrumentos dibujados: de memoria (algunas fuentes hablan de unos 200).
+- Al-Ghafiqi y Al-Murshid fi l-kuhl (siglo XII); Khalifa ibn Abi al-Mahasin (Al-Kafi, c. 1256); Salah al-Din (Nur al-uyun, 1296). De memoria.
+- Averroes y la retina como órgano sensible: lo presento como «se le atribuye».
+- Hospital al-Mansuri de El Cairo (1284) con sección de oftalmología, y los manuales de hisba que exigían conocer los tratados de Hunayn: de memoria.
+- Constantino el Africano y sus traducciones de textos oftalmológicos árabes: lo digo de forma general.
+- Etimología de «catarata» a partir de nuzul al-ma: es la versión habitual.
+
+03 LA INVENCIÓN DE LAS GAFAS
+- Sermón de Giordano da Pisa: lo fecho en febrero de 1306 (algunas fuentes dicen 1305) y la cita está parafraseada.
+- Capitolare dei cristalleri de Venecia (1300-1301) y «roidi da ogli»: de memoria.
+- Tommaso da Modena, Treviso, 1352: de memoria. Gafas de Wienhausen de los siglos XIV-XV: de memoria.
+- Encargo de los Sforza en 1462 (gafas de lejos y de cerca): de memoria.
+- Retrato de León X por Rafael (1517-1518) con una lente cóncava: interpretación habitual.
+- Daza de Valdés: fechas de vida (1591-1634), editor (Diego Pérez) y el método con granos de mostaza. De memoria.
+- Edward Scarlett (hacia 1727-1730), carta de Franklin (1784; recuerdo que iba dirigida a George Whatley), Airy (1825), Young (1801), Monoyer (1872), gremio de Londres (1629) y Maitenaz/Varilux (1959): de memoria.
+- Rosen E., J Hist Med Allied Sci 1956;11:13-46 y 183-218, y Letocha CE, Surv Ophthalmol 1986;31:185-8: datos bibliográficos de memoria.
+- OMS, Informe mundial sobre la visión 2019: 826 millones (presbicia no corregida) y unos 124 millones (123,7 millones, errores de refracción de lejos no corregidos). Meta de la Asamblea Mundial de la Salud de 2021 para 2030: +40 puntos porcentuales en la cobertura eficaz de los errores de refracción. Coincide con lo que recuerdo; no lo he comprobado.

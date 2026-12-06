@@ -1,0 +1,37 @@
+Lote 082 — datos no verificados (cupo de búsquedas web agotado: las 4 fichas se escribieron SIN búsqueda web; todo procede de conocimiento previo y conviene contrastarlo)
+
+guias/10 oftalmologia-en-atencion-primaria-criterios-de-derivacion
+- No se ha podido comprobar si existe un documento estatal vigente de semFYC/SEMERGEN/SEO sobre criterios de derivación oftalmológica (se cita de forma genérica, sin título ni año).
+- Títulos exactos y ediciones vigentes de los AAO PPP citados, de las NICE CKS («Red eye», «Eye – sudden loss of vision») y de los documentos del RCOphth sobre estándares de urgencias.
+- Plazos británicos (mismo día / 24 h / una semana) y servicios locales (MECS en Inglaterra, revisión gratuita en Escocia): orientativos.
+- Kanski: citada la 9.ª ed. (Salmon, 2020); comprobar si hay edición posterior.
+
+guias/11 cribado-de-retinopatia-diabetica-en-espana
+- Prevalencia de diabetes 13,8 % (di@bet.es 2012): comprobar si hay actualización publicada (di@bet.es 2) con cifra más reciente.
+- Nombre, año de inicio y vigencia de los programas autonómicos (Retisalud en Canarias, programa andaluz, programas catalanes); no se han citado cifras de cobertura por falta de datos verificados.
+- Edición vigente de la guía SERV sobre complicaciones oculares de la diabetes (título y año no confirmados).
+- Intervalos: cada 2 años en tipo 2 de bajo riesgo; primer cribado a los 5 años en tipo 1; embarazo cada trimestre y un año posparto (ADA 2025). Confirmar con la guía SERV y el programa de cada comunidad.
+- Sensibilidad 80-90 % e imágenes no valorables 5-10 %: rangos aproximados de la literatura, sin referencia concreta.
+- NHS DESP: ampliación a 2 años en bajo riesgo «desde 2023-2024» (fecha exacta de implantación no confirmada).
+- Uso o evaluación de sistemas de IA en servicios de salud españoles: afirmación genérica, no verificada caso por caso.
+- Liew et al., BMJ Open 2014;4:e004015: confirmar el número de artículo.
+
+guias/12 agudeza-visual-minima-para-conducir-en-espana
+- Valores del anexo IV del RD 818/2009 (redacción consolidada tras la Directiva 2009/113/CE): grupo 1 AV binocular ≥0,5; monocular ≥0,6 con 6 meses de adaptación; grupo 2 ≥0,8 / ≥0,1 y límite de ±8 D con gafas; campos 120°/50°/20° y 160°/70°/30°. Comprobar contra la versión consolidada del BOE (posibles modificaciones posteriores, p. ej. RD 1055/2015 u otras).
+- Criterios de diplopía, visión nocturna/deslumbramiento y cirugía refractiva: descritos de forma genérica; no se han verificado los periodos de espera concretos.
+- Vigencia de permisos (10/5 años y 5/3 años, corte a los 65): confirmar.
+- Códigos comunitarios 01.01, 01.02, 01.06: confirmar.
+- Nueva directiva europea de permisos de conducción (aprobada en 2025): no se menciona por no poder confirmar número, fecha ni cambios en los requisitos visuales; conviene añadirla si se confirma.
+- Afirmación de que en España no existe obligación del conductor de notificar a la DGT (a diferencia del Reino Unido): no verificada; revisar.
+- DVLA: 20 m, 6/12, 120°, Esterman; grupo 2 6/7,5 y 6/60: confirmar con la edición vigente de «Assessing fitness to drive».
+
+novedades/01 faricimab-y-anti-vegf-de-accion-prolongada
+- Fechas de aprobación: faricimab FDA enero 2022 y CE septiembre 2022; aflibercept 8 mg FDA agosto 2023 y UE «comienzos de 2024». Confirmar mes exacto de la UE y fecha de aprobación en oclusión venosa.
+- Financiación en España de faricimab y aflibercept 8 mg: no confirmada (se remite a CIMA/BIFIMED); comprobar si hay IPT publicado.
+- Porcentajes: ~45 % a 16 semanas y ~80 % ≥12 semanas (TENAYA/LUCERNE); >50 % a 16 semanas (YOSEMITE/RHINE); ~79 % a 16 semanas (PULSAR); inflamación intraocular ~2 %. Verificar con los artículos.
+- BALATON/COMINO: referencia (Ophthalmology 2024;131:950-960) y nº de pacientes («más de 1.200») sin verificar.
+- Datos a 2-3 años de aflibercept 8 mg (intervalos de 20-24 semanas): no verificados.
+- Situación a diciembre de 2026 de EYP-1901 (vorolanib), OTX-TKI (axitinib), ABBV-RGX-314, 4D-150 e ixo-vec: no se pudo comprobar si ya hay resultados de fase 3 publicados o solicitudes de autorización; redactado de forma prudente («ensayos en marcha»).
+- Susvimo: retirada 2022 y vuelta al mercado en EE. UU. en 2024; no se ha comprobado su situación en la UE.
+- NICE TA800 (DMAE) y TA799 (EMD) para faricimab, 2022: confirmar números.
+- Vasculitis retiniana poscomercialización con faricimab: casos raros comunicados; no se cita frecuencia.

@@ -1,0 +1,54 @@
+Encargo 078. Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web: el cupo compartido ya estaba agotado en la primera consulta. Todo lo que sigue está citado de memoria. Algunos datos coinciden con citas ya publicadas en otras fichas de Oculopedia: EMA y pegcetacoplán/avacincaptad, OAKS/DERBY, GATHER1/2 y Chroma/Spectri (ficha de atrofia geográfica); MEAD, GENEVA, FAME, POINT y MUST (fichas de retina y uveítis); LAMP, CHAMP, Cochrane 2023 de Lawrenson e IMI (miopía infantil); EGS 6.ª ed. 2025, NG81 y PPP de glaucoma. Los reutilicé tal como aparecen allí, pero tampoco los he comprobado en línea.
+
+GENERAL (las cuatro fichas, ES y EN)
+- check.py da entre 2.178 y 2.635 palabras. Sin las fuentes ni las rutas de los enlaces, la prosa queda aproximadamente entre 1.950 y 2.350 palabras, en línea con las fichas 01-15 de fármacos. La 16 y la 17 en castellano superan algo el máximo de la guía (2.000).
+- Enlaces internos: entre 14 y 18 por ficha (recorté los duplicados).
+- Kanski 10.ª ed. (2024): tomada de otras fichas del proyecto, sin comprobar.
+- Ninguna dosis individual. Las concentraciones y frecuencias que doy son las genéricas de los productos y los ensayos.
+
+16 INHIBIDORES DEL COMPLEMENTO
+- Reducciones a 24 meses en OAKS (22 % y 18 %) y DERBY (19 % y 16 %) y que DERBY no fuera significativo a 12 meses: de memoria.
+- Tasas de conversión a DMAE neovascular (6-12 % frente a 3 % en OAKS/DERBY; 7 % frente a 4 % en GATHER2): aproximadas, de memoria.
+- GATHER1 «27 %» y GATHER2 «14-18 %» según el método; número de pacientes (unos 1.250 y unos 450): aproximados.
+- Extensión GALE a 3 años: descrita de forma cualitativa.
+- Crecimiento medio de la atrofia de 1,5-2 mm²/año: cifra de libro de texto, sin estudio concreto.
+- Vasculitis retiniana oclusiva tras pegcetacoplán (comunicaciones de la ASRS en 2023) y advertencia en la ficha de la FDA: de memoria; la fuente 11 está citada de forma genérica, sin título exacto.
+- Señal de neuropatía óptica isquémica: la menciono como «no confirmada», sin cita concreta.
+- Fechas FDA (febrero y agosto de 2023), denegación EMA en 2024 tras reexamen y retirada de Izelvay en 2024: coinciden con la ficha de atrofia geográfica, pero no las he comprobado.
+- Autorización del pegcetacoplán en Australia: de memoria. Reino Unido: escribo solo que no se ofrece de forma rutinaria en el NHS. No comprobé la evaluación de NICE ni la situación de la MHRA.
+- Fleckenstein M, et al. JAMA 2024;331:147-57 y Klein RJ, et al. Science 2005;308:385-9: datos bibliográficos de memoria.
+- Uso subcutáneo del pegcetacoplán en la hemoglobinuria paroxística nocturna: sin nombre comercial a propósito.
+
+17 IMPLANTES INTRAVÍTREOS DE CORTICOIDE
+- MEAD: 22 % frente a 12 % con ganancia de 15 letras o más; 4-5 inyecciones en 3 años; catarata en unos dos tercios; un tercio con hipotensores; menos del 1 % con cirugía de glaucoma. Todo aproximado y de memoria.
+- FAME: ganancia de 15 letras o más en el 28 % frente al 16 % a 2 años; diferencia de unos 20 puntos en el edema crónico a 3 años; catarata en más del 80 %; PIO tratada en el 35-40 %; cirugía de glaucoma en torno al 5 %. Aproximado.
+- GENEVA: pico del 29 % frente al 11 % a los 60 días. HURON: 47 % frente al 12 % de vítreo sin turbidez a 8 semanas. De memoria.
+- Liberación de 0,2 µg/día de Iluvien, unos 36 meses; Yutiq 0,18 mg; Retisert 0,59 mg, unos 30 meses: de memoria.
+- Ozurdex autorizado en la UE desde 2010: de memoria.
+- Que Ozurdex esté financiado por el SNS: lo afirmo. Que Iluvien se pueda usar en hospitales españoles: lo describo como «disponibilidad variable», sin comprobar la financiación.
+- Indicación europea de Iluvien en uveítis recurrente y contraindicación en glaucoma preexistente: de memoria.
+- Ficha EN: restricción de NICE para el implante de fluocinolona en EMD (pseudofáquicos con edema crónico refractario, TA301) y la afirmación general de que ambos implantes están disponibles en el NHS según NICE. No comprobé los números de las evaluaciones (no los cito en el texto).
+- Paginación de HURON (Arch Ophthalmol 2011;129:545-53), POINT (Ophthalmology 2019;126:283-95), MUST (JAMA 2017;317:1993-2005), Protocolo U (JAMA Ophthalmol 2018;136:29-38), FAME 2011 (118:626-35) y 2012 (119:2125-32), y guía EURETINA de OVR (Ophthalmologica 2019;242:123-62): de memoria.
+
+18 ATROPINA EN BAJA DOSIS
+- ATOM1 (77 %), número de niños en ATOM1/2, LAMP2 (28 % frente a 53 %, 474 niños), CHAMP (28,5 % frente a 17,5 %, 576 niños), PEDIG MTS1 (187 niños, sin diferencias) y WA-ATOM (153 niños): de memoria. Paginación de PEDIG (JAMA Ophthalmol 2023;141:756-65) y WA-ATOM (Clin Exp Ophthalmol 2022;50:1001-12) sin comprobar.
+- LAMP fases 2 y 3 (2020 y 2022): citadas sin revista ni referencia bibliográfica en las fuentes.
+- Holden 2016: 23 % en 2000, casi 50 % en 2050, unos 1.000 millones con miopía alta. «Alrededor de la mitad de los adultos jóvenes europeos» es una cifra general (estudio E3), sin cita.
+- Eficacia de 50-60 % de las gafas de desenfoque y de MiSight: cifras redondeadas.
+- Medicamento industrial de atropina al 0,01 % autorizado en la UE: no lo nombro (creo que es Ryjunea, de Santen, autorizado en 2024). No comprobé si se comercializa en España ni su precio.
+- Ficha EN: situación en el Reino Unido (sobre todo privada o en clínicas especializadas, a menudo sin licencia o importada) y College of Optometrists CMG Myopia: afirmaciones generales, sin comprobar.
+- Mecanismo (estudios en pollos, engrosamiento coroideo): descrito de forma general.
+- Bullimore y Brennan, Optom Vis Sci 2019;96:463-5: de memoria.
+
+19 PILOCARPINA
+- Aislamiento en 1875 y uso antiglaucomatoso «pocos años después» por oftalmólogos alemanes: de memoria, sin nombres.
+- Fechas de comercialización: timolol 1978, inhibidores tópicos de la anhidrasa carbónica 1995 y análogos de prostaglandinas desde 1996. Aproximadas.
+- Descenso de la PIO del 15-25 %, inicio a los 15-30 minutos y duración de 4-8 horas: de libro de texto.
+- GEMINI 1: 31 % frente a 8 % y aprobación de la FDA en octubre de 2021 (Vuity, que no nombro). Paginación de JAMA Ophthalmol 2022;140:363-71 de memoria. Otras aprobaciones posteriores en EE. UU. (pilocarpina al 0,4 %, aceclidina): mencionadas sin fechas.
+- Que en España no se comercialice ningún colirio de pilocarpina para la presbicia a diciembre de 2026: no comprobado (lo escribo como «no nos consta»). Tampoco comprobé qué presentaciones de pilocarpina en colirio y en comprimidos hay hoy en CIMA.
+- Que la pilocarpina siga en la Lista de Medicamentos Esenciales de la OMS: de memoria.
+- Thompson y Pilley, Surv Ophthalmol 1976;21:45-8 (diagrama de anisocorias): de memoria.
+- EAGLE (Lancet 2016;388:1389-97): de memoria.
+- Gedde y col. PACD PPP (Ophthalmology 2021;128:P30-P70): coautores Chen y Muir añadidos de memoria.
+- Ficha EN: College of Optometrists CMG sobre cierre angular, citada sin título exacto ni año.

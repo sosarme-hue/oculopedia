@@ -1,0 +1,41 @@
+Encargo 080. Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web porque el cupo compartido ya estaba agotado en la primera consulta. Todo lo que sigue está citado de memoria. Algunas referencias coinciden con citas ya publicadas en otras fichas de Oculopedia (EGS 6.ª ed. 2025 en Br J Ophthalmol 109 Suppl 1; PPP de la AAO de glaucoma, catarata, DMAE 2025, retinopatía diabética, queratitis bacteriana y ambliopía; guías de EURETINA de EMD 2017, OVR 2019 y DMAE 2014/2025). Las reutilicé tal como aparecen allí, pero tampoco las he comprobado en línea.
+
+GENERAL (las cuatro fichas)
+- Recuento: check.py da entre 1.479 y 1.681 palabras (incluidas fuentes y rutas). Sin las fuentes ni las rutas, la prosa queda entre unas 1.410 y 1.620 palabras. Las fichas 02 ES (unas 1.590) y 04 ES (unas 1.620) superan algo el máximo de la guía para guías (1.500), sobre todo por las tablas.
+- Enlaces internos: recorté a 18 por ficha. El primer borrador tenía entre 20 y 25.
+- URL externas usadas: oftalmoseo.com, serv.es, secoir.org, secpoo.com, cgcoo.es, eugs.org, euretina.org, aao.org, eyewiki.aao.org, nice.org.uk, rcophth.ac.uk. Las de euretina.org y oftalmoseo.com no aparecían antes en el repositorio; no las comprobé.
+
+02 SOCIEDADES OFTALMOLÓGICAS ESPAÑOLAS ESPECIALIZADAS
+- Nombres y siglas: SEIOC («Sociedad Española de Inflamación Ocular») y GEMU («Grupo Español Multicéntrico de Uveítis»), de memoria. No sé qué es «SEPOP/SOPEP», que cita la guía, y no lo incluí.
+- Sociedades de superficie ocular y córnea, neuroftalmología, oncología ocular y contactología médica: las menciono de forma genérica, sin nombre ni siglas, porque no pude confirmarlos.
+- Sociedades autonómicas (Madrid, Cataluña, Andalucía, Comunidad Valenciana, Galicia, Canarias): no comprobé que existan con ese ámbito exacto.
+- Guías de la SERV: no comprobé la lista vigente ni sus fechas. Doy ejemplos genéricos (DMAE, retinopatía y EMD, oclusiones venosas, desprendimiento de retina).
+- Que la SECOIR haga encuestas a sus socios sobre tendencias, y que la SEG «se apoye en la guía de la EGS»: afirmaciones generales, no comprobadas.
+- Sociedades británicas equivalentes (ficha EN): BEAVRS, UK and Eire Glaucoma Society, BOPSS, BIPOSA. Nombres de memoria.
+- No di años de fundación de ninguna sociedad.
+
+03 AAO Y PREFERRED PRACTICE PATTERNS
+- Separación de las academias de oftalmología y otorrinolaringología en 1979 y origen a finales del siglo XIX: de memoria.
+- Número de PPP («unas 25-30»): estimación.
+- Metodología: escala de calidad adaptada de SIGN más GRADE, con fuerza «fuerte/discrecional». De memoria.
+- Tabla de ediciones vigentes: tomada de las citas del repositorio. El PPP de retinopatía diabética figura como 2019/2020; no sé si se publicó una versión de 2024-2025, y lo indico en la tabla. Las de agujero macular y membrana epirretiniana están en la misma situación. La de Comprehensive Adult Medical Eye Evaluation figura como 2020, sin confirmar si hay una actualización de 2025.
+- Intervalos de revisión del adulto (40 años; cada 2-4, 1-3 y 1-2 años): de memoria.
+- Cribado de la retinopatía diabética (a los 5 años del diagnóstico en la DM1 y al diagnóstico en la DM2): de memoria, coincide con lo que se acepta de forma general.
+
+04 EUROPEAN GLAUCOMA SOCIETY
+- Ediciones anteriores (desde finales de los noventa; 5.ª de 2020, publicada en 2021): no di los años de la 1.ª a la 4.ª (recuerdo 1998, 2003, 2008 y 2014).
+- Novedades concretas de la 6.ª edición: no las conozco con detalle. Las describo de forma genérica (LiGHT a largo plazo, MIGS, liberación sostenida) y remito al texto oficial.
+- Recomendación de unos tres campos visuales al año durante los dos primeros años; descenso objetivo de al menos un 20-30 %: de memoria (de la 5.ª edición).
+- Prevalencia en España de en torno al 2 % de los mayores de 40 años: cifra orientativa sin estudio nacional concreto. «La mitad no sabe que lo tiene»: cifra habitual, sin fuente concreta.
+- NICE NG81: «tratar la hipertensión ocular a partir de 24 mmHg si hay riesgo de conversión» y SLT como primer tratamiento (actualización de 2022). Lo resumo de memoria.
+- Cifras de los ensayos (OHTS 9,5 % frente a 4,4 %; EMGT 62 % frente a 45 % y unos 10 % por mmHg; LiGHT, unos 3 de cada 4 ojos sin gotas a los 3 años) y su paginación (OHTS 120:701-13; EMGT 120:1268-79; CNTGS 126:487-97; UKGTS 385:1295-304; LiGHT 393:1505-16; EAGLE 388:1389-97; ZAP 393:1609-18; Tham 121:2081-90): de memoria.
+
+05 EURETINA
+- Fecha de fundación de EURETINA y si Ophthalmologica es su revista oficial: no di la fecha. Que publique sus guías en Ophthalmologica lo deduzco de las guías de 2017 y 2019 y de la actualización de 2025.
+- Actualización de 2025 de la guía de DMAE neovascular: sin autores, volumen ni páginas (así figura también en otras fichas). Que considere «tratar y extender» como pauta preferente lo tomo de otra ficha del repositorio.
+- Atrofia geográfica: afirmo que la EMA no ha autorizado el pegcetacoplan ni el avacincaptad pegol. Recuerdo un dictamen negativo para el pegcetacoplan (2024) y la retirada de la solicitud del avacincaptad (2025), pero no pude confirmar la situación a diciembre de 2026.
+- Riesgo de endoftalmitis («1 de cada varios miles de inyecciones»): orden de magnitud de memoria.
+- Cifras de carga mundial: Wong 2014 (196 y 288 millones), Teo 2021 (103 y 28 millones) y Song 2019 (28 millones; J Glob Health 2019;9:010427). De memoria.
+- Años y revistas de los ensayos (MARINA/ANCHOR 2006, IVAN 2013, HAWK/HARRIER 2020, YOSEMITE/RHINE 2022, PULSAR y PHOTON 2024, VIBRANT, GENEVA, COPERNICUS/GALILEO) y paginación de CATT, VIEW, TENAYA/LUCERNE, Protocolo T y Protocolo V: de memoria.
+- Tabla comparativa con NICE: «NG82 favorece la opción de menor coste cuando los fármacos son equivalentes» y «bevacizumab usado en el NHS en algunas situaciones»: resumen general, no comprobado al detalle.
