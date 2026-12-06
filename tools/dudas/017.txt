@@ -1,0 +1,56 @@
+Encargo 017 — Datos no verificados o verificados solo parcialmente (8 búsquedas web en total)
+
+VERIFICADO CON BÚSQUEDA
+- AAO Conjunctivitis PPP 2023: Varu DM et al., Ophthalmology 2024;131(4):P134-P204, doi:10.1016/j.ophtha.2023.12.037 (en los resultados aparecían Varu como autora y copresidenta; Rhee MK y Akpek EK como coautores son de memoria).
+- Cochrane Chen YY et al. 2023, CD001211.pub4: RR de curación clínica 1,26 (IC 95 % 1,09-1,46).
+- Bremond-Gignac D et al., Br J Ophthalmol 2008;92(8):1097-102: 3,2/10.000 en Europa occidental (rango 1,16-10,55); 0,8/10.000 con complicaciones corneales; Italia con las cifras más altas.
+- VEKTIS: Leonardi A et al., Ophthalmology 2019, 169 niños con QCV grave. Volumen y páginas (126(5):671-81) y coautores (Doan, Amrane) son de memoria.
+- USPSTF 2019: reafirmación grado A de la pomada de eritromicina al 0,5 %; incidencia de 0,4/100.000 nacidos vivos (procede de una fuente secundaria del resultado de búsqueda). La cita de JAMA 2019;321(4):394-8 es de memoria.
+- Kanski's Clinical Ophthalmology, 10.ª ed. (Salmon), Elsevier, 2024.
+- Alergológica 2015: 2.914 pacientes; el 62 % figura como «rinitis» en el artículo y como «rinoconjuntivitis» en la nota de prensa de la SEAIC (las fichas dicen «rinitis o rinoconjuntivitis»). El aumento de los antecedentes de conjuntivitis respecto a 2005 consta en el resumen.
+- SEN: recomendación de profilaxis ocular rutinaria con grado A (procede de una fuente secundaria, la evaluación de Murcia PreEvid; no localicé el documento original). No he verificado qué fármaco recomienda (eritromicina, tetraciclina, etc.) ni que pueda aplicarse tras el contacto piel con piel dentro de las primeras horas; la ficha lo dice de forma genérica.
+
+GENERAL (las cuatro fichas)
+- No hay datos poblacionales españoles ni británicos de incidencia para ninguna de las cuatro enfermedades; las fichas lo dicen expresamente.
+- URL de EyeWiki (Bacterial_Conjunctivitis, Vernal_Keratoconjunctivitis), NICE CKS (conjunctivitis-infective, conjunctivitis-allergic), UKHSA, EMA (EPAR Verkazia), SEAIC e ISCIII: no comprobadas una a una; se han construido según el patrón habitual de cada web.
+
+16 CONJUNTIVITIS BACTERIANA
+- Azari AA, Barney NP. JAMA 2013;310(16):1721-9: la cifra de 6 millones de casos anuales en EE. UU. y el 50-75 % de causa bacteriana en niños son de memoria.
+- Everitt HA et al. BMJ 2006;333:321 (prescripción diferida): las conclusiones (menos uso de antibióticos, duración de síntomas similar) son de memoria.
+- Rose PW et al. Lancet 2005;366:37-43: se cita solo de forma cualitativa (la mayoría se curó en una semana en ambos grupos); las cifras exactas no se han comprobado.
+- Jefferis J et al. Br J Gen Pract 2011;61:e542-8: la paginación y la conclusión (más beneficio con secreción purulenta) son de memoria.
+- Rietveld RP et al. BMJ 2004;329:206: lo citado (los dos ojos pegados aumentan la probabilidad de cultivo positivo y el picor la reduce) es de memoria.
+- ARMOR (Asbell PA et al. JAMA Ophthalmol 2015;133:1445-54): se cita solo de forma cualitativa; el volumen y las páginas son de memoria.
+- Mayor frecuencia de diciembre a abril: de memoria (revisiones generales).
+- Recomendación de la UKHSA de no excluir del colegio: de memoria; no he comprobado la versión vigente del documento.
+- Venta en farmacia sin receta en el Reino Unido de cloranfenicol en colirio para adultos y niños mayores de 2 años: de memoria.
+
+17 CONJUNTIVITIS ALÉRGICA
+- Rosario N, Bielory L. Curr Opin Allergy Clin Immunol 2011;11:471-6: la cifra del 15-40 % de la población es de memoria y varía según las fuentes.
+- Leonardi A et al. Allergy 2012;67:1327-37 (clasificación de la EAACI): autores y páginas de memoria.
+- Castillo M et al. Cochrane 2015, CD009566: la conclusión es de memoria.
+- Calderon MA et al. Cochrane 2011, CD007685 (inmunoterapia sublingual en la conjuntivitis alérgica): la conclusión es de memoria.
+- Calendario polínico español (olivo de abril a junio, cupresáceas en invierno, parietaria, salsola): conocimiento general, sin fuente específica.
+- Bilastina en colirio: no he comprobado su comercialización en España ni en el Reino Unido.
+- Duración de la inmunoterapia de 3 a 5 años: conocimiento general.
+
+18 QUERATOCONJUNTIVITIS VERNAL Y ATÓPICA
+- Ciclosporina en emulsión catiónica al 0,1 % (Verkazia): autorización en la UE en 2018 y de la FDA en 2021, de memoria (las búsquedas confirmaron la aprobación de la FDA, pero no la fecha europea). No he comprobado su disponibilidad ni su financiación en España; la ficha remite a CIMA.
+- Bonini S et al. Ophthalmology 2000;107:1157-63 (195 pacientes): la cita y la conclusión (resolución en la mayoría con secuelas en una parte) son de memoria.
+- Akinlade B et al. Br J Dermatol 2019;181(3):459-73 (conjuntivitis con dupilumab): la cita es de memoria; no se dan cifras.
+- La afirmación de que una parte importante de los niños con QCV tiene pruebas alérgicas negativas es de memoria (en algunas series, cerca de la mitad); no se da cifra.
+- Edad de inicio de la QCA (20-50 años) y predominio en varones de la QCV: conocimiento general, sin cifra concreta.
+- Uso del tacrolimus fuera de ficha técnica en España (fórmula magistral): conocimiento general.
+
+19 CONJUNTIVITIS NEONATAL
+- Credé 1881 (Leipzig, nitrato de plata): se cita de forma cualitativa; no doy porcentajes de reducción.
+- Intervalos de aparición por causa (química 24 h, gonococo 2-5 días, clamidia 5-14 días, herpes 1-2 semanas): orientativos, de libros de texto.
+- Kapoor VS, Evans JR, Vedula SS. Cochrane 2020;9:CD001862: la cita y la conclusión son de memoria.
+- Isenberg SJ et al. NEJM 1995;332:562-6 (povidona yodada en Kenia): de memoria.
+- Sánchez Luna M et al. An Pediatr (Barc) 2009;71(4):349-61 (recomendaciones de la SEN): cita de memoria; no he comprobado si existe una actualización posterior.
+- Moore DL, MacDonald NE. Paediatr Child Health 2015;20(2):93-6 (la Sociedad Canadiense de Pediatría desaconseja la profilaxis rutinaria): de memoria; no he comprobado si hay una actualización.
+- WHO guidelines for the treatment of Neisseria gonorrhoeae (2016): recomienda la profilaxis ocular universal con la lista de fármacos citada; de memoria.
+- CDC STI Treatment Guidelines 2021 (Workowski KA et al., MMWR Recomm Rep 2021;70(4):1-187): de memoria; no he comprobado si hay una edición posterior a 2021.
+- Aumento de la gonococia y la clamidia en España (CNE/Ministerio) y cifras récord en Inglaterra (UKHSA): de forma cualitativa, sin cifras; no comprobado en los informes más recientes.
+- Asociación de los macrólidos con la estenosis hipertrófica de píloro en las primeras semanas: conocimiento general (CDC).
+- Ausencia de profilaxis universal en el Reino Unido y en los países nórdicos: de memoria.

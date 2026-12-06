@@ -1,0 +1,42 @@
+Lote 010 — datos que no pude verificar del todo (comprobación con búsqueda web limitada)
+
+124 Obstrucción de la vía lagrimal del adulto / Tear duct obstruction in adults
+- VERIFICADO: Woog 2007 (Trans Am Ophthalmol Soc): 587 pacientes, 30,47/100.000/año (toda la vía) y 20,24/100.000 (conducto nasolagrimal), Olmsted 1976-2000. No verifiqué las páginas exactas (105:649-66).
+- Predominio femenino y edad >50: dato clásico de las series, no comprobado con cifra concreta (por eso va sin porcentaje).
+- Bartley GB 1992, Ophthalmic Plast Reconstr Surg 8(4):237-42 (parte 1): volumen y páginas de memoria.
+- Jawaheer L, MacEwen CJ, Anijeet D. Cochrane 2017;CD007097: año de la actualización y autores no comprobados en línea.
+- Ali MJ, Principles and Practice of Lacrimal Surgery, 2.ª ed. 2018: edición y año no comprobados.
+- Éxito de la DCR externa «> 90 %» y menor éxito de la DCR láser: cifras generales de las revisiones, sin un estudio concreto citado.
+- Longitud del conducto nasolagrimal (12-18 mm): dato anatómico de manual, no comprobado.
+- Fuente 8 (SECPOO, ES) y 8 (RCOphth, EN): referencias genéricas a la sociedad, sin documento concreto.
+
+125 Orbitopatía tiroidea / Thyroid eye disease
+- VERIFICADO: Tepezza (teprotumumab), opinión positiva del CHMP el 25-04-2025 y autorización en la UE en junio de 2025 (EPAR de la EMA, 19-06-2025). Financiación en España: no la conozco (se remite a CIMA). NICE (Reino Unido): no comprobé si hay una evaluación tecnológica; el texto inglés solo dice que hay que consultarla.
+- VERIFICADO: guía EUGOGO 2021 (Bartalena, Kahaly et al., Eur J Endocrinol, DOI 10.1530/EJE-21-0479), metilprednisolona IV + micofenolato en primera línea; volumen y páginas (185(4):G43-G67) de memoria.
+- Bartley 1995: 16/100.000 mujeres y 2,9/100.000 hombres al año: de memoria, no confirmado en la búsqueda.
+- Tanda 2013: n = 346, ~20 % con orbitopatía al diagnóstico y ~5-6 % moderada-grave: de memoria.
+- «Alrededor del 90 % de los casos con Graves»: dato de revisiones, no comprobado.
+- «EUGOGO considera la forma moderada-grave una enfermedad rara» (Perros et al., Orphanet J Rare Dis 2017): no comprobado; no se cita en Fuentes.
+- OPTIC (Douglas, NEJM 2020): respuesta de proptosis 83 % frente a 10 %: de memoria. Frecuencia de la pérdida de audición: no se da cifra.
+- MINGO (Kahaly 2018), selenio (Marcocci 2011), tocilizumab (Pérez-Moreiras 2018), Bartalena 1998, Mourits 1997, consenso ATA/ETA (Burch 2022, Thyroid 32(12):1439-70): referencias de memoria; volúmenes y páginas sin comprobar.
+- Fármacos en ensayo (anti-IGF-1R subcutáneos, inhibidores del FcRn, anti-IL-6R): se citan de forma genérica, sin nombres ni fechas.
+
+126 Celulitis preseptal / Preseptal cellulitis
+- VERIFICADO (parcialmente): análisis NEDS de EE. UU. 2006-2018, preseptal 6,2 → 19,2/100.000 y orbitaria 6,1 → 2,8/100.000. No pude identificar autores, revista ni año exactos del estudio (aparece en noticias de 2025); por eso no figura en Fuentes. Conviene completar la cita o quitar la cifra.
+- VERIFICADO: Escocia (Murphy et al., Br J Ophthalmol 2014), 1,6/100.000 niños y 0,1/100.000 adultos al año; volumen y páginas (98(11):1575-8) de memoria.
+- «La preseptal es varias veces más frecuente que la orbitaria»: afirmación general de las revisiones (una revisión habla de 6-10 veces); no se da cifra.
+- Rudloe 2010 (Pediatrics 125(4):e719-26), Baring y Hilmi 2011, Hauser y Fogarasi 2010: datos bibliográficos de memoria.
+- NICE NG141 (2019): que recomiende pedir consejo especializado en la celulitis periorbitaria está de memoria; no lo comprobé.
+- Duración del antibiótico (7-10 días) y corte de edad para ingreso (< 1 año): práctica habitual en los protocolos; varía según el centro.
+
+127 Celulitis orbitaria / Orbital cellulitis
+- Murphy 2014: «sinusitis en la imagen en la gran mayoría de los niños» (la búsqueda indicaba el 87 %, pero no pude confirmar a qué grupo se refiere; por eso va sin cifra).
+- Mortalidad y ceguera en la era preantibiótica (las series clásicas que suelen citarse dan alrededor del 17 % de muertes y del 20 % de ceguera): sin cifra en el texto porque no pude comprobar la fuente original (Gamble, 1933).
+- Garcia y Harris, Ophthalmology 2000;107(8):1454-6 (criterios de manejo no quirúrgico del absceso subperióstico en menores de 9 años): de memoria.
+- Tsirouki T et al., Surv Ophthalmol 2018;63(4):534-53: de memoria.
+- Mayor frecuencia de complicaciones intracraneales en adolescentes varones con sinusitis frontal y estreptococos del grupo anginosus: dato de revisiones, no comprobado con una cifra.
+- Duración total del antibiótico (2-3 semanas) y efecto de los corticoides (estudios pequeños, sin consenso): enunciados generales.
+
+Común a todas
+- Kanski: cito la 9.ª ed. (2020), como las fichas hermanas del catálogo; puede haber una edición posterior.
+- No conozco datos poblacionales españoles de ninguna de las cuatro enfermedades; el texto lo dice expresamente.

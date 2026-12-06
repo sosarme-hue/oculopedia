@@ -1,0 +1,51 @@
+Encargo 009 — Datos no verificados o verificados solo parcialmente (6 búsquedas web)
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology: se cita la 9.ª ed. (Salmon, Elsevier, 2020), igual que en las fichas hermanas. No he comprobado si existe ya una 10.ª edición.
+- AAO BCSC Section 7: citado como «edición vigente», sin año.
+- URL de EyeWiki (Trichiasis, Dermatochalasis, Benign_Essential_Blepharospasm, Dacryocystitis) construidas por el patrón habitual, no comprobadas. Solo la de Hemifacial_Spasm apareció en los resultados de búsqueda.
+- College of Optometrists, Clinical Management Guidelines de «Trichiasis» y «Dacryocystitis»: doy por hecho que existen; la URL de la página general (https://www.college-optometrists.org/clinical-guidance/clinical-management-guidelines) no está comprobada.
+- SECPOO (https://www.secpoo.com/): URL no comprobada (igual que en el encargo 008).
+- No hay datos poblacionales españoles ni británicos para ninguna de las cuatro enfermedades. Las fichas lo dicen expresamente.
+- Las cifras de parpadeo (15-20 por minuto) son conocimiento general, sin fuente concreta.
+
+120 TRIQUIASIS / TRICHIASIS
+- Cifras de la OMS (nota descriptiva de julio de 2026): 98.829 operados en 2025, 1,9 millones de personas con ceguera o discapacidad visual por tracoma y 92 millones en zonas endémicas (marzo de 2026). Las vi en el resumen de búsqueda, no en la página original.
+- Descenso de 7,6 millones (2002) a 1,2 millones (marzo de 2026) de personas con triquiasis tracomatosa (−84 %): tomado de la web de la International Coalition for Trachoma Control, que cita el Weekly Epidemiological Record de la OMS. No lo he comprobado en el WER.
+- «Decenas de países validados como libres de tracoma»: número exacto no comprobado.
+- Definición OMS de triquiasis tracomatosa («al menos una pestaña que toca el globo o signos de depilación reciente»): de memoria.
+- Tracoma endémico en España hasta mediados del siglo XX: conocimiento general. No he comprobado fechas ni regiones.
+- Rajak SN et al., PLoS Med 2011;8(12):e1001136 (depilación frente a cirugía en triquiasis menor): referencia y conclusión de memoria.
+- Habtamu E et al., Lancet Glob Health 2016;4(3):e175-84: diseño y conclusión (menos recidiva con PLTR) confirmados en la búsqueda. Autores, volumen y páginas de memoria. NO doy cifras de recidiva porque no pude comprobar las del ensayo (en otras fuentes aparecen 22 % frente a 13 %).
+- Habtamu E et al., EClinicalMedicine 2019 (seguimiento a 4 años): confirmado que existe y que la PLTR siguió siendo superior. Volumen y páginas omitidos.
+- OMS, «Trichiasis surgery for trachoma», 2.ª ed., 2015: de memoria.
+- Distiquiasis asociada a linfedema (síndrome linfedema-distiquiasis), epiblefaron más frecuente en niños de origen asiático y ventajas e inconvenientes de cada técnica ablativa: conocimiento general de libros de texto.
+
+121 DERMATOCALASIA / DERMATOCHALASIS
+- Jacobs LC et al., JAMA Dermatol 2014: 5.578 participantes del Estudio de Rotterdam, 17,8 % con dermatocalasia moderada o grave, heredabilidad del 61 % en 2.186 gemelos de TwinsUK y factores de riesgo (edad, sexo masculino, piel clara, IMC alto, tabaco en el límite): confirmado en resúmenes de búsqueda. Volumen y páginas (150(8):836-43) y lista de autores de memoria.
+- Hass AN et al., Ophthalmic Plast Reconstr Surg 2004;20(6):426-32: de memoria. Lo de «del orden de 1 de cada 20.000» para la hemorragia orbitaria con pérdida de visión sale de una incidencia que recuerdo como 0,0045 % (hemorragia orbitaria 0,055 %). Sin verificar.
+- Programa Evidence-Based Interventions del NHS (blefaroplastia entre las intervenciones restringidas): de memoria. La URL https://www.aomrc.org.uk/ebi/ no está comprobada.
+- Criterios de financiación pública en España (campimetría con párpado elevado con esparadrapo, fotografías): descritos de forma genérica porque varían por comunidad y centro. No he consultado ningún documento concreto.
+- Blefarocalasia, prolapso de glándula lagrimal, párpado laxo asociado a apnea del sueño y riesgo de oclusión arterial con rellenos de ácido hialurónico: conocimiento general.
+
+122 BLEFAROESPASMO Y ESPASMO HEMIFACIAL / BLEPHAROSPASM AND HEMIFACIAL SPASM
+- Duarte GS et al., Cochrane 2020, CD004900.pub3: autores, año y DOI confirmados. NO he podido leer las cifras de los resultados, así que la ficha solo dice «pocos ensayos, con resultados a favor de la toxina».
+- Defazio G, Livrea P. Mov Disord 2002;17(1):7-12: rango de 16 a 133 por millón confirmado en la búsqueda. Volumen y páginas de memoria.
+- Auger RG, Whisnant JP. Arch Neurol 1990;47(11):1233-4: prevalencia de 14,5/100.000 en mujeres y 7,4/100.000 en hombres, y pico entre los 40 y 79 años, confirmados. Volumen y páginas de memoria.
+- Bradley EA, Hodge DO, Bartley GB. Ophthalmic Plast Reconstr Surg 2003;19(3):177-81: incidencia de 1,2/100.000 personas-año confirmada. Autores, año, volumen y páginas de memoria.
+- Simpson DM et al., Neurology 2016;86(19):1818-26 (guía AAN): de memoria, igual que su conclusión («probablemente eficaces» onabotulinumtoxina A e incobotulinumtoxina A; nivel B).
+- Descompresión microvascular con curación en torno al 85-90 %: cifra orientativa de memoria, sin fuente concreta citada.
+- Efecto de la toxina, que empieza en pocos días y dura unos 3 meses: conocimiento general.
+- Toxina botulínica como «medicamento de uso hospitalario» en España: no verificado en CIMA.
+- Filtros FL-41 para la fotofobia: lo recuerdo de un estudio (Blackburn et al., Ophthalmology 2009), no comprobado. Por eso no se cita.
+- Mayor frecuencia del espasmo hemifacial en población asiática y su asociación con la hipertensión: de memoria.
+- «Dystonia UK» como asociación de pacientes del Reino Unido: nombre no verificado.
+
+123 DACRIOCISTITIS / DACRYOCYSTITIS
+- Serie de Australia del Sur (Int Ophthalmol 2024, doi:10.1007/s10792-024-03236-0): 43 casos agudos, germen identificado en el 49 %, S. aureus 42 %, estreptococos 19 % y E. coli 8 %, confirmados en el resumen de búsqueda. NO conozco los autores, por eso se cita sin ellos. Que el DOI corresponda exactamente a ese artículo se deduce de los resultados de búsqueda.
+- Mills DM et al., Ophthalmic Plast Reconstr Surg 2007;23(4):302-6: SARM en 4 de 23 casos agudos (17,4 %) confirmado. Autores, grupo de estudio de la ASOPRS, volumen y páginas de memoria.
+- Pinar-Sueiro S et al., Curr Infect Dis Rep 2012;14(2):137-46: título y revista confirmados. Coautores, volumen y páginas de memoria.
+- Éxito de la DCR externa «en torno al 90 % o más» y resultados comparables de la endoscópica: orientativo, de libros de texto. Sin estudio concreto citado.
+- DCR precoz en fase aguda «con buenos resultados en series publicadas»: no cito series concretas.
+- Mayor frecuencia de la obstrucción nasolagrimal adquirida primaria en mujeres de mediana edad y de la dacriocistitis neonatal: conocimiento general, sin cifras.
+- Antibióticos (amoxicilina-clavulánico, cefalosporinas): solo como grupos, sin dosis.

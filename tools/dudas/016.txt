@@ -1,0 +1,48 @@
+Encargo 016 — Datos no verificados o verificados solo parcialmente (búsqueda web limitada a 6 consultas)
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology: se cita la 9.ª ed. (Salmon, Elsevier, 2020), como en fichas anteriores. No he comprobado si ya existe una 10.ª edición vigente; si existe, actualizar la cita.
+- AAO BCSC y EyeWiki: citados como «edición vigente» y con enlace a la portada de EyeWiki (https://eyewiki.aao.org/), sin URL concreta de cada artículo.
+- Los enlaces internos se han limitado a 18 destinos distintos por ficha (como el resto de fichas de la sección).
+
+146 SÍNDROME DE MARFAN Y EL OJO / MARFAN SYNDROME AND THE EYE
+- Loeys BL et al., J Med Genet 2010;47(7):476-85 (Gante revisados): cita de memoria; el contenido de la tabla de criterios (Z ≥ 2, puntuación sistémica ≥ 7, miopía > 3 D = 1 punto) es conocimiento general, no comprobado en el original.
+- Prevalencia «1 de cada 5.000 a 10.000»: cifra clásica de memoria. La búsqueda solo confirmó un rango de 4,6-6,5 por 100.000 en estudios de registro; lo atribuyo a Groth KA et al., Orphanet J Rare Dis 2015;10:153 (autores, volumen y cifra exacta de memoria; el texto dice «5-6,5 por 100.000»).
+- Ectopia del cristalino «50-80 %» atribuida a Nemet AY et al., Surv Ophthalmol 2006;51(6):561-75: cita y rango de memoria. El 55 % (163/296) de una cohorte coreana aparece en una tabla de PMC5099341 encontrada en la búsqueda; no he identificado autores ni revista, por eso no se cita en Fuentes.
+- Gehle P et al., PLoS One 2017;12(9):e0183370 (cohorte de Berlín, 285 pacientes y 267 controles): los datos (ojos más largos, córneas más planas, más miopía, peor agudeza) proceden del resumen de búsqueda; autores, número de artículo y año son de memoria.
+- Drolsum L et al., Acta Ophthalmol 2015;93(1):46-53: citado de memoria, sin verificar.
+- «Una de cada cuatro» variantes de novo; desplazamiento típico superotemporal; homocistinuria inferonasal; asociación de variantes con cisteína con ectopia: conocimiento general.
+- Dietz H, GeneReviews «FBN1-related Marfan syndrome» (NBK1335): título y autor de memoria.
+- No hay registro español; la estimación de «varios miles» de personas en España/Reino Unido es un cálculo propio aplicando la prevalencia.
+
+147 DEMENCIA, PARKINSON Y VISIÓN / DEMENTIA, PARKINSON'S DISEASE AND VISION
+- Comisión Lancet 2024 (Livingston G et al., Lancet 2024;404(10452):572-628): 14 factores, 45 % y 2 % para pérdida de visión confirmados en búsqueda; volumen, número y páginas de memoria.
+- OMS: 57 millones con demencia (2021), casi 10 millones de casos nuevos/año, alzhéimer 60-70 %; >8,5 millones con Parkinson (2019) y «se ha duplicado en 25 años»: de memoria (notas descriptivas de la OMS), no comprobadas en esta sesión.
+- SEN: >800.000 personas con alzhéimer, ~200.000 con Parkinson y ~10.000 diagnósticos nuevos/año: confirmados en resúmenes de prensa (no en documento oficial de la SEN). Otras fuentes dan 120.000-150.000 o hasta 300.000 para Parkinson.
+- Ficha inglesa: «cerca de un millón» con demencia en el Reino Unido (Alzheimer's Society) y «unas 150.000» con Parkinson (Parkinson's UK): de memoria, sin verificar.
+- McKeith IG et al., Neurology 2017;89(1):88-100; Crutch SJ et al., Alzheimers Dement 2017;13(8):870-84; Höglinger GU et al., Mov Disord 2017;32(6):853-64; Armstrong RA, Clin Exp Optom 2008;91(2):129-38: citados de memoria.
+- Lee CS et al., JAMA Intern Med 2022;182(2):134-41 (cirugía de catarata y menor riesgo de demencia, cohorte ACT): de memoria.
+- Haran MJ et al., BMJ 2010;340:c2265 (ensayo VISIBLE, gafas monofocales y caídas en exterior): de memoria.
+- Amantadina y edema corneal; adelgazamiento retiniano en OCT en alzhéimer/Parkinson: conocimiento general sin fuente concreta en la ficha.
+- NICE NG97 y NG71: códigos de memoria.
+- Obligación de informar a la DVLA (solo en la ficha inglesa): conocimiento general.
+
+148 SÍNDROME DE CHARLES BONNET / CHARLES BONNET SYNDROME
+- Prevalencia 19,7 % (IC 95 % 13,8-26,4 %) en baja visión: confirmada en un editorial sobre la revisión (Subhi y colaboradores, 2022); la revista (Ann Eye Sci), los demás autores y la paginación del artículo original no están verificados.
+- Niazi S et al., Acta Ophthalmol 2020 (18 estudios, >4.303 pacientes, 15,8 %, 7,2 % y 31,6 %): cifras confirmadas en la búsqueda; volumen y páginas (98(2):121-31) de memoria.
+- ffytche DH et al., Nat Neurosci 1998;1(8):738-42; Menon GJ et al., Surv Ophthalmol 2003;48(1):58-72; Pang L, Optom Vis Sci 2016;93(12):1466-78; Cox TM, ffytche DH, Br J Ophthalmol 2014;98(9):1236-9: citados de memoria. La afirmación sobre Cox y ffytche (persistencia durante años y vivencia negativa en una parte) se ha dejado sin cifras.
+- Historia: Bonnet (1720-1793), descripción de 1760 de su abuelo Charles Lullin, epónimo propuesto por Georges de Morsier en el siglo XX (sin fecha concreta, que suele darse como 1936): de memoria.
+- Técnica de movimientos oculares (izquierda-derecha 1/s durante 15 s): según los folletos de asociaciones británicas a partir del trabajo de ffytche; parámetros exactos sin verificar.
+- Estimación de «decenas de miles» de personas afectadas en España/Reino Unido: cálculo propio, sin fuente.
+- URL de NHS (https://www.nhs.uk/conditions/charles-bonnet-syndrome/) no comprobada.
+
+15 CONJUNTIVITIS VÍRICA / VIRAL CONJUNCTIVITIS
+- Azari AA, Barney NP, JAMA 2013;310(16):1721-9: 6 millones de casos/año en EE. UU., hasta 80 % víricas, adenovirus 65-90 %: de memoria, no comprobado en el original.
+- Revisión Cochrane 2023 sobre queratoconjuntivitis epidémica (CD013520.pub2): resultados (povidona yodada RR 1,15 síntomas y 3,19 signos; certeza baja; ganciclovir/trifluridina certeza muy baja) confirmados en búsqueda; autores (Liu SH, Hawkins BS, Ng SM, et al.) y año de publicación de la versión pub2 de memoria.
+- Ensayo de povidona yodada/dexametasona (PubMed 30962674, Clin Ophthalmol 2019): existencia y resultados confirmados (132 pacientes, solo 32 adenovirus confirmados); autores (Pepose JS et al.) y páginas (13:573-80) de memoria.
+- Sambursky R et al., JAMA Ophthalmol 2013;131(1):17-22 (AdenoPlus, sensibilidad 85 %, especificidad 98 %): de memoria.
+- AAO Conjunctivitis PPP: se cita como «edición vigente (2023)»; no he comprobado el año de la última edición.
+- Azari AA, Arabi A, J Ophthalmic Vis Res 2020;15(3):372-95: de memoria.
+- Incubación 5-12 días, contagio 10-14 días, supervivencia del adenovirus semanas en superficies, tipos de adenovirus por cuadro: conocimiento general.
+- Recomendación de no excluir del colegio en el Reino Unido (UKHSA) salvo brote: de memoria; no se ha comprobado la guía vigente. No hay norma estatal española verificada.
+- URL de NICE CKS y College of Optometrists CMG: no comprobadas.

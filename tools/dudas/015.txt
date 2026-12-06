@@ -1,0 +1,51 @@
+Dudas y datos no verificados del lote 015 (fichas 142-145 de enfermedades/conditions, el ojo y otras enfermedades)
+Fecha: 6 de diciembre de 2026
+
+Comprobados con búsqueda web: criterios de McDonald 2024 (Montalban et al., Lancet Neurol 2025;24(10):850-65, DOI 10.1016/S1474-4422(25)00270-4; nervio óptico como quinta localización) y artículo acompañante de Saidha et al. (Lancet Neurol 2025;24:880-92); Atlas of MS 2020 (2,8 millones, 35,9/100.000, 2,3 millones en 2013, incidencia 2,1/100.000, edad media 32 años, mujeres ≈ 2:1); GBD 2021 Stroke (Lancet Neurol 2024;23:973-1003, DOI 10.1016/S1474-4422(24)00369-7: 11,9 millones de ictus nuevos, 93,8 millones de prevalentes, 7,3 millones de muertes); Rowe et al. PLOS One 2019 (60 % de problemas visuales nuevos en supervivientes, 73 % con algún problema visual) y Rowe et al. Brain Behav 2017 (cohorte VIS); revisión sistemática con prevalencia del 65 % (19-92 %); sífilis en España 2023 (10.879 casos, 22,62/100.000; 8.531 en 2022 y 6.841 en 2021; Canarias y Baleares con las tasas más altas; gonococia ≈ 34.400 casos) según el informe del CNE-ISCIII; conclusión del PRAC de la EMA sobre semaglutida y NAION (muy raro, hasta 1/10.000, riesgo aproximadamente doble en diabetes tipo 2); revisión 2025 de las recomendaciones de la AAO sobre hidroxicloroquina (Ophthalmology, noviembre de 2025: OCT y autofluorescencia de campo amplio como pruebas primarias; ≤ 5 mg/kg de peso real) y vigencia de las recomendaciones del RCOphth de 2020.
+
+142 Esclerosis múltiple y visión
+- Cifra de unas 55.000 personas con EM en España (SEN): estimación habitual, no verificada en una fuente concreta; citada como «estimación».
+- Neuritis óptica como primera manifestación en ≈ 20 % y en ≈ 50 % a lo largo de la enfermedad: datos clásicos de revisiones; no verificados en Petzold 2022 concretamente.
+- ONTT: dolor con los movimientos en > 90 %, riesgo de EM a 15 años (50 %, 25 % y 72 %) y recuperación a 20/40 o mejor «en la gran mayoría»: de memoria (Arch Neurol 2008;65:727-32, referencia de memoria).
+- Beck et al., N Engl J Med 1992;326:581-8 y Petzold et al., Lancet Neurol 2022;21:1120-34: referencias de memoria.
+- Bjornevik et al., Science 2022;375:296-301 (riesgo ×32): de memoria.
+- Edema macular con fingolimod ≈ 0,5 % y recomendación de OCT a los 3-4 meses: según fichas técnicas, no comprobado en CIMA/EMA en esta sesión.
+- Frecuencia de uveítis en EM (≈ 1 %): dato aproximado de la literatura, no verificado.
+- «Disco normal en dos de cada tres neuritis ópticas» (neuritis retrobulbar): dato clásico del ONTT, no verificado.
+- Ficha inglesa: más de 150.000 personas con EM en el Reino Unido (MS Society) y obligación de declarar la EM al DVLA: no verificados.
+- Kanski 9.ª ed. 2020: no comprobé si existe una edición posterior.
+
+143 Ictus y visión
+- «Más de 100.000 ictus nuevos al año en España» (SEN): estimación no verificada; las cifras varían según la fuente (en torno a 110.000-120.000).
+- Ficha inglesa: «around 100,000 strokes a year» en el Reino Unido (Stroke Association): no verificado.
+- Hepworth et al. 2015: la búsqueda confirmó la cifra del 65 %, pero la referencia (Ophthalmol Res 2015;5(1):1-43) es de memoria.
+- Rowe 2019 PLOS One: volumen/número e00213035 de memoria; Rowe 2017 Brain Behav 7(11):e00771 de memoria.
+- Pollock et al., Cochrane 2019, CD008388; Mac Grory et al., Stroke 2021;52:e282-94; Zhang et al., Neurology 2006;66:901-5 (recuperación espontánea sobre todo en los 3 primeros meses): referencias de memoria.
+- Intercollegiate Stroke Working Party 2023 y NICE NG236 (2023) como guías que recomiendan valoración visual: no comprobado el texto exacto.
+- Requisitos de campo visual para conducir (120° binocular horizontal, 20° centrales sin defectos; DVLA 120° con 50° a cada lado): de memoria; no verificado el texto vigente del anexo IV del Reglamento General de Conductores.
+- Trombólisis en la oclusión de la arteria central de la retina: se citan como «resultados no concluyentes»; no comprobé si algún ensayo (THEIA, TenCRAOS, REVISION) ha publicado resultados definitivos en 2025-2026.
+- Proporción de ictus isquémicos (≈ 8 de cada 10): dato general no verificado en fuente concreta.
+
+144 Infecciones de transmisión sexual y el ojo
+- OMS: ≈ 8 millones de infecciones nuevas de sífilis en adultos de 15-49 años en 2022: de memoria (nota descriptiva de la OMS), no verificado.
+- Sífilis ocular en ≈ 1-2 % de las personas con sífilis (estimaciones CDC): no verificado.
+- Retinitis por CMV en cerca de un tercio de las personas con sida antes de 1996: dato clásico, no verificado.
+- UKHSA 2023: cifra de sífilis más alta desde finales de los años cuarenta: no verificado.
+- Hasta la mitad de las conjuntivitis de inclusión con infección genital asintomática: dato aproximado, no verificado.
+- Duración del tratamiento de la sífilis ocular (10-14 días de penicilina intravenosa) según CDC 2021 e IUSTI 2020: de memoria; Workowski et al., MMWR 2021;70(4):1-187 y Janier et al., JEADV 2021;35:574-88: referencias de memoria.
+- Oliver SE et al., MMWR 2016;65(43):1185-8 y Jabs DA, Arch Ophthalmol 2008;126:1143-6: referencias de memoria.
+- Mpox: emergencia de salud pública de importancia internacional en 2022 y 2024 (de memoria); no se menciona la fecha de fin.
+- Conjunctivitis PPP de la AAO con fecha 2023: no verificado el año exacto de la edición vigente.
+- Tecovirimat en mpox ocular grave: citado de forma general; no comprobé su situación de autorización actual en la UE para esta indicación.
+
+145 Fármacos que dañan el ojo
+- Fecha de la conclusión del PRAC sobre semaglutida: se cita «junio de 2025»; la búsqueda confirmó el contenido pero no la fecha exacta.
+- Referencia de la AAO 2025 sobre hidroxicloroquina: citada sin autores, volumen ni páginas (no localizados).
+- Melles y Marmor 2014 (7,5 %; < 2 % en los primeros 10 años; ≈ 20 % tras 20 años): de memoria, JAMA Ophthalmol 2014;132:1453-60.
+- Vigabatrina: pérdida de campo en «alrededor de un tercio»: según ficha técnica, no comprobado en esta sesión.
+- Frecuencia de la respuesta hipertensiva a corticoides (hasta un tercio moderada; minoría intensa): dato clásico no verificado en fuente concreta.
+- Chang y Campbell 2005 (J Cataract Refract Surg 31:664-73), Fraunfelder 2004 (Ophthalmology 111:109-11), Pearce 2018 (Ophthalmology 125:1793-802) y Santaella y Fraunfelder 2007 (Drugs 67:75-93): referencias de memoria.
+- Conjuntivitis por dupilumab: no doy cifra porque no la verifiqué.
+- Belantamab mafodotina: revisión oftalmológica antes de cada ciclo según la ficha técnica original; no comprobé la situación actual de autorización en la UE.
+- Alerta de la EMA sobre pentosano polisulfato (maculopatía): de memoria, sin fecha.
+- No se menciona la financiación de ninguna revisión ni la situación en España de los fármacos citados.

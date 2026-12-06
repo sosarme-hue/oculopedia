@@ -1,0 +1,34 @@
+Lote 013 — datos que no pude verificar del todo (6 de diciembre de 2026)
+
+135 linfoma-intraocular / intraocular-lymphoma
+- Comprobados por búsqueda: MYD88 L265P en ~80 % (Pulido 2018); afectación del SNC hasta 1/3 al diagnóstico y 50-90 % en la evolución; incidencia 0,047/100.000/año en Columbia Británica (revisión Sobolewska, Cancers 2021).
+- Sin verificar: «15-25 % de los LPSNC tienen afectación ocular» (cifra clásica, no comprobada en la fuente original).
+- Sin verificar: datos bibliográficos exactos (volumen/páginas) de Grimm SA et al. Neurology 2008;71:1355-60 y de Hoang-Xuan K et al. (guía EANO) Neuro Oncol 2023;25:37-53; de Sobolewska 2021 (número de artículo 3921) y Fend 2016 (Br J Haematol 173:680-92).
+- Sin verificar: que en la serie de Frenkel 2008 TODOS los ojos alcanzaran la remisión clínica (se recuerda así; revisar el resumen).
+- Sin verificar: conclusión exacta de Riemens 2015 sobre el tratamiento sistémico (redactada con prudencia: «no encontró que redujera claramente»).
+- Sin verificar: ligero predominio femenino en algunas series.
+
+136 metastasis-oculares / ocular-metastases
+- Comprobados por búsqueda: serie Shields 2018 (2.214 tumores, 1.111 pacientes; mama 37 %, pulmón 26 %; supervivencia global 32 % a 3 años y 24 % a 5 años; mama 24 % y pulmón 13 % a 5 años); Bloch y Gartner 1971 (230 autopsias, 12 %; más de un tercio en cáncer de mama).
+- Sin verificar: porcentajes por localización de la serie de 1997 (coroides 88 %, iris 9 %, cuerpo ciliar 2 %) y que alrededor de un tercio no tenía cáncer conocido al diagnóstico (recuerdo del resumen de Shields 1997, no comprobado).
+- «Una de cada cuatro personas con metástasis bilaterales» es deducción aritmética de 520 ojos en 420 personas (100 bilaterales, 24 %), no cifra citada textualmente.
+- Sin verificar: referencias Konstantinidis y Damato, Asia Pac J Ophthalmol 2017;6:208-14, y Mathis et al., Prog Retin Eye Res 2019;68:144-76 (existencia probable; páginas sin comprobar).
+- Sin verificar: autores completos de Shields 2018 (Welch, Malik et al.) y de Shields 1997.
+
+137 tumores-de-los-parpados / eyelid-tumours
+- Comprobados por búsqueda: Deprez y Uffer 2009 (5.504 tumores, 84 % benignos; basocelular 86 %, epidermoide 7 %, sebáceo 3 % de los malignos).
+- Sin verificar: referencias Malhotra 2004 (Ophthalmology 111:631-6) y Shields JA 2004 (sebáceo, 60 casos, Ophthalmology 111:2151-7): citadas de memoria; no se citan cifras concretas de ellas en el texto.
+- Sin verificar: que NICE NG12 recomiende derivación «routine» para el basocelular sospechado y vía urgente para melanoma y epidermoide (ficha EN); la guía se actualiza con frecuencia.
+- No se dan datos españoles de incidencia por falta de registros específicos.
+
+138 tumores-de-la-conjuntiva / conjunctival-tumours
+- Comprobados por búsqueda: Shields 2004 (1.643 tumores; 53 % melanocíticos; nevus 52 %, melanoma 25 %, MAP 21 %); serie de 5.002 casos (52 % benignos, 18 % premalignos, 30 % malignos); Virgili 2020 (0,46 por millón y año; supervivencia relativa a 5 años 83,5 %; Reino Unido e Irlanda 89,1 %; sur de Europa 65,7 %).
+- Sin verificar: datos bibliográficos exactos de Shields 2017 (Am J Ophthalmol 173:106-33, «2016 James D. Allen Lecture»).
+- Sin verificar: cifras de incidencia de NESO 0,03/100.000 (EE. UU.) y 1,9/100.000 (Australia) atribuidas a Lee y Hirst 1995 (cifra clásica, no comprobada en el original).
+- Sin verificar: Nanji et al. Ophthalmology 2014;121:994-1000 (recidivas similares interferón frente a cirugía) y Ferreri et al. J Clin Oncol 2005;23:5067-73: citadas de memoria.
+- Sin verificar: Damato y Coupland, Clin Exp Ophthalmol 2008;36:786-95 (terminología C-MIN) y la 5.ª ed. de la clasificación OMS de tumores de ojo y órbita (IARC, 2023).
+- Se retiró una cifra de riesgo de transformación de nevus (≈1 %) por no poder confirmarla.
+
+General
+- Organización asistencial: no se nombran CSUR concretos de tumores oculares en España ni centros del NHS por no poder confirmarlos; solo se mencionan «unidades de referencia» / «specialist ocular oncology services».
+- Las referencias a EyeWiki y a BCSC/Kanski enlazan a la portada o citan «edición vigente», sin URL de artículo concreto.

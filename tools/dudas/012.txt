@@ -1,0 +1,58 @@
+Encargo 012 — Datos no verificados o verificados solo parcialmente (búsqueda web limitada a 7 consultas)
+
+GENERAL (las cuatro fichas)
+- Enlaces a EyeWiki: apuntan a la portada (https://eyewiki.aao.org/); no se han comprobado las URL concretas de cada artículo.
+- Kanski's Clinical Ophthalmology citado como 9.ª ed. (2020); no comprobado si hay una 10.ª edición vigente.
+- AJCC Cancer Staging Manual 8.ª ed. (2017): no comprobado si existe ya una 9.ª versión para tumores oculares.
+- Centros de referencia (CSUR) del Ministerio de Sanidad para melanoma de úvea (tumores intraoculares del adulto) y retinoblastoma: se mencionan sin nombrar hospitales; no verificada la lista vigente.
+
+131 MALFORMACIONES VASCULARES ORBITARIAS / ORBITAL VASCULAR MALFORMATIONS
+- Clasificación ISSVA: la existencia de una actualización de 2025 aparece en resultados de búsqueda, pero no he comprobado qué cambia para la órbita. Las fechas de versiones anteriores (1996, 2014, 2018) son de memoria.
+- Estudio de Human Pathology 2022 (92 lesiones, 60/90 = 67 % malformaciones venosas cavernosas, mutación GJA4): confirmado en resumen de búsqueda; autores, volumen y páginas no verificados (se cita sin autores, con enlace a PubMed 36209871).
+- Shields JA, Shields CL, Scartozzi R. Ophthalmology 2004;111:997-1008 (1.264 pacientes): citado de memoria; no se dan porcentajes por tipo de lesión porque no los he podido comprobar.
+- Harris GJ. Am J Ophthalmol 1999;127:453-5 (consenso de la Orbital Society): citado de memoria.
+- Wassef M et al. Pediatrics 2015;136:e203-14; Léauté-Labrèze C et al. NEJM 2015;372:735-46; Adams DM et al. Pediatrics 2016;137:e20153257: citados de memoria (volumen y páginas sin verificar).
+- Mutaciones TEK/PIK3CA en malformaciones venosas y linfáticas; uso de alpelisib: conocimiento general.
+- Eficacia de la radiocirugía en malformaciones cavernosas del vértice: afirmación cualitativa, sin cifras.
+- URL de SECPOO (https://www.secpoo.com/) y de la clasificación ISSVA (https://www.issva.org/classification) no comprobadas.
+
+132 MELANOMA DE ÚVEA / UVEAL MELANOMA
+- EMA: «5 a 11 personas por millón», supervivencia mediana 21,7 vs 16 meses, 378 pacientes: confirmados en la nota de la EMA (resultado de búsqueda).
+- Virgili G et al. Ophthalmology 2007;114:2309-15 (gradiente norte-sur: >8/millón Noruega y Dinamarca, <2/millón España y sur de Italia): de memoria; cifras no comprobadas en la fuente original.
+- Singh AD et al. Ophthalmology 2011;118:1881-5 (≈5,1/millón en EE. UU., SEER): de memoria.
+- Estimación de «entre varias decenas y un centenar de casos al año» en España: cálculo propio a partir de las tasas europeas (<2/millón daría menos de 100); conviene sustituirla por un dato de registro español si existe.
+- «Hasta la mitad de los pacientes desarrollan metástasis a largo plazo» y «hígado afectado en ~90 % de los casos metastásicos»: cifras clásicas de revisiones, no verificadas en fuente concreta.
+- Kujala E et al. IOVS 2003;44:4651-9: citado de memoria; el texto evita dar porcentajes.
+- COMS report 28 (Arch Ophthalmol 2006;124:1684-93) y COMS report 10 (Am J Ophthalmol 1998;125:779-96): de memoria; criterios de tamaño COMS (pequeño 1-2,5 mm/5-16 mm; mediano 2,5-10 mm/≤16 mm; grande >10 mm o >16 mm) de memoria.
+- Nathan P et al. NEJM 2021;385:1196-206 y Hassel JC et al. NEJM 2023;389:2256-66 (tebentafusp a 3 años): referencias bibliográficas de memoria. Aprobación FDA enero de 2022 y Comisión Europea abril de 2022: de memoria.
+- HLA-A*02:01 «alrededor de la mitad de las personas de origen europeo»: aproximación de memoria.
+- Financiación de tebentafusp en España: NO encontrada (ni IPT ni resolución de financiación); la ficha remite al hospital y a CIMA.
+- Perfusión hepática percutánea con melfalán (Hepzato, ensayo FOCUS) aprobada por la FDA en 2023: de memoria (agosto de 2023).
+- Nathan P et al. Uveal Melanoma UK National Guidelines. Eur J Cancer 2015;51:2404-12: de memoria.
+- Jager MJ et al. Nat Rev Dis Primers 2020;6:24: de memoria.
+- bel-sar/CoMpass: inclusión completada (108 pacientes) en junio de 2026 y resultados esperados en el 2.º semestre de 2027: confirmado en resultados de búsqueda (nota de prensa de la empresa).
+- Control local >90 % con radioterapia: cifra general de series, sin fuente concreta.
+- Afirmación de que en el Reino Unido la atención se concentra en pocos servicios suprarregionales: conocimiento general, sin fuente citada.
+
+133 NEVUS COROIDEO / CHOROIDAL NAEVUS
+- NHANES 4,7 % (Qiu y Shields): confirmado en resultados de búsqueda; la referencia (Ophthalmology 2015;122:2071-83) es de memoria.
+- Blue Mountains Eye Study 6,5 % (Sumich P et al. Arch Ophthalmol 1998;116:645-50): de memoria.
+- Riesgo de transformación 1/8.845 al año (Singh AD et al. Ophthalmology 2005;112:1784-9): la cifra aparece en la revisión de Chien 2017 (resultado de búsqueda); la atribución a Singh 2005 es de memoria.
+- Regla TFSOM-DIM (Shields 2019, Retina 2019;39:1840-51) y factores: de memoria; el riesgo «~1 % a 5 años sin factores» es aproximado.
+- Regla MOLES (puntuación 0-2 por rasgo; 0 nevus común, 1 bajo riesgo, 2 alto riesgo, ≥3 probable melanoma): de memoria. Referencias Damato BE, Eye 2023;37:830-6 y Roelofs KA et al., Cancers 2020;12:1311: año, volumen y páginas sin verificar.
+- Shields CL et al. Arch Ophthalmol 2009;127:981-7 (2.514 casos): de memoria.
+- College of Optometrists, Clinical Management Guideline «Naevus (choroidal)»: existencia de la guía de memoria; URL general sin comprobar la página concreta.
+- Intervalos de seguimiento (primera comparación 3-6 meses, después anual o bienal): práctica habitual, no tomada de una guía concreta.
+- Existe un estudio de 2026 en Acta Ophthalmologica (Faber et al., 35.559 personas) sobre distribución por edad de los nevus coroideos que apareció en la búsqueda pero no he podido leer; podría aportar una cifra europea.
+
+134 RETINOBLASTOMA
+- Global Retinoblastoma Outcome Study (Lancet Glob Health 2022, 4.064 pacientes, 149 países; supervivencia 99,5/91,2/80,3/57,3 %): confirmado. Volumen y páginas (10:e1128-40) de memoria.
+- Global Retinoblastoma Study Group. JAMA Oncol 2020;6:685-95 (presentación por nivel de ingresos, 4.351 pacientes de 153 países): la búsqueda NO lo confirmó; lo cito sin cifras porque creo que existe, pero conviene verificarlo o eliminarlo.
+- Incidencia 1/15.000-20.000 nacidos vivos y ~8.000 casos/año en el mundo: cifras clásicas (Dimaras, Nat Rev Dis Primers 2015;1:15021), de memoria.
+- España 30-40 casos/año: nota de prensa del Hospital La Paz (2019), sin metodología; no he podido consultar la cifra del RETI-SEHOP. Con unos 320.000 nacimientos anuales, la incidencia habitual daría unos 16-21 casos, así que la cifra de La Paz podría estar sobrestimada.
+- Reino Unido 40-50 casos/año y dos centros nacionales (Royal London Hospital y Birmingham Children's Hospital): de memoria.
+- Proporciones 40 % hereditario / 60 % no hereditario, 15 % de unilaterales hereditarios, 10 % con antecedentes familiares; edades medias de diagnóstico: cifras clásicas, de memoria.
+- Knudson AG. PNAS 1971;68:820-3; Abramson DH et al. Ophthalmology 2008;115:1398-404; Munier FL et al. Br J Ophthalmol 2012;96:1078-83; Kleinerman RA et al. J Clin Oncol 2005;23:2272-9: citados de memoria.
+- NICE NG12: recomendación de derivación urgente por reflejo rojo ausente (solo en la ficha inglesa): de memoria.
+- PrevInfad: la recomendación de explorar el reflejo rojo en las revisiones de los primeros meses y años es de memoria; URL general.
+- Grupos de la IIRC (A-E) descritos de forma simplificada; existen varias versiones (Murphree, Shields/Filadelfia) con matices.

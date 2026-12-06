@@ -1,0 +1,47 @@
+Encargo 011 — Datos no verificados o verificados solo parcialmente (búsqueda web: 8 consultas en total)
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology: se cita la 9.ª ed. (Salmon, Elsevier, 2020). No he comprobado si existe ya una 10.ª edición vigente.
+- AAO BCSC Section 7 (Oculofacial Plastic and Orbital Surgery) y AAO Dry Eye Syndrome PPP: citados como «edición vigente» sin año.
+- URL de EyeWiki (Idiopathic_Orbital_Inflammation, Proptosis) y de NICE CKS (dry-eye-syndrome): supuestas por el patrón habitual, no abiertas.
+- Enlaces internos: se han limitado a 18 por ficha (máximo de la guía).
+- No he encontrado datos poblacionales españoles ni del Reino Unido para IOI, ER-IgG4 ni proptosis; las fichas lo dicen expresamente.
+
+128 INFLAMACIÓN ORBITARIA IDIOPÁTICA
+- Mombaerts I et al., JAMA Ophthalmol 2017;135(7):769-76 (consenso Delphi, 35 expertos, 3 subtipos; biopsia en no miosíticas y respuesta a corticoides como apoyo en miositis): CONFIRMADO en búsqueda (PMID 28570731).
+- «Tercera causa de enfermedad orbitaria» y «5-10 % de las lesiones orbitarias»: conocimiento general de libros y series; cifra concreta no verificada en una fuente única.
+- «6-17 % de casos pediátricos» y «alrededor de un 10 % niños» (En resumen): de memoria, no verificado.
+- Yuen SJ, Rubin PA. Arch Ophthalmol 2003;121(4):491-9: recaída «cerca de la mitad» y alta respuesta inicial, de memoria; volumen/páginas sin verificar.
+- Mombaerts I et al. Ophthalmology 1996;103(3):521-8: «alrededor de un tercio» curado con corticoides solos, de memoria.
+- Swamy BN et al., Br J Ophthalmol 2007;91(12):1667-70: revista y páginas de memoria (podría ser otra revista).
+- Serie tailandesa BMC Ophthalmol 2021 (PMC8499436; 46,7 % IgG4): confirmado en resumen de búsqueda; autores no verificados (por eso se cita sin autor). Cifra «más del 60 %» procede de una serie china de 165 pacientes vista solo en resumen de búsqueda, no citada en fuentes.
+- Casos de inflamación orbitaria por bisfosfonatos e inhibidores de puntos de control: conocimiento general.
+- Rituximab, anti-TNF, tocilizumab y radioterapia a dosis bajas: evidencia de series pequeñas; sin cifras.
+
+129 ENFERMEDAD ORBITARIA RELACIONADA CON IgG4
+- Wallace ZS et al., Ann Rheum Dis 2023;82(7):957-62: incidencia 0,78-1,39/100.000 personas-año (2015-2019), prevalencia 5,3/100.000 (2019), HR mortalidad 2,51: CONFIRMADO en búsqueda; lista de autores (Miles G, Smolkina E) de memoria.
+- Inebilizumab (Uplizna): ensayo MITIGATE, 135 adultos, 58,8 % vs 22,4 % remisión completa sin brotes ni corticoides a 52 semanas; aprobación por la Comisión Europea en noviembre de 2025: CONFIRMADO en búsqueda (EMA/Amgen). Aprobación FDA en abril de 2025: de memoria. Referencia NEJM 2025 citada sin volumen ni páginas. Disponibilidad/financiación en España no verificada (se remite a CIMA).
+- Criterios de Goto 2015 (Jpn J Ophthalmol 2015;59:1-7), consenso de patología Deshpande 2012 (>100 IgG4+/CGA en lagrimal, cociente >40 %), criterios ACR/EULAR 2019 (20 puntos), consenso Khosroshahi 2015, Carruthers 2015 (rituximab), Umehara 2021, Hamano 2001, Stone NEJM 2012: citados de memoria (volúmenes y páginas sin verificar).
+- «IgG4 sérica elevada en ~2/3 de pacientes», «la afectación oftálmica es de las más frecuentes fuera del páncreas», distribución por sexo y asociación con linfoma MALT: conocimiento general, sin cifra verificada.
+- Proporción de IOI reclasificada como IgG4 (45 %-más del 60 %): confirmada en resúmenes de búsqueda (series tailandesa, coreana y china).
+
+13 OJO SECO
+- Definición TFOS DEWS III (enfermedad multifactorial, sintomática, pérdida de homeostasis de la película lagrimal y/o superficie ocular) y criterios OSDI-6 ≥4 + NIBUT <10 s o osmolaridad ≥308 mOsm/l / diferencia >8: CONFIRMADO en búsqueda (paráfrasis; redacción literal no comprobada).
+- TFOS DEWS III Executive Summary, Am J Ophthalmol 2026;282:135-45, doi:10.1016/j.ajo.2025.09.035 (PMID 41005521): confirmado en búsqueda. Diagnostic Methodology PMID 40451408: confirmado; sin volumen/páginas.
+- Salnés Eye Study (Viso, Rodríguez-Ares, Gude; Ophthalmic Epidemiol 2009;16(1):15-21; doi 10.1080/09286580802228509): 654 personas ≥40 años, 11,0 % (IC 8,6-13,3), 11,9 % mujeres, 9,0 % hombres, rosácea único factor asociado: CONFIRMADO.
+- TFOS DEWS II (Craig 2017; Stapleton 2017: prevalencia 5-50 %; Jones 2017 manejo): citados de memoria (páginas sin verificar).
+- Lemp MA et al., Cornea 2012 (86 % con signos de DGM): de memoria.
+- DREAM (NEJM 2018;378:1681-90; 535 pacientes): de memoria.
+- Cochrane tapones lagrimales (Ervin 2017, CD006775): de memoria.
+- Ciclosporina catiónica 0,1 % autorizada en UE (y Reino Unido) para queratitis grave: de memoria.
+- Perfluorohexiloctano: eficacia en ensayos (GOBI/MOJAVE) de memoria; no se menciona su estatus regulatorio en la UE (posible comercialización como producto sanitario, no verificada).
+- Lifitegrast y vareniclina nasal no autorizados en España: de memoria.
+- Reino Unido: sin cifra poblacional; la mención a MECS (minor eye conditions services) es conocimiento general.
+
+130 PROPTOSIS: CAUSAS Y ESTUDIO
+- Bartley GB et al., Am J Ophthalmol 1995;120(4):511-7 (16/100.000 mujeres y 2,9/100.000 hombres/año): de memoria; no verificado en búsqueda.
+- Shields JA et al., Ophthalmology 2004;111:997-1008 (1.264 pacientes): referencia de memoria; no se dan porcentajes concretos.
+- Bartalena L et al., EUGOGO 2021 (Eur J Endocrinol 2021;185:G43-G67) y Douglas RS et al., OPTIC (NEJM 2020;382:341-52): de memoria.
+- Valores normales de Hertel (hasta 20-21 mm en adultos de origen europeo; >2 mm de asimetría significativa) y volumen orbitario ~30 ml: orientativos, varían según textos.
+- Estatus de teprotumumab en la UE/España: no verificado (la ficha dice «en países donde está aprobado»).
+- Rootman J, Diseases of the Orbit, 2.ª ed. 2003: de memoria.

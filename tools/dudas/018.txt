@@ -1,0 +1,45 @@
+Encargo 018 — Datos no verificados o verificados solo parcialmente (búsqueda web limitada: 4 consultas; no pude abrir PubMed/PMC ni jogh.org desde esta sesión)
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology: se cita la 9.ª ed. (Salmon, Elsevier, 2020). No he comprobado si hay una 10.ª edición vigente.
+- AAO Conjunctivitis PPP: citada como Ophthalmology 2024 con la URL «conjunctivitis-ppp-2023»; año de publicación y URL no comprobados.
+- College of Optometrists, Clinical Management Guidelines (pinguécula/pingueculitis, hemorragia subconjuntival): se enlaza a la página general de CMG; URL concreta de cada guía no comprobada.
+- EyeWiki (Pterygium, Pinguecula): URL supuestas por el patrón; solo la de Subconjunctival Hemorrhage apareció en la búsqueda.
+- No hay datos poblacionales del Reino Unido para ninguna de las cuatro enfermedades; las fichas lo dicen o lo omiten.
+
+20 CONJUNTIVITIS POR CLAMIDIA Y TRACOMA
+- Verificado en búsqueda: 103 millones (abril 2025) y 92 millones (marzo 2026) en zonas endémicas; 32 países validados a mediados de 2026 (Libia, Argelia, Australia, Túnez, El Salvador en 2026; Egipto y Fiyi a finales de 2025; Senegal julio 2025). La cifra de 32 procede de un resumen de la Coalición Internacional del Tracoma sobre el WER; no vi el WER original (cita 3 sin volumen ni páginas).
+- España: 26.518 casos en 2022 (62,38/100.000) y 41.918 en 2024 (86,26/100.000) proceden de resúmenes de búsqueda (fuente secundaria para 2024); no abrí el PDF del CNE. La cita 8 cubre 1995-2023; la cifra de 2024 no está en esa fuente (falta el informe 2024).
+- «1-2 % de las conjuntivitis» en países de renta alta: cifra clásica de libros de texto, sin fuente concreta verificada.
+- 1,9 millones de personas con ceguera o discapacidad visual por tracoma y >1.500 millones en riesgo en 2002: de memoria (nota descriptiva OMS), no revalidado.
+- Tracoma endémico en España hasta mediados del siglo XX (Levante, sureste): conocimiento histórico general, sin fuente concreta.
+- Mujeres con 2-4 veces más triquiasis: de memoria.
+- Habtamu E et al., Lancet Glob Health 2016;4:e175-84 (PLTR vs BLTR, menos recidiva con PLTR): citado de memoria.
+- Keenan JD et al., NEJM 2018;378:1583-92 (MORDOR); Evans JR et al., Cochrane 2019 CD001860; Solomon AW et al., Bull WHO 2020;98:698-705: citados de memoria (volúmenes y páginas sin verificar).
+- Lanjouw E et al., Int J STD AIDS 2016;27:333-48 (IUSTI 2015) y Nwokolo NC et al., Int J STD AIDS 2016;27:251-67 (BASHH), con actualización BASHH 2018 (doxiciclina de primera línea): de memoria.
+- Criterios de eliminación (TF <5 % en 1-9 años; TT desconocida <0,2 % en ≥15 años): de memoria, coinciden con lo publicado por la OMS que recuerdo.
+
+21 PTERIGIÓN
+- Liu L et al., BMJ Open 2013;3:e003787 (20 estudios, 900.545 participantes, 10,2 %; corrección posterior: más prevalente al bajar la latitud): verificado en búsqueda.
+- Rezvan F et al., Surv Ophthalmol 2018;63:719-35 (prevalencia agrupada 12 %): de memoria.
+- Hay un metaanálisis de 2026 en Journal of Global Health (8,22 % en 2023) que no cito porque no pude ver autores ni referencia completa.
+- Viso E, Gude F, Rodríguez-Ares MT, Eye 2011;25:350-7 (O Salnés: pterigión 5,9 %, pinguécula 47,9 % en ≥40 años): de memoria; cifras, volumen y páginas sin verificar.
+- «Más del 90 % en el lado nasal», «cinturón del pterigión» 37° N/S con prevalencias >20 % en algunas zonas: conocimiento general sin fuente concreta verificada.
+- Coroneo MT, Br J Ophthalmol 1993;77:734-9; Tan DT et al., Arch Ophthalmol 1997;115:1235-40; Kaufman SC et al., Ophthalmology 2013;120:201-8; Hirst LW, Surv Ophthalmol 2003;48:145-80: de memoria.
+- Clearfield E et al., Cochrane 2016 CD011349 (autoinjerto con menos recidiva que membrana amniótica) y Romano V et al., Cochrane 2016 CD011308 (pegamento de fibrina con menos recidiva y menos tiempo quirúrgico): de memoria.
+- Recidiva con esclera desnuda «de un cuarto a más de la mitad»: rango clásico (series antiguas 24-89 %), expresado de forma prudente.
+- Anti-VEGF sin beneficio claro y abandono de la radiación beta: de memoria.
+
+22 PINGUÉCULA
+- 47,9 % en O Salnés (Viso 2011): ver arriba; también sin verificar la afirmación de que fue más frecuente en hombres y en trabajadores al aire libre.
+- Ooi JL et al., Am J Ophthalmol 2006;141:294-8 (autofluorescencia UV en escolares australianos): de memoria.
+- Rango mundial «de un tercio a más de dos tercios» de adultos mayores en zonas soleadas: aproximación prudente sin fuente concreta.
+- Nota descriptiva de la OMS sobre radiación ultravioleta: URL supuesta, sin fecha comprobada.
+
+23 HIPOSFAGMA
+- Estudio nacional de Taiwán (PLoS One 2015, «Incidence of non-traumatic subconjunctival hemorrhage in a nationwide study in Taiwan from 2000 to 2011»): la cifra «1 de cada 167 personas al año», más en mujeres, pico 60-69 años, y factores (hipertensión, trombocitopenia, aspirina) proceden del resumen de búsqueda; no pude abrir el artículo ni confirmar autores, volumen y número (por eso se cita sin autores).
+- Estudio rural de la India (3,07 por 1.000 pacientes/año): del resumen de búsqueda; no se cita en Fuentes por no tener la referencia completa.
+- Tarlan B, Kiratli H, Clin Ophthalmol 2013;7:1163-70: confirmado título y conclusiones generales en la búsqueda; páginas de memoria.
+- Mimura T et al., Ophthalmology 2009;116:1880-6 (conjuntivocalasia) y Am J Ophthalmol 2010;150:656-65 (lentes de contacto): de memoria; la búsqueda confirma que existen trabajos de Mimura sobre ambos temas en 2010, pero no las referencias exactas.
+- «Más de la mitad de los casos sin causa concreta»: conocimiento general.
+- Hiposfagma como posible primer indicio de hipertensión en mayores (Mimura): citado en EyeWiki según la búsqueda, formulado de forma prudente.

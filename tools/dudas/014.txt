@@ -1,0 +1,48 @@
+Dudas y datos no verificados del lote 014 (enfermedades/conditions 139, 14, 140 y 141)
+Fecha: 6 de diciembre de 2026
+
+Comprobados con búsqueda web: Shields, Shields y Scartozzi, Ophthalmology 2004;111(5):997-1008 (1.264 pacientes; vasculares 17 %, linfoma/leucemia 10 %, glándula lagrimal 9 %, secundarios 11 %, inflamatorios 11 %); Viso et al. IOVS 2012;53(6):2601-6, doi 10.1167/IOVS.11-9228, y estudio de O Salnés en Cornea 2011 (654 participantes, disfunción meibomiana 30,5 %); TFOS DEWS III Executive Summary (Perez VL et al., Am J Ophthalmol 2026;282:135-45, doi 10.1016/j.ajo.2025.09.035; informes publicados en AJO en 2025); IDF Diabetes Atlas 11.ª ed. (abril de 2025: 589 millones, 853 millones en 2050, 252 millones sin diagnosticar); ensayo LENS (1.151 participantes, reducción del 27 %, resultados de junio de 2024); Zeboulon, Dougados y Gossec, Ann Rheum Dis 2008;67:955 (32,7 %; 33,2 % en EA; 25,1 % en APs; OR HLA-B27 4,2; 90,5 % anterior; 50,6 % recidivas); cifra de alrededor del 40 % de espondiloartritis axial en uveítis anterior aguda (Bubová 2022); guía del Royal College of Ophthalmologists de hidroxicloroquina (diciembre de 2020: sin control basal, control desde los 5 años, 7,5 %, 20-50 % a los 20 años, factores de riesgo).
+
+139 Tumores de la órbita
+- Shields y Shields, Eyelid, Conjunctival, and Orbital Tumors, 3.ª ed. 2016: edición y año de memoria.
+- Listernick et al., Ann Neurol 2007;61:189-98 y la cifra de alrededor del 15 % de gliomas de la vía óptica en niños con NF1: de memoria.
+- Léauté-Labrèze et al., NEJM 2015;372:735-46 (460 lactantes; 60 % frente a 4 % a las 24 semanas): de memoria, no verificado.
+- Ferreri et al., J Natl Cancer Inst 2006;98:1375-82 (doxiciclina en linfoma MALT): referencia de memoria.
+- Shields y Shields, Surv Ophthalmol 2003;48:39-57 (rabdomiosarcoma): de memoria. La supervivencia de más del 90 % del rabdomiosarcoma orbitario es un dato habitual en la literatura, no comprobado en una fuente concreta.
+- Edad media del rabdomiosarcoma (unos 7-8 años), volumen orbitario (unos 30 ml), umbral de 2 mm de asimetría exoftalmométrica, que la mitad de los tumores lagrimales sean epiteliales: datos clásicos de los libros de texto, no verificados.
+- Rootman, Diseases of the Orbit, 2.ª ed. 2003: de memoria.
+- ISSVA 2018: no comprobé si hay una revisión posterior de la clasificación.
+- No hay cifras poblacionales de España ni del Reino Unido (se dice así en el texto).
+
+14 Disfunción de las glándulas de Meibomio
+- El reparto entre la forma asintomática y la sintomática en Viso 2012 (recuerdo un 21,9 % y un 8,6 %): no lo pude confirmar, así que en el texto solo digo que la forma asintomática fue mucho más frecuente.
+- Título exacto del artículo de Cornea 2011 (Viso, Gude, Rodríguez-Ares) y páginas 1-6: de memoria.
+- Rangos de prevalencia del subcomité de epidemiología de la TFOS 2011 (3,5-20 % en poblaciones de origen europeo, más del 45-60 % en Asia) y referencia Schaumberg IOVS 2011;52:1994-2005: de memoria.
+- Número de glándulas por párpado (25-40 en el superior y 20-30 en el inferior): dato de los libros de texto.
+- Dry Eye Syndrome PPP de la AAO 2024: no verifiqué volumen ni páginas (citado sin ellos).
+- GOBI (Tauber et al., Ophthalmology 2023) y Saturn-2 (Gaddie et al., Ophthalmology 2023): autores y año de memoria, citados sin volumen ni páginas. Aprobaciones de la FDA en 2023 (perfluorohexiloctano y lotilaner): de memoria. No verifiqué la situación regulatoria del lotilaner en la UE ni en España (no se menciona); que el perfluorohexiloctano se venda en Europa como producto sanitario también es de memoria.
+- Cochrane IPL (Cote et al. 2020, CD013559) y DREAM (NEJM 2018;378:1681-90; 535 participantes): de memoria.
+- Umbrales del algoritmo diagnóstico de DEWS II (OSDI ≥ 13, DEQ-5 ≥ 6, NIBUT < 10 s): de memoria.
+- College of Optometrists, Clinical Management Guidelines (Blepharitis y Dry eye): no comprobé los títulos exactos vigentes.
+
+140 Diabetes y ojos
+- Teo et al., Ophthalmology 2021 (22,27 %, 103 millones y 160 millones, 6,17 %, 4,07 %; 59 estudios): de memoria.
+- di@bet.es (Soriguer et al., Diabetologia 2012;55:88-93; 13,8 %, casi la mitad sin diagnosticar): de memoria.
+- Liew et al., BMJ Open 2014: de memoria.
+- DCCT 1993 (76 % y 54 %), UKPDS 38, FIELD, ACCORD Eye, SUSTAIN-6, Protocolos T, S y V y Wilkinson 2003 (ICDR): referencias y cifras de memoria.
+- LENS: no localicé la referencia exacta de NEJM Evidence 2024 (autores, volumen); se cita como grupo colaborativo con enlace al CTSU de Oxford.
+- Intervalos de cribado (tipo 1 a los 5 años, tipo 2 en el diagnóstico, cada 1-2 años, 2-3 años en bajo riesgo), ISPAD 2022 (desde los 11 años o la pubertad con 2-5 años de evolución; Bjornstad et al., Pediatr Diabetes 2022;23:1432-50) y cribado en el embarazo: de memoria. En la versión inglesa, que el programa inglés haya pasado a intervalos de dos años en personas de bajo riesgo y que se invite a partir de los 12 años: de memoria, no verificado.
+- Guía de la SERV sobre complicaciones oculares de la diabetes, ADA Standards of Care 2026 y PPP de retinopatía diabética de la AAO: citados como «edición vigente», sin comprobar año ni páginas.
+- La recuperación espontánea de las parálisis microvasculares en unos 3 meses es un dato clínico habitual, no comprobado en una fuente concreta.
+- No incluí cifras españolas de prevalencia de retinopatía de los programas de cribado porque no las pude verificar.
+- Dejé fuera el riesgo de neuropatía óptica isquémica con semaglutida (valoración del PRAC de la EMA en 2025) porque no lo verifiqué.
+
+141 Enfermedades reumáticas y el ojo
+- Melles y Marmor, JAMA Ophthalmol 2014 (7,5 %), y Marmor et al., Ophthalmology 2016 (recomendaciones de la AAO, exploración basal y umbral de 5 mg/kg de peso real): de memoria. No comprobé si la AAO ha publicado una revisión posterior a 2016 ni si el RCOphth ha actualizado la guía de 2020 (su fecha de revisión era diciembre de 2023).
+- EPISER 2016 (prevalencia de artritis reumatoide del 0,82 %; Seoane-Mato et al., Reumatol Clin 2019): de memoria, sin volumen ni páginas. La cifra de «algo menos del 1 %» en el Reino Unido de la versión inglesa es aproximada.
+- Sainz de la Maza et al., Ophthalmology 2012;119:43-50 y la afirmación de que cerca de la mitad de las escleritis tienen una enfermedad sistémica asociada (con la artritis reumatoide como la más frecuente): de memoria.
+- Uveítis en la artritis idiopática juvenil del 10-20 % y revisiones cada 3 meses en los niños de mayor riesgo: datos habituales en la literatura (ACR 2019); la referencia Angeles-Han et al., Arthritis Care Res 2019;71:703-16 es de memoria.
+- SYCAMORE (NEJM 2017;376:1637-46), VISUAL I (NEJM 2016;375:932-43), GiACTA (NEJM 2017;377:317-28), criterios ACR/EULAR 2016 del Sjögren (Ann Rheum Dis 2017;76:9-16) y SUN 2005: referencias de memoria.
+- Menor eficacia del etanercept en la uveítis y falta de beneficio ocular de los anti-IL-17: consenso clínico, sin fuente concreta citada.
+- Bubová et al. 2022 (Česká revmatologie): título según la búsqueda; volumen y páginas sin verificar (citado sin ellos).
+- Que en el Reino Unido muchos hospitales hagan el control de la hidroxicloroquina en consultas dirigidas por optometristas (versión inglesa): dato general, no verificado.
