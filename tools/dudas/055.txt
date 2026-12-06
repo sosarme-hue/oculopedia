@@ -1,0 +1,59 @@
+Encargo 055 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Todo lo que sigue está citado de memoria; ningún dato de este encargo se ha comprobado en línea.
+
+GENERAL (las cuatro fichas)
+- OMS, Informe mundial sobre la visión (2019): URL de la publicación (who.int/publications/i/item/9789241516570) de memoria.
+- AAO Preferred Practice Patterns (Vision Rehabilitation; Primary Open-Angle Glaucoma Suspect): citados como «edición vigente», sin año; URL general.
+- College of Optometrists, Guidance for Professional Practice y Clinical Management Guidelines: URL general (guidance.college-optometrists.org), sin comprobar la página concreta.
+- Consejo General de Colegios de Ópticos-Optometristas: URL cgcoo.es de memoria.
+- Enlaces externos: solo se dejaron con URL los de organismos de la lista de la guía (OMS, AAO, NICE, RCOphth, College of Optometrists, ONCE, Ministerio de Sanidad, Consejo General). RNIB, Guide Dogs, IGDF, BOE, HSE e INSST se citan sin URL.
+- Ley 44/2003 (LOPS): fecha de publicación en el BOE (22-11-2003) de memoria; la descripción de funciones del óptico-optometrista (art. 7.2) está parafraseada de memoria.
+
+31 ORIENTACIÓN, MOVILIDAD Y PERRO GUÍA / ORIENTATION, MOBILITY AND GUIDE DOGS
+- VLEG/GBD 2019, Lancet Glob Health 2021;9(2):e130-43: cifras de 43 millones de personas ciegas y 295 millones con DV moderada-grave (2020) de memoria; volumen y páginas de memoria.
+- Criterios de afiliación a la ONCE (AV ≤ 0,1 en el mejor ojo con corrección o campo ≤ 10°): de memoria; no se citan los requisitos de nacionalidad o residencia («entre otros requisitos»).
+- Fundación ONCE del Perro Guía: escuela en Boadilla del Monte y entrega gratuita a afiliados, de memoria. No se dio ninguna cifra de perros entregados ni de usuarios.
+- Vida laboral del perro guía (8-10 años) y duración aproximada de las fases de formación: práctica habitual descrita por las escuelas, no extraída de un documento concreto.
+- Richard Hoover y el origen del bastón largo en hospitales militares de EE. UU. tras la Segunda Guerra Mundial: dato histórico de memoria.
+- Uso del bastón verde (España, Latinoamérica) y del bastón blanco y rojo (sordoceguera): de memoria.
+- Whitmarsh L, Visual Impairment Research 2005;7(1):27-42: autor, título, volumen y páginas de memoria. Es la cita menos segura de esta ficha.
+- Wiener, Welsh, Blasch, Foundations of Orientation and Mobility, 3.ª ed., AFB Press, 2010: de memoria; no comprobé si hay una edición posterior.
+- Derechos de acceso con perro guía: leyes autonómicas + RDL 1/2013 (España) y Equality Act 2010 (Reino Unido): marco de memoria; no se citó ninguna ley autonómica concreta.
+- Reino Unido: Certificate of Vision Impairment, registro como sight impaired / severely sight impaired y figura del ROVI: de memoria.
+
+32 LA OPTOMETRÍA: PROFESIÓN Y COMPETENCIAS / OPTOMETRY: THE PROFESSION AND ITS SCOPE
+- OMS 2019: 88,4 millones (error refractivo de lejos no corregido) y 826 millones (presbicia no corregida): de memoria.
+- Meta de la Asamblea Mundial de la Salud 2021 (+40 puntos porcentuales en cobertura eficaz del error refractivo para 2030) y el informe OMS «Report of the 2030 targets on effective coverage of eye care» (2022): título y año de memoria.
+- Fricke TR et al., Ophthalmology 2018;125(10):1492-9: volumen y páginas de memoria.
+- Número de ópticos-optometristas colegiados en España («más de 15.000», INE) y «mayoría de mujeres en las promociones recientes»: cifra conservadora de memoria; NO verificada con la estadística del INE del último año.
+- Grado en Óptica y Optometría de 240 ECTS y la antigua diplomatura de tres años: de memoria.
+- GOC: nuevas exigencias de formación publicadas en 2021 (título citado como «Requirements for approved qualifications in optometry»): título exacto de memoria.
+- Prescripción independiente de optometristas en el Reino Unido desde 2008: de memoria.
+- Escocia: exploración ocular gratuita para toda la población desde 2006: de memoria.
+- Modelo de cuatro niveles de práctica del World Council of Optometry: denominaciones y contenido de memoria; título del documento sin comprobar.
+- ECOO European Diploma in Optometry: de memoria.
+- EE. UU.: todos los estados permiten prescribir fármacos y algunos autorizan láser; oposición de la AAO: descrito sin cifras ni estados concretos.
+
+33 OPTOMETRÍA EN ATENCIÓN PRIMARIA Y DERIVACIÓN AL OFTALMÓLOGO / OPTOMETRY IN PRIMARY CARE AND REFERRAL TO OPHTHALMOLOGY
+- NICE NG81 (2017, actualizada en 2022): recomendación de repetir la PIO antes de derivar y umbral de 24 mmHg, de memoria. Conviene comprobar la redacción exacta y el año de la última actualización.
+- «Las evaluaciones publicadas describen menos derivaciones innecesarias» con los esquemas de refinamiento: afirmación general, sin estudio concreto citado.
+- Tabla de prioridades de derivación (urgente / preferente / normal): síntesis propia de criterios habituales (College of Optometrists, RCOphth, sociedades de atención primaria); no se cotejó con ninguna tabla concreta. Los plazos de cada servicio pueden variar.
+- Oftalmología «entre las especialidades más saturadas» (SISLE-SNS): de memoria; no se dio ninguna cifra.
+- Servicios MECS/CUES en el Reino Unido: de memoria.
+- Kanski's Clinical Ophthalmology, 9.ª ed. (Salmon JF, Elsevier 2020): no comprobé si ya hay una 10.ª edición.
+- «Riesgo varias veces mayor» de glaucoma en familiares de primer grado: formulación cualitativa, sin cifra.
+
+34 VISIÓN DEPORTIVA Y OCUPACIONAL / SPORTS AND OCCUPATIONAL VISION
+- Négrel AD, Thylefors B, Ophthalmic Epidemiol 1998;5(3):143-69 (55 millones de lesiones al año, 750.000 hospitalizaciones, 1,6 millones de ciegos por traumatismo): cifras, volumen y páginas de memoria.
+- Laby DM et al., Am J Ophthalmol 1996;122(4):476-85 (jugadores profesionales de béisbol): de memoria; la conclusión se da sin cifras.
+- Appelbaum LG, Erickson G, Int Rev Sport Exerc Psychol 2018;11(1):160-89: volumen y páginas de memoria.
+- Patricios JS et al., Consensus statement on concussion in sport (Ámsterdam 2022), Br J Sports Med 2023;57(11):695-711: volumen y páginas de memoria.
+- Normas de protectores deportivos ASTM F803 y serie EN ISO 18527: existencia y alcance de memoria.
+- EN 166 (marcado de impacto F, B, A): de memoria.
+- RD 486/1997, anexo IV: niveles mínimos de 100, 200, 500 y 1.000 lux según la exigencia visual: de memoria.
+- Directiva 90/270/CEE, RD 488/1997 y DSE Regulations 1992 (vigilancia de la salud de la vista y dispositivos de corrección especiales a cargo de la empresa): contenido de memoria.
+- RD 773/1997 y Reglamento (UE) 2016/425 (EPI): de memoria.
+- HSE «Lighting at work» (HSG38): de memoria.
+- Frecuencia del pádel como causa de traumatismo ocular en urgencias españolas: se describe de forma cualitativa; no se citó ninguna serie concreta.
+- Preferencia por cirugía de superficie o sin colgajo frente al LASIK en deportes de contacto: práctica clínica habitual, sin estudio concreto citado.
+- Lavado de 15-20 minutos tras quemadura química: recomendación habitual de primeros auxilios.

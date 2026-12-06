@@ -1,0 +1,50 @@
+Encargo 057 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Todo lo que sigue está citado de memoria; ningún dato de este encargo se comprobó en línea.
+
+GENERAL (las cuatro fichas)
+- AAO Basic and Clinical Science Course (secciones 5 y 12) y Preferred Practice Patterns (DMAE, retinopatía diabética, ojo seco): citados como «edición vigente», sin año; URL general de la AAO.
+- Remington LA, Goodwin D, Clinical Anatomy and Physiology of the Visual System, 4.ª ed., Elsevier 2021: edición y año de memoria.
+- URL del NEI (nei.nih.gov/learn-about-eye-health y la página de color blindness), de la EGS (eugs.org), de TFOS (tearfilm.org), de la College of Optometrists (Clinical Management Guidelines) y de la DVLA («Assessing fitness to drive»): rutas no comprobadas.
+- Cifras anatómicas (diámetros de mácula, fóvea, foveola y papila; longitud del nervio óptico; ángulo de la mancha ciega; volumen y producción lagrimal; espesor de la capa lipídica; número de glándulas de Meibomio; picos de sensibilidad de los conos): valores de manual dados como aproximados, sin fuente individual comprobada.
+
+05 LA RETINA Y LA MÁCULA / THE RETINA AND THE MACULA
+- Curcio CA et al., J Comp Neurol 1990;292(4):497-523 (4,6 millones de conos y 92 millones de bastones): de memoria.
+- Wong WL et al., Lancet Glob Health 2014;2(2):e106-16 (196 millones en 2020, 288 millones en 2040): de memoria.
+- Teo ZL et al., Ophthalmology 2021;128(11):1580-91 (103 millones en 2020, unos 160 millones en 2045): de memoria.
+- AREDS report no. 8 (Arch Ophthalmol 2001;119(10):1417-36) y AREDS2 (JAMA 2013;309(19):2005-15): volumen y páginas de memoria.
+- Russell S et al., Lancet 2017;390(10097):849-60 (voretigén neparvovec): de memoria.
+- «Unos 1,2 millones de células ganglionares» y «20-30 minutos o más» de adaptación de los bastones: cifras de manual, aproximadas.
+- Versión inglesa: NHS Diabetic Eye Screening Programme «a partir de los 12 años»: de memoria. NICE NG82 (2018): año de memoria.
+
+06 EL NERVIO ÓPTICO Y LA VÍA VISUAL / THE OPTIC NERVE AND THE VISUAL PATHWAY
+- Tham YC et al., Ophthalmology 2014;121(11):2081-90 (76 millones en 2020, 112 millones en 2040): de memoria.
+- ONTT: Beck RW et al., N Engl J Med 1992;326(9):581-8; seguimiento final Optic Neuritis Study Group, Arch Neurol 2008;65(6):727-32 (riesgo de esclerosis múltiple a 15 años «alrededor del 50 %», más alto con lesiones en la RM): cifras y referencias de memoria.
+- Walsh and Hoyt's Clinical Neuro-Ophthalmology: The Essentials, 3.ª ed., 2016, y los editores (Miller, Subramanian, Patel): de memoria.
+- Proporción de fibras cruzadas en el quiasma («algo más de la mitad»): no doy cifra exacta.
+- Problemas visuales tras un ictus: se dice solo «una proporción importante»; no se cita un estudio concreto.
+- Directiva 2009/113/CE (fecha 25 de agosto de 2009) y RD 818/2009 anexo IV: no comprobé el texto vigente de los requisitos de campo visual ni que una hemianopsia homónima impida conducir «con carácter general» (es la práctica habitual que recuerdo). Versión inglesa: obligación de informar a la DVLA y prueba de campo, de memoria.
+- No se menciona la señal de semaglutida y NAION (EMA, 2025) por no poder verificarla.
+
+07 LA PELÍCULA LAGRIMAL / THE TEAR FILM
+- TFOS DEWS II: Craig (definición), Willcox (película lagrimal), Wolffsohn (diagnóstico) y Stapleton (epidemiología), Ocul Surf 2017;15(3): páginas de memoria. Umbrales diagnósticos (OSDI ≥ 13, DEQ-5 ≥ 6, rotura < 10 s, osmolaridad ≥ 308 mOsm/l o diferencia > 8, tinción > 5 puntos corneales / > 9 conjuntivales): de memoria del informe de metodología diagnóstica.
+- Prevalencia «5 % al 50 %» (DEWS II Epidemiology): de memoria.
+- TFOS DEWS III (2025): sé que existe, pero no comprobé revista, autores ni si cambia la definición; por eso se cita solo como «2025» con la URL de TFOS y se dice que «mantiene el marco» de DEWS II (afirmación no verificada).
+- King-Smith PE et al., Curr Eye Res 2004;29(4-5):357-68 (espesor de unas 3 micras): de memoria.
+- Stern ME et al., Cornea 1998;17(6):584-9 (unidad funcional lagrimal): de memoria.
+- DREAM, N Engl J Med 2018;378(18):1681-90: de memoria.
+- Viso E et al., Ophthalmic Epidemiol 2009;16(1):15-21 (estudio de O Salnés, 40 años o más): no di cifras porque no recordaba con seguridad la prevalencia exacta.
+- Frecuencia de parpadeo «15-20 por minuto»: aproximada.
+- Versión inglesa: College of Optometrists, Clinical Management Guidelines (dry eye) y la mención a los servicios de patología ocular menor de los optometristas en el Reino Unido: de memoria.
+
+08 VISIÓN DEL COLOR / COLOUR VISION
+- Prevalencias (8 % de hombres, 0,5 % de mujeres; deuteranomalía ~5 %, resto ~1 % cada una; acromatopsia ~1/30 000; tritan «rara»): cifras de manual; Birch J, J Opt Soc Am A 2012;29(3):313-20, de memoria.
+- Young T, Philos Trans R Soc Lond 1802;92:12-48: volumen y páginas de memoria.
+- Neitz J, Neitz M, Vision Res 2011;51(7):633-51: de memoria.
+- Hunt DM et al., Science 1995;267(5200):984-8 (ADN del ojo de Dalton, deuteranope): de memoria.
+- Mancuso K et al., Nature 2009;461(7265):784-7: de memoria.
+- Gómez-Robledo L et al., Opt Express 2018;26(22):28693-703 (gafas EnChroma): autores, páginas y conclusión de memoria.
+- Simunovic MP, Surv Ophthalmol 2016;61(2):132-55: de memoria.
+- Láminas de Ishihara «desde 1917»; similitud del 98 % entre los genes L y M: de memoria.
+- Que la normativa de conducción española, europea y de la DVLA no exija visión del color normal para el permiso ordinario: no comprobado en el texto vigente.
+- Lista de profesiones con requisitos de color: orientativa, no comprobada norma por norma.
+- Ensayos de terapia génica en acromatopsia («seguridad con beneficios funcionales limitados»): resumen general sin cita concreta.

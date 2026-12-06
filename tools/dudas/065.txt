@@ -1,0 +1,50 @@
+Encargo 065 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Todo lo que sigue está citado de memoria; ningún dato se comprobó en línea en este encargo.
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology, AAO BCSC, AAO Preferred Practice Patterns (DMAE, ojo seco), College of Optometrists CMG y EASA Part-MED: citados como «edición vigente», sin año ni páginas.
+- EyeWiki: URL general (eyewiki.org), no la página concreta.
+- Recuento de palabras de check.py: 1.982-2.386. El texto sin fuentes ni rutas de enlaces queda algo por encima del rango de la guía para pruebas (1.100-1.800), en línea con las fichas ya publicadas del sitio.
+
+15 ECOGRAFÍA OCULAR / OCULAR ULTRASOUND
+- Frecuencias de las sondas (modo A/B 8-20 MHz; BMU 35-50 MHz): valores habituales de memoria.
+- COMS Report n.º 1 (Arch Ophthalmol 1990;108:1268-73), precisión diagnóstica >99 % en ojos enucleados: cifra y paginación de memoria.
+- Lahham S et al., JAMA Netw Open 2019;2(4):e192162: sensibilidad ~97 % y especificidad ~88 % para desprendimiento de retina, de memoria (cifras redondeadas).
+- Dubourg J et al., Intensive Care Med 2011;37:1059-68 (diámetro de la vaina del nervio óptico): paginación de memoria; no se dieron puntos de corte a propósito.
+- Pavlin CJ et al., Ophthalmology 1991;98:287-95 y Byrne y Green, 2.ª ed. 2002: de memoria.
+- Guía de la FDA sobre límites acústicos para uso oftálmico: no doy cifras (de memoria, Ispta 50 mW/cm² e IM 0,23); título del documento de memoria.
+- Atribución del modo A estandarizado a Karl Ossoinig y uso desde los años cincuenta: de memoria.
+- Párrafo inglés: «in the UK, ocular ultrasound is usually performed in hospital eye services»: afirmación general, no comprobada.
+
+16 REJILLA DE AMSLER / AMSLER GRID
+- Marc Amsler (1891-1968), difusión de las láminas a finales de los años cuarenta y artículo Br J Ophthalmol 1953;37:521-37: fechas y paginación de memoria.
+- Faes L et al., Eye 2014;28:788-96: sensibilidad ~78 % y especificidad ~97 % de la rejilla para DMAE neovascular, de memoria (podrían ser otros valores combinados).
+- Crossland y Rubin, Br J Ophthalmol 2007;91:391-3: de memoria.
+- AREDS2-HOME (Chew EY et al., Ophthalmology 2014;121:535-44): resultado descrito en términos cualitativos («mejor agudeza visual al diagnóstico»); sin cifras para no inventarlas.
+- AAO PPP de DMAE (recomendación de autovigilancia de la visión de cerca monocular): edición y redacción exacta no comprobadas.
+- NICE NG82 (2018): «derivación rápida» descrita sin plazo exacto (recuerdo «en 1 día laborable», no lo puse).
+- Marmor MF et al., Ophthalmology 2016;123:1386-94 (la rejilla no sirve para el cribado de hidroxicloroquina): de memoria. En inglés añadí que la guía del RCOphth también se basa en OCT y campos: no comprobado el texto concreto.
+- OCT domiciliaria: «autorizaciones recientes en algunos países», sin nombrar dispositivo ni fecha (recuerdo una autorización de la FDA en 2024, no comprobada).
+
+17 TEST DE VISIÓN DEL COLOR / COLOUR VISION TESTS
+- Prevalencia 8 % hombres y 0,4-0,5 % mujeres (Birch, J Opt Soc Am A 2012;29:313-20): coherente con la ficha de daltonismo; de memoria.
+- Ishihara 1917, ediciones de 38/24/14 láminas, criterio 17 o más / 13 o menos de las 21 primeras, 75 cm y 3 segundos: de las instrucciones de la edición de 38 láminas, de memoria.
+- Barbur JL, Rodriguez-Carmona M, Br Med Bull 2017;122:51-77: autores, año y paginación de memoria.
+- Simunovic MP, Surv Ophthalmol 2016;61:132-55 (visión del color adquirida): de memoria.
+- Birch J, Diagnosis of Defective Colour Vision, 2.ª ed. 2001: de memoria.
+- Test CAD admitido por la EASA y usado por la CAA británica: de memoria; no comprobé la redacción vigente de Part-MED.
+- Regla de Köllner y excepción del glaucoma: conocimiento clásico, no comprobado en fuente concreta.
+- Inglés: «el UK National Screening Committee no recomienda el cribado rutinario de la visión del color en niños» y «el permiso ordinario en el Reino Unido no exige visión del color»: de memoria.
+- Reglamento General de Conductores (anexo IV) sin requisito de visión del color para el permiso ordinario: coherente con la ficha de daltonismo; no releí el anexo.
+
+18 TEST DE SCHIRMER Y PRUEBAS DE OJO SECO / SCHIRMER TEST AND DRY EYE TESTS
+- TFOS DEWS III: los cambios (cribado con OSDI-6, confirmación con NIBUT u osmolaridad, tinción para gravedad) se describen igual que en la ficha de ojo seco ya publicada; no pude comprobar el informe de metodología diagnóstica. Citas de DEWS III copiadas de esa ficha (Executive Summary Am J Ophthalmol 2026;282:135-45, doi 10.1016/j.ajo.2025.09.035; Diagnostic Methodology PubMed 40451408) sin verificar de nuevo.
+- Criterios TFOS DEWS II (OSDI ≥13, DEQ-5 ≥6, NIBUT <10 s, osmolaridad ≥308 o diferencia >8, >5 puntos corneales, >9 conjuntivales, borde palpebral ≥2 mm y ≥25 %): de memoria del informe de Wolffsohn 2017 (Ocul Surf 15:539-74, paginación de memoria).
+- Puntos de corte de OSDI (13-22/23-32/≥33) y DEQ-5 ≥12 para Sjögren: de memoria.
+- Schirmer: Otto Schirmer 1903, tira 5 × 35 mm, umbrales >10 / 6-10 / ≤5 mm: valores clásicos de memoria; ≤5 mm/5 min y OSS ≥5 o van Bijsterveld ≥4 como criterios ACR/EULAR 2016 (Shiboski 2017, Ann Rheum Dis 76:9-16): de memoria.
+- TBUT con fluoresceína: corte ≤5 s con microvolumen en algunos protocolos: de memoria.
+- Osmolaridad con ~50 nl de muestra; menisco bajo <0,2 mm; prueba del hilo rojo de fenol de 15 s: valores aproximados de memoria.
+- Lemp MA et al., Cornea 2012 (86 % con DGM): tomado de la ficha de ojo seco ya publicada.
+- Escalas Oxford (0-V), NEI (0-15), van Bijsterveld (0-9), SICCA OSS (0-12): de memoria.
+- Esperar una hora antes de volver a poner lentillas blandas tras fluoresceína y 2 horas sin colirios antes de las pruebas: práctica habitual, no extraída de un documento concreto.
+- Inglés: «muchos optometristas comunitarios del Reino Unido ofrecen servicios de afecciones oculares menores»: afirmación general.

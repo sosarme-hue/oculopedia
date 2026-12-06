@@ -1,0 +1,44 @@
+Encargo 056 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Todo lo que sigue está citado de memoria; ningún dato se ha comprobado en línea en este encargo.
+
+GENERAL (las cuatro fichas, ES y EN)
+- Kanski's Clinical Ophthalmology: citada la 9.ª ed. (Salmon, 2020); no comprobé si hay una edición posterior vigente.
+- Adler's Physiology of the Eye: citada la 11.ª ed. (2011); puede existir una 12.ª edición más reciente; no comprobado.
+- AAO Preferred Practice Patterns (Comprehensive Adult Medical Eye Evaluation, Dry Eye Syndrome, Cataract in the Adult Eye) y BCSC Section 2: citados como «edición vigente», sin año; URL general de los PPP de la AAO.
+- GBD 2019 Blindness and Vision Impairment Collaborators, Lancet Glob Health 2021;9:e144-60: cifras de 43,3 millones de ciegos y 295 millones con DV moderada-grave en 2020, de memoria.
+- Cifras anatómicas (longitud axial 23-24 mm, volumen 6,5 ml, peso 7 g, órbita 30 ml, grosor corneal, potencias 43/20/60 D, producción de acuoso 2-3 µl/min, vítreo 4 ml, 1-1,2 millones de axones, papila 1,5-1,8 mm, parpadeo 15-20/min): valores de manual, redondeados, no cotejados con una fuente concreta.
+
+01 ANATOMÍA DEL OJO / ANATOMY OF THE EYE
+- Curcio CA et al., J Comp Neurol 1990;292(4):497-523 (92 millones de bastones, 4,6 millones de conos): de memoria.
+- Jonas JB et al., IOVS 1992;33(6):2012-8 (número de fibras del nervio óptico): autores y paginación de memoria.
+- DelMonte y Kim, J Cataract Refract Surg 2011;37(3):588-98; Goel M et al., Open Ophthalmol J 2010;4:52-9: de memoria.
+- Tamaño del ojo del recién nacido (16-17 mm): valor de manual aproximado.
+
+02 CÓMO VEMOS / HOW WE SEE
+- Hecht, Shlaer y Pirenne, J Gen Physiol 1942;25(6):819-40; Baylor, Lamb y Yau, J Physiol 1979;288:613-34: referencias de memoria.
+- Masland, Neuron 2012;76(2):266-80; Berson, Dunn y Takao, Science 2002;295:1070-3; Goodale y Milner, Trends Neurosci 1992;15:20-5; Felleman y Van Essen, Cereb Cortex 1991;1:1-47; Thorpe et al., Nature 1996;381:520-2; Hubel y Wiesel, Ferrier lecture 1977: volúmenes y páginas de memoria.
+- Ungerleider y Mishkin 1982: citado en el texto sin referencia completa en Fuentes (capítulo de libro).
+- «Más de una veintena de tipos de células ganglionares», «algo más de la mitad de las fibras se cruzan en el quiasma», adaptación a la oscuridad de 20-30 min, «unas tres sacadas por segundo», 150 ms de Thorpe: de memoria, redondeados.
+- Felleman y Van Essen: se evitó dar un porcentaje de corteza visual («una parte muy amplia») por no poder comprobar la cifra.
+- Kandel, Principles of Neural Science 6.ª ed. 2021: edición de memoria.
+
+03 LA CÓRNEA Y LA SUPERFICIE OCULAR / THE CORNEA AND THE OCULAR SURFACE
+- TFOS DEWS III (2025): citado solo con la web de TFOS (tearfilm.org); no comprobé revista, volumen ni autores de los informes.
+- TFOS DEWS II (Craig, Stapleton, Willcox; Ocul Surf 2017;15(3)): paginación de memoria. Rango de prevalencia de ojo seco 5-50 % de memoria.
+- Müller LJ et al., Exp Eye Res 2003;76:521-42; Bourne WM et al., IOVS 1997;38:779-82 (pérdida endotelial ~0,6 %/año); Dua HS et al., Ophthalmology 2013;120:1778-85; Gipson, IOVS 2007;48:4390-8: de memoria.
+- Stapleton F et al., Ophthalmology 2008;115:1655-62: se dice solo que el riesgo «se multiplica por varias veces» con el uso nocturno; no di cifras por 10.000 por no poder comprobarlas.
+- Gain P et al., JAMA Ophthalmol 2016;134:167-73 (unos 185.000 trasplantes en 2012; más de la mitad de la población mundial sin acceso): de memoria.
+- OMS, tracoma: «cerca de 1,9 millones de personas con ceguera o discapacidad visual»; cifra de memoria de la nota descriptiva, puede haberse actualizado. URL de la nota descriptiva (versión española /es/) no comprobada.
+- «España es autosuficiente en córneas (ONT)» y, en la versión inglesa, «NHS Blood and Transplant coordina la donación de ojos en el Reino Unido»: afirmaciones generales no verificadas en línea.
+- Grosor de capas corneales (Bowman 8-14 µm, Dua ~15 µm, Descemet 10-15 µm), densidad endotelial 2.500-3.000 células/mm², radio 7,8 mm: valores de manual.
+
+04 EL CRISTALINO / THE LENS
+- Fricke TR et al., Ophthalmology 2018;125:1492-9 (1.800 millones de présbitas en 2015): de memoria.
+- «Unos 15 millones de ciegos por catarata en 2020» (GBD/VLEG 2021): cifra recordada como 15,2 millones; no comprobada.
+- Tabla de amplitud de acomodación por edad: valores orientativos aproximados a partir de las curvas de Duane, no extraídos de una tabla publicada concreta.
+- Meta de la OMS (Asamblea Mundial de la Salud, 2021) de aumentar 30 puntos porcentuales la cobertura efectiva de cirugía de catarata para 2030, y el informe «Report of the 2030 targets on effective coverage of eye care» (OMS, 2022): de memoria; quité la URL por no poder verificarla.
+- NICE NG77 (2017), EAGLE (Azuara-Blanco et al., Lancet 2016;388:1389-97), AREDS2 report no. 4 (JAMA Ophthalmol 2013;131:843-50), Bassnett et al. 2011, Glasser y Campbell 1998, Liu YC et al., Lancet 2017;390:600-12: referencias de memoria.
+- «En España y en el Reino Unido la cirugía de catarata figura entre las operaciones más realizadas»: formulación prudente; sin cifra de intervenciones anuales por no poder comprobarla.
+- Versión inglesa: «el reflejo rojo se explora en la exploración NIPE del recién nacido y de las 6-8 semanas» y «la mayoría de las derivaciones por catarata en el Reino Unido proceden de optometristas comunitarios»: de memoria.
+- Kelman 1967 (facoemulsificación) y Ridley 1949 (primera LIO, Londres): fechas de memoria, bien conocidas.
+- Cristalinas «alrededor de un tercio del peso del cristalino»: aproximado.

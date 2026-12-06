@@ -1,0 +1,59 @@
+Encargo 058 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Todo lo que sigue está citado de memoria; no hay ningún dato comprobado en línea en este encargo.
+
+GENERAL (las cuatro fichas)
+- AAO Preferred Practice Patterns (Pediatric Eye Evaluations, Comprehensive Adult Medical Eye Evaluation): citados como «edición vigente», sin año.
+- PrevInfad: citado sin año ni autores («Cribado de alteraciones visuales en la infancia»); no comprobé la fecha de la última actualización ni el grado exacto de cada recomendación.
+- Kanski (Salmon JF), BCSC de la AAO: «edición vigente».
+- Enlaces internos limitados a 18 por ficha; todos los slugs comprobados con check.py.
+
+09 CAMPO VISUAL / THE VISUAL FIELD
+- Límites del campo normal (90-100° temporal, 60° nasal, 50-60° superior, 70-75° inferior) y mancha ciega (12-17° temporal, ~5 × 7°): valores de libro de texto, de memoria.
+- Traquair 1927 («isla de visión en un mar de ceguera»): editorial (Henry Kimpton) de memoria.
+- Kerrigan-Baumrind et al., IOVS 2000;41:741-8 (pérdida del 25-35 % de células ganglionares antes de defecto detectable): cifra y paginación de memoria.
+- Chauhan et al., Br J Ophthalmol 2008;92:569-73 (tres campimetrías al año en los dos primeros años): de memoria; formulado de forma aproximada.
+- Heijl, Patella, Bengtsson. Effective Perimetry, 4.ª ed., 2012: de memoria.
+- EGS 5.ª ed. 2020 (Br J Ophthalmol 2021;105 Suppl 1:1-169): no comprobé si ya se ha publicado la 6.ª edición (2025), como sugiere la guía; se cita la 5.ª.
+- NICE NG81 «2017, actualizada en 2022»: año de la actualización de memoria.
+- Requisitos de campo para conducir (grupo 1: 120° horizontal, 50° a cada lado, 20° arriba/abajo, sin defectos en los 20° centrales; RD 818/2009 y Directiva 2009/113/CE): de memoria; coinciden con la ficha 17 ya escrita. Versión inglesa: DVLA aplica el mismo estándar; URL de la guía DVLA (gov.uk/government/publications/assessing-fitness-to-drive-a-guide-for-medical-professionals) supuesta.
+- OMS/CIE-11: ceguera con campo < 10° alrededor de la fijación: de memoria. ONCE incluye la reducción de campo en sus criterios (no di la cifra exacta).
+- Versión inglesa: certificación SI/SSI por pérdida de campo en el Reino Unido, mención genérica.
+
+10 EL DESARROLLO DE LA VISIÓN EN LA INFANCIA / HOW VISION DEVELOPS IN CHILDHOOD
+- Longitud axial del recién nacido 16,5-17 mm y del adulto ~23,5 mm; hipermetropía media del recién nacido ~2 D: valores habituales de libro, de memoria.
+- Agudeza del recién nacido «en torno a 1/20-1/30 de la del adulto» y edades de los hitos de la tabla: orientativos, de memoria.
+- Hendrickson y Yuodelis, Ophthalmology 1984;91:603-12: de memoria.
+- Mutti et al., IOVS 2005;46:3074-80 (emetropización): autores y paginación de memoria.
+- Hubel y Wiesel, J Physiol 1970;206:419-36: de memoria. Nobel 1981: seguro.
+- Límites quirúrgicos de la catarata congénita (6 semanas unilateral, 8-10 semanas bilateral) atribuidos a Birch y Lambert; cita Lambert et al., J AAPOS 2006;10:30-6: de memoria.
+- Scheiman et al. (PEDIG), Arch Ophthalmol 2005;123:437-47 (7-17 años): de memoria.
+- Birch EE, Prog Retin Eye Res 2013;33:67-84: de memoria.
+- Prevalencia de ambliopía 1-5 % atribuida a Holmes y Clarke, Lancet 2006;367:1343-51: el rango exacto que dan no está comprobado.
+- Directrices OMS 2019 para menores de 5 años (sin pantallas antes de 2 años; ≤ 1 h de 2 a 4): de memoria.
+- Jonas JB et al., IMI Prevention of myopia, IOVS 2021;62(5):6: de memoria. «2 horas diarias al aire libre»: cifra habitual, no extraída de un documento concreto.
+- Daw NW, Visual Development, 3.ª ed., Springer 2014: de memoria.
+- Versión inglesa: umbrales del cribado de ROP del Reino Unido (< 1.501 g o < 31 semanas): de memoria. En la española di «< 1.500 g o 32 semanas» de forma genérica; no comprobé el protocolo español vigente.
+
+11 REVISIONES OCULARES A LO LARGO DE LA VIDA / EYE CHECKS THROUGHOUT LIFE
+- Intervalos de la AAO para adultos (5-10 años de 20 a 29; 2-4 de 30 a 39; referencia a los 40; 2-4 de 40 a 54; 1-3 de 55 a 64; 1-2 desde 65): de memoria; pueden haber cambiado en la última edición del PPP.
+- OMS 2019: 2.200 millones / 1.000 millones: seguro (Informe mundial sobre la visión).
+- GBD/VLEG, Lancet Glob Health 2021;9:e144-60: paginación de memoria.
+- USPSTF glaucoma, JAMA 2022;327:1992-7 (evidencia insuficiente): paginación de memoria.
+- Diabetes: tipo 1 a los 5 años del diagnóstico y tipo 2 al diagnóstico (ADA); intervalo de 2 años en bajo riesgo en «varios programas españoles y el programa inglés del NHS»: la ampliación del intervalo en Inglaterra (2023-2024) y en programas españoles es de memoria. ADA citado como «edición vigente».
+- Hidroxicloroquina: Marmor et al., Ophthalmology 2016;123:1386-94 (anual tras 5 años): de memoria; recomendación del RCOphth citada como «edición vigente».
+- NHS: revisión cada 2 años y colectivos con revisión gratuita: de memoria; URL nhs.uk supuesta.
+- Renovación del permiso B en España (10 años hasta 65; 5 años después): de memoria. Versión inglesa: renovación a los 70 y cada 3 años; prueba de la matrícula a 20 metros: de memoria.
+- RD 488/1997 (pantallas) y DSE Regulations 1992: existencia segura; alcance exacto del derecho a reconocimiento, de memoria.
+- Que en España no hay un calendario oficial único para adultos: afirmación propia, no verificada.
+
+12 CRIBADO VISUAL INFANTIL / CHILDREN'S VISION SCREENING
+- USPSTF 2017, JAMA 2017;318:836-44 (grado B de 3 a 5 años; I antes de 3): de memoria.
+- AAP/AAPOS/AAO, Pediatrics 2016;137(1):e20153596 (cribado instrumental desde 12 meses; umbrales 20/50 a 3 años, 20/40 a 4, 20/32 a ≥ 5 años y diferencia de dos líneas): umbrales de memoria; verificar frente al documento.
+- Williams et al. (ALSPAC), BMJ 2002;324:1549: de memoria.
+- VIP Study Group, Ophthalmology 2004;111:637-50 (once pruebas; especificidad del 90 %): descrito de forma cualitativa porque no recuerdo las sensibilidades exactas.
+- Solebo, Cumberland, Rahi, Lancet 2015;385:2308-19: autores, título y paginación de memoria; su conclusión resumida de forma general.
+- PEDIG atropina frente a oclusión, Arch Ophthalmol 2002;120:268-78: de memoria.
+- UK NSC: cribado por ortoptistas a los 4-5 años; umbral 0,2 logMAR en el programa británico: de memoria; URL gov.uk genérica.
+- NIPE (exploración neonatal y a las 6-8 semanas): seguro en lo esencial; cita del documento de estándares sin año.
+- Calendario de revisiones del Programa de Salud Infantil (1-2, 4, 6, 9-12 meses): orientativo; varía entre comunidades autónomas.
+- Cartera de servicios del SNS (atención a la infancia): citada como «edición vigente».

@@ -1,0 +1,54 @@
+Encargo 054 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Todo lo que sigue está citado de memoria; nada se ha comprobado en la fuente original.
+
+GENERAL (las cuatro fichas)
+- GBD/VLEG, Lancet Glob Health 2021;9(2):e144-60 (43 millones de personas ciegas y 295 millones con DV moderada o grave en 2020): cifras tomadas de la ficha 26 del proyecto, no comprobadas por mí.
+- OMS, World report on vision 2019 («al menos 2.200 millones» con algún problema de visión): de memoria.
+- Virgili G et al. Cochrane 2018;4:CD003303 (ayudas para la lectura; ampliadores de sobremesa quizá algo más rápidos, certeza baja; sin pruebas suficientes para portátiles ni montados en la cabeza): conclusión resumida de memoria.
+- Stelmack JA et al. LOVIT, Arch Ophthalmol 2008;126(5):608-17, y van Nispen RM et al. Cochrane 2020;1:CD006543: referencias tomadas de la ficha 26; conclusiones de memoria.
+- AAO Vision Rehabilitation PPP: citado como «edición vigente», sin año ni paginación; URL general de los PPP.
+- URL de ONCE, College of Optometrists, Thomas Pocklington Trust, RNIB, strokeguideline.org, NICE NG236: supuestas por el patrón de los sitios; no comprobadas las páginas concretas.
+- Jackson AJ, Wolffsohn JS, Low Vision Manual (2007) y Dickinson C, Low Vision: Principles and Practice (1998): ediciones de memoria; no sé si hay ediciones posteriores.
+- Prioridades de derivación (urgente/el mismo día/preferente): práctica clínica habitual, no extraídas de un protocolo español concreto.
+- Financiación de ayudas en España (variable por comunidades, ONCE para afiliados): descrita de forma genérica a propósito; no comprobé la cartera ortoprotésica del SNS.
+
+27 MAGNIFICACIÓN ÓPTICA: LUPAS Y TELESCOPIOS
+- Kestenbaum A, Sturman RM. Arch Ophthalmol 1956;56(3):451-70: autores, volumen y páginas de memoria.
+- Convenciones de aumento de las lupas (F/4 frente a F/4 + 1): conocimiento de libro de texto.
+- Medias gafas prismáticas «hasta +10 a +12 D»; galileanos «×2 a ×4»: rangos orientativos de memoria.
+- Telescopio intraocular implantable: Hudson HL et al. Ophthalmology 2006;113(11):1987-2001 (autores y páginas de memoria); pérdida de células endoteliales como riesgo principal, de memoria. «No forma parte de la práctica habitual en España ni en el Reino Unido»: impresión, no comprobada.
+- Telescopios biópticos: permitidos para conducir en algunos estados de EE. UU.; no admitidos en España (Reglamento General de Conductores, anexo IV) ni por la DVLA: de memoria, no comprobado en el texto legal.
+- Versión inglesa: préstamo gratuito de lupas por los servicios de baja visión del NHS: conocimiento general.
+
+28 AYUDAS ELECTRÓNICAS Y TECNOLOGÍA ASISTIVA
+- Deemer AD et al. Optom Vis Sci 2018;95(9):694-703 (dispositivos montados en la cabeza): autores y páginas de memoria.
+- Directiva (UE) 2019/882, aplicable desde el 28 de junio de 2025: de memoria. Transposición española «mediante una ley de 2023» (creo que Ley 11/2023, de 8 de mayo): no confirmada; por eso no cito el número.
+- Real Decreto 1112/2018 y, en la versión inglesa, Public Sector Bodies (Websites and Mobile Applications) (No. 2) Accessibility Regulations 2018: de memoria.
+- WCAG 2.2 (W3C, 2023): de memoria.
+- CIDAT de la ONCE y equipos específicos de atención educativa: de memoria.
+- Tamaños de lupas electrónicas (3-7 pulgadas) y aumento de ampliadores «más de 50»: orientativos.
+- Mejora de las apps de descripción con IA «desde 2023»: afirmación general sin estudio concreto.
+- Versión inglesa: QTVI, Access to Work, Disabled Students' Allowances, CVI: conocimiento general; «el NHS rara vez financia lupas electrónicas»: impresión, no comprobada.
+
+29 CONTRASTE, ILUMINACIÓN Y ADAPTACIÓN DEL HOGAR
+- Campbell AJ et al. (VIP), BMJ 2005;331(7520):817: de memoria; resultado (menos caídas con el programa de seguridad en el hogar) recordado sin cifras.
+- Gillespie LD et al. Cochrane 2012;(9):CD007146: de memoria; la frase sobre mayor eficacia en personas de alto riesgo, incluidas las de mala visión, recordada.
+- Haran MJ et al. (VISIBLE), BMJ 2010;340:c2265 (menos caídas en exteriores en activos; más en quienes salían poco): de memoria.
+- UNE-EN 12464-1 (500 lux para leer y escribir en oficinas): de memoria; no comprobé la edición vigente.
+- Distancia de la lámpara de tarea (20-40 cm): orientativa, de práctica habitual.
+- «Envases de medicamentos con el nombre en braille» (obligatorio en la UE desde la Directiva 2004/27/CE; en el Reino Unido también): de memoria.
+- Guía de vivienda y luz de Thomas Pocklington Trust: título aproximado; existe documentación, pero no confirmé el título exacto.
+- Retiré a propósito la cita de NICE CG161 (caídas) porque creo que pudo ser sustituida por una guía nueva (¿NG249, 2025?) y no pude comprobarlo.
+
+30 REHABILITACIÓN VISUAL TRAS ICTUS Y EN DMAE
+- Rowe FJ et al. PLoS One 2019;14(3):e0213035 («alrededor de seis de cada diez» con problemas visuales en ictus agudo): cifra aproximada de memoria.
+- Pollock A et al. Cochrane 2019;5:CD008388: título exacto, número y conclusiones de memoria.
+- Rowe FJ et al. Acta Neurol Scand 2017;136(4):310-21 (piloto prismas/búsqueda visual/atención estándar): autores y páginas de memoria; es una de las citas menos seguras.
+- Longley V et al. Cochrane 2021;7:CD003586 (negligencia): autores y número de memoria.
+- National Clinical Guideline for Stroke UK and Ireland 2023 y NICE NG236 (2023): existencia de memoria; que ambas pidan valorar la visión en todos los ictus, de memoria.
+- Wong WL et al. Lancet Glob Health 2014;2(2):e106-16 (196 millones en 2020, 288 millones en 2040): de memoria.
+- Gaffney AJ et al. Ophthalmic Physiol Opt 2014;34(4):427-37 (entrenamiento en visión excéntrica): de memoria.
+- Rovner BW et al. Ophthalmology 2014;121(11):2204-11 (activación conductual; «reduce aproximadamente a la mitad» la depresión a los 4 meses; creo recordar 12,6 % frente a 23,5 %): título, páginas y cifras de memoria; en el texto solo se da la aproximación.
+- Recuperación espontánea de hemianopsias sobre todo en los 3 primeros meses y poco probable tras 6 meses: dato clásico (Zhang X et al. Neurology 2006), no citado en la ficha.
+- Hemianopsia homónima completa incompatible con conducir en España y obligación de notificar a la DVLA en el Reino Unido: de memoria.
+- Papel de los ECLO (Eye Clinic Liaison Officers) en el Reino Unido: conocimiento general.

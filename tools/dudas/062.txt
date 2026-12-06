@@ -1,0 +1,53 @@
+Encargo 062 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Todo lo que sigue está citado de memoria; ningún dato se ha comprobado en línea en este encargo.
+
+GENERAL (las cuatro fichas)
+- European Glaucoma Society: se cita la 5.ª edición (Br J Ophthalmol 2021;105 Suppl 1:1-169) porque no pude confirmar si la 6.ª edición (2025) está publicada. Si existe, sustituir la cita en las fichas 05 y 06.
+- Kanski's Clinical Ophthalmology: citada la 9.ª ed. (Salmon, 2020); no comprobé si hay una edición posterior.
+- AAO Preferred Practice Patterns (Comprehensive Adult Medical Eye Evaluation; PVD, Retinal Breaks and Lattice Degeneration): citados como «edición vigente», sin año.
+- College of Optometrists, Guidance for Professional Practice: URL general, no la página concreta.
+- Se recortaron los enlaces internos a 13-18 por ficha (guía: 8-18); todos los slugs comprobados con check.py.
+
+03 EXPLORACIÓN CON LÁMPARA DE HENDIDURA / SLIT-LAMP EXAMINATION
+- Gullstrand presentó la lámpara de hendidura en 1911 (año del Nobel): de memoria; seguro en lo esencial.
+- «Tonómetro de Goldmann a mediados del siglo XX» (descrito en los años cincuenta; Goldmann y Schmidt, 1957): fecha aproximada a propósito.
+- Aumentos de 6 a 40: rango orientativo, varía según el modelo.
+- Escala SUN de células (campo de 1 × 1 mm, grados 0-4+): de memoria (Jabs 2005, Am J Ophthalmol 140:509-16; volumen y páginas de memoria).
+- Van Herick 1969 (Am J Ophthalmol 68:626-9): cita de memoria; no doy cifras de sensibilidad a propósito.
+- LOCS III (Chylack 1993, Arch Ophthalmol 111:831-6), escala de Oxford (Bron 2003, Cornea 22:640-50), TFOS DEWS II Diagnostic Methodology (Wolffsohn 2017, Ocul Surf 15:539-74): referencias de memoria.
+- Tiempo de ruptura lagrimal < 10 s como anormal: umbral clásico; TFOS DEWS II usa otros puntos de corte con el NIBUT.
+- Escala de Efron: mencionada sin cita.
+
+04 FONDO DE OJO Y DILATACIÓN / FUNDUS EXAMINATION AND PUPIL DILATION
+- Riesgo de glaucoma agudo tras dilatar: «menos de 1 por cada 1.000» en el estudio de Rotterdam (Wolfs 1997, IOVS 38:2683-7). No recuerdo la cifra exacta de casos; se expresa de forma deliberadamente vaga. Volumen y páginas de memoria.
+- Pandit y Taylor, Diabet Med 2000;17:693-9 («Mydriasis and glaucoma: exploding the myth»): de memoria.
+- Tiempos de tropicamida (inicio 15-30 min, duración 4-6 h) y ciclopentolato (hasta 24 h): orientativos, de memoria; no comprobadas las fichas técnicas de CIMA.
+- Oftalmoscopio directo ~15 aumentos; indirecto 2-3 aumentos; retinografía 45°; campo ultraamplio ~200°: cifras habituales, no comprobadas.
+- «Estándares de Exeter» (sensibilidad ≥ 80 %, especificidad ≥ 95 %): de memoria; no cito el documento original.
+- Consejo del College of Optometrists sobre no conducir tras la dilatación: recordado; no comprobé la redacción exacta.
+- Flaxel 2020 (PPP de retinopatía diabética, Ophthalmology 127:P66-P145) y Wilkinson 2003 (ICDR, Ophthalmology 110:1677-82): de memoria.
+- Proporción arteria/vena 2:3: valor clásico de libro.
+
+05 TONOMETRÍA / TONOMETRY
+- PIO media 15-16 mmHg y rango 10-21 mmHg: valores clásicos (Leydhecker), no citados.
+- Calibración de Goldmann para ~520 µm y cono de 3,06 mm: de memoria.
+- Doughty y Zaman 2000 (Surv Ophthalmol 44:367-408): «unos 2-3 mmHg por cada 50 µm», recordado de forma aproximada.
+- OHTS: 1.636 participantes; 9,5 % frente a 4,4 % a 5 años (Kass 2002); córnea ≤ 555 µm frente a > 588 µm, ~3 veces más riesgo (Gordon 2002): de memoria.
+- EMGT: 255 pacientes; ~10 % menos riesgo por cada mmHg (Leske 2003): de memoria.
+- UKGTS: 516 pacientes; «casi a la mitad» (HR ~0,44): de memoria.
+- LiGHT: 718 pacientes (Gazzard 2019): de memoria.
+- NICE NG81: recomendación de repetir la medida con tonómetro tipo Goldmann antes de derivar y umbral de 24 mmHg para considerar tratar la hipertensión ocular; año de actualización (2022) de memoria. Comprobar la redacción exacta.
+- «La mitad o más de las personas con glaucoma detectadas en estudios poblacionales tenían PIO normal»: recordado de estudios como Baltimore Eye Survey; no citado expresamente.
+- Variabilidad de 2-3 mmHg entre medidas repetidas y PIO > 40-50 mmHg en glaucoma agudo: orientativos.
+- Gedde 2021 (PPP de GPAA, Ophthalmology 128:P71-P150) y Goldmann y Schmidt 1957 (Ophthalmologica 134:221-42): de memoria.
+
+06 CAMPIMETRÍA / VISUAL FIELD TESTING
+- Extensión del campo normal (90-100° temporal, 60° nasal, 60° superior, 70° inferior; mancha ciega a ~15°): cifras de libro, aproximadas.
+- Umbrales de fiabilidad (pérdidas de fijación ~20 %, falsos positivos ~15 %): orientativos; cambian según aparato y estrategia.
+- Clasificación de Hodapp-Parrish-Anderson (−6 y −12 dB): de memoria.
+- Chauhan 2008 (Br J Ophthalmol 92:569-73), seis campos en dos años: de memoria.
+- Heijl 2019 (SITA Faster, Am J Ophthalmol 198:154-65): autores, volumen y páginas de memoria.
+- Marmor 2016 (hidroxicloroquina, Ophthalmology 123:1386-94): de memoria.
+- Directiva 2009/113/CE (120° horizontal, 50° a cada lado, 20° arriba y abajo, sin defectos en los 20° centrales): de memoria; no comprobé el texto del anexo IV del RD 818/2009 en su redacción vigente.
+- DVLA (ficha inglesa): estándar de 120° y Esterman binocular, de memoria; URL de GOV.UK no comprobada.
+- Duración de 3-7 minutos por ojo con estrategias rápidas: orientativa.

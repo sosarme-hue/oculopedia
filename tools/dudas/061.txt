@@ -1,0 +1,52 @@
+Encargo 061 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web: el cupo compartido estaba agotado desde la primera consulta. Todo está citado de memoria; ningún dato se ha comprobado en línea en este encargo.
+
+GENERAL (las cuatro fichas)
+- AAO Preferred Practice Patterns (Refractive Errors, Pediatric Eye Evaluations, Comprehensive Adult Medical Eye Evaluation): citados como «edición vigente», sin año.
+- URL generales (who.int, iapb.org, cgcoo.es, once.es, rcophth.ac.uk, guidance.college-optometrists.org, eyewiki.org): no comprobada la página concreta. La URL del World report on vision (who.int/publications/i/item/9789241516570) es de memoria.
+- check.py cuenta palabras con \w+ (las cifras con decimales y las fuentes suman): 21 ES da 2392 (por encima de 2.100); sin la sección de fuentes y contando con wc -w queda cerca de 2.000. Se recortó, pero sigue algo larga.
+
+21 CEGUERA Y DISCAPACIDAD VISUAL EN EL MUNDO / BLINDNESS AND VISUAL IMPAIRMENT WORLDWIDE
+- Cifras VLEG/GBD 2019 para 2020 (43,3 M ciegos; 295 M DV moderada-grave; 258 M leve; 510 M cerca) y proyección 2050 (61 M ciegos; ~1.800 M total): de memoria.
+- Tabla de causas 2020 (catarata 15,2/78,8 M; error refractivo 2,3/86,1 M; glaucoma 3,6/4,1 M; DMAE 1,8/6,2 M; RD 0,86/2,9 M): de memoria; conviene cotejar con Lancet Glob Health 2021;9(2):e144-60. Volumen y páginas de las dos referencias GBD (e130-e143 y e144-e160) de memoria.
+- «Alrededor del 90 % en países de ingresos bajos y medios», «55 % mujeres», «la gran mayoría mayor de 50 años»: cifras redondas del Vision Atlas recordadas.
+- OMS 2019: «al menos 2.200 millones» y «al menos 1.000 millones» evitables o no atendidos: seguro razonablemente.
+- Comisión Lancet Global Health (Burton 2021;9(4):e489-551): «90 % prevenible o tratable» y pérdida de productividad de 411.000 millones de dólares/año: de memoria (creo que 410,7 mil millones).
+- Metas 2030 (+30 puntos eCSC, +40 puntos eREC) adoptadas por la 74.ª Asamblea Mundial de la Salud (2021); informe técnico de la OMS fechado en 2022: de memoria.
+- Resolución de la Asamblea General de la ONU «Vision for Everyone» (julio de 2021, A/RES/75/310): el número no se cita en la ficha; año de memoria.
+- Hitos: VISION 2020 lanzada en 1999: seguro razonablemente.
+- Holden 2016 (23 % miopes en 2000; casi la mitad en 2050; ~1.000 M miopes magnos): de memoria.
+- Fricke 2018 Ophthalmology 125(10):1492-9: volumen y páginas de memoria.
+- ONCE: «en torno a 72.000 afiliados» y criterios de afiliación (AV ≤0,1 o campo ≤10° en ambos ojos): cifra de afiliados aproximada, sin año; comprobar el dato actual.
+- Causas principales de deficiencia visual grave en adultos españoles (DMAE, glaucoma, RD, miopía magna, retinosis pigmentaria): enumeración general, sin cifras ni fuente concreta.
+- Que el SNS no financia gafas a adultos con carácter general: cierto en general; hay ayudas autonómicas puntuales no mencionadas.
+- Versión inglesa: RNIB «más de 2 millones de personas con pérdida de visión en el Reino Unido» (citado sin URL porque RNIB no está en la lista de fuentes de la guía); CVI (sight impaired / severely sight impaired); revisiones gratuitas del NHS y para todos en Escocia: de memoria.
+- Clasificación CIE-11 (código 9D90 y umbrales): seguro razonablemente.
+
+22 OFTALMOLOGÍA, OPTOMETRÍA Y ATENCIÓN PRIMARIA: QUIÉN HACE QUÉ / WHO DOES WHAT
+- Ley 44/2003, art. 7.2: la ficha parafrasea las funciones del óptico-optometrista; no comprobé la letra exacta del apartado.
+- «Programa formativo de la especialidad de Oftalmología» (BOE): citado sin número de orden ni fecha porque no los recuerdo con seguridad.
+- OMS, Eye care competency framework (2022): año de memoria.
+- Que en España el óptico-optometrista no prescribe medicamentos: correcto en general; el uso de fármacos diagnósticos por optometristas en España no se aborda (situación normativa no comprobada).
+- Protocolos autonómicos de derivación directa óptica-oftalmología: mencionados de forma genérica, sin citar ninguno.
+- Técnicos en óptica (FP de grado superior «Óptica de Anteojería»): mencionados sin nombre del título; no comprobado.
+- Reino Unido: formación de especialidad en oftalmología de 7 años (RCOphth); optometristas con prescripción independiente; ortoptistas registrados en el HCPC; cribado visual a los 4-5 años hecho por ortoptistas; servicios comunitarios de problemas oculares menores; seguimiento compartido de glaucoma: de memoria.
+- NICE NG81 (2017, actualizada en 2022): de memoria.
+
+01 AGUDEZA VISUAL Y OPTOTIPOS / VISUAL ACUITY AND EYE CHARTS
+- Snellen 1862 (Probebuchstaben zur Bestimmung der Sehschärfe, Utrecht, Van de Weijer): editorial de memoria.
+- Bailey y Lovie 1976 (Am J Optom Physiol Opt 53(11):740-5) y Ferris 1982 (Am J Ophthalmol 94(1):91-6): de memoria.
+- Rosser DA et al., IOVS 2003;44(8):3278-81: autores, volumen y páginas de memoria. La regla «cambio de 2 filas (10 letras) o más es probablemente real» se da como orientación general, no como cifra exacta de ese estudio.
+- Bastawrous A et al., Peek Acuity, JAMA Ophthalmol 2015;133(8):930-7: de memoria.
+- Estenopeico «de alrededor de 1 mm»: orientativo.
+- Límite para conducir turismos en España (AV binocular 0,5, grupo 1, Reglamento General de Conductores, anexo IV): de memoria; remite a la ficha de guías. Norma DVLA (matrícula a 20 m y 6/12): de memoria.
+- PrevInfad «Cribado de alteraciones visuales en la infancia»: título aproximado, sin año.
+- ISO 8596: citada sin año de edición (la vigente creo que es de 2017).
+
+02 REFRACCIÓN Y GRADUACIÓN DE LA VISTA / REFRACTION: MEASURING YOUR PRESCRIPTION
+- Bullimore MA, Fusaro RE, Adams CW, Optom Vis Sci 1998;75(8):617-22 y el margen de 0,25-0,50 D: de memoria; el margen se da de forma aproximada.
+- Donders 1864 (New Sydenham Society, Londres): seguro razonablemente.
+- Borish's Clinical Refraction 2.ª ed. 2006: no comprobé si hay una edición posterior.
+- Tabla de interpretación de graduaciones (umbrales de +3,00 D y cilindro 1,50 D en niños como riesgo de ambliopía): orientativos, basados en criterios habituales (AAO/AAPOS), no en una tabla concreta citada.
+- Reino Unido: grupos con revisión gratuita del NHS, obligación de entregar la receta (Opticians Act 1989 y Sight Testing Regulations 1989) y periodicidad de 2 años: de memoria.
+- Efectos de las gotas (atropina «días», reacciones en niños pequeños): generales, sin fuente concreta citada.
