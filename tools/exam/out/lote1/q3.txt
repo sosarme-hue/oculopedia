@@ -1,0 +1,699 @@
+@ojo-vision-optometria|est|ojo-y-vision/la-cornea-y-la-superficie-ocular/|Bombea agua fuera del estroma
+Q: ¿Qué capa de la córnea mantiene su transparencia bombeando agua fuera del estroma hacia el humor acuoso?
+= El endotelio
+- El epitelio
+- La capa de Bowman
+- La membrana de Descemet
+X: El endotelio es una monocapa que bombea agua fuera del estroma y apenas se regenera; si falla, aparece edema corneal. La membrana de Descemet es solo su membrana basal y no bombea.
+q: Which corneal layer maintains transparency by pumping water out of the stroma into the aqueous humour?
+= The endothelium
+- The epithelium
+- Bowman's layer
+- Descemet's membrane
+x: The endothelium is a monolayer that pumps water out of the stroma and barely regenerates; when it fails, corneal oedema develops. Descemet's membrane is only its basement membrane and does not pump.
+
+@ojo-vision-optometria|est|ojo-y-vision/la-cornea-y-la-superficie-ocular/|Urgencias o oftalmólogo el mismo día
+Q: Varón de 30 años, portador de lentillas blandas, consulta por ojo rojo doloroso con fotofobia y visión borrosa desde esta mañana. ¿Qué actitud es la adecuada?
+= Retirar las lentillas y enviarlo a urgencias u oftalmología el mismo día
+- Pautar lágrimas artificiales y revisar en una semana
+- Dar un colirio anestésico para el dolor y observar
+- Pautar un colirio de corticoide y control en atención primaria
+X: Un portador de lentillas con ojo rojo doloroso, fotofobia y visión borrosa puede tener una queratitis infecciosa y debe valorarse el mismo día. Los anestésicos repetidos impiden la cicatrización y los corticoides sin control pueden empeorar una queratitis.
+q: A 30-year-old man who wears soft contact lenses presents with a painful red eye, photophobia and blurred vision since this morning. What is the appropriate course of action?
+= Remove the lenses and send him to the emergency department or ophthalmology the same day
+- Prescribe artificial tears and review in one week
+- Give anaesthetic drops for the pain and observe
+- Prescribe steroid drops and follow up in primary care
+x: A contact lens wearer with a painful red eye, photophobia and blurred vision may have infectious keratitis and must be assessed the same day. Repeated anaesthetic drops prevent healing, and unsupervised steroids can worsen keratitis.
+
+@ojo-vision-optometria|opt|ojo-y-vision/la-cornea-y-la-superficie-ocular/|dormir con ellas
+Q: Un usuario de lentes de contacto blandas pregunta en la óptica si puede dormir con ellas puestas. ¿Qué explicación es la correcta?
+= La córnea toma el oxígeno del aire a través de la lágrima y dormir con ellas puede asfixiarla y multiplicar el riesgo de infección
+- La córnea se nutre de sus propios vasos y la lente no altera su oxigenación
+- Dormir con ellas solo es un problema si la graduación es alta
+- El único riesgo de dormir con lentillas es que se deshidraten
+X: La córnea no tiene vasos y obtiene el oxígeno del aire disuelto en la lágrima; dormir con lentillas favorece la hipoxia, la neovascularización y la queratitis infecciosa. La graduación no cambia ese riesgo.
+q: A soft contact lens wearer asks the optometrist whether he can sleep in his lenses. Which explanation is correct?
+= The cornea takes its oxygen from the air through the tears, and sleeping in lenses can starve it of oxygen and multiply the risk of infection
+- The cornea is fed by its own blood vessels and the lens does not affect its oxygen supply
+- Sleeping in lenses is only a problem if the prescription is high
+- The only risk of sleeping in lenses is that they dry out
+x: The cornea has no blood vessels and gets its oxygen from air dissolved in the tears; sleeping in lenses promotes hypoxia, vessel ingrowth and infectious keratitis. The prescription does not change that risk.
+
+@ojo-vision-optometria|opt|optometria/miopia/|está a 50 cm
+Q: ¿A qué distancia se encuentra el punto lejano de una persona con una miopía de −2 dioptrías sin corregir?
+= A 50 cm
+- A 2 metros
+- A 25 cm
+- A 1 metro
+X: El punto lejano del miope es la inversa de su miopía en metros: 1/2 = 0,5 m. Por eso un miope de −2 D ve nítido hasta unos 50 cm y borroso más allá.
+q: How far away is the far point of a person with an uncorrected myopia of −2 dioptres?
+= 50 cm
+- 2 metres
+- 25 cm
+- 1 metre
+x: The myopic far point is the reciprocal of the myopia in metres: 1/2 = 0.5 m. So a −2 D myope sees clearly up to about 50 cm and blurred beyond that.
+
+@ojo-vision-optometria|opt|optometria/miopia/|la corrección completa
+Q: Los padres de un niño miope de 9 años piden al óptico-optometrista que le gradúe «de menos» para que la miopía no avance. ¿Qué es lo correcto?
+= Explicar que la hipocorrección no frena la progresión y que se recomienda la corrección completa
+- Hipocorregir 0,50 D porque frena el alargamiento del ojo
+- Recomendar que use las gafas solo para la pizarra para no forzar el ojo
+- Retirar las gafas y pautar ejercicios oculares
+X: La hipocorrección no frena la miopía y en algunos estudios la aceleró; la IMI recomienda la corrección completa. Los ejercicios oculares no acortan un ojo largo.
+q: The parents of a 9-year-old myopic child ask the optometrist to under-correct him so that his myopia does not progress. What is correct?
+= Explain that under-correction does not slow progression and that full correction is recommended
+- Under-correct by 0.50 D because it slows eye elongation
+- Advise wearing glasses only for the board so as not to strain the eye
+- Remove the glasses and prescribe eye exercises
+x: Under-correction does not slow myopia and in some studies accelerated it; the IMI recommends full correction. Eye exercises do not shorten a long eye.
+
+@ojo-vision-optometria|opt|optometria/miopia/|no elimina el riesgo retiniano
+Q: Mujer de 35 años operada con láser de una miopía de −8 D, que ahora ve bien sin gafas, pregunta si puede dejar las revisiones de retina. ¿Qué se le debe responder?
+= No, porque la cirugía corrige el enfoque pero el ojo sigue siendo largo y mantiene el riesgo de retina
+- Sí, porque al eliminar la miopía desaparece el riesgo de desprendimiento
+- Sí, salvo que vuelva a necesitar gafas
+- Solo debe revisarse si aparece ojo seco tras la cirugía
+X: La cirugía refractiva cambia la córnea, no la longitud axial, por lo que no elimina el riesgo retiniano de la miopía alta. Debe seguir con fondo de ojo periódico y conocer los síntomas de alarma.
+q: A 35-year-old woman who had laser surgery for −8 D myopia and now sees well without glasses asks whether she can stop her retinal check-ups. What should she be told?
+= No, because surgery corrects the focus but the eye is still long and keeps its retinal risk
+- Yes, because removing the myopia removes the risk of detachment
+- Yes, unless she needs glasses again
+- She only needs review if dry eye appears after surgery
+x: Refractive surgery changes the cornea, not the axial length, so it does not remove the retinal risk of high myopia. She should continue periodic fundus examination and know the warning symptoms.
+
+@ojo-vision-optometria|opt|optometria/forias-y-reservas-fusionales/|al menos el doble
+Q: Según el criterio de Sheard, ¿cuándo se considera que una foria está compensada?
+= Cuando la reserva fusional que se opone a la foria es al menos el doble de la foria
+- Cuando los ojos trabajan en el tercio medio de su rango de vergencia
+- Cuando la foria es menor de 2 dioptrías prismáticas
+- Cuando el punto de recuperación supera al de ruptura
+X: Sheard exige que la reserva fusional opuesta sea al menos el doble de la foria y funciona mejor en las exoforias. El tercio medio del rango corresponde al criterio de Percival, más útil en endoforias.
+q: According to Sheard's criterion, when is a phoria considered compensated?
+= When the fusional reserve opposing the phoria is at least twice the phoria
+- When the eyes work within the middle third of their vergence range
+- When the phoria is under 2 prism dioptres
+- When the recovery point exceeds the break point
+x: Sheard requires the opposing fusional reserve to be at least twice the phoria and works best in exophorias. The middle third of the range is Percival's criterion, more useful in esophorias.
+
+@ojo-vision-optometria|opt|optometria/forias-y-reservas-fusionales/|regla de Prentice
+Q: Unas gafas de −6,00 D tienen el centro óptico descentrado 5 mm respecto a la pupila. ¿Qué efecto prismático inducen según la regla de Prentice?
+= 3 dioptrías prismáticas
+- 30 dioptrías prismáticas
+- 1,2 dioptrías prismáticas
+- 0,3 dioptrías prismáticas
+X: El efecto prismático es el descentramiento en centímetros por la potencia en dioptrías: 0,5 × 6 = 3 Δ. Un descentramiento así en lentes potentes puede descompensar una foria.
+q: A pair of −6.00 D spectacles has its optical centre decentred by 5 mm from the pupil. What prismatic effect does it induce according to Prentice's rule?
+= 3 prism dioptres
+- 30 prism dioptres
+- 1.2 prism dioptres
+- 0.3 prism dioptres
+x: The prismatic effect is the decentration in centimetres multiplied by the power in dioptres: 0.5 × 6 = 3 Δ. Such decentration in strong lenses can decompensate a phoria.
+
+@ojo-vision-optometria|opt|optometria/forias-y-reservas-fusionales/|Visión doble vertical nueva
+Q: En la óptica, una mujer de 58 años refiere visión doble vertical de reciente aparición que cambia según la dirección de la mirada. ¿Qué debe hacer el óptico-optometrista?
+= Derivarla de forma preferente a oftalmología para descartar parálisis del IV par, orbitopatía tiroidea o miastenia
+- Prescribir prismas verticales y revisar en seis meses
+- Iniciar terapia de vergencias para mejorar las reservas
+- Tranquilizarla porque las forias verticales pequeñas son normales
+X: Una diplopía vertical nueva o incomitante no debe atribuirse a una foria y requiere derivación preferente. No se prescriben prismas sin conocer la causa.
+q: At the optician's, a 58-year-old woman reports recent-onset vertical double vision that changes with the direction of gaze. What should the optometrist do?
+= Refer her as a priority to ophthalmology to rule out fourth nerve palsy, thyroid eye disease or myasthenia
+- Prescribe vertical prisms and review in six months
+- Start vergence therapy to improve the reserves
+- Reassure her because small vertical phorias are normal
+x: New or incomitant vertical diplopia should not be attributed to a phoria and needs priority referral. Prisms are not prescribed without knowing the cause.
+
+@urgencias|est|sintomas/ojo-seco-y-sensacion-de-arenilla/|lágrima refleja
+Q: Una paciente con sensación de arenilla se sorprende de tener «ojo seco» porque le lloran los ojos. ¿Cómo se explica?
+= La irritación provoca una lágrima refleja abundante pero de mala calidad
+- El lagrimeo descarta el ojo seco y obliga a buscar otra causa
+- El lagrimeo indica siempre una obstrucción de la vía lagrimal
+- Las lágrimas artificiales producen lagrimeo por dependencia
+X: Paradójicamente, muchas personas con ojo seco lagrimean porque la irritación de la superficie desencadena lágrima refleja. Las lágrimas artificiales no crean dependencia.
+q: A patient with a gritty sensation is surprised to have "dry eye" because her eyes water. How is this explained?
+= The irritation triggers abundant but poor-quality reflex tearing
+- Watering rules out dry eye and requires another cause to be sought
+- Watering always indicates a blocked tear duct
+- Artificial tears cause watering through dependence
+x: Paradoxically, many people with dry eye have watery eyes because surface irritation triggers reflex tearing. Artificial tears do not cause dependence.
+
+@urgencias|est|sintomas/ojo-seco-y-sensacion-de-arenilla/|sin conservantes
+Q: Mujer de 45 años con ojo seco evaporativo por pantallas que usa lágrimas artificiales ocho veces al día. ¿Qué recomendación es la más adecuada?
+= Usar lágrimas artificiales sin conservantes
+- Cambiar a un colirio blanqueador vasoconstrictor
+- Añadir un colirio de corticoide de forma continuada
+- Reducir el parpadeo para ahorrar lágrima
+X: Si se usan más de cuatro a seis veces al día, las lágrimas deben ser sin conservantes, que irritan con el uso frecuente. Los vasoconstrictores producen rebote y los corticoides no deben usarse sin control oftalmológico.
+q: A 45-year-old woman with screen-related evaporative dry eye uses artificial tears eight times a day. What is the most appropriate advice?
+= Use preservative-free artificial tears
+- Switch to a vasoconstrictor whitening drop
+- Add a steroid eye drop long term
+- Blink less to save tears
+x: If used more than four to six times a day, tears should be preservative-free, as preservatives irritate with frequent use. Vasoconstrictors cause rebound and steroids should not be used without ophthalmic supervision.
+
+@cornea-superficie|est|enfermedades/herpes-zoster-oftalmico/|signo de Hutchinson
+Q: Varón de 72 años con vesículas dolorosas en la frente izquierda que se extienden a la punta de la nariz. ¿Qué indica la lesión nasal?
+= Un signo de Hutchinson, con mayor riesgo de afectación ocular por implicación del nervio nasociliar
+- Una sobreinfección bacteriana que requiere antibiótico tópico
+- Un herpes simple asociado sin relevancia ocular
+- Que el zóster es bilateral y sugiere inmunodepresión
+X: Las vesículas en la punta o el ala de la nariz corresponden al territorio del nervio nasociliar, que también inerva la córnea, y aumentan el riesgo ocular. No implican bilateralidad.
+q: A 72-year-old man has painful vesicles on the left forehead extending to the tip of the nose. What does the nasal lesion indicate?
+= Hutchinson's sign, with a higher risk of eye involvement through the nasociliary nerve
+- A bacterial superinfection requiring topical antibiotics
+- An associated herpes simplex with no ocular relevance
+- That the zoster is bilateral and suggests immunosuppression
+x: Vesicles on the tip or side of the nose lie in the territory of the nasociliary nerve, which also supplies the cornea, and increase ocular risk. They do not mean bilateral disease.
+
+@cornea-superficie|est|enfermedades/herpes-zoster-oftalmico/|primeras 72 horas
+Q: En el herpes zóster oftálmico diagnosticado en el centro de salud, ¿cuándo deben iniciarse los antivirales orales?
+= Cuanto antes, idealmente en las primeras 72 horas, sin esperar a la valoración oftalmológica
+- Cuando la erupción haya salido del todo
+- Solo si el oftalmólogo confirma afectación ocular
+- Únicamente si aparece neuralgia postherpética
+X: Los antivirales orales precoces reducen las complicaciones oculares tardías, y el médico de familia debe iniciarlos sin esperar. Esperar a que la erupción salga del todo es un error frecuente.
+q: In herpes zoster ophthalmicus diagnosed in primary care, when should oral antivirals be started?
+= As soon as possible, ideally within the first 72 hours, without waiting for ophthalmic assessment
+- Once the rash has fully come out
+- Only if the ophthalmologist confirms eye involvement
+- Only if postherpetic neuralgia develops
+x: Early oral antivirals reduce late ocular complications, and the GP should start them without delay. Waiting for the rash to fully appear is a common mistake.
+
+@cornea-superficie|est|enfermedades/herpes-zoster-oftalmico/|pseudodendritas
+Q: ¿Qué lesión corneal es característica de la queratitis epitelial por herpes zóster oftálmico?
+= Pseudodendritas, sin los bulbos terminales del herpes simple
+- Dendritas con bulbos terminales
+- Infiltrado estromal en anillo
+- Papilas gigantes en la conjuntiva tarsal
+X: El zóster produce pseudodendritas, lesiones ramificadas sin bulbos terminales. Las dendritas con bulbos terminales son propias del herpes simple.
+q: Which corneal lesion is characteristic of epithelial keratitis in herpes zoster ophthalmicus?
+= Pseudodendrites, without the terminal bulbs of herpes simplex
+- Dendrites with terminal bulbs
+- A ring-shaped stromal infiltrate
+- Giant papillae on the tarsal conjunctiva
+x: Zoster causes pseudodendrites, branching lesions without terminal bulbs. Dendrites with terminal bulbs are typical of herpes simplex.
+
+@cornea-superficie|est|enfermedades/sindrome-de-sjogren-y-el-ojo/|anti-Ro/SSA
+Q: Mujer de 52 años con ojo seco intenso desde hace meses, boca seca y caries de repetición. ¿Qué autoanticuerpo es el más importante para orientar el diagnóstico de Sjögren?
+= Anti-Ro/SSA
+- Anticuerpos anticitoplasma de neutrófilo
+- Anticuerpos antitiroglobulina
+- Anticuerpos antiacetilcolina
+X: El anti-Ro/SSA es el autoanticuerpo más importante y puntúa 3 en los criterios ACR/EULAR 2016. El médico de familia puede pedirlo junto con antinucleares, anti-La y factor reumatoide.
+q: A 52-year-old woman has had severe dry eye for months, a dry mouth and recurrent dental caries. Which autoantibody is most important in pointing to Sjögren's?
+= Anti-Ro/SSA
+- Antineutrophil cytoplasmic antibodies
+- Antithyroglobulin antibodies
+- Anti-acetylcholine receptor antibodies
+x: Anti-Ro/SSA is the most important autoantibody and scores 3 points in the 2016 ACR/EULAR criteria. The GP can request it together with antinuclear antibodies, anti-La and rheumatoid factor.
+
+@cornea-superficie|est|enfermedades/sindrome-de-sjogren-y-el-ojo/|linfoma no Hodgkin
+Q: ¿Qué complicación sistémica obliga a vigilar a largo plazo a las personas con síndrome de Sjögren?
+= Un riesgo aumentado de linfoma no Hodgkin
+- La evolución habitual a esclerosis múltiple
+- La aparición frecuente de glaucoma congénito
+- La progresión casi constante a insuficiencia renal terminal
+X: El riesgo de linfoma no Hodgkin, sobre todo tipo MALT, es varias veces mayor que en la población general. Se asocia a parótidas grandes persistentes, crioglobulinas, complemento bajo y púrpura.
+q: Which systemic complication requires long-term monitoring in people with Sjögren's syndrome?
+= An increased risk of non-Hodgkin lymphoma
+- Usual progression to multiple sclerosis
+- Frequent onset of congenital glaucoma
+- Almost constant progression to end-stage renal failure
+x: The risk of non-Hodgkin lymphoma, especially MALT type, is several times higher than in the general population. It is associated with persistently enlarged parotids, cryoglobulins, low complement and purpura.
+
+@retina-macula|est|enfermedades/dmae-no-neovascular/|luteína y zeaxantina
+Q: Varón de 70 años, exfumador, con DMAE intermedia en ambos ojos. ¿Qué suplemento es el adecuado?
+= Fórmula tipo AREDS2 con luteína y zeaxantina, sin betacaroteno
+- Fórmula AREDS original con betacaroteno
+- Omega-3 en suplemento como tratamiento principal
+- Ningún suplemento, porque no sirven en la DMAE intermedia
+X: En la DMAE intermedia los suplementos tipo AREDS2 reducen el riesgo de progresión; se sustituyó el betacaroteno por luteína y zeaxantina porque aumenta el riesgo de cáncer de pulmón en fumadores y exfumadores.
+q: A 70-year-old ex-smoker has intermediate AMD in both eyes. Which supplement is appropriate?
+= An AREDS2-type formula with lutein and zeaxanthin, without beta-carotene
+- The original AREDS formula with beta-carotene
+- Omega-3 supplements as the main treatment
+- No supplement, because they do not work in intermediate AMD
+x: In intermediate AMD, AREDS2-type supplements reduce the risk of progression; beta-carotene was replaced by lutein and zeaxanthin because it increases lung cancer risk in smokers and ex-smokers.
+
+@retina-macula|est|enfermedades/dmae-no-neovascular/|descartar DMAE húmeda
+Q: Mujer de 76 años con drusas conocidas que nota desde hace tres días que las líneas se ven torcidas con un ojo. ¿Qué derivación corresponde?
+= Preferente rápida, en días, para descartar la conversión a DMAE húmeda
+- Normal, en la próxima revisión programada
+- No precisa derivación porque la distorsión es propia de la forma seca
+- Solo revisión de la graduación en la óptica
+X: La distorsión brusca no es propia de la forma seca y obliga a descartar la DMAE neovascular, cuyo pronóstico depende de tratarla pronto.
+q: A 76-year-old woman with known drusen has noticed for three days that lines look bent with one eye. Which referral is appropriate?
+= Fast-track, within days, to rule out conversion to wet AMD
+- Routine, at the next scheduled review
+- No referral, because distortion is typical of the dry form
+- Only a spectacle check at the optician's
+x: Sudden distortion is not typical of the dry form and requires neovascular AMD to be ruled out, as its prognosis depends on prompt treatment.
+
+@retina-macula|est|enfermedades/desprendimiento-de-retina-regmatogeno/|polvo de tabaco
+Q: ¿Qué hallazgo en la lámpara de hendidura es muy sugestivo de desprendimiento de retina regmatógeno?
+= Pigmento en el vítreo anterior, el llamado polvo de tabaco
+- Células en la cámara anterior con hipopión
+- Precipitados queráticos en grasa de carnero
+- Rubeosis del iris
+X: El pigmento en el vítreo anterior («polvo de tabaco») es muy sugestivo de rotura retiniana y desprendimiento. Los demás hallazgos orientan a uveítis o isquemia.
+q: Which slit-lamp finding is highly suggestive of rhegmatogenous retinal detachment?
+= Pigment in the anterior vitreous, known as tobacco dust
+- Anterior chamber cells with hypopyon
+- Mutton-fat keratic precipitates
+- Rubeosis of the iris
+x: Pigment in the anterior vitreous ("tobacco dust") is highly suggestive of a retinal break and detachment. The other findings point to uveitis or ischaemia.
+
+@retina-macula|est|enfermedades/desprendimiento-de-retina-regmatogeno/|óxido nitroso
+Q: Mujer de 60 años operada hace una semana de desprendimiento de retina con una burbuja de gas en el ojo. Necesita una cirugía urgente con anestesia general. ¿Qué debe saber el anestesista?
+= Que está contraindicado el óxido nitroso mientras haya gas en el ojo
+- Que debe evitarse el propofol por riesgo retiniano
+- Que la paciente no puede estar en decúbito supino
+- Que no hay ninguna precaución ocular especial
+X: El óxido nitroso expande la burbuja y puede subir bruscamente la presión del ojo. Por el mismo motivo no se puede volar mientras haya gas.
+q: A 60-year-old woman had retinal detachment surgery a week ago with a gas bubble in the eye. She needs urgent surgery under general anaesthesia. What must the anaesthetist know?
+= That nitrous oxide is contraindicated while there is gas in the eye
+- That propofol must be avoided because of retinal risk
+- That she cannot lie supine
+- That no special eye precaution is needed
+x: Nitrous oxide expands the bubble and can raise eye pressure suddenly. For the same reason she cannot fly while gas remains.
+
+@retina-macula|est|enfermedades/desprendimiento-de-retina-regmatogeno/|no descarta nada
+Q: Un miope de 45 años acude a su médico de familia por destellos, moscas volantes nuevas y una sombra que avanza desde abajo. Con el oftalmoscopio directo el fondo parece normal. ¿Qué hacer?
+= Derivar urgente el mismo día a oftalmología, porque un fondo de ojo normal en primaria no lo descarta
+- Tranquilizar y revisar en un mes al ser el fondo normal
+- Pautar reposo absoluto y reevaluar si aumenta la sombra
+- Derivar de forma normal para dilatación programada
+X: Una sombra o cortina exige valoración oftalmológica el mismo día; solo la exploración dilatada con oftalmoscopia indirecta permite descartar el desprendimiento. El reposo no lo trata.
+q: A 45-year-old myope sees his GP with flashes, new floaters and a shadow spreading up from below. With the direct ophthalmoscope the fundus looks normal. What should be done?
+= Refer urgently the same day to ophthalmology, as a normal fundus in primary care does not rule it out
+- Reassure and review in a month as the fundus is normal
+- Advise strict bed rest and reassess if the shadow grows
+- Refer routinely for a scheduled dilated examination
+x: A shadow or curtain needs same-day ophthalmic assessment; only a dilated examination with indirect ophthalmoscopy can rule out detachment. Rest does not treat it.
+
+@uveitis-neuro|est|enfermedades/arteritis-de-celulas-gigantes-y-el-ojo/|Claudicación mandibular
+Q: ¿Cuál es el síntoma más específico de la arteritis de células gigantes?
+= El dolor en la mandíbula al masticar que obliga a parar
+- La cefalea frontal matutina
+- La rigidez de hombros por la mañana
+- La febrícula vespertina
+X: La claudicación mandibular es el síntoma más específico. La rigidez de cinturas es propia de la polimialgia reumática y la cefalea y la febrícula son menos específicas.
+q: What is the most specific symptom of giant cell arteritis?
+= Jaw pain on chewing that forces the person to stop
+- Morning frontal headache
+- Morning shoulder stiffness
+- Evening low-grade fever
+x: Jaw claudication is the most specific symptom. Girdle stiffness is typical of polymyalgia rheumatica, and headache and low-grade fever are less specific.
+
+@uveitis-neuro|est|enfermedades/arteritis-de-celulas-gigantes-y-el-ojo/|sin esperar a la biopsia
+Q: Mujer de 78 años con cefalea temporal nueva, dolor al peinarse y dos episodios de pérdida transitoria de visión en un ojo. ¿Cuál es la actitud correcta?
+= Iniciar corticoides a dosis altas de inmediato y derivar urgente, sin esperar a la biopsia
+- Pedir biopsia de arteria temporal y empezar corticoides si es positiva
+- Pautar analgésicos y revisar si la pérdida de visión se repite
+- Pedir VSG y no tratar si resulta normal
+X: Con síntomas visuales los corticoides se inician de inmediato para proteger el otro ojo; la biopsia sigue siendo útil durante al menos una o dos semanas de tratamiento. Una VSG normal no descarta la arteritis.
+q: A 78-year-old woman has a new temporal headache, scalp tenderness when combing her hair and two episodes of transient visual loss in one eye. What is the correct approach?
+= Start high-dose steroids immediately and refer urgently, without waiting for the biopsy
+- Request a temporal artery biopsy and start steroids if positive
+- Prescribe analgesics and review if the visual loss recurs
+- Request an ESR and withhold treatment if normal
+x: With visual symptoms, steroids are started immediately to protect the other eye; the biopsy remains useful for at least one to two weeks of treatment. A normal ESR does not rule out arteritis.
+
+@uveitis-neuro|est|enfermedades/arteritis-de-celulas-gigantes-y-el-ojo/|signo del halo
+Q: ¿Qué hallazgo de la ecografía de las arterias temporales apoya el diagnóstico de arteritis de células gigantes?
+= El signo del halo, un engrosamiento hipoecoico de la pared que no se comprime
+- Una arteria que se colapsa por completo al comprimirla
+- Calcificaciones lineales de la íntima
+- Un flujo invertido en la arteria oftálmica
+X: El signo del halo tiene buena sensibilidad y especificidad en manos expertas, y EULAR recomienda la ecografía como primera prueba de imagen en sospecha de ACG craneal.
+q: Which temporal artery ultrasound finding supports a diagnosis of giant cell arteritis?
+= The halo sign, a hypoechoic, non-compressible thickening of the wall
+- An artery that collapses completely on compression
+- Linear intimal calcification
+- Reversed flow in the ophthalmic artery
+x: The halo sign has good sensitivity and specificity in expert hands, and EULAR recommends ultrasound as the first imaging test for suspected cranial GCA.
+
+@pediatrica-estrabismo|est|enfermedades/estrabismo-infantil/|puente nasal ancho
+Q: Lactante de 8 meses al que la familia ve «los ojos cruzados». Tiene un puente nasal ancho y epicanto, los reflejos corneales son simétricos y el cover test es normal. ¿Cuál es el diagnóstico más probable?
+= Pseudoestrabismo
+- Endotropia infantil
+- Parálisis del VI par
+- Endotropia acomodativa
+X: El pseudoestrabismo es la falsa apariencia de desviación por un puente nasal ancho y pliegues de piel, con reflejos corneales simétricos y cover test normal. En una endotropia verdadera el cover test muestra movimiento de refijación.
+q: An 8-month-old baby is thought by the family to have "crossed eyes". He has a broad nasal bridge and epicanthus, the corneal reflexes are symmetrical and the cover test is normal. What is the most likely diagnosis?
+= Pseudostrabismus
+- Infantile esotropia
+- Sixth nerve palsy
+- Accommodative esotropia
+x: Pseudostrabismus is the false appearance of deviation caused by a broad nasal bridge and skin folds, with symmetrical corneal reflexes and a normal cover test. In true esotropia the cover test shows a refixation movement.
+
+@pediatrica-estrabismo|est|enfermedades/estrabismo-infantil/|la corrección completa de la hipermetropía
+Q: Niña de 3 años con endotropia de aparición reciente y una hipermetropía importante en la refracción con cicloplejía. ¿Cuál es el primer paso del tratamiento?
+= Gafas con la corrección completa de la hipermetropía
+- Cirugía precoz de los rectos medios
+- Ejercicios ortópticos de divergencia
+- Esperar a los 6 años para ver si se corrige sola
+X: En la endotropia acomodativa, la corrección completa de la hipermetropía puede alinear los ojos sin cirugía. Los ejercicios no corrigen la mayoría de los estrabismos manifiestos.
+q: A 3-year-old girl has recent-onset esotropia and significant hypermetropia on cycloplegic refraction. What is the first step in treatment?
+= Glasses with full correction of the hypermetropia
+- Early surgery on the medial recti
+- Orthoptic divergence exercises
+- Wait until age 6 to see whether it resolves
+x: In accommodative esotropia, full correction of the hypermetropia can align the eyes without surgery. Exercises do not correct most manifest squints.
+
+@pediatrica-estrabismo|est|enfermedades/estrabismo-infantil/|Urgente el mismo día
+Q: Un niño de 5 años desarrolla en dos días un ojo desviado hacia dentro, con dolor de cabeza y vómitos. ¿Qué prioridad de derivación tiene?
+= Urgente el mismo día
+- Preferente a oftalmología pediátrica en semanas
+- Normal, con cover test en la próxima revisión
+- Ninguna, si el reflejo rojo es normal
+X: Un estrabismo brusco con cefalea, vómitos, somnolencia, ptosis o pupila dilatada obliga a descartar hipertensión intracraneal u otra causa grave el mismo día.
+q: A 5-year-old boy develops an inward-turning eye over two days, with headache and vomiting. What referral priority applies?
+= Urgent, the same day
+- Priority to paediatric ophthalmology within weeks
+- Routine, with a cover test at the next check
+- None, if the red reflex is normal
+x: A sudden squint with headache, vomiting, drowsiness, ptosis or a dilated pupil requires same-day exclusion of raised intracranial pressure or another serious cause.
+
+@uveitis-neuro|est|enfermedades/orbitopatia-tiroidea/|factor modificable más importante
+Q: En la orbitopatía tiroidea, ¿cuál es el factor de riesgo modificable más importante?
+= El tabaco
+- El consumo de café
+- La exposición a pantallas
+- El uso de lentes de contacto
+X: El tabaco aumenta el riesgo y la gravedad y reduce la respuesta al tratamiento; dejar de fumar es lo más eficaz que depende de la propia persona.
+q: In thyroid eye disease, what is the most important modifiable risk factor?
+= Smoking
+- Coffee intake
+- Screen exposure
+- Contact lens wear
+x: Smoking increases risk and severity and reduces response to treatment; stopping smoking is the most effective step within the person's control.
+
+@uveitis-neuro|est|enfermedades/orbitopatia-tiroidea/|descompresión orbitaria
+Q: Cuando una orbitopatía tiroidea con proptosis, diplopía y retracción palpebral llega a la fase inactiva, ¿en qué orden se hace la cirugía reparadora?
+= Descompresión orbitaria, después estrabismo y por último párpados
+- Párpados, después estrabismo y por último descompresión
+- Estrabismo, después descompresión y por último párpados
+- Las tres a la vez en la fase activa
+X: Se sigue ese orden porque cada paso modifica el siguiente, y siempre en fase inactiva estable. Operar estrabismo o párpados en la fase activa es un error.
+q: In the inactive phase of thyroid eye disease with proptosis, diplopia and eyelid retraction, in what order is rehabilitative surgery performed?
+= Orbital decompression, then squint surgery and finally eyelids
+- Eyelids, then squint surgery and finally decompression
+- Squint surgery, then decompression and finally eyelids
+- All three together in the active phase
+x: This order is followed because each step alters the next, and always in the stable inactive phase. Operating on squint or eyelids in the active phase is a mistake.
+
+@uveitis-neuro|est|enfermedades/orbitopatia-tiroidea/|neuropatía óptica
+Q: Mujer de 50 años con enfermedad de Graves y orbitopatía conocida que nota que los colores se ven apagados y ha perdido agudeza visual en un ojo. ¿Qué sospechar y qué hacer?
+= Neuropatía óptica compresiva; valoración oftalmológica urgente el mismo día
+- Ojo seco por exposición; lubricantes y revisión en un mes
+- Catarata incipiente; derivación normal
+- Empeoramiento leve; selenio durante seis meses
+X: La desaturación de colores y la pérdida de agudeza indican posible neuropatía óptica compresiva, que amenaza la visión y se trata con corticoides intravenosos y, si no responde, descompresión urgente.
+q: A 50-year-old woman with Graves' disease and known orbitopathy notices that colours look washed out and has lost visual acuity in one eye. What should be suspected and done?
+= Compressive optic neuropathy; urgent same-day ophthalmic assessment
+- Exposure dry eye; lubricants and review in a month
+- Early cataract; routine referral
+- Mild worsening; selenium for six months
+x: Colour desaturation and loss of acuity suggest compressive optic neuropathy, which threatens sight and is treated with intravenous steroids and, if there is no response, urgent decompression.
+
+@uveitis-neuro|est|enfermedades/farmacos-que-danan-el-ojo/|efusión ciliocoroidea
+Q: Diez días después de empezar topiramato, una mujer de 35 años consulta por visión borrosa en ambos ojos, miopización brusca y dolor ocular. ¿Cuál es el manejo correcto?
+= Cierre angular por efusión ciliocoroidea: retirar el fármaco y tratamiento médico, sin iridotomía
+- Bloqueo pupilar: iridotomía láser urgente en ambos ojos
+- Espasmo acomodativo: gafas de mayor potencia negativa
+- Ojo seco farmacológico: lágrimas sin conservantes
+X: El topiramato causa un cierre angular bilateral por efusión ciliocoroidea, sin relación con la anatomía previa; no se trata con iridotomía, sino retirando el fármaco.
+q: A 35-year-old woman who started topiramate ten days ago presents with blurred vision in both eyes, a sudden myopic shift and eye pain. What is the correct management?
+= Angle closure from ciliochoroidal effusion: stop the drug and give medical treatment, without iridotomy
+- Pupillary block: urgent laser iridotomy in both eyes
+- Accommodative spasm: stronger minus glasses
+- Drug-induced dry eye: preservative-free tears
+x: Topiramate causes bilateral angle closure through ciliochoroidal effusion, unrelated to prior anatomy; it is not treated with iridotomy but by withdrawing the drug.
+
+@uveitis-neuro|est|enfermedades/farmacos-que-danan-el-ojo/|avisar al cirujano
+Q: Un varón de 70 años que toma tamsulosina va a operarse de catarata. ¿Qué se le debe recomendar?
+= Avisar al cirujano, porque suspenderla poco antes no elimina el riesgo de iris flácido
+- Suspenderla una semana antes para evitar el problema
+- Cambiarla por un betabloqueante oral
+- Nada, porque no influye en la cirugía de catarata
+X: La tamsulosina produce el síndrome del iris flácido intraoperatorio y su efecto persiste aunque se retire; lo importante es que el cirujano adapte la técnica.
+q: A 70-year-old man taking tamsulosin is due to have cataract surgery. What should he be advised?
+= Tell the surgeon, because stopping it shortly beforehand does not remove the risk of floppy iris
+- Stop it a week before to avoid the problem
+- Switch it to an oral beta-blocker
+- Nothing, as it has no effect on cataract surgery
+x: Tamsulosin causes intraoperative floppy iris syndrome and its effect persists even after withdrawal; what matters is that the surgeon adapts the technique.
+
+@uveitis-neuro|est|enfermedades/farmacos-que-danan-el-ojo/|Pérdida concéntrica del campo visual
+Q: ¿Qué efecto ocular adverso obliga a hacer campimetría basal y periódica en los tratados con vigabatrina?
+= Una pérdida concéntrica e irreversible del campo visual
+- Una retinopatía en anillo parafoveal
+- Depósitos corneales en remolino
+- Un edema macular reversible
+X: La vigabatrina produce una pérdida concéntrica e irreversible del campo en alrededor de un tercio de los tratados. La retinopatía en anillo es propia de la hidroxicloroquina y los depósitos en remolino, de la amiodarona.
+q: Which ocular adverse effect makes baseline and periodic perimetry necessary in patients taking vigabatrin?
+= Concentric, irreversible visual field loss
+- A parafoveal ring retinopathy
+- Whorl-like corneal deposits
+- Reversible macular oedema
+x: Vigabatrin causes concentric, irreversible field loss in about a third of patients treated. Ring retinopathy is typical of hydroxychloroquine and whorl deposits of amiodarone.
+
+@pruebas-tratamientos-farmacos|opt|pruebas/agudeza-visual-y-optotipos/|probablemente es óptico
+Q: En una revisión, un paciente tiene una agudeza de 0,4 en un ojo que mejora a 0,9 mirando por el estenopeico. ¿Qué sugiere este resultado?
+= Que el problema probablemente es óptico, es decir, de graduación
+- Que hay una enfermedad de la mácula
+- Que existe una catarata densa
+- Que hay una neuropatía óptica
+X: Si la visión mejora con un agujero de alrededor de 1 mm, el problema probablemente es refractivo; si no mejora, sugiere enfermedad (catarata densa, mácula, nervio o ambliopía).
+q: At a check-up, a patient has an acuity of 0.4 in one eye that improves to 0.9 through a pinhole. What does this suggest?
+= That the problem is probably optical, that is, refractive
+- That there is macular disease
+- That there is a dense cataract
+- That there is an optic neuropathy
+x: If vision improves through a hole of about 1 mm, the problem is probably refractive; if it does not, it suggests disease (dense cataract, macula, optic nerve or amblyopia).
+
+@pruebas-tratamientos-farmacos|opt|pruebas/agudeza-visual-y-optotipos/|15 letras equivalen a 3 filas
+Q: Al medir con un optotipo ETDRS, ¿a cuántas filas equivale una pérdida de 15 letras?
+= A 3 filas, es decir, a duplicar el tamaño necesario
+- A 1 fila
+- A 5 filas
+- A 15 filas
+X: Cada fila vale 0,1 logMAR y cada letra 0,02, por lo que 15 letras equivalen a 3 filas (0,3 logMAR), que supone duplicar o reducir a la mitad el tamaño necesario.
+q: On an ETDRS chart, how many lines does a loss of 15 letters represent?
+= 3 lines, that is, doubling the size needed
+- 1 line
+- 5 lines
+- 15 lines
+x: Each line is worth 0.1 logMAR and each letter 0.02, so 15 letters equal 3 lines (0.3 logMAR), which means doubling or halving the size needed.
+
+@pruebas-tratamientos-farmacos|est|pruebas/agudeza-visual-y-optotipos/|sugiere ambliopía
+Q: Niño de 4 años con agudeza visual de 1,0 en el ojo derecho y 0,6 en el izquierdo en la revisión del pediatra. ¿Qué sugiere?
+= Ambliopía, por la diferencia de dos o más filas entre ojos, y debe derivarse
+- Una variación normal a esa edad
+- Falta de atención, sin necesidad de seguimiento
+- Una miopía que debe esperar a la edad escolar
+X: Una diferencia de dos o más filas entre ojos en un niño sugiere ambliopía. En los niños se usan letras agrupadas porque detectan mejor la ambliopía.
+q: At the paediatrician's check, a 4-year-old boy has a visual acuity of 1.0 in the right eye and 0.6 in the left. What does this suggest?
+= Amblyopia, given a difference of two or more lines between eyes, and he should be referred
+- A normal variation at that age
+- Inattention, needing no follow-up
+- Myopia that can wait until school age
+x: A difference of two or more lines between the eyes in a child suggests amblyopia. Crowded letters are used in children because they detect amblyopia better.
+
+@pruebas-tratamientos-farmacos|est|pruebas/reflejo-rojo/|Derivación urgente
+Q: Lactante de 10 meses cuyos padres han visto un brillo blanco en la misma pupila en varias fotos con flash; en la consulta el reflejo de ese ojo es blanco. ¿Qué hacer?
+= Derivación urgente al oftalmólogo, en días y no en semanas, por posible retinoblastoma
+- Esperar a la siguiente revisión del niño sano
+- Tranquilizar, porque el reflejo blanco en fotos es normal
+- Repetir la exploración dentro de seis meses
+X: La leucocoria es el signo de presentación más frecuente del retinoblastoma y obliga a valoración oftalmológica lo antes posible. Un reflejo blanco repetido en el mismo ojo nunca debe atribuirse al azar del flash.
+q: A 10-month-old baby's parents have seen a white glow in the same pupil in several flash photographs; in clinic the reflex in that eye is white. What should be done?
+= Urgent referral to the ophthalmologist, within days rather than weeks, for possible retinoblastoma
+- Wait for the next routine child health check
+- Reassure, as a white reflex in photos is normal
+- Repeat the examination in six months
+x: Leukocoria is the commonest presenting sign of retinoblastoma and requires ophthalmic assessment as soon as possible. A white reflex repeatedly seen in the same eye should never be put down to the flash.
+
+@pruebas-tratamientos-farmacos|est|pruebas/reflejo-rojo/|las dos pupilas a la vez
+Q: ¿En qué consiste la prueba de Brückner?
+= Iluminar con el oftalmoscopio las dos pupilas a la vez desde la distancia de un brazo para comparar los reflejos
+- Tapar alternativamente cada ojo y observar el movimiento de refijación
+- Proyectar una linterna y comprobar dónde cae el reflejo en la córnea
+- Dilatar la pupila y examinar la retina periférica con indentación
+X: La prueba de Brückner compara color, brillo y tamaño de los reflejos de ambos ojos a la vez; un reflejo más brillante en un ojo sugiere estrabismo. Tapar cada ojo es el cover test y la linterna en la córnea es el reflejo de Hirschberg.
+q: What does the Brückner test involve?
+= Illuminating both pupils at once with the ophthalmoscope from arm's length to compare the reflexes
+- Alternately covering each eye and watching for a refixation movement
+- Shining a torch and checking where the corneal reflex falls
+- Dilating the pupil and examining the peripheral retina with indentation
+x: The Brückner test compares the colour, brightness and size of both reflexes at once; a brighter reflex in one eye suggests squint. Covering each eye is the cover test and the torch on the cornea is the Hirschberg reflex.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/trasplante-de-cornea/|un rechazo tratado
+Q: Varón de 65 años con un trasplante de córnea de hace tres años consulta por ojo rojo, molestia con la luz, peor visión y dolor. ¿Qué actitud es la correcta?
+= Valoración oftalmológica el mismo día por sospecha de rechazo
+- Tratarlo como conjuntivitis con antibiótico tópico
+- Suspender los colirios de corticoide y esperar una semana
+- Revisar en la próxima cita programada, ya que han pasado años
+X: Los síntomas RSVP (enrojecimiento, fotofobia, pérdida de visión y dolor) sugieren rechazo, que puede aparecer años después y se revierte mejor si se trata en horas o días. Suspender los corticoides es una causa frecuente de rechazo.
+q: A 65-year-old man with a corneal graft done three years ago presents with a red eye, light sensitivity, worse vision and pain. What is the correct approach?
+= Same-day ophthalmic assessment for suspected rejection
+- Treat it as conjunctivitis with topical antibiotics
+- Stop the steroid drops and wait a week
+- Review at the next scheduled appointment, since years have passed
+x: The RSVP symptoms (redness, sensitivity to light, vision loss and pain) suggest rejection, which can occur years later and reverses best if treated within hours or days. Stopping steroid drops is a common cause of rejection.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/trasplante-de-cornea/|Mejor visión y menos rechazo
+Q: En una distrofia endotelial de Fuchs que necesita trasplante, ¿qué técnica ofrece mejor visión y menos rechazo?
+= La DMEK, que sustituye solo la membrana de Descemet y el endotelio
+- La queratoplastia penetrante
+- La DALK, que conserva el endotelio del paciente
+- La queratoprótesis de Boston
+X: La DMEK trasplanta solo Descemet y endotelio, con recuperación en semanas y rechazo cercano al 1 % a 2 años. La DALK conserva el endotelio enfermo, por lo que no sirve en el Fuchs.
+q: In Fuchs endothelial dystrophy requiring a graft, which technique offers better vision and less rejection?
+= DMEK, which replaces only Descemet's membrane and the endothelium
+- Penetrating keratoplasty
+- DALK, which preserves the patient's endothelium
+- The Boston keratoprosthesis
+x: DMEK transplants only Descemet's membrane and endothelium, with recovery in weeks and rejection of about 1% at 2 years. DALK keeps the diseased endothelium, so it is not suitable in Fuchs.
+
+@pruebas-tratamientos-farmacos|est|farmacos/betabloqueantes-topicos/|detectar efectos sistémicos
+Q: Varón de 74 años con glaucoma tratado con timolol en colirio acude por cansancio, mareos, dos caídas y pulso de 48 lpm. ¿Qué debe considerar el médico de familia?
+= Que el colirio puede estar causando efectos sistémicos y conviene contactar con oftalmología para cambiarlo
+- Que un colirio no puede afectar al corazón
+- Que debe añadir un betabloqueante oral para controlar el ritmo
+- Que el timolol debe suspenderse siempre sin consultar
+X: Parte de la gota pasa a la sangre sin atravesar el hígado y puede causar bradicardia, caídas y cansancio; el médico de familia es clave para detectarlo. Añadir un betabloqueante oral sumaría efectos.
+q: A 74-year-old man with glaucoma on timolol eye drops presents with tiredness, dizziness, two falls and a pulse of 48 bpm. What should the GP consider?
+= That the eye drop may be causing systemic effects and ophthalmology should be contacted to change it
+- That an eye drop cannot affect the heart
+- That an oral beta-blocker should be added to control the rhythm
+- That timolol must always be stopped without consulting anyone
+x: Part of the drop reaches the bloodstream without passing through the liver and can cause bradycardia, falls and tiredness; the GP is key to detecting this. Adding an oral beta-blocker would add to the effects.
+
+@pruebas-tratamientos-farmacos|est|farmacos/betabloqueantes-topicos/|sin atravesar antes el hígado
+Q: ¿Por qué se recomienda cerrar el ojo y presionar el lagrimal unos 2 minutos tras instilar timolol?
+= Porque reduce el paso del fármaco a la sangre por la mucosa nasal, que evita el filtro hepático
+- Porque acelera la absorción del fármaco hacia la sangre
+- Porque evita que el colirio produzca miopía
+- Porque impide que el fármaco llegue al cuerpo ciliar
+X: El colirio que drena a la nariz se absorbe sin atravesar antes el hígado; la oclusión del lagrimal reduce ese paso y aumenta el efecto en el ojo.
+q: Why is it advised to close the eye and press on the tear duct for about 2 minutes after instilling timolol?
+= Because it reduces passage of the drug into the blood via the nasal mucosa, which bypasses the liver
+- Because it speeds absorption of the drug into the blood
+- Because it stops the drop causing myopia
+- Because it prevents the drug from reaching the ciliary body
+x: Drops draining into the nose are absorbed without first passing through the liver; punctal occlusion reduces this and increases the effect in the eye.
+
+@guias-historia|est|guias/tfos-dews-iii-ojo-seco/|al menos un signo objetivo
+Q: Según el consenso TFOS DEWS III, ¿qué se necesita para diagnosticar ojo seco?
+= Un cuestionario de síntomas positivo y al menos un signo objetivo de pérdida de homeostasis lagrimal
+- Un test de Schirmer alterado aunque no haya síntomas
+- Síntomas compatibles, sin necesidad de ningún signo
+- Tinción positiva de la córnea y anticuerpos anti-Ro
+X: El diagnóstico combina síntomas (OSDI o DEQ-5) con al menos un signo: tiempo de rotura, osmolaridad o tinción. Sin síntomas no se habla de ojo seco, sino de signos aislados.
+q: According to the TFOS DEWS III consensus, what is needed to diagnose dry eye?
+= A positive symptom questionnaire and at least one objective sign of loss of tear film homeostasis
+- An abnormal Schirmer test even without symptoms
+- Compatible symptoms, with no sign required
+- Positive corneal staining and anti-Ro antibodies
+x: Diagnosis combines symptoms (OSDI or DEQ-5) with at least one sign: break-up time, osmolarity or staining. Without symptoms it is not called dry eye but isolated signs.
+
+@guias-historia|est|guias/tfos-dews-iii-ojo-seco/|Tratamiento menos rígido
+Q: ¿Qué cambio introduce el TFOS DEWS III en el enfoque terapéutico respecto a DEWS II?
+= Ajustar el tratamiento al subtipo, la gravedad y los factores que lo mantienen, en lugar de una escalera fija
+- Empezar siempre por suero autólogo
+- Suprimir las lágrimas artificiales como primera medida
+- Usar corticoides tópicos de forma continuada en todos los casos
+X: DEWS III propone un tratamiento menos rígido, individualizado según el subtipo evaporativo, por déficit acuoso o mixto. Los corticoides se usan en ciclos cortos y con control oftalmológico.
+q: What change does TFOS DEWS III introduce to the treatment approach compared with DEWS II?
+= Tailoring treatment to subtype, severity and maintaining factors instead of a fixed ladder
+- Always starting with autologous serum
+- Dropping artificial tears as the first step
+- Using topical steroids continuously in all cases
+x: DEWS III proposes less rigid treatment, individualised by evaporative, aqueous-deficient or mixed subtype. Steroids are used in short courses under ophthalmic supervision.
+
+@guias-historia|est|historia/oftalmologia-arabe-medieval/|no sale nada del ojo
+Q: ¿Cuál fue la gran aportación de Ibn al-Haytham (Alhacén) a la comprensión de la visión?
+= Demostrar con experimentos que la luz de cada punto del objeto llega al ojo y que no sale nada del ojo
+- Demostrar que la retina es el órgano sensible a la luz
+- Describir la extracción de la catarata con una aguja hueca
+- Escribir el primer tratado sistemático de oftalmología
+X: Alhacén acabó en la práctica con la teoría de la extramisión, aunque mantenía que el cristalino era el órgano sensible. La aguja hueca es de al-Mawsili y el primer tratado, de Hunayn ibn Ishaq.
+q: What was Ibn al-Haytham's (Alhazen's) great contribution to understanding vision?
+= Showing by experiment that light from each point of an object reaches the eye and that nothing leaves the eye
+- Showing that the retina is the light-sensitive organ
+- Describing cataract extraction with a hollow needle
+- Writing the first systematic treatise on ophthalmology
+x: Alhazen effectively ended the extramission theory, although he held that the lens was the sensitive organ. The hollow needle belongs to al-Mawsili and the first treatise to Hunayn ibn Ishaq.
+
+@guias-historia|est|historia/oftalmologia-arabe-medieval/|Diez tratados sobre el ojo
+Q: ¿Qué obra se considera el tratado sistemático de oftalmología más antiguo que se conserva?
+= Los Diez tratados sobre el ojo de Hunayn ibn Ishaq
+- El Canon de medicina de Avicena
+- El Libro de la óptica de Alhacén
+- El Kitab al-Tasrif de Abulcasis
+X: Hunayn ibn Ishaq, traductor de Galeno en Bagdad en el siglo IX, escribió los Diez tratados sobre el ojo. El Canon y el Tasrif son enciclopedias médicas generales y el Libro de la óptica es un tratado de física.
+q: Which work is considered the oldest surviving systematic treatise on ophthalmology?
+= The Ten Treatises on the Eye by Hunayn ibn Ishaq
+- Avicenna's Canon of Medicine
+- Alhazen's Book of Optics
+- Abulcasis's Kitab al-Tasrif
+x: Hunayn ibn Ishaq, translator of Galen in 9th-century Baghdad, wrote the Ten Treatises on the Eye. The Canon and the Tasrif are general medical encyclopaedias and the Book of Optics is a work of physics.
+
+@guias-historia|est|personajes/albrecht-von-graefe/|primera operación eficaz contra un glaucoma
+Q: Hacia 1856-1857, ¿qué técnica introdujo Albrecht von Graefe como primera operación eficaz contra el glaucoma agudo?
+= La iridectomía
+- La trabeculectomía
+- La facoemulsificación
+- La ciclofotocoagulación
+X: Von Graefe comprobó que extirpar un fragmento del iris bajaba la presión; hoy se sabe que deshace el bloqueo pupilar, el mismo principio de la iridotomía láser.
+q: Which technique did Albrecht von Graefe introduce around 1856-1857 as the first effective operation for acute glaucoma?
+= Iridectomy
+- Trabeculectomy
+- Phacoemulsification
+- Cyclophotocoagulation
+x: Von Graefe found that removing a piece of iris lowered the pressure; it is now known to relieve pupillary block, the same principle as laser iridotomy.
+
+@guias-historia|est|personajes/albrecht-von-graefe/|no acompaña al ojo
+Q: ¿En qué consiste el signo de Graefe y a qué enfermedad se asocia?
+= El párpado superior no acompaña al ojo al mirar hacia abajo; orbitopatía tiroidea
+- La pupila no reacciona a la luz pero sí a la acomodación; neurosífilis
+- El ojo no puede abducir; parálisis del VI par
+- El párpado cae al final del día; miastenia gravis
+X: Von Graefe describió en 1864 el retraso del párpado superior en la mirada hacia abajo, signo clásico de la orbitopatía tiroidea.
+q: What is von Graefe's sign and which disease is it associated with?
+= The upper eyelid fails to follow the eye on downgaze; thyroid eye disease
+- The pupil does not react to light but does to accommodation; neurosyphilis
+- The eye cannot abduct; sixth nerve palsy
+- The eyelid droops at the end of the day; myasthenia gravis
+x: Von Graefe described in 1864 the lag of the upper eyelid on downgaze, a classic sign of thyroid eye disease.
+
+@guias-historia|opt|preguntas-frecuentes/cada-cuanto-hay-que-revisarse-la-vista/|Revisión ocular completa hacia los 40
+Q: Mujer de 41 años sin factores de riesgo que empieza a notar dificultad para leer de cerca acude a la óptica. Además de graduarla, ¿qué conviene recomendarle?
+= Una revisión ocular completa hacia los 40 y después cada 2-4 años
+- Ninguna revisión más mientras vea bien con las gafas
+- Revisiones anuales de fondo de ojo dilatado
+- Solo el reconocimiento del carné de conducir
+X: Las guías aconsejan una revisión completa hacia los 40, con presión intraocular y fondo de ojo, porque enfermedades como el glaucoma no dan síntomas al principio. El reconocimiento de conductores no es una revisión de salud ocular.
+q: A 41-year-old woman with no risk factors who is starting to struggle with near reading attends the optician's. Apart from her prescription, what should be advised?
+= A full eye examination around 40 and then every 2-4 years
+- No further check-ups as long as she sees well with glasses
+- Annual dilated fundus examinations
+- Only the driving licence medical
+x: Guidelines advise a full eye examination around 40, including eye pressure and fundus, because conditions such as glaucoma are symptomless at first. The driving licence medical is not an eye health check.
+
+@guias-historia|est|preguntas-frecuentes/cada-cuanto-hay-que-revisarse-la-vista/|desde los 40 años
+Q: Varón de 38 años cuyo padre tiene glaucoma pregunta cuándo debe empezar a revisarse. ¿Qué se le aconseja?
+= Revisión con presión intraocular y nervio óptico desde los 40 años, o antes si lo indica el oftalmólogo
+- No necesita revisiones si no tiene síntomas
+- Solo revisarse si nota pérdida de visión
+- Graduación cada 5 años sin explorar el nervio óptico
+X: Los familiares de primer grado con glaucoma deben revisarse antes y con más frecuencia, porque el glaucoma puede avanzar con buena visión. Esperar a los síntomas es tardío.
+q: A 38-year-old man whose father has glaucoma asks when he should start having check-ups. What is he advised?
+= Examination of eye pressure and optic nerve from age 40, or earlier if the ophthalmologist advises
+- No check-ups are needed if he has no symptoms
+- Only have a check-up if he notices visual loss
+- A spectacle check every 5 years without examining the optic nerve
+x: First-degree relatives of people with glaucoma should be examined earlier and more often, because glaucoma can progress with good vision. Waiting for symptoms is too late.

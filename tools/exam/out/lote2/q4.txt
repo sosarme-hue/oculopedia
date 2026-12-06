@@ -1,0 +1,699 @@
+@ojo-vision-optometria|est|ojo-y-vision/vision-del-color/|genes de los conos L y M
+Q: ¿Por qué las alteraciones congénitas de la visión del color del eje rojo-verde son casi exclusivas de los hombres?
+= Porque los genes de los conos L y M están en el cromosoma X
+- Porque se heredan de forma autosómica dominante
+- Porque el gen del cono S está en el cromosoma Y
+- Porque la testosterona altera el pigmento de los conos
+X: Los genes de los conos L y M están uno junto a otro en el cromosoma X y los hombres solo tienen uno, por lo que una alteración se expresa; las mujeres suelen ser portadoras sin síntomas. La herencia autosómica dominante corresponde a los defectos tritan, no a los rojo-verde.
+q: Why are congenital red-green colour vision deficiencies almost exclusive to men?
+= Because the L and M cone genes lie on the X chromosome
+- Because they are inherited in an autosomal dominant manner
+- Because the S cone gene lies on the Y chromosome
+- Because testosterone alters the cone pigment
+x: The L and M cone genes lie side by side on the X chromosome and men have only one, so a defect is expressed; women are usually asymptomatic carriers. Autosomal dominant inheritance applies to tritan defects, not red-green ones.
+
+@ojo-vision-optometria|opt|ojo-y-vision/vision-del-color/|no detecta defectos tritan
+Q: En el cribado de la visión del color con láminas de Ishihara, ¿cuál es su principal limitación?
+= No detecta los defectos tritan (azul-amarillo)
+- No detecta los defectos rojo-verde leves
+- Solo puede hacerse con los dos ojos abiertos
+- Requiere un anomaloscopio para interpretarse
+X: Las láminas de Ishihara son un cribado rápido de los defectos rojo-verde, pero no detectan los defectos tritan; el HRR sí explora el eje azul-amarillo. La visión del color se explora con cada ojo por separado.
+q: In colour vision screening with Ishihara plates, what is their main limitation?
+= They do not detect tritan (blue-yellow) defects
+- They do not detect mild red-green defects
+- They can only be done with both eyes open
+- They require an anomaloscope to be interpreted
+x: Ishihara plates are a quick screen for red-green defects but do not detect tritan defects; the HRR test does assess the blue-yellow axis. Colour vision is tested in each eye separately.
+
+@ojo-vision-optometria|opt|ojo-y-vision/vision-del-color/|dolor al moverlo
+Q: Mujer de 34 años acude a la óptica porque desde hace dos días ve los colores «lavados» con el ojo derecho, ve algo peor y le duele al mover ese ojo. ¿Cuál es la actitud correcta del óptico-optometrista?
+= Derivarla al oftalmólogo de forma urgente, el mismo día
+- Derivarla de forma normal al oftalmólogo en unos meses
+- Repetir las láminas de Ishihara dentro de un mes
+- Recomendarle gafas con filtros para el daltonismo
+X: Unos colores apagados en un ojo con pérdida de visión o dolor al moverlo sugieren una neuropatía óptica, como la neuritis, y requieren valoración urgente el mismo día. Un cambio adquirido y asimétrico nunca es un daltonismo congénito y no se maneja con filtros.
+q: A 34-year-old woman visits the optician because for two days colours have looked "washed out" in her right eye, her vision is slightly worse and moving that eye hurts. What is the correct action for the optometrist?
+= Refer her urgently to an ophthalmologist, the same day
+- Refer her routinely to an ophthalmologist within a few months
+- Repeat the Ishihara plates in one month
+- Recommend tinted glasses for colour blindness
+x: Dull colours in one eye with visual loss or pain on eye movement suggest an optic neuropathy such as optic neuritis and need same-day urgent assessment. An acquired, asymmetric change is never congenital colour blindness and is not managed with filters.
+
+@ojo-vision-optometria|opt|optometria/anisometropia-y-aniseiconia/|el ojo más hipermétrope nunca recibe
+Q: Niño de 4 años con ojos rectos que en el cribado escolar ve 1,0 con el ojo derecho y 0,4 con el izquierdo; la refracción ciclopléjica es +0,50 en el derecho y +3,50 en el izquierdo. ¿Cuál es el diagnóstico más probable?
+= Ambliopía por anisometropía hipermetrópica del ojo izquierdo
+- Endotropía acomodativa del ojo izquierdo
+- Ambliopía por deprivación del ojo derecho
+- Miopía magna unilateral del ojo izquierdo
+X: La anisometropía hipermetrópica es la más ambliopizante: como la acomodación es igual en ambos ojos y se ajusta al menos hipermétrope, el ojo más hipermétrope nunca recibe una imagen nítida. Al no haber desviación, pasa desapercibida hasta el cribado.
+q: A 4-year-old boy with straight eyes is found at school screening to see 1.0 with the right eye and 0.4 with the left; cycloplegic refraction is +0.50 in the right eye and +3.50 in the left. What is the most likely diagnosis?
+= Amblyopia due to hypermetropic anisometropia of the left eye
+- Accommodative esotropia of the left eye
+- Deprivation amblyopia of the right eye
+- Unilateral high myopia of the left eye
+x: Hypermetropic anisometropia is the most amblyogenic: since accommodation is equal in both eyes and set by the less hypermetropic eye, the more hypermetropic eye never receives a sharp image. With no deviation, it goes unnoticed until screening.
+
+@ojo-vision-optometria|opt|optometria/anisometropia-y-aniseiconia/|Solo gafas primero
+Q: Según los estudios del grupo PEDIG sobre ambliopía anisometrópica, ¿cuál es la primera medida terapéutica en un niño?
+= Gafas con la corrección completa llevadas a tiempo completo
+- Oclusión del ojo bueno desde el primer día
+- Cirugía refractiva del ojo amblíope
+- Esperar a que el niño refiera molestias
+X: En los estudios PEDIG, llevar las gafas a tiempo completo durante varias semanas mejoró la agudeza en la mayoría y en parte de los niños resolvió la ambliopía sin otras medidas. La oclusión o la atropina se añaden si la ambliopía persiste.
+q: According to the PEDIG studies on anisometropic amblyopia, what is the first treatment step in a child?
+= Full-time wear of glasses with the full correction
+- Patching of the good eye from day one
+- Refractive surgery on the amblyopic eye
+- Waiting until the child reports symptoms
+x: In the PEDIG studies, full-time spectacle wear for several weeks improved acuity in most children and resolved amblyopia in some without further measures. Patching or atropine is added if amblyopia persists.
+
+@ojo-vision-optometria|opt|optometria/anisometropia-y-aniseiconia/|llevar una lentilla en el ojo no operado
+Q: Mujer de 70 años operada de catarata del ojo derecho que espera la cirugía del izquierdo; con su gafa nota mareo y ve el suelo inclinado. ¿Qué opción es adecuada mientras espera?
+= Llevar una lentilla en el ojo no operado
+- Mantener la gafa previa con ambas graduaciones completas
+- Ocluir de forma permanente el ojo operado
+- Añadir un prisma de base externa al ojo operado
+X: Entre la cirugía del primer y del segundo ojo la anisometropía causa aniseiconía; se puede llevar una lentilla en el ojo no operado, retirar el cristal de una gafa provisional o acortar el intervalo entre cirugías. Mantener la gafa con potencias muy distintas perpetúa las molestias.
+q: A 70-year-old woman who has had cataract surgery on her right eye is awaiting surgery on the left; with her glasses she feels dizzy and the floor looks tilted. What is a suitable option while she waits?
+= Wearing a contact lens in the unoperated eye
+- Keeping her old glasses with both full prescriptions
+- Permanently occluding the operated eye
+- Adding a base-out prism to the operated eye
+x: Between first- and second-eye cataract surgery, anisometropia causes aniseikonia; options include a contact lens in the unoperated eye, removing one lens from temporary glasses or shortening the interval between operations. Keeping glasses with very different powers perpetuates the symptoms.
+
+@ojo-vision-optometria|opt|optometria/baja-vision-evaluacion-funcional/|una ayuda de unas 10 dioptrías
+Q: Hombre de 78 años con DMAE y agudeza visual de lejos de 6/60 (0,1) quiere volver a leer el periódico. Según la regla clásica de Kestenbaum, ¿qué potencia orientativa de partida tendría su ayuda de cerca?
+= Unas 10 dioptrías
+- Unas 4 dioptrías
+- Unas 6 dioptrías
+- Unas 20 dioptrías
+X: La regla de Kestenbaum divide el denominador de la agudeza de lejos por el numerador: con 6/60 sale una ayuda de unas 10 dioptrías para la letra de un periódico. Es solo un punto de partida; después se prueban las ayudas con la tarea real.
+q: A 78-year-old man with AMD and distance visual acuity of 6/60 (0.1) wants to read the newspaper again. According to Kestenbaum's classic rule, what approximate starting power would his near aid have?
+= About 10 dioptres
+- About 4 dioptres
+- About 6 dioptres
+- About 20 dioptres
+x: Kestenbaum's rule divides the denominator of the distance acuity by the numerator: 6/60 gives an aid of about 10 dioptres for newspaper print. It is only a starting point; aids are then tried with the real task.
+
+@ojo-vision-optometria|opt|optometria/baja-vision-evaluacion-funcional/|el menor tamaño que permite leer a velocidad máxima
+Q: En la evaluación de baja visión con cartas de lectura de texto continuo (como MNREAD o Radner), ¿qué es el tamaño crítico de letra?
+= El menor tamaño que permite leer a velocidad máxima
+- El menor tamaño que se consigue leer con esfuerzo
+- El tamaño de la letra N6 leída a 40 cm
+- El tamaño a partir del cual aparece un escotoma
+X: El tamaño crítico de letra es el menor tamaño que permite leer a velocidad máxima, y junto con la agudeza visual y la tarea sirve para calcular el aumento necesario. El menor tamaño legible con esfuerzo es la agudeza lectora, que no garantiza una lectura fluida.
+q: In low vision assessment with continuous-text reading charts (such as MNREAD or Radner), what is the critical print size?
+= The smallest print size that allows reading at maximum speed
+- The smallest print size that can be read with effort
+- The size of N6 print read at 40 cm
+- The size at which a scotoma appears
+x: Critical print size is the smallest print that allows reading at maximum speed and, together with visual acuity and the task, is used to calculate the magnification needed. The smallest size read with effort is the reading acuity, which does not guarantee fluent reading.
+
+@ojo-vision-optometria|opt|optometria/baja-vision-evaluacion-funcional/|en ambos ojos y con la mejor corrección
+Q: ¿Qué criterio general exige la ONCE para la afiliación de una persona con pérdida visual?
+= Agudeza igual o inferior a 0,1 o campo de 10 grados o menos, en ambos ojos con la mejor corrección
+- Agudeza igual o inferior a 0,3 en el peor ojo, sin necesidad de corrección
+- Agudeza igual o inferior a 0,5 o campo de 20 grados o menos en un solo ojo
+- Ceguera total de un ojo, con independencia de la visión del otro
+X: La ONCE exige, en ambos ojos y con la mejor corrección, una agudeza igual o inferior a 0,1 o un campo reducido a 10 grados o menos. Muchas personas con baja visión no cumplen esos criterios y también necesitan rehabilitación.
+q: What general criterion does ONCE (the Spanish National Organisation of the Blind) require for membership of a person with visual loss?
+= Acuity of 0.1 or less or a field of 10 degrees or less, in both eyes with best correction
+- Acuity of 0.3 or less in the worse eye, without correction
+- Acuity of 0.5 or less or a field of 20 degrees or less in one eye only
+- Total blindness in one eye, regardless of vision in the other
+x: ONCE requires, in both eyes with best correction, an acuity of 0.1 or less or a field reduced to 10 degrees or less. Many people with low vision do not meet these criteria and still need rehabilitation.
+
+@urgencias|est|sintomas/parpado-caido/|ojo desviado hacia fuera y abajo
+Q: Hombre de 45 años con ptosis izquierda de aparición brusca, visión doble, ojo izquierdo desviado hacia fuera y abajo, pupila izquierda dilatada y cefalea intensa. ¿Cuál es la actitud correcta?
+= Urgencias hospitalarias el mismo día por posible parálisis del III par con aneurisma
+- Derivación normal a oculoplástica por ptosis aponeurótica
+- Prueba del hielo en consulta y control en un mes
+- Colirio de oximetazolina y revisión por neurología
+X: Ptosis importante con ojo desviado hacia fuera y abajo, diplopía y pupila dilatada indica parálisis del III par; con pupila afectada o cefalea hay que descartar un aneurisma con imagen urgente. La ptosis aponeurótica es lenta y no afecta a la pupila ni a la motilidad.
+q: A 45-year-old man presents with sudden left ptosis, double vision, the left eye deviated down and out, a dilated left pupil and severe headache. What is the correct action?
+= Same-day hospital emergency department for possible third nerve palsy with aneurysm
+- Routine oculoplastic referral for aponeurotic ptosis
+- Ice test in clinic and review in one month
+- Oxymetazoline drops and neurology review
+x: Marked ptosis with the eye deviated down and out, diplopia and a dilated pupil indicates third nerve palsy; with pupil involvement or headache an aneurysm must be ruled out with urgent imaging. Aponeurotic ptosis is gradual and spares the pupil and eye movements.
+
+@urgencias|est|sintomas/parpado-caido/|prueba del hielo
+Q: Mujer de 32 años con ptosis que empeora por la tarde, cambia de lado y se acompaña de visión doble intermitente. ¿Qué prueba sencilla de consulta apoya la sospecha diagnóstica?
+= La prueba del hielo sobre el párpado
+- La prueba de ducción forzada
+- La prueba de desaturación al rojo
+- El test de Farnsworth D-15
+X: Una ptosis variable, fatigable y que cambia de lado sugiere miastenia gravis; un par de minutos de frío sobre el párpado mejora la ptosis miasténica. La ducción forzada sirve para distinguir restricciones mecánicas de parálisis.
+q: A 32-year-old woman has ptosis that worsens in the evening, switches sides and is accompanied by intermittent double vision. Which simple clinic test supports the suspected diagnosis?
+= The ice test on the eyelid
+- The forced duction test
+- The red desaturation test
+- The Farnsworth D-15 test
+x: Variable, fatigable ptosis that switches sides suggests myasthenia gravis; a couple of minutes of cold on the eyelid improves myasthenic ptosis. Forced duction is used to distinguish mechanical restriction from palsy.
+
+@urgencias|est|sintomas/parpado-caido/|disección carotídea
+Q: Hombre de 48 años con ptosis derecha leve, de 1-2 mm, pupila derecha más pequeña y dolor cervical del mismo lado desde hace dos días. ¿Qué diagnóstico hay que descartar con urgencia?
+= Síndrome de Horner por disección carotídea
+- Ptosis aponeurótica involutiva
+- Miastenia gravis ocular
+- Dermatocalasia con falsa ptosis
+X: Ptosis leve con miosis homolateral es un síndrome de Horner; si es reciente y se acompaña de dolor de cuello o de cara obliga a descartar una disección carotídea con imagen urgente. La ptosis aponeurótica no altera la pupila.
+q: A 48-year-old man has mild right ptosis of 1-2 mm, a smaller right pupil and ipsilateral neck pain for two days. Which diagnosis must be ruled out urgently?
+= Horner syndrome due to carotid dissection
+- Involutional aponeurotic ptosis
+- Ocular myasthenia gravis
+- Dermatochalasis with pseudoptosis
+x: Mild ptosis with ipsilateral miosis is Horner syndrome; if recent and accompanied by neck or facial pain, carotid dissection must be excluded with urgent imaging. Aponeurotic ptosis does not affect the pupil.
+
+@cornea-superficie|est|enfermedades/erosion-corneal-recidivante/|arañazo previo
+Q: Mujer de 38 años que desde hace semanas se despierta con dolor brusco y punzante, lagrimeo y fotofobia en el ojo derecho, que mejoran a lo largo del día. Hace tres meses su bebé le arañó ese ojo con la uña. ¿Cuál es el diagnóstico más probable?
+= Erosión corneal recidivante
+- Queratitis herpética
+- Queratitis neurotrófica
+- Abrasión corneal aguda
+X: El dolor al despertar que se repite tras un arañazo previo con objeto cortante y limpio, como una uña, es muy sugestivo de erosión corneal recidivante: el epitelio cierra pronto, pero los anclajes tardan meses. La abrasión aguda es un episodio único inmediato al traumatismo.
+q: A 38-year-old woman has been waking for weeks with sudden stabbing pain, watering and photophobia in her right eye, which improve during the day. Three months ago her baby scratched that eye with a fingernail. What is the most likely diagnosis?
+= Recurrent corneal erosion
+- Herpetic keratitis
+- Neurotrophic keratitis
+- Acute corneal abrasion
+x: Recurrent pain on waking after a previous scratch from a sharp, clean object such as a fingernail is highly suggestive of recurrent corneal erosion: the epithelium heals quickly but its anchoring takes months. An acute abrasion is a single episode immediately after the injury.
+
+@cornea-superficie|est|enfermedades/erosion-corneal-recidivante/|es la medida más usada
+Q: ¿Cuál es la medida más utilizada para prevenir nuevas crisis de erosión corneal recidivante?
+= Pomada lubricante nocturna durante al menos tres a seis meses tras el último episodio
+- Colirio anestésico en casa cuando aparezca el dolor
+- Parche ocular apretado todas las noches durante un año
+- Colirio de corticoide a demanda sin control médico
+X: La pomada lubricante nocturna mantenida al menos tres a seis meses tras el último episodio, aunque no haya molestias, es la medida más usada. Los anestésicos tópicos en casa frenan la curación del epitelio y pueden causar úlceras graves.
+q: What is the most widely used measure to prevent further episodes of recurrent corneal erosion?
+= Night-time lubricating ointment for at least three to six months after the last episode
+- Anaesthetic drops at home whenever pain appears
+- A tight eye patch every night for a year
+- Steroid drops as needed without medical supervision
+x: Night-time lubricating ointment kept up for at least three to six months after the last episode, even without symptoms, is the most widely used measure. Topical anaesthetics at home delay epithelial healing and can cause severe ulcers.
+
+@cristalino-glaucoma|est|enfermedades/subluxacion-y-luxacion-del-cristalino/|dilatación de la raíz aórtica
+Q: Adolescente de 17 años, alto, con brazos largos, hiperlaxitud y miopía alta, en el que se aprecia el cristalino desplazado hacia arriba y hacia fuera en ambos ojos. ¿Qué prueba es prioritaria para estudiar la causa?
+= Ecocardiograma para valorar la raíz aórtica
+- Electromiografía de fibra única
+- Anticuerpos frente al receptor de acetilcolina
+- Exoftalmometría de Hertel
+X: La ectopia del cristalino hacia arriba y hacia fuera en un paciente con hábito marfanoide sugiere síndrome de Marfan; los criterios de Gante consideran diagnóstica la combinación de ectopia del cristalino y dilatación de la raíz aórtica. El pronóstico general lo marca la aorta.
+q: A 17-year-old who is tall, with long arms, joint hypermobility and high myopia, has lenses displaced upwards and outwards in both eyes. Which investigation is a priority to study the cause?
+= Echocardiogram to assess the aortic root
+- Single-fibre electromyography
+- Acetylcholine receptor antibodies
+- Hertel exophthalmometry
+x: Upward and outward lens dislocation in a patient with a marfanoid habitus suggests Marfan syndrome; the revised Ghent criteria consider the combination of ectopia lentis and aortic root dilatation diagnostic. The overall prognosis is determined by the aorta.
+
+@cristalino-glaucoma|est|enfermedades/subluxacion-y-luxacion-del-cristalino/|no programar una anestesia general sin descartar homocistinuria
+Q: Antes de programar una anestesia general en un niño con ectopia del cristalino sin traumatismo, ¿qué enfermedad debe descartarse?
+= Homocistinuria clásica, por el riesgo de trombosis
+- Síndrome de Weill-Marchesani, por el riesgo de hipertermia
+- Ectopia simple del cristalino, por el riesgo de arritmia
+- Síndrome de Ehlers-Danlos, por el riesgo de broncoespasmo
+X: La homocistinuria clásica causa desplazamiento del cristalino hacia abajo y hacia dentro y trombosis, con riesgo durante la anestesia general; por eso se mide la homocisteína total en plasma antes. El síndrome de Weill-Marchesani se asocia sobre todo a microesferofaquia y cierre angular.
+q: Before scheduling general anaesthesia in a child with non-traumatic ectopia lentis, which disease must be ruled out?
+= Classic homocystinuria, because of the risk of thrombosis
+- Weill-Marchesani syndrome, because of the risk of hyperthermia
+- Simple ectopia lentis, because of the risk of arrhythmia
+- Ehlers-Danlos syndrome, because of the risk of bronchospasm
+x: Classic homocystinuria causes downward and inward lens displacement and thrombosis, with risk during general anaesthesia; total plasma homocysteine is therefore measured beforehand. Weill-Marchesani syndrome is mainly associated with microspherophakia and angle closure.
+
+@cristalino-glaucoma|est|enfermedades/subluxacion-y-luxacion-del-cristalino/|bloqueo pupilar
+Q: Mujer de 66 años con pseudoexfoliación acude por dolor ocular intenso, ojo rojo, visión muy borrosa, náuseas y vómitos; en la exploración el cristalino está delante del iris. ¿Qué ocurre y cómo se maneja?
+= Luxación anterior con bloqueo pupilar: urgencia oftalmológica inmediata
+- Luxación posterior bien tolerada: revisión programada
+- Subluxación estable: gafas y control en seis meses
+- Coloboma del cristalino: observación sin tratamiento
+X: El paso del cristalino a la cámara anterior bloquea el paso del humor acuoso, dispara la presión y daña el endotelio; es una urgencia. La pseudoexfoliación debilita la zónula y favorece el desplazamiento.
+q: A 66-year-old woman with pseudoexfoliation presents with severe eye pain, a red eye, very blurred vision, nausea and vomiting; on examination the lens lies in front of the iris. What is happening and how is it managed?
+= Anterior dislocation with pupillary block: immediate ophthalmic emergency
+- Well-tolerated posterior dislocation: scheduled review
+- Stable subluxation: glasses and review in six months
+- Lens coloboma: observation without treatment
+x: Movement of the lens into the anterior chamber blocks aqueous flow, causes a sharp rise in pressure and damages the endothelium; it is an emergency. Pseudoexfoliation weakens the zonule and predisposes to displacement.
+
+@retina-macula|est|enfermedades/coriorretinopatia-serosa-central/|Es la prueba principal para el diagnóstico
+Q: Hombre de 42 años con mucho estrés laboral que usa un corticoide nasal consulta por una mancha central grisácea y objetos más pequeños en un ojo, sin dolor ni ojo rojo. ¿Qué prueba confirma el diagnóstico más probable?
+= Tomografía de coherencia óptica (OCT) de la mácula
+- Campimetría automatizada 24-2
+- Ecografía ocular en modo B
+- Resonancia magnética de órbita
+X: El cuadro sugiere coriorretinopatía serosa central, favorecida por corticoides de cualquier vía y el estrés; la OCT muestra el líquido bajo la retina y es la prueba principal para el diagnóstico y el seguimiento. La campimetría no demuestra el desprendimiento seroso.
+q: A 42-year-old man under heavy work stress who uses a nasal steroid presents with a greyish central spot and objects looking smaller in one eye, without pain or redness. Which test confirms the most likely diagnosis?
+= Optical coherence tomography (OCT) of the macula
+- 24-2 automated perimetry
+- B-scan ocular ultrasound
+- Orbital magnetic resonance imaging
+x: The picture suggests central serous chorioretinopathy, favoured by steroids by any route and stress; OCT shows the subretinal fluid and is the main test for diagnosis and follow-up. Perimetry does not demonstrate the serous detachment.
+
+@retina-macula|est|enfermedades/coriorretinopatia-serosa-central/|tratamiento de primera elección
+Q: En la coriorretinopatía serosa central crónica o persistente, ¿cuál es el tratamiento de primera elección?
+= Terapia fotodinámica con verteporfina a media dosis o media fluencia
+- Eplerenona oral durante varios meses
+- Láser micropulsado subumbral
+- Inyecciones intravítreas de anti-VEGF sistemáticas
+X: La terapia fotodinámica a media dosis fue superior al láser micropulsado (ensayo PLACE) y a la eplerenona (SPECTRA), y es el tratamiento de primera elección. El ensayo VICI no encontró beneficio de la eplerenona frente a placebo; el anti-VEGF solo se usa si hay neovasos.
+q: In chronic or persistent central serous chorioretinopathy, what is the first-choice treatment?
+= Half-dose or half-fluence verteporfin photodynamic therapy
+- Oral eplerenone for several months
+- Subthreshold micropulse laser
+- Routine intravitreal anti-VEGF injections
+x: Half-dose photodynamic therapy was superior to micropulse laser (PLACE trial) and to eplerenone (SPECTRA) and is the first-choice treatment. The VICI trial found no benefit of eplerenone over placebo; anti-VEGF is only used if there is neovascularisation.
+
+@retina-macula|opt|enfermedades/coriorretinopatia-serosa-central/|no limitarse a cambiar la graduación
+Q: Un hombre de 38 años acude a la óptica porque en una semana ve peor de cerca con un ojo; la refracción muestra un cambio hacia la hipermetropía en ese ojo y nota una mancha en la rejilla de Amsler. ¿Qué debe hacer el óptico-optometrista?
+= Derivarlo al oftalmólogo en lugar de limitarse a cambiar la graduación
+- Prescribir más positivo en ese ojo y revisar en un año
+- Adaptar una lente de contacto para igualar ambos ojos
+- Recomendar lágrimas artificiales y descanso visual
+X: Un cambio hipermetrópico brusco en un ojo con mancha central sugiere líquido bajo la mácula (coriorretinopatía serosa central); hay que derivar y no limitarse a cambiar la graduación, que se normaliza cuando el líquido desaparece.
+q: A 38-year-old man visits the optician because within a week his near vision has worsened in one eye; refraction shows a hypermetropic shift in that eye and he notices a spot on the Amsler grid. What should the optometrist do?
+= Refer him to an ophthalmologist rather than just changing the prescription
+- Prescribe more plus in that eye and review in a year
+- Fit a contact lens to balance both eyes
+- Recommend artificial tears and visual rest
+x: A sudden hypermetropic shift in one eye with a central spot suggests fluid under the macula (central serous chorioretinopathy); the patient must be referred rather than simply re-refracted, as the prescription normalises once the fluid resolves.
+
+@retina-macula|est|enfermedades/endoftalmitis/|Postoperatoria aguda
+Q: Mujer de 76 años operada de catarata hace cuatro días que consulta por dolor creciente, pérdida de visión y ojo cada vez más rojo; con la linterna se ve un nivel blanquecino en la parte baja de la cámara anterior. ¿Qué es lo más probable y qué se debe hacer?
+= Endoftalmitis postoperatoria aguda: urgencias de oftalmología ese mismo día
+- Inflamación postoperatoria normal: reforzar los colirios en casa
+- Síndrome tóxico del segmento anterior: revisión en una semana
+- Opacificación de la cápsula posterior: láser YAG programado
+X: Dolor creciente, pérdida de visión e hipopión entre 1 y 14 días después de una catarata sugieren endoftalmitis postoperatoria aguda, una urgencia que requiere muestras y antibióticos intravítreos el mismo día. La inflamación normal mejora día a día y no produce dolor creciente.
+q: A 76-year-old woman who had cataract surgery four days ago presents with increasing pain, loss of vision and an increasingly red eye; with a pen torch a whitish level is seen in the lower anterior chamber. What is most likely and what should be done?
+= Acute postoperative endophthalmitis: eye casualty that same day
+- Normal postoperative inflammation: increase drops at home
+- Toxic anterior segment syndrome: review in one week
+- Posterior capsule opacification: scheduled YAG laser
+x: Increasing pain, visual loss and hypopyon 1 to 14 days after cataract surgery suggest acute postoperative endophthalmitis, an emergency needing samples and intravitreal antibiotics the same day. Normal inflammation improves day by day and does not cause increasing pain.
+
+@retina-macula|est|enfermedades/endoftalmitis/|solo la luz
+Q: Según el Endophthalmitis Vitrectomy Study (EVS), ¿qué pacientes con endoftalmitis tras catarata se beneficiaban claramente de la vitrectomía inmediata?
+= Los que llegaban viendo solo la luz
+- Los que llegaban con agudeza de 0,5 o mejor
+- Los que tenían una endoftalmitis endógena
+- Los que tenían una ampolla de filtración infectada
+X: En el EVS, la vitrectomía inmediata triplicó la probabilidad de alcanzar 0,5 en quienes llegaban viendo solo la luz; con mejor visión de entrada, la punción con antibióticos intravítreos daba resultados similares.
+q: According to the Endophthalmitis Vitrectomy Study (EVS), which patients with endophthalmitis after cataract surgery clearly benefited from immediate vitrectomy?
+= Those presenting with light perception only
+- Those presenting with acuity of 0.5 or better
+- Those with endogenous endophthalmitis
+- Those with an infected filtering bleb
+x: In the EVS, immediate vitrectomy tripled the chance of reaching 0.5 in patients presenting with light perception only; with better presenting vision, tap and intravitreal antibiotics gave similar results.
+
+@retina-macula|est|enfermedades/endoftalmitis/|es la medida con más respaldo
+Q: ¿Qué medida preventiva de la endoftalmitis tiene más respaldo antes de cualquier cirugía ocular o inyección intravítrea?
+= Povidona yodada al 5 % en la superficie ocular y los párpados
+- Vancomicina intracameral al final de la cirugía
+- Antibiótico oral durante la semana previa
+- Oclusión del ojo con parche durante 24 horas
+X: La antisepsia con povidona yodada al 5 % (o clorhexidina en alérgicos) es la medida con más respaldo. La vancomicina intracameral no se recomienda por su asociación con la vasculitis retiniana oclusiva hemorrágica.
+q: Which preventive measure against endophthalmitis has the strongest support before any eye surgery or intravitreal injection?
+= 5% povidone-iodine on the ocular surface and eyelids
+- Intracameral vancomycin at the end of surgery
+- Oral antibiotics during the preceding week
+- Patching the eye for 24 hours
+x: Antisepsis with 5% povidone-iodine (or chlorhexidine in allergic patients) is the best-supported measure. Intracameral vancomycin is not recommended because of its association with haemorrhagic occlusive retinal vasculitis.
+
+@uveitis-neuro|est|enfermedades/paralisis-del-vi-par-craneal/|falso signo localizador
+Q: Mujer de 28 años con obesidad, cefalea que empeora al tumbarse, oscurecimientos visuales breves y visión doble horizontal de lejos; el ojo derecho no abduce y hay papiledema bilateral. ¿Cómo debe interpretarse la parálisis del VI par?
+= Como falso signo localizador de hipertensión intracraneal
+- Como parálisis microvascular que se recuperará sola
+- Como síndrome de Duane descompensado
+- Como insuficiencia de divergencia del adulto
+X: Por su trayecto largo y acodado sobre la punta del peñasco, el VI par se estira cuando sube la presión intracraneal; su parálisis indica hipertensión intracraneal pero no dónde está la causa. El papiledema convierte el cuadro en una urgencia.
+q: A 28-year-old woman with obesity has headache that worsens on lying down, brief visual obscurations and horizontal double vision for distance; the right eye does not abduct and there is bilateral papilloedema. How should the sixth nerve palsy be interpreted?
+= As a false localising sign of raised intracranial pressure
+- As a microvascular palsy that will recover on its own
+- As decompensated Duane syndrome
+- As adult divergence insufficiency
+x: Because of its long course bent over the petrous apex, the sixth nerve is stretched when intracranial pressure rises; its palsy indicates raised pressure but not where the cause lies. Papilloedema makes the picture an emergency.
+
+@uveitis-neuro|est|enfermedades/paralisis-del-vi-par-craneal/|unos tres meses
+Q: Hombre de 68 años con diabetes e hipertensión que presenta una parálisis aislada del VI par derecho, sin otros signos neurológicos ni papiledema. ¿Cuál es la evolución esperable si la causa es microvascular?
+= Recuperación casi completa en unos tres meses
+- Ausencia de recuperación en la mayoría de los casos
+- Recuperación completa en dos o tres días
+- Necesidad de cirugía de estrabismo en la primera semana
+X: Las parálisis microvasculares del VI par se recuperan casi siempre en unos tres meses; si no mejoran en ese plazo o aparecen nuevos signos, hay que ampliar el estudio. La cirugía se plantea solo si persiste una desviación estable tras 6-12 meses.
+q: A 68-year-old man with diabetes and hypertension has an isolated right sixth nerve palsy without other neurological signs or papilloedema. What course is expected if the cause is microvascular?
+= Near-complete recovery in about three months
+- No recovery in most cases
+- Complete recovery in two or three days
+- Need for strabismus surgery within the first week
+x: Microvascular sixth nerve palsies almost always recover in about three months; if there is no improvement in that time or new signs appear, further investigation is needed. Surgery is only considered if a stable deviation persists after 6-12 months.
+
+@uveitis-neuro|est|enfermedades/paralisis-del-vi-par-craneal/|retracción del globo
+Q: Niña de 5 años que desde siempre no lleva bien el ojo izquierdo hacia fuera, sin visión doble; al mirar hacia dentro con ese ojo, el globo se retrae y se estrecha la hendidura palpebral. ¿Qué diagnóstico es más probable?
+= Síndrome de Duane
+- Parálisis adquirida del VI par
+- Orbitopatía tiroidea
+- Miastenia gravis ocular
+X: El síndrome de Duane es congénito, sin diplopía habitual, y se caracteriza por retracción del globo y estrechamiento de la hendidura palpebral al mirar hacia dentro. Una endotropía de aparición brusca en un niño, en cambio, se valora con urgencia como posible parálisis adquirida.
+q: A 5-year-old girl has always had poor outward movement of the left eye, without double vision; when she looks inwards with that eye, the globe retracts and the palpebral fissure narrows. What is the most likely diagnosis?
+= Duane syndrome
+- Acquired sixth nerve palsy
+- Thyroid eye disease
+- Ocular myasthenia gravis
+x: Duane syndrome is congenital, usually without diplopia, and is characterised by globe retraction and narrowing of the palpebral fissure on adduction. Sudden-onset esotropia in a child, by contrast, is assessed urgently as a possible acquired palsy.
+
+@pediatrica-estrabismo|opt|enfermedades/estrabismo-restrictivo/|adhesivos y provisionales
+Q: Mientras la desviación de un estrabismo restrictivo todavía está cambiando, ¿qué tipo de prisma es más adecuado para aliviar la visión doble?
+= Prismas de Fresnel, adhesivos y provisionales
+- Prismas tallados en la gafa definitiva
+- Prismas de base externa en lentes de contacto
+- Prismas de compensación vertical tipo slab-off
+X: Los prismas de Fresnel, adhesivos y provisionales, son útiles mientras la desviación cambia; los tallados se reservan para cuando está estable. Funcionan mejor en desviaciones pequeñas y poco incomitantes.
+q: While the deviation in a restrictive strabismus is still changing, which type of prism is most suitable to relieve double vision?
+= Fresnel prisms, stick-on and temporary
+- Prisms ground into the final spectacles
+- Base-out prisms in contact lenses
+- Vertical slab-off compensating prisms
+x: Stick-on, temporary Fresnel prisms are useful while the deviation is changing; ground prisms are kept for when it is stable. They work best for small deviations with little incomitance.
+
+@pediatrica-estrabismo|est|enfermedades/estrabismo-restrictivo/|cirugía es urgente
+Q: Niño de 10 años que recibió un balonazo en el ojo derecho; el ojo tiene aspecto casi normal, pero al intentar mirar hacia arriba presenta náuseas, vómitos y bradicardia. ¿Cuál es la actitud adecuada?
+= Fractura en trampilla con atrapamiento muscular: cirugía urgente en horas o pocos días
+- Fractura sin atrapamiento: esperar dos semanas a que baje la inflamación
+- Gastroenteritis intercurrente: rehidratación y alta
+- Conmoción leve: observación domiciliaria sin pruebas
+X: En niños, la fractura en trampilla puede dar un ojo de aspecto casi normal con reflejo oculocardíaco al mirar arriba; si un músculo está atrapado, la cirugía es urgente para evitar necrosis y fibrosis. Solo en las fracturas sin atrapamiento se espera a que baje la inflamación.
+q: A 10-year-old boy was hit in the right eye by a ball; the eye looks almost normal, but on trying to look up he develops nausea, vomiting and bradycardia. What is the appropriate action?
+= Trapdoor fracture with muscle entrapment: urgent surgery within hours or a few days
+- Fracture without entrapment: wait two weeks for swelling to settle
+- Intercurrent gastroenteritis: rehydration and discharge
+- Mild concussion: home observation without tests
+x: In children, a trapdoor fracture can give an almost normal-looking eye with an oculocardiac reflex on upgaze; if a muscle is entrapped, surgery is urgent to prevent necrosis and fibrosis. Only fractures without entrapment are left until swelling settles.
+
+@uveitis-neuro|est|enfermedades/proptosis-causas-y-estudio/|diferencia de más de 2 mm entre ojos
+Q: Con el exoftalmómetro de Hertel, ¿qué hallazgo se considera significativo de proptosis?
+= Una diferencia de más de 2 mm entre los dos ojos
+- Cualquier valor superior a 12 mm en un ojo
+- Una diferencia de 0,5 mm entre los dos ojos
+- Un valor igual en ambos ojos de 18 mm
+X: Una diferencia de más de 2 mm entre ojos es significativa; los valores normales orientativos llegan a unos 20-21 mm en adultos de origen europeo y varían con el origen étnico. Las mediciones seriadas deben hacerse con el mismo aparato y explorador.
+q: With the Hertel exophthalmometer, which finding is considered significant for proptosis?
+= A difference of more than 2 mm between the two eyes
+- Any value above 12 mm in one eye
+- A difference of 0.5 mm between the two eyes
+- An equal value of 18 mm in both eyes
+x: A difference of more than 2 mm between the eyes is significant; approximate normal values reach about 20-21 mm in adults of European origin and vary with ethnicity. Serial measurements should use the same device and examiner.
+
+@uveitis-neuro|est|enfermedades/proptosis-causas-y-estudio/|celulitis orbitaria
+Q: Niña de 7 años con fiebre, congestión nasal desde hace días, párpados rojos y calientes y proptosis del ojo izquierdo de aparición en un día, con dolor al mover el ojo. ¿Cuál es el diagnóstico más probable?
+= Celulitis orbitaria secundaria a sinusitis
+- Rabdomiosarcoma orbitario
+- Orbitopatía tiroidea activa
+- Quiste dermoide orbitario
+X: En niños, la celulitis orbitaria, casi siempre secundaria a una sinusitis etmoidal, es la causa más frecuente de proptosis aguda; la fiebre y los párpados calientes la distinguen. Un niño con proptosis rápida sin fiebre obliga a pensar en rabdomiosarcoma.
+q: A 7-year-old girl has fever, nasal congestion for several days, red and warm eyelids and proptosis of the left eye developing over one day, with pain on eye movement. What is the most likely diagnosis?
+= Orbital cellulitis secondary to sinusitis
+- Orbital rhabdomyosarcoma
+- Active thyroid eye disease
+- Orbital dermoid cyst
+x: In children, orbital cellulitis, almost always secondary to ethmoid sinusitis, is the commonest cause of acute proptosis; fever and warm eyelids distinguish it. A child with rapid proptosis without fever should raise suspicion of rhabdomyosarcoma.
+
+@uveitis-neuro|est|enfermedades/proptosis-causas-y-estudio/|cantotomía lateral
+Q: Hombre de 55 años que, una hora después de un golpe en la órbita, presenta proptosis tensa, ojo duro, dolor intenso y pérdida de visión. ¿Qué medida es prioritaria?
+= Descompresión inmediata mediante cantotomía y cantólisis laterales
+- Corticoides orales y revisión al día siguiente
+- Resonancia magnética antes de cualquier actuación
+- Lubricantes y oclusión nocturna del ojo
+X: Una hemorragia retrobulbar tras un golpe o una cirugía puede comprimir el nervio óptico en pocas horas y requiere descompresión inmediata con cantotomía lateral. Retrasarla para hacer pruebas pone en riesgo la visión.
+q: A 55-year-old man, one hour after a blow to the orbit, has tense proptosis, a hard eye, severe pain and loss of vision. Which measure is the priority?
+= Immediate decompression by lateral canthotomy and cantholysis
+- Oral steroids and review the next day
+- MRI before any intervention
+- Lubricants and night-time eye closure
+x: A retrobulbar haemorrhage after trauma or surgery can compress the optic nerve within hours and needs immediate decompression by lateral canthotomy. Delaying it for tests puts vision at risk.
+
+@urgencias|est|urgencias/cuerpo-extrano-en-el-ojo/|es la prueba de elección
+Q: Trabajador de 35 años que amolaba metal sin gafas de protección y notó un pinchazo leve en el ojo, con algo de visión borrosa. ¿Qué prueba de imagen es la de elección para descartar un cuerpo extraño intraocular?
+= TAC de órbita con cortes finos
+- Resonancia magnética de órbita
+- Radiografía simple de cráneo
+- Retinografía no midriática
+X: Ante sospecha de cuerpo extraño intraocular el TAC con cortes finos es la prueba de elección. La resonancia está contraindicada si puede haber un fragmento metálico, porque el imán puede moverlo y dañar el ojo.
+q: A 35-year-old worker grinding metal without safety glasses felt a slight prick in his eye, with some blurred vision. Which imaging test is the investigation of choice to rule out an intraocular foreign body?
+= Fine-slice orbital CT
+- Orbital MRI
+- Plain skull X-ray
+- Non-mydriatic retinal photography
+x: When an intraocular foreign body is suspected, fine-slice CT is the investigation of choice. MRI is contraindicated if there may be a metallic fragment, because the magnet can move it and damage the eye.
+
+@urgencias|est|urgencias/cuerpo-extrano-en-el-ojo/|una herida que atraviesa la córnea
+Q: Durante la tinción con fluoresceína de un ojo con cuerpo extraño, el colorante se diluye por un chorrito de humor acuoso. ¿Qué indica este signo de Seidel positivo?
+= Una herida que atraviesa la córnea
+- Un anillo de óxido superficial
+- Arañazos verticales por partícula subtarsal
+- Una queratitis actínica bilateral
+X: El signo de Seidel indica una herida que atraviesa la córnea y obliga a derivar de forma urgente por sospecha de penetración. Los arañazos verticales sugieren una partícula bajo el párpado superior, que se busca evirtiéndolo.
+q: During fluorescein staining of an eye with a foreign body, the dye is diluted by a trickle of aqueous humour. What does this positive Seidel sign indicate?
+= A full-thickness corneal wound
+- A superficial rust ring
+- Vertical scratches from a subtarsal particle
+- Bilateral actinic keratitis
+x: The Seidel sign indicates a wound passing through the cornea and requires urgent referral for suspected penetration. Vertical scratches suggest a particle under the upper eyelid, found by everting it.
+
+@urgencias|est|urgencias/cuerpo-extrano-en-el-ojo/|retrasan la cicatrización
+Q: Mujer de 29 años a la que en el centro de salud se le ha retirado un cuerpo extraño corneal superficial pide un colirio anestésico para el dolor en casa. ¿Qué se le debe responder?
+= No se pauta: retrasa la cicatrización y puede causar úlceras graves
+- Se pauta a demanda durante una semana
+- Se pauta solo por la noche durante tres días
+- Se pauta junto con un corticoide tópico
+X: Los colirios anestésicos para casa retrasan la cicatrización y pueden causar úlceras graves; solo se usan en la consulta para explorar y extraer. Tampoco deben usarse corticoides tópicos sin control oftalmológico.
+q: A 29-year-old woman has had a superficial corneal foreign body removed at her GP surgery and asks for anaesthetic drops for pain at home. What should she be told?
+= They are not prescribed: they delay healing and can cause severe ulcers
+- They are prescribed as needed for one week
+- They are prescribed at night only for three days
+- They are prescribed together with a topical steroid
+x: Anaesthetic drops for home use delay healing and can cause severe ulcers; they are only used in clinic for examination and removal. Topical steroids should not be used without ophthalmic supervision either.
+
+@pruebas-tratamientos-farmacos|est|pruebas/campimetria/|Tumor de hipófisis
+Q: Paciente de 45 años con cefaleas y torpeza para ver objetos a ambos lados; la campimetría muestra una hemianopsia bitemporal. ¿Dónde está la lesión y cuál es la causa típica?
+= En el quiasma óptico, típicamente por un tumor de hipófisis
+- En la papila, típicamente por un glaucoma
+- En el lóbulo temporal, típicamente por un ictus
+- En la retina periférica, típicamente por retinosis pigmentaria
+X: La hemianopsia bitemporal localiza la lesión en el quiasma óptico, y su causa típica es un tumor de hipófisis. Las hemianopsias homónimas se deben a lesiones de la vía visual tras el quiasma.
+q: A 45-year-old patient has headaches and keeps bumping into objects on both sides; perimetry shows a bitemporal hemianopia. Where is the lesion and what is the typical cause?
+= At the optic chiasm, typically a pituitary tumour
+- At the optic disc, typically glaucoma
+- In the temporal lobe, typically a stroke
+- In the peripheral retina, typically retinitis pigmentosa
+x: Bitemporal hemianopia localises the lesion to the optic chiasm, typically due to a pituitary tumour. Homonymous hemianopias are due to lesions of the visual pathway behind the chiasm.
+
+@pruebas-tratamientos-farmacos|est|pruebas/campimetria/|Un defecto nuevo hay que confirmarlo
+Q: Un paciente con glaucoma presenta en su última campimetría un defecto nuevo respecto a las previas. ¿Cuál es la actitud correcta antes de cambiar el tratamiento?
+= Confirmar el defecto repitiendo al menos otra campimetría
+- Cambiar el tratamiento de inmediato sin más pruebas
+- Descartar la prueba y no volver a repetirla
+- Sustituir la campimetría por la confrontación
+X: La campimetría es subjetiva y variable; un defecto nuevo hay que confirmarlo con al menos otra prueba antes de cambiar un tratamiento. La confrontación solo detecta defectos grandes y deja escapar la mayoría de los glaucomatosos.
+q: A patient with glaucoma shows a new defect on the latest visual field compared with previous ones. What is the correct approach before changing treatment?
+= Confirm the defect by repeating at least one more visual field test
+- Change treatment immediately without further tests
+- Discard the test and never repeat it
+- Replace perimetry with confrontation testing
+x: Perimetry is subjective and variable; a new defect must be confirmed with at least one further test before changing treatment. Confrontation only detects large defects and misses most glaucomatous ones.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/cirugia-de-catarata/|síndrome del iris flácido intraoperatorio
+Q: Hombre de 72 años que toma tamsulosina por su próstata va a operarse de catarata. ¿Qué se le debe indicar?
+= Que avise al cirujano, sin suspenderla por su cuenta, por el riesgo de síndrome del iris flácido
+- Que la suspenda él mismo una semana antes de la operación
+- Que no tiene ninguna relevancia para la cirugía de catarata
+- Que la cirugía está contraindicada mientras la tome
+X: La tamsulosina y otros alfabloqueantes causan el síndrome del iris flácido intraoperatorio; el cirujano se prepara para ello y el fármaco no se suspende por cuenta propia. No contraindica la cirugía.
+q: A 72-year-old man taking tamsulosin for his prostate is about to have cataract surgery. What should he be told?
+= To tell the surgeon, without stopping it himself, because of the risk of floppy iris syndrome
+- To stop it himself one week before the operation
+- That it is of no relevance to cataract surgery
+- That surgery is contraindicated while he takes it
+x: Tamsulosin and other alpha-blockers cause intraoperative floppy iris syndrome; the surgeon prepares for it and the drug is not stopped by the patient. It does not contraindicate surgery.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/cirugia-de-catarata/|se trata con láser en consulta
+Q: Mujer de 74 años operada de catarata hace dos años, con buen resultado inicial, nota que su visión se ha vuelto a nublar poco a poco, sin dolor ni ojo rojo. ¿Qué es lo más probable?
+= Opacificación de la cápsula posterior, que se trata con láser YAG en consulta
+- Reaparición de la catarata, que obliga a reoperar
+- Endoftalmitis crónica, que requiere vitrectomía urgente
+- Luxación de la lente, que requiere recambio inmediato
+X: La catarata no vuelve: una visión que se nubla meses o años después suele ser la opacificación de la cápsula posterior, que se trata con láser en consulta en minutos. Atribuirlo a «la catarata que ha vuelto» es un error frecuente.
+q: A 74-year-old woman who had cataract surgery two years ago with a good initial result notices her vision has gradually clouded again, without pain or redness. What is most likely?
+= Posterior capsule opacification, treated with YAG laser in clinic
+- Recurrence of the cataract, requiring repeat surgery
+- Chronic endophthalmitis, requiring urgent vitrectomy
+- Lens dislocation, requiring immediate exchange
+x: Cataract does not come back: vision clouding months or years later is usually posterior capsule opacification, treated with laser in clinic in minutes. Attributing it to "the cataract returning" is a common error.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/terapia-fotodinamica/|La crema no protege de la luz visible
+Q: Tras una sesión de terapia fotodinámica con verteporfina, ¿qué indicación sobre la luz es correcta?
+= Evitar el sol directo y las luces intensas unas 48 horas, sin quedarse a oscuras
+- Salir al sol con crema solar de protección muy alta
+- Permanecer a oscuras durante las primeras 48 horas
+- Proteger solo los ojos con gafas de sol durante un mes
+X: La verteporfina causa fotosensibilidad unas 48 horas y la crema solar no protege, porque el fármaco absorbe luz visible. La luz normal de interior es segura y ayuda a eliminar el fármaco, por lo que no conviene encerrarse a oscuras.
+q: After a session of verteporfin photodynamic therapy, which advice about light is correct?
+= Avoid direct sunlight and bright lights for about 48 hours, without staying in the dark
+- Go out in the sun with very high-factor sunscreen
+- Stay in the dark for the first 48 hours
+- Protect only the eyes with sunglasses for one month
+x: Verteporfin causes photosensitivity for about 48 hours and sunscreen does not protect, because the drug absorbs visible light. Normal indoor light is safe and helps clear the drug, so staying in the dark is not advised.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/terapia-fotodinamica/|porfiria
+Q: ¿Cuál de las siguientes es una contraindicación de la terapia fotodinámica con verteporfina?
+= Porfiria
+- Diabetes mellitus tipo 2
+- Hipertensión arterial controlada
+- Miopía magna
+X: Están contraindicadas la porfiria, la insuficiencia hepática grave (el fármaco se elimina por la bilis) y la alergia a la verteporfina. La miopía patológica con neovascularización fue incluso una indicación autorizada.
+q: Which of the following is a contraindication to verteporfin photodynamic therapy?
+= Porphyria
+- Type 2 diabetes mellitus
+- Controlled hypertension
+- High myopia
+x: Contraindications are porphyria, severe hepatic impairment (the drug is excreted in bile) and allergy to verteporfin. Pathological myopia with neovascularisation was even an approved indication.
+
+@pruebas-tratamientos-farmacos|est|farmacos/anti-vegf-ranibizumab-aflibercept-bevacizumab-y-faricimab/|la infradosificación es el principal enemigo
+Q: Según los estudios en práctica clínica real con fármacos anti-VEGF, ¿cuál es el principal motivo de que se consiga menos visión que en los ensayos?
+= La infradosificación, con menos inyecciones de las necesarias
+- La aparición de resistencia inmunitaria al fármaco
+- La elección de bevacizumab en lugar de ranibizumab
+- La falta de suplementos AREDS asociados
+X: Con menos inyecciones que en los ensayos se consigue menos visión: la infradosificación es el principal enemigo de estos fármacos. El bevacizumab obtuvo resultados similares a los del ranibizumab en CATT e IVAN.
+q: According to real-world studies of anti-VEGF drugs, what is the main reason less vision is achieved than in trials?
+= Under-dosing, with fewer injections than needed
+- Development of immune resistance to the drug
+- Choosing bevacizumab instead of ranibizumab
+- Lack of accompanying AREDS supplements
+x: With fewer injections than in trials, less vision is achieved: under-dosing is the main enemy of these drugs. Bevacizumab achieved results similar to ranibizumab in CATT and IVAN.
+
+@pruebas-tratamientos-farmacos|est|farmacos/anti-vegf-ranibizumab-aflibercept-bevacizumab-y-faricimab/|el líquido puede volver sin síntomas
+Q: Mujer de 80 años en tratamiento con inyecciones anti-VEGF por DMAE húmeda comenta a su médica de familia que ya ve bien y quiere dejar de ir a las revisiones. ¿Qué se le debe explicar?
+= Que no abandone: el líquido puede volver sin síntomas y la OCT decide
+- Que puede dejarlo si toma suplementos AREDS
+- Que basta con volver si nota dolor intenso
+- Que la DMAE húmeda se cura tras la fase de carga
+X: Abandonar porque «ya veo bien» es un error frecuente: el líquido puede volver sin síntomas y la visión perdida no siempre se recupera. Los suplementos AREDS no tratan la forma húmeda.
+q: An 80-year-old woman receiving anti-VEGF injections for wet AMD tells her GP that she now sees well and wants to stop attending reviews. What should she be told?
+= Not to stop: fluid can return without symptoms and OCT guides treatment
+- She can stop if she takes AREDS supplements
+- She need only return if she has severe pain
+- Wet AMD is cured after the loading phase
+x: Stopping because "I see well now" is a common error: fluid can return without symptoms and lost vision is not always recovered. AREDS supplements do not treat the wet form.
+
+@guias-historia|est|novedades/faricimab-y-anti-vegf-de-accion-prolongada/|anticuerpo biespecífico
+Q: ¿Qué caracteriza al faricimab frente a los anti-VEGF clásicos?
+= Es un anticuerpo biespecífico que bloquea el VEGF-A y la angiopoyetina-2
+- Es una proteína de fusión que bloquea el VEGF-B y el PlGF
+- Es un implante recargable que libera ranibizumab
+- Es una terapia génica que hace fabricar anti-VEGF al ojo
+X: El faricimab es un anticuerpo biespecífico: un brazo bloquea el VEGF-A y otro la angiopoyetina-2, que desestabiliza los vasos; así busca efectos más duraderos. La proteína de fusión «trampa» es el aflibercept.
+q: What distinguishes faricimab from classic anti-VEGF agents?
+= It is a bispecific antibody blocking VEGF-A and angiopoietin-2
+- It is a fusion protein blocking VEGF-B and PlGF
+- It is a refillable implant releasing ranibizumab
+- It is a gene therapy that makes the eye produce anti-VEGF
+x: Faricimab is a bispecific antibody: one arm blocks VEGF-A and the other angiopoietin-2, which destabilises vessels, aiming for longer-lasting effects. The "trap" fusion protein is aflibercept.
+
+@guias-historia|est|novedades/faricimab-y-anti-vegf-de-accion-prolongada/|los ensayos demostraron no inferioridad
+Q: Frente al aflibercept 2 mg, ¿qué demostraron en los ensayos de fase 3 el faricimab y el aflibercept 8 mg?
+= Ganancia de visión no inferior con menos inyecciones
+- Ganancia de visión claramente superior con igual pauta
+- Desaparición de la endoftalmitis tras la inyección
+- Curación definitiva de la DMAE con una sola dosis
+X: Los ensayos demostraron no inferioridad en agudeza visual, no superioridad; la ventaja es la comodidad y la menor carga de inyecciones. La endoftalmitis sigue siendo un riesgo de cualquier inyección intravítrea.
+q: Compared with aflibercept 2 mg, what did faricimab and aflibercept 8 mg show in phase 3 trials?
+= Non-inferior visual gains with fewer injections
+- Clearly superior visual gains with the same regimen
+- Elimination of endophthalmitis after injection
+- Definitive cure of AMD with a single dose
+x: The trials showed non-inferiority in visual acuity, not superiority; the advantage is convenience and a lower injection burden. Endophthalmitis remains a risk of any intravitreal injection.
+
+@guias-historia|est|historia/historia-de-las-lentes-de-contacto/|Otto Wichterle
+Q: ¿Quién fabricó en Praga, en 1961, las primeras lentes de contacto blandas de hidrogel?
+= Otto Wichterle, con el hidrogel HEMA desarrollado junto a Drahoslav Lím
+- Adolf Fick, con lentes esclerales de vidrio soplado
+- Kevin Tuohy, con una lente corneal de PMMA
+- Eugène Kalt, con lentes para el queratocono
+X: El químico checo Otto Wichterle, que había publicado con Drahoslav Lím el hidrogel HEMA en 1960, fabricó en casa las primeras lentes blandas por centrifugado en 1961. Tuohy patentó en 1948 la lente corneal rígida de PMMA.
+q: Who made the first soft hydrogel contact lenses in Prague in 1961?
+= Otto Wichterle, with the HEMA hydrogel developed with Drahoslav Lím
+- Adolf Fick, with blown-glass scleral lenses
+- Kevin Tuohy, with a PMMA corneal lens
+- Eugène Kalt, with lenses for keratoconus
+x: Czech chemist Otto Wichterle, who had published the HEMA hydrogel with Drahoslav Lím in 1960, made the first soft lenses at home by spin-casting in 1961. Tuohy patented the rigid PMMA corneal lens in 1948.
+
+@guias-historia|est|historia/historia-de-las-lentes-de-contacto/|guarda la lente y el estuche
+Q: Hombre de 24 años, usuario de lentillas blandas con las que a menudo duerme, presenta ojo rojo, dolor, fotofobia y visión borrosa. ¿Qué debe hacer?
+= Quitarse las lentes, guardar la lente y el estuche y consultar el mismo día
+- Cambiar a unas lentes nuevas y esperar una semana
+- Lavar la lente con agua del grifo y volver a ponerla
+- Seguir con las lentes y usar un colirio anestésico
+X: En un usuario de lentillas con ojo rojo doloroso hay que pensar en queratitis: se retiran las lentes y se consulta el mismo día, guardando lente y estuche para el diagnóstico. Dormir con lentes multiplica el riesgo y el agua del grifo se asocia a Acanthamoeba.
+q: A 24-year-old man who wears soft contact lenses and often sleeps in them presents with a red, painful, photophobic eye and blurred vision. What should he do?
+= Remove the lenses, keep the lens and case and seek care the same day
+- Switch to new lenses and wait a week
+- Rinse the lens in tap water and reinsert it
+- Keep wearing the lenses and use anaesthetic drops
+x: In a contact lens wearer with a painful red eye, keratitis must be considered: lenses are removed and care sought the same day, keeping the lens and case for diagnosis. Sleeping in lenses multiplies the risk and tap water is associated with Acanthamoeba.
+
+@guias-historia|est|personajes/eduard-zirm/|trasplante de córnea de espesor completo
+Q: ¿Qué hito realizó Eduard Zirm en Olomouc el 7 de diciembre de 1905?
+= La primera queratoplastia penetrante entre personas que se mantuvo transparente de forma duradera
+- El primer trasplante renal con éxito entre gemelos
+- La primera queratoplastia lamelar endotelial tipo DMEK
+- La primera lente intraocular implantada tras una catarata
+X: Zirm realizó el primer trasplante de córnea de espesor completo de persona a persona con transparencia duradera, en un paciente ciego por una quemadura con cal. El primer trasplante renal con éxito llegó en 1954.
+q: What milestone did Eduard Zirm achieve in Olomouc on 7 December 1905?
+= The first human-to-human penetrating keratoplasty to remain clear long term
+- The first successful kidney transplant between twins
+- The first endothelial lamellar keratoplasty of DMEK type
+- The first intraocular lens implanted after cataract surgery
+x: Zirm performed the first full-thickness human-to-human corneal transplant with lasting clarity, in a patient blinded by a lime burn. The first successful kidney transplant came in 1954.
+
+@guias-historia|est|personajes/eduard-zirm/|usó la córnea de un ojo enucleado a un niño vivo
+Q: La córnea donante que usó Zirm en 1905, ¿de dónde procedía?
+= Del ojo enucleado de un niño vivo tras una herida penetrante
+- De un donante fallecido conservado en un banco de ojos
+- Del ojo de un conejo preparado en el laboratorio
+- Del otro ojo del propio paciente, menos dañado
+X: Zirm usó la córnea de un ojo enucleado a un niño vivo de 11 años tras una herida por un fragmento metálico. El uso sistemático de córneas de donante fallecido lo impulsó Filátov en la década de 1930, y los bancos de ojos aparecieron en 1944.
+q: Where did the donor cornea Zirm used in 1905 come from?
+= The enucleated eye of a living boy after a penetrating injury
+- A deceased donor stored in an eye bank
+- A rabbit eye prepared in the laboratory
+- The patient's own, less damaged, other eye
+x: Zirm used the cornea from an eye enucleated from a living 11-year-old boy after a metal fragment injury. Systematic use of deceased-donor corneas was promoted by Filatov in the 1930s, and eye banks appeared in 1944.
+
+@guias-historia|est|preguntas-frecuentes/cuando-operar-la-catarata/|No hay que esperar a que
+Q: Mujer de 70 años con catarata y agudeza de 0,6 que tiene mucho deslumbramiento al conducir de noche y le cuesta leer; le han dicho que espere a que la catarata «madure». ¿Qué es lo correcto?
+= Valorar operar ya, porque limita su vida diaria y no hay que esperar a que madure
+- Esperar a que la agudeza baje de 0,1 para indicar la cirugía
+- Esperar a que la catarata sea blanca para facilitar la extracción
+- Tratar con colirios hasta que la catarata se disuelva
+X: La decisión se basa en el impacto en la vida diaria y no solo en una cifra de agudeza; una catarata muy avanzada es más difícil de operar y tiene más riesgo de complicaciones. No existen colirios que disuelvan la catarata.
+q: A 70-year-old woman with cataract and acuity of 0.6 has marked glare when driving at night and difficulty reading; she has been told to wait until the cataract "ripens". What is correct?
+= Consider surgery now, as it limits her daily life and there is no need to wait for it to ripen
+- Wait until acuity falls below 0.1 to indicate surgery
+- Wait until the cataract is white to make removal easier
+- Treat with drops until the cataract dissolves
+x: The decision rests on the impact on daily life, not just an acuity figure; a very advanced cataract is harder to operate on and carries more risk of complications. No drops dissolve cataract.
+
+@guias-historia|est|preguntas-frecuentes/cuando-operar-la-catarata/|Quitar el cristalino abre el ángulo
+Q: ¿En cuál de estas situaciones conviene no retrasar la cirugía de catarata aunque la visión sea aceptable?
+= Ángulo estrecho o cierre angular, porque quitar el cristalino abre el ángulo
+- Catarata leve sin limitación en una persona que no conduce
+- Ojo con conjuntivitis o blefaritis intensa activa
+- Pérdida visual debida sobre todo a una DMAE avanzada
+X: Quitar el cristalino abre el ángulo, y el ensayo EAGLE mostró mejores resultados que el láser en ciertos casos de cierre angular. Con un ojo inflamado o infectado, en cambio, primero se controla la inflamación.
+q: In which of these situations should cataract surgery not be delayed even if vision is acceptable?
+= Narrow angle or angle closure, because removing the lens opens the angle
+- Mild cataract without limitation in a person who does not drive
+- An eye with active conjunctivitis or severe blepharitis
+- Visual loss mainly due to advanced AMD
+x: Removing the lens opens the angle, and the EAGLE trial showed better results than laser in certain cases of angle closure. With an inflamed or infected eye, by contrast, the inflammation is controlled first.
