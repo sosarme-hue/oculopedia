@@ -1,0 +1,50 @@
+Encargo 066 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Todo lo que sigue está citado de memoria; ningún dato se comprobó en línea en este encargo.
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology, AAO Preferred Practice Patterns, College of Optometrists CMG, NICE CKS, PrevInfad y NIPE: citados como «edición vigente», sin año ni páginas.
+- EyeWiki: URL general (eyewiki.org), no la página concreta.
+- Recuento de check.py: 1.917-2.682 palabras. Sin fuentes ni rutas de enlaces, el texto español queda en 1.743-2.332 palabras, por encima del rango de la guía para pruebas (1.100-1.800), en línea con las fichas de pruebas ya publicadas (p. ej., 18: 2.254).
+
+19 TINCIÓN CON FLUORESCEÍNA / FLUORESCEIN STAINING
+- Máximos de absorción (~490 nm) y emisión (~520 nm): valores aproximados de memoria.
+- Síntesis por Adolf von Baeyer en 1871 y uso ocular por Paul Ehrlich (década de 1880): de memoria, sin fuente citada en la lista.
+- Contaminación por Pseudomonas de fluoresceína en frascos multidosis: dato clásico, sin referencia concreta.
+- Colirios de fluoresceína al 1 % y al 2 % y combinaciones con anestésico: no comprobé qué presentaciones están comercializadas hoy en España (CIMA); no se nombran marcas.
+- Lectura de la tinción a los 1-3 minutos: rango habitual de los protocolos, no comprobado en un documento concreto.
+- Duración del efecto anestésico (10-20 min): aproximada.
+- Efron N et al., Ophthalmic Physiol Opt 2001;21:17-29 y Morgan y Maldonado-Codina, Cont Lens Anterior Eye 2009;32:48-54: referencias de memoria (paginación no comprobada).
+- Lemp 1995 (CLAO J 21:221-32) y Bron 2003 (Cornea 22:640-50): de memoria, coherentes con la ficha 18.
+- TFOS DEWS III Diagnostic Methodology: copié el enlace de PubMed de la ficha 18 ya publicada (no lo comprobé de nuevo).
+- Plazo de revisión de una abrasión en primaria (24-48 h): orientativo, no tomado de un protocolo concreto.
+
+20 MOTILIDAD OCULAR Y COVER TEST / EYE MOVEMENT EXAMINATION AND COVER TEST
+- Hashemi H et al., Strabismus 2019;27(2):54-65, prevalencia mundial ~2 % (recuerdo 1,93 %): de memoria.
+- Equivalencia de Hirschberg (1 mm ≈ 7° ≈ 15 Δ; algunos estudios, más): de memoria.
+- Desalineación normal hasta los 4-6 meses: umbral habitual (AAP/AAPOS), no comprobado en el texto vigente.
+- Donahue SP, Baker CN. Pediatrics 2016;137(1):e20153597 (número de artículo de memoria; existe un documento compañero e20153596).
+- Parks MM 1958 (AMA Arch Ophthalmol 60:1027-35), CITT 2008 (Arch Ophthalmol 126:1336-49), Von Noorden y Campos 6.ª ed. 2002, Rowe 3.ª ed. 2012: de memoria.
+- AAO PPP «Esotropia and Exotropia»: edición vigente no comprobada.
+- En inglés: cribado ortóptico a los 4-5 años en el Reino Unido «con cover test en muchos servicios»: afirmación general no comprobada.
+- Ortoptistas en España «a menudo ópticos-optometristas formados en ortóptica»: generalización no comprobada.
+
+21 REFLEJO ROJO / RED REFLEX TEST
+- AAP Pediatrics 2008;122(6):1401-4: de memoria.
+- NIPE: exploración en las primeras 72 h y a las 6-8 semanas: de memoria; título del documento del programa no comprobado.
+- PrevInfad: recomendación del reflejo rojo en el periodo neonatal y revisiones del lactante: contenido y edición vigentes no comprobados.
+- Rahi y Dezateux, IOVS 2001;42:1444-8 (incidencia ~2,5/10.000 en el primer año, recuerdo 2,49): de memoria.
+- Retinoblastoma 1/15.000-20.000 nacidos vivos (Dimaras, Lancet 2012;379:1436-46): de memoria.
+- Global Retinoblastoma Study Group, JAMA Oncol 2020;6(5):685-95: leucocoria como signo más frecuente y diferencias de supervivencia por renta; cifras no incluidas a propósito.
+- Distancia de exploración «a un brazo, aproximadamente medio metro»: aproximada.
+- Cirugía de la catarata congénita densa «en las primeras semanas de vida»: sin plazo exacto (recuerdo 6-8 semanas).
+- En inglés: NICE NG12 recomienda derivación urgente ante reflejo rojo ausente/leucocoria en niños: redacción y plazo exactos no comprobados.
+
+22 ERG Y PEV / ELECTRORETINOGRAPHY AND VISUAL EVOKED POTENTIALS
+- Norma ISCEV ERG de campo completo 2022 (Robson et al., Doc Ophthalmol 2022;144(3)): paginación no comprobada, la omití.
+- mfERG 2021 (Doc Ophthalmol 142:5-16), PEV 2016 (133:1-9), EOG 2017 (134:1-9), PERG 2012 update (2013;126:1-7), guía ISCEV 2018 (136:1-26): de memoria. Es posible que exista una actualización más reciente de la norma del PERG (creo recordar una de 2024): no comprobada.
+- Holmgren 1865, Nobel de Granit 1967, generalización del ERG clínico en los años cuarenta: de memoria.
+- Halliday, McDonald, Mushin. Lancet 1972;1(7758):982-5: de memoria.
+- Tiempos del protocolo (20 min oscuridad, 10 min luz, EOG 30-40 min) y 61/103 hexágonos del mfERG: de memoria.
+- Revisión reciente de los criterios de McDonald con el nervio óptico como localización: descrita de forma genérica, sin año ni detalle (no comprobado).
+- En inglés: Yusuf IH, Foot B, Lotery AJ. RCOphth hydroxychloroquine recommendations (2020 revision). Eye 2021;35(6):1532-7: paginación de memoria; también la afirmación de que la guía británica se basa sobre todo en OCT y campos.
+- Disponibilidad en España (servicios de oftalmología y neurofisiología clínica de hospitales de referencia) y en el Reino Unido (número limitado de unidades del NHS): afirmaciones generales no comprobadas.

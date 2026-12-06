@@ -1,0 +1,45 @@
+Encargo 076 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Todo lo que sigue está citado de memoria; ningún dato se comprobó en línea en este encargo.
+
+GENERAL (las cuatro fichas)
+- EGS Terminology and Guidelines for Glaucoma: cito la 5.ª ed. (Br J Ophthalmol 2021;105 Suppl 1:1-169) porque no pude confirmar la 6.ª ed. (2025). Si existe, sustituir.
+- AAO Preferred Practice Patterns (POAG, Primary Angle-Closure Disease, Dry Eye Syndrome): «edición vigente», sin año.
+- Kanski's Clinical Ophthalmology, 9.ª ed. (Salmon JF, Elsevier 2020): edición y año de memoria; comprobar si hay 10.ª ed.
+- NICE NG81 «2017, actualizada en 2022» (incluida la recomendación de TLS como primera opción): de memoria.
+- Situación en España (autorización, genéricos, financiación por el SNS): formulada de forma general; no comprobada en CIMA ni en el Nomenclátor.
+- Paginaciones y volúmenes de todas las referencias: de memoria; revisar antes de publicar.
+- Recuento de check.py: 2.142-2.678 palabras (ES 2.212-2.678; EN 2.142-2.628), algo por encima del rango de la guía para fármacos (1.200-2.000), en línea con las fichas ya publicadas.
+
+08 CICLOSPORINA Y OTROS INMUNOMODULADORES / CICLOSPORIN
+- Fechas de autorización: Ikervis EMA 2015, Verkazia EMA 2018, Restasis FDA 2002, Cequa FDA 2018, Vevye FDA 2023, Xiidra FDA 2016. No pude confirmar si la ciclosporina sin agua (Vevizye) está ya autorizada en la UE (creo que en 2024); no la mencioné como autorizada en Europa.
+- Retirada de la solicitud de autorización de lifitegrast en la UE (Novartis, hacia 2020): de memoria.
+- Sall 2000 (Ophthalmology 107:631-9), SANSIKA (Eur J Ophthalmol 2016;26:287-96; variable principal combinada no significativa), VEKTIS (Ophthalmology 2019;126:671-81, 4 meses + extensión a 12 meses), Cochrane de Paiva 2019 (CD010051), Kunert 2002 (Arch Ophthalmol 120:330-7): datos y paginación de memoria.
+- «Escozor en torno a 1 de cada 5 personas»: cifra aproximada de las fichas técnicas, de memoria.
+- Tacrolimus «10-100 veces más potente» que la ciclosporina in vitro: de memoria.
+- NICE TA369 (2015) para Ikervis (solo ficha EN): de memoria.
+- Condiciones de prescripción/financiación de Ikervis y Verkazia en España (¿diagnóstico hospitalario?): no las detallé por no poder comprobarlas.
+
+09 ANÁLOGOS DE PROSTAGLANDINAS / PROSTAGLANDIN ANALOGUES
+- Reducción de presión 25-35 % y 5-6 mmHg (Li 2016, Ophthalmology 123:129-40): cifras aproximadas de memoria.
+- UKGTS (Lancet 2015;385:1295-304): 516 pacientes, HR 0,44 a 24 meses; de memoria.
+- OHTS 9,5 % → 4,4 % a 5 años; LiGHT ~74 % sin colirios a 3 años: de memoria (en la ficha dije «unas tres cuartas partes»).
+- Tham 2014: 76 millones (2020) y 111,8 millones (2040); redondeado a 112.
+- Historia: Bitó, Camras, Stjernschantz; latanoprost comercializado en 1996: de memoria.
+- Latanoprosteno bunod (FDA 2017) y omidenepag (Japón; FDA 2022) no comercializados en España: no comprobado.
+- Frase EN «in the UK, generic latanoprost is the usual first-choice drop on the NHS»: afirmación general.
+
+10 BETABLOQUEANTES TÓPICOS / TOPICAL BETA-BLOCKERS
+- Zimmerman y Kaufman 1977 (Arch Ophthalmol 95:601-4); comercialización del timolol en 1978; Zimmerman 1984 (oclusión nasolagrimal, Arch Ophthalmol 102:551-3): de memoria.
+- EMGT (Heijl 2002, Arch Ophthalmol 120:1268-79): 45 % frente a 62 % de progresión; la cifra «~10 % menos de riesgo por mmHg» procede en realidad del análisis de Leske 2003 (Arch Ophthalmol 121:48-56), que no cité aparte.
+- Reducción del 20-25 % (4-5 mmHg): aproximada.
+- Disponibilidad en España de levobunolol: dudosa; lo mencioné en la tabla de principios activos sin afirmar que se comercialice.
+- Uso del timolol en el embarazo y en hemangiomas infantiles (fuera de ficha técnica): formulado en términos generales.
+
+11 INHIBIDORES DE LA ANHIDRASA CARBÓNICA / CARBONIC ANHYDRASE INHIBITORS
+- Becker 1954 (Am J Ophthalmol 37:13-5); dorzolamida FDA 1994 y brinzolamida 1998: de memoria.
+- Acetazolamida intravenosa «en algunos hospitales»: no sé si está comercializada en España o se importa como medicamento extranjero.
+- Reducción del 15-20 % (colirios) y del 30-40 % (acetazolamida oral): aproximadas.
+- IIHTT (JAMA 2014;311:1641-51): 165 participantes, mejoría «modesta pero significativa» del campo visual a 6 meses; no di cifras de dB a propósito.
+- Mollan 2018 (J Neurol Neurosurg Psychiatry 89:1088-100): paginación de memoria.
+- Contraindicación de los colirios en insuficiencia renal grave (aclaramiento <30 ml/min): de memoria de la ficha técnica.
+- Ficha EN: acetazolamida en cápsulas de liberación modificada en el Reino Unido: de memoria.
