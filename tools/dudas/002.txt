@@ -1,0 +1,40 @@
+Encargo 002 — Datos no verificados o verificados solo en parte (diciembre de 2026)
+
+05 Herpes zóster oftálmico / Herpes zoster ophthalmicus
+- ZEDS (Cohen EJ et al., JAMA Ophthalmol 2025): comprobado por búsqueda que no alcanzó el objetivo principal y que hubo beneficio en objetivos secundarios (HR 0,70 a 12 meses y 0,72 a 18 meses). No he leído el artículo completo; faltan volumen y páginas en la cita. La frase «menos episodios múltiples» resume esos secundarios.
+- Reducción de complicaciones oculares con aciclovir oral «de alrededor de la mitad a un 20-30 %»: dato clásico (estudios de Cobo, años ochenta) citado de memoria.
+- Incidencia de zóster en España: el texto dice solo «similar a las europeas»; no he comprobado ninguna cifra española concreta.
+- Yawn BP et al., Mayo Clin Proc 2013;88:562-70: volumen y páginas citados de memoria; el texto lo resume sin cifras.
+- Lin HC et al., Neurology 2010;74:792-7 (riesgo de ictus tras HZO): cita de memoria, sin la cifra de riesgo.
+- Volumen y páginas de ZOE-50 (NEJM 2015;372:2087-96) y ZOE-70 (NEJM 2016;375:1019-32): de memoria.
+- Versión inglesa: programa de vacunación del NHS escrito de forma genérica (criterios de edad del Reino Unido sin comprobar).
+- Recomendaciones del Ministerio de Sanidad: comprobadas en su web (página actualizada en julio de 2025).
+
+06 Queratitis por Acanthamoeba / Acanthamoeba keratitis
+- Rango de «1-33 casos por millón de portadores de lentillas al año» y «85-95 % de los casos en portadores de lentillas»: cifras de revisiones, citadas de memoria.
+- «Unos 2,5 casos por 100.000 usuarios de lentillas al año en el sudeste de Inglaterra»: sale de la nota de prensa del equipo de Carnt, no del artículo.
+- ODAK (Dart et al., Ophthalmology 2024): la curación es del 84,8 % en el artículo según la búsqueda y del 86-87 % en otras fuentes; en el texto pongo «en torno al 85 %». Título exacto, volumen y páginas sin confirmar.
+- Autorización de Akantior por la Comisión Europea en agosto de 2024 (adultos y niños desde 12 años): comprobada. No he podido confirmar si está comercializado ni financiado en España; el texto remite a CIMA.
+- Brote de EE. UU. (2004-2007) por una solución multiuso retirada en 2007: de memoria.
+- Dart, Saw, Kilvington (Am J Ophthalmol 2009) y Carnt y Stapleton (Ophthalmic Physiol Opt 2016): volumen y páginas de memoria.
+- Título exacto de la guía del College of Optometrists («Microbial keratitis (Acanthamoeba)»): sin comprobar; enlazo a la página general de las guías.
+
+07 Queratitis fúngica / Fungal keratitis
+- Brown et al. 2021: el mínimo de 1.051.787 casos y el 8-11 % de ojos extirpados están comprobados; la cifra de «más de 600.000 personas ciegas de un ojo» sale de la nota de prensa de la universidad.
+- Fusarium en el grupo de prioridad alta de la lista de la OMS de 2022: de memoria.
+- Aumento de casos por Fusarium en portadores de lentillas en Europa: afirmación general, sin estudio concreto citado.
+- MUTT I (n = 323; voriconazol con «más del doble de probabilidad» de perforación o trasplante) y MUTT II: cifras y referencias de memoria.
+- El ensayo de cross-linking en la India sin beneficio (CLAIR) aparece sin nombre ni cita.
+- Natamicina no comercializada en España ni con licencia en el Reino Unido (se usa como medicamento extranjero, sin licencia o fórmula magistral): no he podido comprobarlo en CIMA.
+- Hoffman JJ et al. J Fungi 2021;7:273 y Chang DC et al. JAMA 2006;296:953-63: de memoria.
+- Datos de España («más casos en el sur y en zonas agrícolas»): impresión general sin fuente concreta; conviene matizarlo o quitarlo si no se encuentra apoyo.
+
+08 Distrofia endotelial de Fuchs / Fuchs endothelial dystrophy
+- Aiello et al. 2022 (7,33 %, 300 → 415 millones, OR 2,22): comprobado. El número de artículo 3091695 se deduce del nombre del PDF del repositorio.
+- Reykjavik Eye Study (11 % de mujeres y 7 % de hombres; Zoega et al., Ophthalmology 2006;113:565-9) y el 4 % clásico de EE. UU.: de memoria.
+- «Dos de cada tres casos» asociados a la expansión CTG18.1 de TCF4 en población europea: aproximado.
+- DETECT I (Ophthalmology 2019;126:19-26) y Anshu, Price y Price (Ophthalmology 2012;119:536-40): de memoria; no doy cifras de rechazo.
+- IC3D 3.ª edición (Cornea 2024;43:466-527) y Sun et al. (Ophthalmology 2019;126:195-204): volumen y páginas de memoria.
+- Aprobación en Japón en 2023 de una terapia con células endoteliales cultivadas: de memoria.
+- Que las distrofias endoteliales estén «entre las indicaciones más frecuentes de queratoplastia» en España (ONT) y que Fuchs sea una indicación principal en el Reino Unido (NHSBT): sin cifras comprobadas.
+- Guía de la AAO «Corneal Edema and Opacification PPP»: edición vigente sin comprobar (se cita sin año).

@@ -1,0 +1,46 @@
+Lote 004 — datos que no pude verificar con una fuente consultada en esta sesión (citados de memoria o de forma prudente; conviene revisarlos)
+
+== 102 Amaurosis congénita de Leber y otras distrofias hereditarias de retina ==
+- Prevalencia de la ACL «2-3 por 100.000» y de las DHR «1 de cada 3.000-4.000»: cifras clásicas de revisiones (den Hollander 2008), no comprobadas en el texto original.
+- Frecuencias de la tabla (retinosis pigmentaria 1/3.000-5.000, Stargardt 1/8.000-10.000, acromatopsia 1/30.000, coroideremia 1/50.000-100.000): valores habituales de manuales, sin cotejar.
+- Hanany et al., PNAS 2020: «1 de cada 1.400» y «más de un tercio de la población portadora»; cifras recordadas, volumen y páginas (117:2710-6) sin comprobar.
+- RetNet «más de 280 genes» y ACL «más de 25 genes»: aproximados.
+- Stone et al., Ophthalmology 2017: rendimiento diagnóstico del 76 %; cifra recordada, sin comprobar.
+- Russell et al., Lancet 2017: cambio medio en la prueba MLMT (1,8 frente a 0,2) y 31 participantes; recordado, no comprobado en el artículo. Maguire et al., Ophthalmology 2021 (128:1460-8): referencia completa sin comprobar.
+- Atrofia coriorretiniana tras voretigén: descrita en estudios observacionales; no se cita un artículo concreto.
+- Sepofarsen: que el ensayo de fase 2/3 (ILLUMINATE) no alcanzó el objetivo principal; no verificado en esta sesión.
+- AAO «Recommendations on clinical assessment of patients with inherited retinal degenerations – 2022»: título y año recordados.
+- Liew, Michaelides, Bunce, BMJ Open 2014: recordado (no verificado en esta sesión).
+- Kumaran et al., Br J Ophthalmol 2017;101:1147-54: páginas sin comprobar.
+- Retinosis pigmentaria «entre las principales causas de afiliación a la ONCE»: no comprobado con datos de la ONCE de 2025-2026. Criterios ONCE (AV ≤ 0,1 o campo ≤ 10°) recordados.
+- Financiación de voretigén neparvovec (Luxturna) en España: NO verificada; por eso no se menciona en la ficha. Comprobar en BIFIMED/Ministerio de Sanidad.
+- Verificado en búsqueda: autorización EMA (22-11-2018); EDIT-101/BRILLIANCE (Pierce et al., NEJM 2024, doi 10.1056/NEJMoa2309915; 14 participantes, 11 con mejoría en al menos una medida; reclutamiento pausado en noviembre de 2022).
+
+== 103 Deficiencia visual cerebral ==
+- Solebo, Teoh, Rahi, Arch Dis Child 2017;102:853-7 (DVC primera causa de discapacidad visual infantil en países de ingresos altos): referencia recordada, sin comprobar páginas.
+- Williams et al., DMCN 2021: verificados 2.298 niños, 12 escuelas y «1-2 niños por clase de 30»; la cifra exacta de prevalencia (¿3,4 %?) no se pudo confirmar y no se ha puesto.
+- Chang y Merabet, Ophthalmology 2024;131:1359-65, doi 10.1016/j.ophtha.2024.09.017: verificado. La redacción literal de la definición de trabajo no se comprobó en el artículo (se ha parafraseado).
+- Chang y Borchert, Surv Ophthalmol 2020;65:708-24; Sakki et al., Br J Ophthalmol 2018;102:424-32; Dutton, Eye 2003;17:289-304; Philip y Dutton, Clin Exp Optom 2014;97:196-208: referencias recordadas, páginas sin comprobar.
+- Enlace genérico al NEI (página de inicio): no se localizó la URL exacta de su página sobre CVI.
+- España: no se encontraron datos poblacionales de DVC.
+
+== 104 Daltonismo ==
+- Birch, JOSA A 2012;29:313-20: el 8 % en hombres europeos y el 0,4-0,5 % en mujeres son cifras clásicas; el rango «4-6,5 %» en poblaciones asiáticas es aproximado y no se comprobó en el artículo.
+- Reparto por tipos (deuteranomalía ~5 %, protanomalía ~1 %, protanopia ~1 %, deuteranopia ~1 %): valores de manual.
+- Estimación para España (1,5-2 millones de hombres): cálculo propio aplicando cifras europeas.
+- Colour Blind Awareness (1 de cada 12 hombres, 1 de cada 200 mujeres): no verificado en esta sesión.
+- Conducción: que el anexo IV del RD 818/2009 no exige visión cromática normal para el permiso ordinario (grupo 1) en España; no verificado en el texto del BOE. En Reino Unido (DVLA) tampoco se exige para coche: recordado.
+- Profesiones con requisito de visión cromática: lista orientativa; no se comprobaron normativas concretas (EASA, ADIF, convocatorias).
+- Mancuso et al., Nature 2009;461:784-7; Neitz y Neitz, Vision Res 2011;51:633-51; Simunovic, Eye 2010;24:747-55: referencias recordadas.
+- Ensayos de terapia génica en acromatopsia en humanos: mencionados de forma genérica, sin cita.
+- Verificado en búsqueda: Gómez-Robledo et al., Opt Express 2018;26(22):28693-703 (Universidad de Granada, 48 participantes); PrevInfad 2016 no incluye cribado de visión cromática entre sus recomendaciones (deducido del resumen de sus recomendaciones).
+
+== 105 Estrabismo infantil ==
+- Verificado en búsqueda: Hashemi et al., Strabismus 2019;27(2):54-65 (1,93 %; exotropia 1,23 %; endotropia 0,77 %; 56 estudios, 229.396 participantes). PrevInfad 2016 (beneficio neto moderado del cribado a los 3-5 años; derivar directamente si hay estrabismo visible).
+- MEPEDS (Ophthalmology 2008;115:1229-36; ~2,4 %) y BPEDS (Friedman et al., Ophthalmology 2009;116:2128-34; 3,3 % blancos, 2,1 % afroamericanos): cifras y páginas recordadas, sin comprobar.
+- «2-4 % en Europa y España»: rango aproximado, sin estudio español concreto.
+- ELISSS (Simonsz et al., Strabismus 2005;13:169-99): resultado resumido de memoria (binocularidad algo mejor con cirugía precoz y más niños operados).
+- Mohney et al., Ophthalmology 2019;126:1249-60 (PEDIG, 3 años de observación de exotropia intermitente; empeoramiento en una minoría): recordado; no se da porcentaje.
+- Cochrane «Interventions for infantile esotropia» (Elliott y Shafiq): año de la última versión (2013) sin comprobar.
+- AAO PPP «Esotropia and Exotropia» 2022 y RCOphth «Guidelines for the management of strabismus in childhood» 2012: ediciones vigentes no comprobadas.
+- Cribado ortóptico a los 4-5 años en Reino Unido (ficha inglesa): recordado.

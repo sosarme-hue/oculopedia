@@ -1,0 +1,46 @@
+Encargo 003 - Datos que no se pudieron verificar del todo (ficha por ficha)
+Fecha: 6 de diciembre de 2026
+
+== 09 Distrofias corneales / Corneal dystrophies ==
+- Musch DC et al., IOVS 2011: cifra de «unas 900 por millón» (recordada como 897/millón) y que Fuchs sea la más frecuente; no consulté el artículo. Volumen y páginas (52(9):6959-63) de memoria.
+- IC3D 3.ª ed. (Cornea 2024;43(4):466-527): verificados en PubMed el año, el volumen, las páginas y los cambios citados (COL17A1/ERED categoría 1, Lisch AD por MCOLN1, LCD R124C). Coautores «Rapuano CJ, Seitz B» de memoria.
+- IC3D 2.ª ed. (Cornea 2015;34:117-59): coautores de memoria.
+- Lisch W, Weiss JS. Exp Eye Res 2019;186:107715: referencia de memoria, sin comprobar.
+- Focos geográficos (macular en Islandia/Arabia Saudí/India; Avellino en Corea/Japón; gelatinosa en Japón): conocimiento general, sin fuente concreta comprobada.
+- Que la 3.ª ed. siga considerando la distrofia de membrana basal epitelial más una degeneración: no lo comprobé en el texto completo.
+- URL de EyeWiki: se enlazó la portada (Main_Page), no la página concreta.
+- AAO PPP «Corneal Edema and Opacification»: edición vigente no comprobada.
+
+== 10 Erosión corneal recidivante / Recurrent corneal erosion ==
+- Revisión Cochrane: la búsqueda solo mostró la actualización de 2012 (CD001861.pub3). La cita «Watson SL, Leung V. 2018;7:CD001861» (que creo que es la versión vigente) no se pudo confirmar.
+- Miller DD et al., Clin Ophthalmol 2019;13:325-35: verificados el título y la revista (Dovepress) y las cifras (45-64 % trauma; 19-29 % EBMD). Autores y páginas de memoria. La cohorte de 104 pacientes (45/29/17 %) viene de otro artículo de PMC (PMC9473707) que no cité por su nombre.
+- Dursun D et al., Am J Ophthalmol 2001;132:8-13 y Wang L, Tsang H, Coroneo M, Clin Exp Ophthalmol 2008;36:8-12: referencias de memoria; los autores y las páginas de Wang 2008 son los más dudosos.
+- College of Optometrists CMG «Recurrent epithelial erosion syndrome»: título y URL de la sección de memoria.
+- URL de EyeWiki «Recurrent_Corneal_Erosion»: no comprobada.
+- Disponibilidad en España de la pomada de NaCl al 5 % (comercial o como fórmula magistral): no verificada; se redactó de forma prudente.
+- Edad (30-50 años) y algo más frecuente en mujeres: dato de las revisiones, sin cifra comprobada.
+
+== 100 Albinismo ocular / Ocular albinism ==
+- Revisión sistemática IOVS 2023 «Determining a worldwide prevalence of oculocutaneous albinism»: verificados en PubMed el título y las cifras (Europa media 1/12.000, rango 1/10.000-1/15.000; África 1/4.264). No obtuve los autores ni el volumen, y se cita sin ellos.
+- OA1 1/50.000-1/60.000 varones: verificado en varias fuentes.
+- Kruijt CC et al. Ophthalmology 2018;125:1953-60; Thomas MG et al. Ophthalmology 2011;118:1653-60; Montoliu L et al. PCMR 2014;27:11-8: referencias de memoria (volumen y páginas sin comprobar).
+- Summers CG et al. (levodopa) Ophthalmology 2014: el año y el resultado negativo, de memoria; se quitaron el volumen y las páginas.
+- Estudio piloto de nitisinona del NEI en OCA1B: el resultado (algo de pigmento, sin mejora visual clara), de memoria; la revista no se citó.
+- Hermansky-Pudlak frecuente en Puerto Rico (en el texto no se dio cifra).
+- Agudeza típica 0,1-0,5 y nistagmo a las 6-12 semanas: conocimiento general.
+- Criterios de afiliación a la ONCE (AV ≤ 0,1 o campo ≤ 10° en el mejor ojo): de memoria, sin comprobar en la web de la ONCE.
+- Reglamento General de Conductores: agudeza binocular ≥ 0,5 para el grupo 1, de memoria. Reino Unido: matrícula a 20 m y 6/12 (DVLA), de memoria.
+- GeneReviews: se enlazó la página general NBK1116, porque no pude confirmar los identificadores NBK de cada capítulo.
+- Asociación ALBA (España), Albinism Fellowship (Reino Unido) y el grupo del CNB-CSIC/CIBERER: conocimiento general.
+- La estimación de «varios miles de personas» en España es un cálculo propio a partir de la cifra europea.
+
+== 101 Retinosis pigmentaria / Retinitis pigmentosa ==
+- Perea-Romero I et al., Sci Rep 2021;11:1526: verificados en la búsqueda los 6.089 casos, las 4.403 familias, el 55,6 % de RP y los genes RHO/USH2A/RPGR. La lista de coautores y el número de artículo son de memoria. Que la serie abarque 30 años en la Fundación Jiménez Díaz también es de memoria.
+- España 1/3.000-1/7.000: verificado en una fuente española. El cálculo de 7.000-16.000 personas (con 49 millones de habitantes) es propio. La cifra del Reino Unido (15.000-17.000) también es un cálculo propio.
+- EYS como gen recesivo frecuente en España: lo apoya un estudio de 2010; en la serie de 2021 no se vio su puesto.
+- Las proporciones por herencia (AD 15-25 %, AR 35-50 %, XL 5-15 %, aisladas 30-40 %) y «más de 80 genes» (RetNet) son cifras de revisiones, no comprobadas una a una.
+- Hartong 2006 (Lancet), Verbakel 2018 (PRER), Russell 2017 (Lancet), Sahel 2021 (Nat Med), Berson 1993 (Arch Ophthalmol), Schwartz 2020 (Cochrane CD008428), Liew 2014 (BMJ Open), ISCEV 2022 (Doc Ophthalmol): volumen y páginas de memoria. Que la conclusión de la Cochrane 2020 sea «sin beneficio claro» también es de memoria.
+- Voretigén: FDA diciembre de 2017 y CE noviembre de 2018, de memoria (fechas muy conocidas). Que en España se administre en centros designados del SNS no lo comprobé (no se dio fecha de financiación). Que NICE HST11 (2019) lo recomendara, de memoria.
+- Que Argus II dejara de comercializarse: de memoria.
+- Criterios de la ONCE y requisito de campo visual del anexo IV del Reglamento: no se dieron cifras exactas de campo; los criterios de la ONCE, de memoria.
+- No se mencionaron por nombre los resultados recientes de ensayos de fase 3 (RPGR, MCO-010, OCU400), porque no los pude verificar.

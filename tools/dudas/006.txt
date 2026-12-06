@@ -1,0 +1,35 @@
+Lote 006 - Datos que no pude verificar (diciembre de 2026)
+
+11 Queratitis neurotrófica / Neurotrophic keratitis
+- Prevalencia: solo consta "menos de 5 por 10.000" (umbral de enfermedad rara y designación huérfana de la EMA, 14-12-2015, confirmada en CIMA). No verifiqué estimaciones más precisas (p. ej., 1,6-4,2/10.000) y no las incluí.
+- Cifras de REPARO (cierre a las 8 semanas en torno al 74 % frente al 43 % con vehículo): de memoria; no comprobadas en el artículo original. Las cifras exactas de NGF0214 (en torno a 65-70 % frente a 17-29 %) no las cité por duda; dejé "claramente superior".
+- "La mayoría de los ojos curados siguen sin recaída al año": de memoria (seguimiento de REPARO).
+- Financiación de cenegermina (Oxervate) en el SNS e informe de posicionamiento terapéutico de la AEMPS: no encontrados; en la ficha española no se menciona financiación; en la inglesa se dice que el acceso en España depende del hospital y la comunidad.
+- NICE TA532 (2018): existencia y año confirmados; que "no se recomendó" para uso rutinario en el NHS es de memoria (no vi el texto de la recomendación).
+- Referencia Mackie 1995 (capítulo de libro, editores y editorial) y autores de Terzis 2009: de memoria.
+- Págs./volúmenes de Dua 2018, Sacchetti 2014, Bonini 2018 y Pflugfelder 2020: de memoria, sin DOI.
+
+110 Estrabismo restrictivo / Restrictive strabismus
+- Incidencia de orbitopatía de Graves (16/100.000 mujeres y 2,9/100.000 hombres, Bartley 1995) e incidencia de estrabismo del adulto (54/100.000 y riesgo vital ~4 %, Martinez-Thompson 2014): de memoria, no comprobadas en el original.
+- Datos bibliográficos de Jordan 1998 (white-eyed blowout), Yamaguchi 2010 (técnica de Yokoyama), Chaudhuri y Demer 2013 y OPTIC (Douglas 2020): de memoria, sin DOI.
+- Situación de teprotumumab en la UE y en España: no verificada; por eso no se menciona.
+- Intervalo de estabilidad de unos 6 meses antes de la cirugía en la orbitopatía tiroidea: práctica habitual descrita en textos, sin cita concreta comprobada.
+- No encontré una edición vigente confirmada del PPP de la AAO sobre estrabismo del adulto; se cita el BCSC sección 6 "edición vigente" sin año.
+
+111 Síndrome de Duane / Duane syndrome
+- Frecuencia 1-5 % de los estrabismos (DeRespinis 1993): la búsqueda confirmó cifras de series clínicas del 1-4 % (Irán 1,7 %, Lahore 3,2 %, México 2,4 %), no el dato exacto de la revisión.
+- Unilateral en ~80-90 %, predominio del ojo izquierdo y de mujeres, ~10 % familiar: de memoria; la búsqueda solo confirmó 88 % unilateral en una serie de 441 pacientes.
+- "Duane recopiló 54 casos en 1905": de memoria.
+- Datos bibliográficos de Miller 1982, Park 2016 (orden de autores), Kekunnaya 2015 (J AAPOS) y Mehendale 2012: de memoria, sin DOI. Kekunnaya 2015 es la más dudosa.
+- HOXA1 (síndrome con sordera y anomalías vasculares) y ventana embrionaria de 4-8 semanas: de memoria.
+
+112 Síndrome de Brown / Brown syndrome
+- Frecuencia "1 de cada 400-450 pacientes con estrabismo" atribuida a Wilson, Eustis y Parks 1989: no verificada (la búsqueda no halló un dato poblacional; una fuente secundaria cita 6 de 2.583, Croswell y Haldi).
+- Unilateral ~90 % y ligero predominio del ojo derecho: de memoria.
+- Clasificación de gravedad leve/moderado/grave: clásica, pero no comprobé a qué autor se atribuye; no la atribuí en el texto.
+- Kaban 1993 (historia natural del Brown congénito): existencia y datos bibliográficos de memoria; no di porcentajes de resolución por duda.
+- Wright 1991 (expansor de silicona) y Wright 1999 (Trans Am Ophthalmol Soc): datos bibliográficos de memoria. Brown 1950 (descripción original) se menciona en el texto sin cita formal; en Fuentes va Brown 1973.
+
+General
+- Kanski's Clinical Ophthalmology, 10.ª ed. (Salmon, Elsevier 2024): confirmada.
+- Fichas de EyeWiki citadas por título, sin URL, para no inventar direcciones.

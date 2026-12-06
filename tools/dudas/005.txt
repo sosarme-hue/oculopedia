@@ -1,0 +1,37 @@
+Lote 005 - Datos no verificados con búsqueda web (ficha por ficha)
+
+Verificados con búsqueda: cita de la AAO PPP Esotropia and Exotropia (Ophthalmology 2023;130(3):P179-P221); Hashemi 2019 (1,93 % / 1,23 % / 0,77 %); Greenberg 2007 (111/100.000, 2 % <6 años, 36,4 % totalmente acomodativa, 10,1 % parcialmente, mediana 3,1 años); ELISSS (532 niños, 58 centros, 13,5 % vs 3,9 %, reoperación 28,7 vs 24,6 %, no operados 8 vs 20 %); PEDIG IXT observación 3-10 años (15 %, 1/132) y 12-35 meses (28 %, motor 10 %); PEDIG overminus (Chen 2021, 386 niños, 1,8 vs 2,8, -0,8, miopización ~1/3 D); PEDIG BLR vs R&R (197 niños, 46 vs 37 %, reoperación 10 vs 5 %, seguimiento a 8 años en 2024); Martinez-Thompson 2014 (753 casos, 54,1/100.000, tipos y riesgo vital 4,0/3,9 %).
+
+106 Endotropía acomodativa / Accommodative esotropia
+- Rango típico de hipermetropía (+3 a +6 D) y cociente AC/A normal (3-5 Δ/D): datos de libro de texto, no contrastados con una fuente concreta.
+- Edad típica de comienzo 2-3 años (rango 6 meses-7 años): dato clásico, no verificado.
+- Afirmación de que una "proporción relevante" se descompensa y sus factores de riesgo: sin cifra, no verificada en una serie concreta.
+- Recomendación del UK National Screening Committee de cribado visual a los 4-5 años por ortoptistas: no verificada en esta sesión.
+- Autores y páginas del Amblyopia PPP (Cruz OA, Repka MX, Hercinovic A; P136-P178): la búsqueda confirmó la cita general, no la lista completa de autores.
+- Edición vigente de Kanski, del BCSC y título exacto de la recomendación PrevInfad: no comprobados (citados sin edición).
+
+107 Endotropía infantil / Infantile esotropia
+- Prevalencia 0,1-0,25 % de los niños ("series clásicas"): no verificada.
+- CEOS (PEDIG, Am J Ophthalmol 2002;133(1):109-18): volumen y páginas no verificados; el hallazgo (>= 40 Δ constante tras 10 semanas casi nunca se resuelve) es conocido pero no se comprobó en el texto original.
+- Birch EE, Stager DR. J AAPOS 2006;10(5):409-13: cita no verificada.
+- Elliott S, Shafiq A. Cochrane 2013 CD004917 y Rowe FJ, Noonan CP. Cochrane 2017 CD006499: códigos y años no verificados (puede haber actualizaciones posteriores).
+- Tychsen L. Trans Am Ophthalmol Soc 2007;105:564-93: no verificada.
+- Simonsz HJ, Kolling GH, Unnebrink K. Strabismus 2005;13(4):169-99: autores y páginas no verificados (sí el contenido y el año).
+- "Entre un cuarto y un tercio necesitan más de una intervención": inferido de ELISSS (24,6-28,7 %).
+- Exploración en el Reino Unido del reflejo rojo en las revisiones neonatal y de las 6-8 semanas: no verificada en esta sesión.
+
+108 Exotropía intermitente / Intermittent exotropia
+- Govindan 2005: incidencia ~64/100.000 y que la forma intermitente fue la más frecuente, de memoria; no verificado.
+- Predominio en niñas y comienzo antes de los 5 años: datos clásicos no verificados.
+- Ensayo PEDIG de oclusión 3-10 años (Ophthalmology 2014): cifras 0,6 % vs 4,6 % a 6 meses de memoria; año y revista no verificados; la ausencia de diferencias en menores de 3 años tampoco se verificó.
+- Hatt SR, Gnanaraj L. Cochrane 2013 CD003737: no verificada (puede existir actualización).
+- Buck D et al. Br J Ophthalmol 2007;91(2):215-8 (Newcastle Control Score): no verificada.
+- Escala de control PEDIG 0-5: dato conocido, no verificado.
+- Tabaco prenatal como factor de riesgo: mencionado de forma genérica, sin fuente concreta.
+
+109 Estrabismo en el adulto / Adult strabismus
+- Mills MD et al. Ophthalmology 2004;111(6):1255-62: no verificada.
+- Hatt SR et al. (AS-20) Ophthalmology 2009;116(1):139-44: no verificada.
+- Chaudhuri Z, Demer JL. JAMA Ophthalmol 2013;131(5):619-25 (sagging eye syndrome): no verificada.
+- Recuperación de las parálisis microvasculares en 3-6 meses y esperar 6 meses antes de operar: dato clínico clásico, no verificado con una fuente concreta.
+- Requisitos del anexo IV del Reglamento General de Conductores sobre diplopía y obligación de comunicar la diplopía a la DVLA: no verificados en detalle (se redactó de forma genérica).

@@ -1,0 +1,47 @@
+Encargo 007 - Datos no verificados del todo (fichas 113-116, enfermedades/conditions)
+Fecha: 6 de diciembre de 2026. Búsquedas web usadas: 7.
+
+Verificado con búsqueda: prevalencia de nistagmo 24,0/10.000 y subtipos 6,8 / 4,2 / 3,4 (Sarvananthan, IOVS 2009;50:5201-6); Kanski 10.ª ed. (Salmon, Elsevier 2024); Blepharitis PPP (Lin A et al., Ophthalmology 2024;131(4):P50-P86, doi 10.1016/j.ophtha.2023.12.036); lotilaner 0,25 % aprobado por la FDA el 24-7-2023 (sin autorización EMA encontrada); Cochrane orzuelo interno 2017 (CD007742.pub4, ningún ensayo incluido); prevalencia de chalazión 6,04 % en veteranos (Patel et al., BJO 2022;106(9)); India 0,57 % (Clin Ophthalmol 2020); Goawalla y Lee 2007 (136 pacientes; 84 % / 87 % / 46 % a las 3 semanas).
+
+113 Nistagmo / Nystagmus
+- CEMAS (NEI, 2001): cita sin comprobar el título exacto del informe.
+- Tarpey P et al. Nat Genet 2006;38:1242-4 (FRMD7): volumen y páginas de memoria.
+- Thomas MG et al. Ophthalmology 2011;118:1653-60 (hipoplasia foveal): título y páginas de memoria.
+- McLean R et al. Ann Neurol 2007;61:130-8 (memantina/gabapentina): título exacto y páginas sin comprobar.
+- Hertle RW et al. Ophthalmology 2003;110:2097-105 (tenotomía): sin comprobar.
+- Strupp M et al. Neurology 2003;61:165-70 (3,4-diaminopiridina en nistagmo hacia abajo): sin comprobar; no se cita el ensayo posterior de 4-aminopiridina para no inventar la referencia.
+- Papageorgiou E et al. Pediatr Neonatol 2014;55:341-51: sin comprobar.
+- Leigh y Zee, 5.ª ed. 2015: de memoria.
+- Edad de inicio del spasmus nutans (6-12 meses) y su desaparición «en unos años»: dato general de libros de texto, sin cifra concreta.
+- Requisitos de afiliación a la ONCE (AV ≤ 0,1 o campo ≤ 10°): de memoria, no comprobados en la web de la ONCE.
+- Ficha EN: requisito DVLA (matrícula a 20 m y 6/12 binocular) y el Certificate of Vision Impairment: de memoria.
+- No hay datos españoles de prevalencia (se dice así en la ficha).
+
+114 Blefaritis / Blepharitis
+- Lemp y Nichols, Ocul Surf 2009 (37 % y 47 %): cifras de memoria, no comprobadas con el texto.
+- Trattler W et al., Clin Ophthalmol 2022;16:1153-64 (58 % con collaretes): autores, páginas y cifra de memoria.
+- Gaddie IB et al. (Saturn-2), Ophthalmology 2023;130:1015-23: referencia de memoria; no se dan cifras de eficacia por no poder verificarlas.
+- Situación de lotilaner en Europa/España/Reino Unido: no se encontró autorización EMA ni MHRA; conviene comprobar en EMA y CIMA antes de publicar.
+- Craig JP et al., TFOS DEWS II Executive Summary, Ocul Surf 2017;15:802-12; Nichols KK et al., IOVS 2011;52:1922-9: de memoria.
+- Lindsley K et al. Cochrane 2012 CD005556 (blefaritis crónica): no se comprobó si existe actualización posterior.
+- DREAM (NEJM 2018;378:1681-90; 535 participantes): de memoria.
+- Afirmación de que la AAO describe la blefaritis como una de las enfermedades más frecuentes en la práctica (PPP 2024): paráfrasis no comprobada con el texto.
+- «20-40 glándulas de Meibomio por párpado»: cifra aproximada de libro de texto.
+- Ficha EN: contraindicación de tetraciclinas en menores de 12 años en el Reino Unido (BNF) y NICE CKS / College of Optometrists CMG citados sin fecha de revisión.
+
+115 Orzuelo / Stye
+- No hay cifras de incidencia fiables (se dice así en la ficha).
+- Proporción de casos por S. aureus («gran mayoría»): no se da cifra concreta.
+- Pauta de compresas (5-10 min, 3-4 veces/día): práctica habitual, sin ensayo que la respalde (Cochrane 2017 sin ensayos).
+- NICE CKS «Stye» y College of Optometrists CMG «Hordeolum»: citados sin fecha de última revisión; la afirmación de que NICE no aconseja antibiótico tópico para el orzuelo aislado es de memoria.
+- BCSC secciones 7 y 8: citadas como «edición vigente» sin año.
+
+116 Chalazión / Chalazion
+- Patel et al. BJO 2022: páginas finales sin comprobar (se cita solo la página inicial 1200).
+- Estudio de la India (Clin Ophthalmol 2020): no se pudieron confirmar autores ni páginas; se cita por el título.
+- Ben Simon GJ et al., Am J Ophthalmol 2011;151:714-8: referencia de memoria; no se dan cifras.
+- Arbabi EM et al., BMJ 2010;341:c4044: de memoria.
+- Asociación de bortezomib con chalaziones múltiples: de memoria (casos publicados), sin referencia concreta.
+- Riesgos de la triamcinolona (despigmentación, atrofia, oclusión vascular excepcional): de memoria.
+- Ficha EN: inclusión de la extirpación de chalazión en el programa Evidence-Based Interventions de NHS England y sus criterios: de memoria, no comprobado.
+- Umbrales de derivación (4-8 semanas; niños menores de 7-8 años): orientativos, basados en práctica clínica, no en una guía concreta.

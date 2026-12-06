@@ -1,0 +1,41 @@
+Dudas y datos no verificados del lote 001 (fichas 01-04 de enfermedades/conditions, córnea)
+Fecha: 6 de diciembre de 2026
+
+Comprobados con búsqueda web: aprobación FDA de Epioxa (cross-linking epi-on, octubre de 2025; la fecha exacta oscila entre el 17 y el 20 de octubre según la fuente), metaanálisis de Hashemi (Cornea 2020, 1,38/1.000; OR frotamiento 3,09), existencia y publicación del Segundo Consenso Global de Queratocono (presentado en 2025, Cornea 2026), cifras de Moshirfar 2021 (ectasia: LASIK 90, PRK 20, SMILE 11 por 100.000), PPP de Queratitis Bacteriana de la AAO (aprobada 2023, Ophthalmology 2024;131:P87-P133), cifras de Stapleton 2008 (1,9 / 11,9 / 19,5 / 25,4 por 10.000), Farooq y Shukla 2012 (1,5 millones y 40.000) y McCormick 2021 (24/100.000 personas-año, 1,7 millones en 2016, DOI), y ficha técnica de Virgan (ganciclovir gel) en CIMA.
+
+01 Queratocono
+- Segundo Consenso Global (Gomes, Ambrósio, Hafezi et al., Cornea 2026): no localicé volumen, páginas ni DOI; citado sin ellos.
+- KERALINK (Larkin et al.): revista (Ophthalmology), año 2021 y páginas 128:1516-26 citados de memoria, no verificados.
+- Godefrooij 2017 (Am J Ophthalmol 175:169-72: 265/100.000, 1 de cada 375, incidencia ~13/100.000): de memoria.
+- Revisión Cochrane de cross-linking (Sykakis 2015, CD010621) y clasificación ABCD de Belin (Klin Monbl Augenheilkd 2016;233:701-7): referencias de memoria.
+- NICE IPG466 (2013): número y año de memoria; no verifiqué si sigue vigente ni la financiación en el NHS (por eso no la menciono).
+- Corneal Ectasia PPP de la AAO (2023): consta que existe, pero no verifiqué referencia bibliográfica exacta; enlazo a la página general de PPP.
+- Porcentaje de familiares afectados (6-10 %) y la afirmación de que el cross-linking ha reducido los trasplantes por queratocono: dato habitual en la literatura, no verificado en una fuente concreta.
+- Kanski, 9.ª ed. 2020 (Salmon JF): no comprobé si existe una edición posterior (10.ª).
+- Disponibilidad de Epioxa en Europa/España: no verificada (el texto remite al especialista). Financiación del cross-linking en España: no verificada, no se menciona.
+
+02 Ectasia corneal tras cirugía refractiva
+- Seiler et al., J Refract Surg 1998;14:312-7 como primer caso publicado tras LASIK: autores, volumen y páginas de memoria.
+- Randleman 2003 (Ophthalmology 110:267-75) y 2008 (115:37-50), Santhiago 2014 (Am J Ophthalmol 158:87-95; PTA ≥ 40 %), Hafezi 2007 (J Cataract Refract Surg 33:2035-40): referencias de memoria.
+- Moshirfar 2021 (Ophthalmol Ther vol. 10): sin páginas; enlace a PMC verificado.
+- Umbral clásico de lecho estromal residual (250-300 micras) y rango de series de LASIK (0,01 % a casi 1 %): el rango procede de la revisión de Moshirfar (0,013 %-0,935 %); el umbral es dato clásico no verificado en fuente concreta.
+- No hay cifras de ectasia ni de volumen de cirugía refractiva en España (eliminé una estimación no verificable).
+- Ectasia asociada al embarazo: descrita en casos y series, sin cifra.
+
+03 Queratitis bacteriana
+- Regla «1-2-3» (atribuida a Vital et al., Cornea 2007): no verificada; citada sin referencia.
+- SCUT (Srinivasan et al., Arch Ophthalmol 2012;130:143-50; 500 pacientes): de memoria.
+- Cochrane de corticoides en queratitis bacteriana (Herretes et al. 2014, CD005430): de memoria.
+- Dart et al. 2008 (Ophthalmology 115:1647-54) y sus factores de riesgo concretos: de memoria; la frase sobre lentes de uso diario es genérica.
+- Ung et al. 2019 (Surv Ophthalmol 64:255-71): de memoria.
+- OMS, Informe mundial sobre la visión 2019: «4,2 millones» con opacidad corneal, de memoria; URL de la publicación de la OMS no comprobada en esta sesión.
+- College of Optometrists, Clinical Management Guideline «Microbial keratitis»: existe, pero no comprobé la versión vigente ni la URL exacta (se enlaza la página general de CMG).
+- España: sin registros nacionales; no se dan cifras.
+
+04 Queratitis herpética
+- Clasificación de Holland y Schwartz (Cornea 1999;18:144-54): de memoria.
+- HEDS corticoides tópicos (Wilhelmus et al., Ophthalmology 1994;101:1883-96) y HEDS prevención con aciclovir (N Engl J Med 1998;339:300-6: recurrencias 32 % frente a 19 %; queratitis estromal reducida a la mitad en quienes la habían tenido): cifras de memoria, no verificadas.
+- White y Chodosh, «Herpes simplex virus keratitis: a treatment guideline», AAO 2014: citado sin URL (no la verifiqué).
+- Cochrane de Wilhelmus 2015 (CD002898): de memoria.
+- No pude confirmar si hay pomada oftálmica de aciclovir comercializada en España (no se menciona); en el Reino Unido se remite al BNF.
+- Afirmación «causa infecciosa más frecuente de ceguera corneal unilateral en países de ingresos altos»: muy citada en la literatura, sin fuente concreta verificada.

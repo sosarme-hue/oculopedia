@@ -1,0 +1,43 @@
+Encargo 008 — Datos no verificados o verificados solo parcialmente (búsqueda web limitada a 6 consultas)
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology: se cita la 9.ª ed. (Salmon, Elsevier, 2020). No he comprobado si existe ya una 10.ª edición vigente; si existe, actualizar la cita.
+- AAO BCSC Section 7 (Oculofacial Plastic and Orbital Surgery): citado como «edición vigente» sin año.
+- Enlaces a EyeWiki: el de «Entropion» aparece en resultados de búsqueda; los de Ectropion, Acquired/Congenital ptosis y Limbal stem cell deficiency apuntan a la portada o a URL supuestas (https://eyewiki.aao.org/Ectropion) sin comprobar.
+- SECPOO: URL https://www.secpoo.com/ no comprobada.
+- No he encontrado (ni buscado a fondo) datos poblacionales españoles ni del Reino Unido para ninguna de las cuatro enfermedades; las fichas lo dicen expresamente.
+
+117 ENTROPIÓN / ENTROPION
+- Damasceno RW et al., Ophthalmic Plast Reconstr Surg 2011;27(5):317-20: prevalencia 2,1 % (2,4 % mujeres, 1,9 % hombres) confirmada en resumen de búsqueda; autores, volumen y páginas no verificados en la fuente original.
+- Boboridis KG, Bunce C. Cochrane 2011, CD002221: citado de memoria (año y número de revisión sin verificar).
+- Scheepers MA et al., Ophthalmology 2010;117:352-5 (ensayo suturas evertidoras vs. suturas + tira tarsal lateral): citado de memoria; autores, páginas y conclusión (más recidiva con suturas solas) sin verificar en la fuente.
+- Umbral de la prueba de distracción (6-8 mm): orientativo, varía según autores.
+- Cifras de frecuencia de parpadeo (15-20/min): conocimiento general, sin fuente específica.
+- Enunciado de la OMS sobre el tracoma como «primera causa infecciosa de ceguera evitable» y la estrategia SAFE: conocimiento general, no comprobado en la nota descriptiva actual.
+
+118 ECTROPIÓN / ECTROPION
+- Blue Mountains Eye Study (Mitchell P et al., Clin Exp Ophthalmol 2001;29(3):108-10): cifras (3,9 %; 0,3/1,2/6,7/16,7 % por edad; 5,1 % hombres vs. 3,0 % mujeres; factores asociados) confirmadas en resumen de búsqueda; lista completa de autores no verificada.
+- Damasceno 2011: prevalencia de ectropión involutivo 2,9 %, «más alta en hombres» (los resultados de búsqueda daban cifras por sexo contradictorias, por eso no se ponen).
+- Anderson RL, Gordy DD. Arch Ophthalmol 1979;97:2192-6 (tira tarsal): citado de memoria.
+- Afirmación de que el carcinoma basocelular es el tumor maligno palpebral más frecuente: conocimiento general.
+
+119 PTOSIS PALPEBRAL / EYELID PTOSIS
+- Kim MH et al., Eye 2017 (KNHANES 2008-2011): 20.941 adultos ≥40 años, 13,5 %, 32,8 % en >70 años, confirmados en resumen de búsqueda; las páginas (940-6) son de memoria.
+- Griepentrog GJ, Diehl NN, Mohney BG. Ophthalmology 2011;118(6):1180-3: 7,9/100.000 <19 años y 1 de cada 842 nacimientos (ptosis congénita simple) confirmados.
+- Slonim CB et al., JAMA Ophthalmol 2020;138(11):1168-75 (análisis conjunto de 2 ensayos de oximetazolina): citado de memoria; volumen y páginas sin verificar.
+- Aprobación FDA de oximetazolina 0,1 % (Upneeq) en julio de 2020: de memoria. No he comprobado si está comercializada en España/UE (la ficha remite a CIMA).
+- Putterman AM, Urist MJ. Arch Ophthalmol 1975;93:619-23: citado de memoria.
+- Valores de MRD1 y de función del elevador (gradación leve/moderada/grave; ≥12, 5-11, ≤4 mm): orientativos, varían según textos.
+- Afirmación de que el NHS financia la cirugía de ptosis solo cuando afecta a visión/campo visual: conocimiento general sobre criterios de financiación, no comprobado en un documento concreto.
+
+12 DEFICIENCIA DE CÉLULAS MADRE LIMBARES / LIMBAL STEM CELL DEFICIENCY
+- Deng SX et al., Cornea 2019;38(3):364-75, doi:10.1097/ICO.0000000000001820: cita confirmada. Las definiciones exactas de los estadios (y subestadios IA-IC, IIA-IIB) NO se verificaron en el texto completo; la ficha da una versión simplificada.
+- Holoclar: recomendación del CHMP en diciembre de 2014 y autorización condicional en febrero de 2015 (fecha de febrero de memoria); el paso a autorización ordinaria se dedujo del resumen EPAR de la EMA (fecha del cambio desconocida). Designación de medicamento huérfano: de memoria, no verificada. Financiación en España: no verificada (no se menciona).
+- Rama P et al., N Engl J Med 2010;363:147-55: 112 ojos, éxito completo 76,6 %, parcial 13,1 %: de memoria.
+- Basu S et al., Ophthalmology 2016;123:1000-10 (SLET, 125 casos): título de memoria; «alrededor de tres de cada cuatro» con éxito, aproximado.
+- Le Q et al., JAMA Ophthalmol 2020;138(6):660-70 (metaanálisis): existencia, páginas y conclusión resumida sin verificar.
+- Pellegrini G et al., Lancet 1997;349:990-3; Kenyon KR, Tseng SC, Ophthalmology 1989;96:709-22; Sangwan VS et al., Br J Ophthalmol 2012;96:931-4; Nishida K et al., N Engl J Med 2004;351:1187-96: todos de memoria.
+- Soma T et al., Lancet 2024 (células iPS, primer estudio en humanos en Japón) y Jurkunas UV et al., Nat Commun 2025 (CALEC): de memoria; volumen y páginas omitidos a propósito.
+- Frecuencia de aniridia (1/40.000-100.000) y que la mayoría desarrolla queratopatía: conocimiento general.
+- «Las quemaduras químicas son la causa más frecuente de DCML total unilateral en las series publicadas»: afirmación general, sin estudio concreto citado.
+- Advertencia sobre clínicas de «células madre» no reguladas con pérdidas graves de visión: basada en casos publicados (p. ej., inyecciones intravítreas en EE. UU.), no citados en la ficha.
