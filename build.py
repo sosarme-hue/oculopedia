@@ -84,7 +84,7 @@ for (a, *_), (b, *_) in zip(SECTIONS["es"], SECTIONS["en"]):
     PAIR[a + "/"] = b + "/"
 
 T = {
-    "es": dict(skip="Saltar al contenido", menu="Menú", other="EN", other_full="English", otherlang="en", tagline="Salud ocular y visión, con rigor científico.",
+    "es": dict(skip="Saltar al contenido", menu="Menú", other="EN", other_full="English", otherlang="en", tagline="Salud ocular. Ver bien, cuidar los ojos.",
                desc="Enciclopedia de oftalmología y optometría en castellano y en inglés: cómo funciona el ojo, síntomas, enfermedades oculares, urgencias, refracción, gafas y lentes de contacto, pruebas, tratamientos, fármacos y guías. Con fuentes científicas actuales.",
                foot="Oftalmología, optometría y salud visual. Información educativa para pacientes, estudiantes y profesionales: no diagnostica, no gradúa la vista ni sustituye una exploración ocular. Las decisiones requieren valoración profesional y contexto individual.",
                help="¿Has perdido visión de forma brusca, ves una cortina o sombra, muchas moscas volantes nuevas con destellos, tienes un ojo rojo con dolor intenso y visión borrosa, te ha saltado un producto químico o has sufrido un golpe o una herida en el ojo? Acude a urgencias o llama al <b>112</b>; si es un producto químico, lava antes el ojo con abundante agua. Para el resto de dudas, consulta a tu <b>médico de familia</b>, a tu <b>óptico-optometrista</b> o a tu <b>oftalmólogo</b>.",
@@ -96,7 +96,7 @@ T = {
                more="En esta sección", home="Inicio", explore="Explorar", alltopics="Todos los temas →", toc="En este artículo",
                disclaimer="Información educativa con fuentes. No diagnostica, no gradúa la vista ni sustituye una exploración ocular por tu oftalmólogo, tu óptico-optometrista o tu médico de familia. Ante una pérdida brusca de visión, una cortina o sombra, muchas moscas volantes nuevas con destellos, un ojo rojo con dolor intenso, una quemadura química o una herida en el ojo, acude a urgencias o llama al 112.",
                posts="Entradas recientes", allposts="Todas las entradas", locale="es_ES"),
-    "en": dict(skip="Skip to content", menu="Menu", other="ES", other_full="Español", otherlang="es", tagline="Eye health and vision, with scientific rigour.",
+    "en": dict(skip="Skip to content", menu="Menu", other="ES", other_full="Español", otherlang="es", tagline="Eye health. See well, care for your eyes.",
                desc="An encyclopedia of ophthalmology and optometry in English and Spanish: how the eye works, symptoms, eye conditions, emergencies, refraction, glasses and contact lenses, tests, treatments, medicines and guidelines. With up-to-date scientific sources.",
                foot="Ophthalmology, optometry and eye health. Educational information for patients, students and professionals: it does not diagnose, does not measure your prescription and does not replace an eye examination. Decisions need professional assessment and individual context.",
                help="Have you suddenly lost vision, do you see a curtain or shadow, many new floaters with flashes, a red eye with severe pain and blurred vision, or have you had a chemical splash, a blow or a wound to the eye? Go to A&amp;E or eye casualty, or call <b>112 in Europe, or your local emergency number</b>; for chemicals, rinse the eye with plenty of water first. For anything else, see your <b>GP</b>, <b>optometrist</b> or <b>ophthalmologist</b>.",

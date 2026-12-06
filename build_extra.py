@@ -170,8 +170,8 @@ def home(lang, g, allsec):
     stats = [(str(n_enf), L("enfermedades y problemas oculares", "eye conditions")), (str(n_opt), L("temas propios de optometría", "dedicated optometry topics")),
              (f"{n_pru} + {n_tra}", L("pruebas y tratamientos", "tests and treatments")), (str(n_all), L("temas, en español y en inglés", "topics, in Spanish and English"))]
     stats_h = "".join(f'<div><b>{E(a)}</b><span>{E(b)}</span></div>' for a, b in stats)
-    hero = (f'<div class="ohero" id="inicio"><div class="wrap"><div class="ohero-grid"><div><p class="eyebrow">{L("Enciclopedia de salud ocular y visión", "Encyclopedia of eye health and vision")}</p>'
-            f'<h1>{L("Salud ocular y visión,<br><em>explicadas con rigor científico.</em>", "Eye health and vision,<br><em>explained with scientific rigour.</em>")}</h1>'
+    hero = (f'<div class="ohero" id="inicio"><div class="wrap"><div class="ohero-grid"><div><p class="eyebrow">{L("Salud ocular", "Eye health")}</p>'
+            f'<h1>{L("Ver bien, cuidar los ojos.<br><em>Oftalmología y optometría.</em>", "See well, care for your eyes.<br><em>Ophthalmology and optometry.</em>")}</h1>'
             f'<p class="olead">{L("Cómo funciona el ojo, por qué enferma y cómo se protege la visión. Oftalmología y optometría basadas en la evidencia: enfermedades oculares, diagnóstico y tratamiento, refracción, visión binocular, lentes de contacto y rehabilitación visual, con fuentes científicas citadas.", "How the eye works, why it falls ill and how sight is protected. Evidence-based ophthalmology and optometry: eye diseases, diagnosis and treatment, refraction, binocular vision, contact lenses and vision rehabilitation, with cited scientific sources.")}</p>'
             f'<form class="search" id="hero-search" role="search"><input id="hero-q" type="search" placeholder="{L("Busca catarata, miopía, glaucoma…", "Search cataract, myopia, glaucoma…")}" aria-label="{L("Buscar en Oculopedia", "Search Oculopedia")}" autocomplete="off"><button type="submit">{L("Buscar", "Search")}</button></form>'
             f'<div class="ochips">{chips_h}</div>'
@@ -411,9 +411,9 @@ def home(lang, g, allsec):
 
     body = ('<div class="och">' + hero + band + sintomas + mapa + mapa_js + optom + pruebas + trat + aprender + quiz_js + biblio + vida + visita + visita_js
             + nov + bl + historia + red + proyecto + '</div>')
-    title = L("Oculopedia · Salud ocular y visión: oftalmología y optometría basadas en la evidencia", "Oculopedia · Eye health and vision: evidence-based ophthalmology and optometry")
-    desc = L("Salud ocular y visión explicadas con rigor científico. Enciclopedia de oftalmología y optometría en español y en inglés: síntomas, enfermedades oculares, urgencias, refracción, lentes de contacto, pruebas, tratamientos, fármacos y baja visión, con fuentes científicas actuales.",
-             "Eye health and vision explained with scientific rigour. An encyclopedia of ophthalmology and optometry in English and Spanish: symptoms, eye conditions, emergencies, refraction, contact lenses, tests, treatments, medicines and low vision, with up-to-date scientific sources.")
+    title = L("Oculopedia · Salud ocular. Ver bien, cuidar los ojos: oftalmología y optometría", "Oculopedia · Eye health. See well, care for your eyes: ophthalmology and optometry")
+    desc = L("Salud ocular. Ver bien, cuidar los ojos. Enciclopedia de oftalmología y optometría en español y en inglés: síntomas, enfermedades oculares, urgencias, refracción, lentes de contacto, pruebas, tratamientos, fármacos y baja visión, con fuentes científicas actuales.",
+             "Eye health. See well, care for your eyes. An encyclopedia of ophthalmology and optometry in English and Spanish: symptoms, eye conditions, emergencies, refraction, contact lenses, tests, treatments, medicines and low vision, with up-to-date scientific sources.")
     g["write"](path, g["page"](lang, path, title, desc, body, full_title=True))
 
 
