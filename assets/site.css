@@ -898,3 +898,13 @@ details.box p{font-size:14.5px;color:var(--mute);margin:0;padding-bottom:16px}
   .och .oband .wrap{align-items:start;flex-direction:column;gap:8px}.och .oband b{white-space:normal}.och .owho{grid-template-columns:1fr}}
 @media(max-width:460px){.och h1{font-size:44px}.och .ofig{grid-template-columns:1fr}.och .ofig img{height:300px;min-height:0}.och .ogrid,.och .ocards2,.och .osym,.och .ores,.och .ooptic-grid{grid-template-columns:1fr}.och .osteps,.och .otime{gap:18px}.och .ocard{padding:20px}}
 @media print{.och .oscope,.och .ofilter,.och .oall,.och #hero-search,.och .oquizbox{display:none}.och .odark{background:#fff;color:#000}.och .odark p,.och .odark h2,.och .odark h3{color:#000!important}}
+/* Banda Medpedia (como en las otras pedias médicas) */
+.ompband{background:#1d3a5c;color:#e6edf6;border-radius:14px;padding:32px 34px}
+.ompband .eyebrow{color:#f0b77e}
+.ompband h2{color:#fff;margin:6px 0 12px}
+.ompband p{max-width:900px;color:#d5dfec}
+.ompband .mini{font-size:13px;color:#a7b8cf;margin-top:14px}
+.ompband .ompbtns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.ompband .obtn.mpgo{background:transparent;border:1px solid #f0b77e;color:#f0b77e}
+.ompband .obtn.mpfree{background:#f0b77e;border:1px solid #f0b77e;color:#1d3a5c;font-weight:700}
+@media (max-width:640px){.ompband{padding:22px 18px}}
