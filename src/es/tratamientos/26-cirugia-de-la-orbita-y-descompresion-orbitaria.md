@@ -144,7 +144,7 @@ El **óptico-optometrista** puede detectar una retracción del párpado, una vis
 
 ## Situación en España
 
-La cirugía orbitaria se hace en servicios de oftalmología con unidad de órbita y oculoplastia, sobre todo en hospitales de referencia, y está incluida en la cartera común del Sistema Nacional de Salud cuando tiene indicación médica. La descompresión puramente estética, sin repercusión funcional, puede no estar cubierta según la comunidad y el centro. El **teprotumumab** tiene autorización europea, pero su disponibilidad y financiación en España dependen de las decisiones de precio y de cada hospital: conviene preguntarlo al equipo que lleva el caso.
+La cirugía orbitaria se hace en servicios de oftalmología con unidad de órbita y oculoplastia, sobre todo en hospitales de referencia, y está incluida en la cartera común del Sistema Nacional de Salud cuando tiene indicación médica. La descompresión puramente estética, sin repercusión funcional, puede no estar cubierta según la comunidad y el centro. El **teprotumumab** tiene autorización europea desde junio de 2025, pero su disponibilidad y financiación en España dependen de las decisiones de precio y de cada hospital: conviene preguntarlo al equipo que lleva el caso.
 
 ## Mitos y realidades
 

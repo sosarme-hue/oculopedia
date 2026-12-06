@@ -93,7 +93,7 @@ Lo hace el **óptico-optometrista**, el **ortoptista** o el **oftalmólogo** med
 
 El **CITT** (Arch Ophthalmol, 2008) asignó al azar a **221 niños de 9 a 17 años** con IC sintomática a cuatro grupos durante 12 semanas: terapia de vergencias y acomodación **en consulta** (una hora semanal) **con refuerzo en casa**, ejercicios de acercar un lápiz (*pencil push-ups*) en casa, terapia por ordenador en casa más *pencil push-ups*, y terapia placebo en consulta. Resultados principales:
 
-- La **terapia en consulta con refuerzo en casa** fue la única claramente superior al placebo: alrededor del **73 %** de los niños quedaron sin síntomas o mejoraron, frente a cerca de un **tercio** en el grupo placebo.
+- La **terapia en consulta con refuerzo en casa** fue la única claramente superior al placebo: alrededor del **73 %** de los niños quedaron sin síntomas o mejoraron, frente a cerca de un **tercio** en el grupo placebo (35 %); con los ejercicios en casa la cifra fue del 43 % (lápiz) y del 33 % (ordenador).
 - Los **ejercicios solo en casa** (lápiz u ordenador) no superaron con claridad al placebo.
 - En el seguimiento al año, la mayoría de quienes respondieron mantuvo la mejoría.
 

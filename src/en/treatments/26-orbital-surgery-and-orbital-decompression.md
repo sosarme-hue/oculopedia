@@ -144,7 +144,7 @@ The **optometrist** may detect eyelid retraction, double vision or poor colour v
 
 ## Availability in Spain and the UK
 
-In Spain, orbital surgery is carried out in ophthalmology departments with an orbit and oculoplastics unit, mostly in referral hospitals, and is included in the National Health System's common services when medically indicated. Purely cosmetic decompression without functional impact may not be covered, depending on the region and hospital. **Teprotumumab** has European authorisation, but its availability and funding in Spain depend on pricing decisions and on each hospital. In the UK, orbital surgery is provided by NHS oculoplastic and orbital services, usually in regional centres; ask your team about access to newer drugs, which differs between the NHS nations.
+In Spain, orbital surgery is carried out in ophthalmology departments with an orbit and oculoplastics unit, mostly in referral hospitals, and is included in the National Health System's common services when medically indicated. Purely cosmetic decompression without functional impact may not be covered, depending on the region and hospital. **Teprotumumab** has had European authorisation since June 2025, but its availability and funding in Spain depend on pricing decisions and on each hospital. In the UK, orbital surgery is provided by NHS oculoplastic and orbital services, usually in regional centres; ask your team about access to newer drugs, which differs between the NHS nations.
 
 ## Myths and facts
 

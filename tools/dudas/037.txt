@@ -1,5 +1,14 @@
-Encargo 037 — Datos no verificados o verificados solo parcialmente
-(Solo pude hacer 2 búsquedas web útiles: se agotó el cupo de búsquedas compartido del turno. Casi todo lo que sigue procede de memoria y conviene contrastarlo.)
+Verificado con búsqueda el 6-12-2026
+(Lote 037: fichas 96-99. Cupo de búsquedas compartido y escaso: se priorizaron fármacos y ensayos que guían el tratamiento.)
+
+CORREGIDO
+- Kanski actualizado a la 10.ª ed. (Salmon, Elsevier 2024) (cambio previo). No hizo falta ninguna otra corrección en lo comprobado.
+
+CONFIRMADO
+- 96: aflibercept (Eylea) tiene indicación en la UE para ROP en zona I (estadio 1+, 2+, 3 o 3+), zona II (2+ o 3+) y ROP agresiva posterior (ficha de la EMA). La fecha exacta de la decisión de la Comisión Europea no apareció; la ficha no la da.
+- 97: PEDIG, Arch Ophthalmol 2012;130(12):1525-33: 163 lactantes de 6 a <10 meses con obstrucción unilateral; éxito a los 18 meses 92 % (sondaje inmediato en consulta) frente a 82 % (observación y sondaje diferido), diferencia no significativa; en el grupo de espera se resolvió sin cirugía el 66 % (44/67) en 6 meses. Coincide con la ficha («2 de cada 3»).
+
+SIN CONFIRMAR (no buscado por cupo)
 
 GENERAL (las cuatro fichas)
 - Kanski's Clinical Ophthalmology: se cita la 9.ª ed. (Salmon, Elsevier, 2020); no he comprobado si hay una 10.ª edición vigente.
@@ -21,7 +30,6 @@ GENERAL (las cuatro fichas)
 
 97 OBSTRUCCIÓN CONGÉNITA DEL CONDUCTO LAGRIMAL
 - MacEwen y Young, Eye 1991 (≈20 % de lagrimeo en el primer año; >90 % de resolución antes de los 12 meses): de memoria.
-- PEDIG 2012 (Arch Ophthalmol 130:1525-33): 92 % frente a 82 % a los 18 meses y 2 de cada 3 resueltos sin cirugía en el grupo de espera: de memoria; no comprobado (la búsqueda no se llegó a hacer).
 - PEDIG 2008 (Ophthalmology 115:577-84), éxito del primer sondaje «en torno a 3 de cada 4 o más»: de memoria; la cifra exacta (≈78 %) no verificada.
 - PEDIG «Resolution of CNLDO with nonsurgical management» (Arch Ophthalmol 2012;130:730-4) y Cochrane Petris y Liu 2017 (CD011109): de memoria.
 - Asociación con anisometropía/ambliopía: formulada de forma prudente («algunos estudios»), sin cifra ni referencia concreta.
@@ -43,4 +51,3 @@ GENERAL (las cuatro fichas)
 - Genes y síndromes (CHD7/CHARGE, PAX2/renal-coloboma, síndrome de ojo de gato, teratógenos como isotretinoína y micofenolato): conocimiento general.
 - Referencias Gregory-Evans 2004, Onwochei 2000, Skalicky 2013, Williamson y FitzPatrick 2014: de memoria.
 
-NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado. Único cambio aplicado: Kanski actualizado a la 10.ª ed. (Salmon, Elsevier 2024), edición ya confirmada en dudas/007.txt.

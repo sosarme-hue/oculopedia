@@ -120,7 +120,7 @@ It depends on the specific injury and is decided by the ophthalmologist:
 
 - **Mild contusion** (bruising, subconjunctival haemorrhage, small abrasion, normal vision): cold compresses, pain relief, lubricants and a fundus check.
 - **Traumatic iritis:** **cycloplegic** drops and topical steroids under ophthalmic supervision.
-- **[Hyphaema](../hifema/):** relative rest with the head raised, a rigid shield, a cycloplegic, topical steroid and pressure control; a Cochrane review (Gharaibeh and colleagues, 2019) found no solid evidence that antifibrinolytics improve final vision. In people with **sickle cell disease** pressure must be controlled more strictly.
+- **[Hyphaema](../hifema/):** relative rest with the head raised, a rigid shield, a cycloplegic, topical steroid and pressure control; a Cochrane review (Woreta and colleagues, updated in 2023) found no solid evidence that antifibrinolytics improve final vision. In people with **sickle cell disease** pressure must be controlled more strictly.
 - **Retrobulbar haemorrhage compressing the optic nerve:** immediate **lateral canthotomy and cantholysis** in the emergency department to decompress the orbit; the retina tolerates ischaemia poorly beyond a short time, so it must not wait for imaging.
 - **Globe rupture:** urgent surgical repair, systemic antibiotics and tetanus prophylaxis.
 - **Retinal tears and detachment:** laser or surgery (see [retinal detachment](../../enfermedades/desprendimiento-de-retina-regmatogeno/)).
@@ -186,7 +186,7 @@ The visual outlook depends mainly on initial visual acuity and on whether there 
 4. Négrel AD, Thylefors B. The global impact of eye injuries. *Ophthalmic Epidemiol*. 1998;5:143-69.
 5. Wong TY, Klein BE, Klein R. The prevalence and 5-year incidence of ocular trauma: the Beaver Dam Eye Study. *Ophthalmology*. 2000;107:2196-202.
 6. Blanton FM. Anterior chamber angle recession and secondary glaucoma: a study of the aftereffects of traumatic hyphemas. *Arch Ophthalmol*. 1964;72:39-43.
-7. Gharaibeh A, Savage HI, Scherer RW, Goldberg MF, Lindsley K. Medical interventions for traumatic hyphema. *Cochrane Database Syst Rev*. 2019;(1):CD005431.
+7. Woreta FA, et al. Medical interventions for traumatic hyphema. *Cochrane Database Syst Rev*. 2023;3(3):CD005431.
 8. Levin LA, Beck RW, Joseph MP, et al. The treatment of traumatic optic neuropathy: the International Optic Nerve Trauma Study. *Ophthalmology*. 1999;106:1268-77.
 9. Roberts I, Yates D, Sandercock P, et al. Effect of intravenous corticosteroids on death within 14 days in 10008 adults with clinically significant head injury (MRC CRASH trial). *Lancet*. 2004;364:1321-8.
 10. College of Optometrists. [Clinical Management Guidelines: Trauma, blunt](https://www.college-optometrists.org/clinical-guidance/clinical-management-guidelines). Current edition.

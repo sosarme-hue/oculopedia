@@ -86,7 +86,7 @@ Good vision also matters at school: in a trial in rural China, giving free glass
 6. Chung K, Mohidin N, O'Leary DJ. Undercorrection of myopia enhances rather than inhibits myopia progression. *Vision Res*. 2002;42(22):2555-9.
 7. He M, Xiang F, Zeng Y, et al. Effect of time spent outdoors at school on the development of myopia among children in China: a randomized clinical trial. *JAMA*. 2015;314(11):1142-8.
 8. American Academy of Ophthalmology. Pediatric Eye Evaluations and Amblyopia Preferred Practice Patterns (current editions). [aao.org](https://www.aao.org/education/preferred-practice-patterns).
-9. International Myopia Institute. White papers (2019, 2021, 2023 and 2025). *Invest Ophthalmol Vis Sci*. [myopiainstitute.org](https://myopiainstitute.org/).
+9. International Myopia Institute. White papers (2019, 2021, 2023 and 2025). *Invest Ophthalmol Vis Sci*; 2025 digest: Tahhan N, et al. IMI 2025 Digest. *Invest Ophthalmol Vis Sci*. 2025;66(12):27. [myopiainstitute.org](https://myopiainstitute.org/).
 10. UK National Screening Committee. Vision defects screening recommendation (children aged 4 to 5). [gov.uk](https://www.gov.uk/government/organisations/uk-national-screening-committee).
 
 *Sources reviewed in December 2026.*

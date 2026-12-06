@@ -115,7 +115,7 @@ Si además de picor tienes el ojo rojo, mira [ojo rojo](../ojo-rojo/); si notas 
 
 ## Fuentes
 
-1. Varu DM, Rhee MK, Akpek EK, et al. Conjunctivitis Preferred Practice Pattern. *Ophthalmology*. 2024;131(4):P134-P204. doi:10.1016/j.ophtha.2023.12.037.
+1. Cheung AY, Choi DS, Ahmad S, et al. Conjunctivitis Preferred Practice Pattern. *Ophthalmology*. 2024;131(4):P134-P204. doi:10.1016/j.ophtha.2023.12.037.
 2. Lin A, Ahmad S, Amescua G, et al. Blepharitis Preferred Practice Pattern. *Ophthalmology*. 2024;131(4):P50-P86. doi:10.1016/j.ophtha.2023.12.036.
 3. Leonardi A, Bogacka E, Fauquert JL, et al. Ocular allergy: recognizing and diagnosing hypersensitivity disorders of the ocular surface. *Allergy*. 2012;67:1327-37.
 4. Rosario N, Bielory L. Epidemiology of allergic conjunctivitis. *Curr Opin Allergy Clin Immunol*. 2011;11:471-6.

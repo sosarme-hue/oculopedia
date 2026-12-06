@@ -52,7 +52,7 @@ To describe it well at the appointment, it helps to answer these questions and *
 
 Two figures help to put it in perspective:
 
-- **Retinoblastoma** is the most common malignant eye tumour of childhood, with an incidence of around **1 in 15,000-20,000 live births** (Dimaras and colleagues, *Lancet*, 2012). In the largest worldwide study of presentation (Global Retinoblastoma Study Group, *JAMA Oncology*, 2020, more than 4,000 children from 153 countries), **leukocoria was the first sign in about six in ten** cases, followed by squint. In high-income countries three-year survival was close to **100%**, compared with little more than half in low-income countries, mainly because of **delayed diagnosis**.
+- **Retinoblastoma** is the most common malignant eye tumour of childhood, with an incidence of around **1 in 15,000-20,000 live births** (Dimaras and colleagues, *Lancet*, 2012). In the largest worldwide study of presentation (Global Retinoblastoma Study Group, *JAMA Oncology*, 2020, more than 4,000 children from 153 countries), **leukocoria was the first sign in about six in ten** cases, followed by squint. Median age at diagnosis was about 14 months in high-income countries and about 30 months in low-income countries, where almost half the children already had extraocular tumour. In a second study by the same group (4,064 children from 149 countries; *Lancet Global Health*, 2022), three-year survival was **99.5%** in high-income countries compared with **57.3%** in low-income countries, mainly because of **delayed diagnosis**.
 - **Congenital cataract** is more common than retinoblastoma (in the order of a few cases per 10,000 births, depending on the series) and is an important cause of treatable childhood blindness worldwide.
 
 In **Spain**, with around 320,000 births a year (INE), one would expect in the order of **twenty retinoblastomas a year**, treated in national reference units (CSUR). In the **UK**, around 40-50 children are diagnosed each year, and treatment is centralised in two specialist centres, in London and Birmingham; the Childhood Eye Cancer Trust (CHECT) supports families and raises awareness of the white reflex.
@@ -112,5 +112,6 @@ In Spain's **child vision screening** (PrevInfad, AEPap), the red reflex is part
 7. American Academy of Ophthalmology. [EyeWiki: Leukocoria](https://eyewiki.aao.org/).
 8. Childhood Eye Cancer Trust (CHECT). [Retinoblastoma information for families](https://chect.org.uk/).
 9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
+10. Global Retinoblastoma Study Group. The Global Retinoblastoma Outcome Study: a prospective, cluster-based analysis of 4064 patients from 149 countries. *Lancet Glob Health*. 2022;10(8):e1128-40.
 
 *Sources reviewed in December 2026.*

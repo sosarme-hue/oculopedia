@@ -67,7 +67,7 @@ Eating plenty of carrots is safe. Excess beta-carotene can turn the skin orange 
 
 1. World Health Organization. Global prevalence of vitamin A deficiency in populations at risk 1995–2005. WHO Global Database on Vitamin A Deficiency. Geneva: WHO; 2009.
 2. Sommer A, West KP Jr. Vitamin A deficiency: health, survival, and vision. New York: Oxford University Press; 1996.
-3. Imdad A, Mayo-Wilson E, Haykal MR, et al. Vitamin A supplementation for preventing morbidity and mortality in children from six months to five years of age. *Cochrane Database Syst Rev*. 2022 (update).
+3. Imdad A, Mayo-Wilson E, Haykal MR, et al. Vitamin A supplementation for preventing morbidity and mortality in children from six months to five years of age. *Cochrane Database Syst Rev*. 2022;3:CD008524.
 4. Age-Related Eye Disease Study 2 Research Group. Lutein + zeaxanthin and omega-3 fatty acids for age-related macular degeneration: the AREDS2 randomized clinical trial. *JAMA*. 2013;309(19):2005-15.
 5. The Alpha-Tocopherol, Beta Carotene Cancer Prevention Study Group. The effect of vitamin E and beta carotene on the incidence of lung cancer and other cancers in male smokers. *N Engl J Med*. 1994;330:1029-35.
 6. Omenn GS, Goodman GE, Thornquist MD, et al. Effects of a combination of beta carotene and vitamin A on lung cancer and cardiovascular disease (CARET). *N Engl J Med*. 1996;334:1150-5.

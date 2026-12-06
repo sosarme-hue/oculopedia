@@ -93,7 +93,7 @@ It is made by an **optometrist**, an **orthoptist** or an **ophthalmologist** th
 
 The **CITT** (Arch Ophthalmol, 2008) randomly assigned **221 children aged 9 to 17** with symptomatic CI to four groups for 12 weeks: **office-based** vergence and accommodative therapy (one hour a week) **with home reinforcement**, home-based pencil push-ups, home-based computer therapy plus pencil push-ups, and office-based placebo therapy. Main results:
 
-- **Office-based therapy with home reinforcement** was the only option clearly better than placebo: about **73%** of children became symptom-free or improved, compared with about **one third** in the placebo group.
+- **Office-based therapy with home reinforcement** was the only option clearly better than placebo: about **73%** of children became symptom-free or improved, compared with about **one third** in the placebo group (35%); with home exercises the figure was 43% (pencil push-ups) and 33% (computer).
 - **Home-only exercises** (pencil or computer) were not clearly better than placebo.
 - At one-year follow-up, most of those who had responded had kept their improvement.
 

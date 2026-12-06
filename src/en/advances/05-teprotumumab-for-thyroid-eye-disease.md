@@ -12,7 +12,7 @@ rel: enfermedades/orbitopatia-tiroidea, farmacos/farmacos-biologicos-en-uveitis-
 
 - **What it is:** A **monoclonal antibody** that blocks the **insulin-like growth factor 1 receptor (IGF-1R)** on orbital fibroblasts. It is given as **8 intravenous infusions**, one every 3 weeks, in a hospital day unit.
 - **What it has shown:** In the **OPTIC** trial (Douglas and colleagues, *NEJM*, 2020), **83%** of treated patients had a reduction in proptosis of 2 mm or more, compared with **10%** on placebo; double vision and inflammation also improved. It is the first drug that reduces proptosis to a degree comparable with moderate surgery.
-- **Current status:** Approved by the **FDA** in **January 2020** and by the **European Commission** in **2025**. In Spain its use and funding depend on conditions set by the Ministry of Health; in the UK its NHS availability depends on NICE and MHRA decisions. It is prescribed in hospital orbit and endocrine clinics.
+- **Current status:** Approved by the **FDA** in **January 2020** and by the **European Commission** in **June 2025** (positive CHMP opinion in April 2025, for adults with moderate to severe thyroid eye disease). In Spain its use and funding depend on conditions set by the Ministry of Health; in the UK its NHS availability depends on NICE and MHRA decisions. It is prescribed in hospital orbit and endocrine clinics.
 - **What we still need to know:** How long the response lasts (there are **relapses**), how to prevent and monitor **hearing loss**, how it compares head to head with intravenous steroids, and whether new subcutaneous anti-IGF-1R drugs will beat it on convenience and safety.
 
 ## The problem it solves
@@ -78,7 +78,7 @@ The **GP** often diagnoses and manages the hyperthyroidism and is the first to s
 ## Current status
 
 - **USA**: approved by the **FDA** on **21 January 2020** for thyroid eye disease; in **2023** the indication was clarified to cover use **regardless of disease activity or duration**, and the hearing warning was strengthened.
-- **European Union**: the **European Commission** authorised it in **2025** (product information in the [EMA](https://www.ema.europa.eu/) EPAR). It is also approved in other countries, such as Japan.
+- **European Union**: the **European Commission** authorised it on **19 June 2025** (product information in the [EMA](https://www.ema.europa.eu/) EPAR). It is also approved in other countries, such as Japan.
 - **Spain**: the European authorisation is valid, but use within the National Health System depends on the **funding decision** and on the AEMPS therapeutic positioning report, which should be checked on [CIMA](https://cima.aemps.es/) and BIFIMED. Either way, it is prescribed and given in **hospital**.
 - **United Kingdom**: availability on the NHS depends on MHRA licensing and on NICE appraisal; check the current status on the NICE website.
 - **Cost**: very high; in the USA a full course costs **hundreds of thousands of dollars**, which limits its use in many health systems.

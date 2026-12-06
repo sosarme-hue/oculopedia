@@ -129,8 +129,8 @@ En los niños con anisometropía se revisa la graduación y la agudeza de cada o
 
 1. Weakley DR Jr. The association between nonstrabismic anisometropia, amblyopia, and subnormal binocularity. *Ophthalmology*. 2001;108(1):163-71.
 2. Cotter SA; Pediatric Eye Disease Investigator Group, et al. Treatment of anisometropic amblyopia in children with refractive correction. *Ophthalmology*. 2006;113(6):895-903.
-3. American Academy of Ophthalmology. [Pediatric Eye Evaluations Preferred Practice Pattern (2022)](https://www.aao.org/education/preferred-practice-pattern). *Ophthalmology*. 2023.
-4. American Academy of Ophthalmology. [Amblyopia Preferred Practice Pattern (2022)](https://www.aao.org/education/preferred-practice-pattern). *Ophthalmology*. 2023.
+3. American Academy of Ophthalmology. [Pediatric Eye Evaluations Preferred Practice Pattern (2022)](https://www.aao.org/education/preferred-practice-pattern). *Ophthalmology*. 2023;130(3):P222-P270.
+4. American Academy of Ophthalmology. [Amblyopia Preferred Practice Pattern (2022)](https://www.aao.org/education/preferred-practice-pattern). *Ophthalmology*. 2023;130(3):P136-P178.
 5. PrevInfad (AEPap). [Cribado de alteraciones visuales en la infancia](https://previnfad.aepap.org/).
 6. College of Optometrists. [Guidance for Professional Practice](https://guidance.college-optometrists.org/).
 7. Benjamin WJ (ed.). *Borish's Clinical Refraction*. 2.ª ed. Butterworth-Heinemann; 2006.

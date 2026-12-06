@@ -37,7 +37,7 @@ Los **cuestionarios** sirven como cribado; las pruebas clínicas, para **diagnos
   - **Osmolaridad ≥ 308 mOsm/l** en cualquiera de los ojos, o una diferencia entre ojos **> 8 mOsm/l**.
   - **Tinción** de la superficie: más de 5 puntos en la córnea, más de 9 en la conjuntiva o tinción del borde palpebral (≥ 2 mm de longitud y ≥ 25 % de anchura).
 
-Los informes de **TFOS DEWS III** (publicados en *American Journal of Ophthalmology* en 2025) actualizan este esquema: proponen un cribado con un cuestionario breve (OSDI-6) y mantienen la confirmación con **signos de inestabilidad o hiperosmolaridad lagrimal**, con la tinción para valorar el daño y la gravedad. Ver [TFOS DEWS III](../../guias/tfos-dews-iii-ojo-seco/). El **test de Schirmer no es un criterio diagnóstico principal** en ninguno de los dos, sino una prueba para **clasificar** (déficit acuoso) y para el estudio del Sjögren.
+Los informes de **TFOS DEWS III** (publicados en *American Journal of Ophthalmology* en 2025) actualizan este esquema: proponen un cribado con un cuestionario breve (OSDI-6, positivo con 4 puntos o más) y confirman el diagnóstico con **un signo**: NIBUT < 10 s, osmolaridad ≥ 308 mOsm/l o **tinción de la superficie ocular** (> 5 puntos corneales, > 9 conjuntivales o tinción del borde palpebral); después, otras pruebas orientan el subtipo y el tratamiento. Ver [TFOS DEWS III](../../guias/tfos-dews-iii-ojo-seco/). El **test de Schirmer no es un criterio diagnóstico principal** en ninguno de los dos, sino una prueba para **clasificar** (déficit acuoso) y para el estudio del Sjögren.
 
 ## Las pruebas, una a una
 
@@ -163,7 +163,7 @@ Son pruebas **muy seguras**. La tira de Schirmer puede causar una pequeña **irr
 ## Fuentes
 
 1. Tear Film & Ocular Surface Society. TFOS DEWS III: Executive Summary. *Am J Ophthalmol*. 2026;282:135-45. doi:10.1016/j.ajo.2025.09.035.
-2. Tear Film & Ocular Surface Society. TFOS DEWS III: Diagnostic Methodology. *Am J Ophthalmol*. 2025. [PubMed](https://pubmed.ncbi.nlm.nih.gov/40451408/).
+2. Wolffsohn JS, et al. TFOS DEWS III: Diagnostic Methodology. *Am J Ophthalmol*. 2025. [PubMed](https://pubmed.ncbi.nlm.nih.gov/40451408/).
 3. Wolffsohn JS, Arita R, Chalmers R, et al. TFOS DEWS II Diagnostic Methodology report. *Ocul Surf*. 2017;15(3):539-74.
 4. Craig JP, Nichols KK, Akpek EK, et al. TFOS DEWS II Definition and Classification Report. *Ocul Surf*. 2017;15(3):276-83.
 5. Shiboski CH, Shiboski SC, Seror R, et al. 2016 American College of Rheumatology/European League Against Rheumatism classification criteria for primary Sjögren's syndrome. *Ann Rheum Dis*. 2017;76(1):9-16.

@@ -12,7 +12,7 @@ rel: optometria/higiene-y-complicaciones-de-las-lentillas, enfermedades/queratit
 
 - **What it is:** Thin, flexible lenses made of a water-containing polymer (hydrogel) or of silicone plus water (silicone hydrogel). They rest on the cornea and the nearby conjunctiva and correct short sight, long sight, astigmatism and presbyopia. They are the most widely used type of contact lens: roughly nine in ten new fits worldwide.
 - **Why it matters:** They give good vision without glasses and are comfortable from day one, but they are a **medical device** placed on living tissue. Their main risk, **infectious keratitis**, is uncommon (about 2 cases per 10,000 wearers per year with daily wear; Stapleton, *Ophthalmology*, 2008), but it rises around tenfold with sleeping in lenses and increases with water exposure.
-- **What the guidelines recommend:** Fitting and check-ups by an optometrist, contact lens optician or ophthalmologist; keep to the wearing time and replacement schedule; do not sleep in lenses unless specifically advised; never tap water, pool or sea water; wash your hands; keep the case clean and replace it (TFOS CLEAR 2021, FDA, College of Optometrists).
+- **What the guidelines recommend:** Fitting and check-ups by an optometrist, contact lens optician or ophthalmologist; keep to the wearing time and replacement schedule; do not sleep in lenses unless specifically advised; never tap water, pool or sea water; wash your hands; keep the case clean and replace it (BCLA CLEAR 2021, FDA, College of Optometrists).
 - **When to get help:** Take the lens out and seek help **the same day** if you have a red eye, pain, light sensitivity, heavy watering or blurred vision that does not improve after removing it. Do not put the lens back in until you have been seen.
 
 ## What soft contact lenses are
@@ -91,7 +91,7 @@ A contact lens prescription **is not the same as a spectacle prescription**: the
 
 ## Wear and care
 
-**Basic rules** (FDA, CDC, College of Optometrists and TFOS CLEAR 2021):
+**Basic rules** (FDA, CDC, College of Optometrists and BCLA CLEAR 2021):
 
 - **Wash and dry your hands** before handling lenses.
 - With reusable lenses, **rub and rinse** with the recommended solution and store them in **fresh solution** every night. Never "top up" old solution.
@@ -173,7 +173,7 @@ GPs and practice nurses often see contact lens wearers with a [red eye](../../si
 1. Stapleton F, et al. The incidence of contact lens-related microbial keratitis in Australia. *Ophthalmology*. 2008;115:1655-62.
 2. Dart JKG, et al. Risk factors for microbial keratitis with contemporary contact lenses: a case-control study. *Ophthalmology*. 2008;115:1647-54.
 3. Cope JR, et al. Contact lens wearer demographics and risk behaviors for contact lens-related eye infections: United States, 2014. *MMWR Morb Mortal Wkly Rep*. 2015;64:865-70.
-4. Tear Film & Ocular Surface Society. Contact Lens Evidence-based Academic Reports (TFOS CLEAR). *Cont Lens Anterior Eye*. 2021;44(2). Includes Stapleton F, et al. CLEAR – Contact lens complications; and Morgan PB, et al. CLEAR – Effect of contact lens materials and designs on the anatomy and physiology of the eye.
+4. British Contact Lens Association. Contact Lens Evidence-based Academic Reports (BCLA CLEAR). *Cont Lens Anterior Eye*. 2021;44(2). Includes Stapleton F, et al. CLEAR – Contact lens complications (44(2):330-67); and Morgan PB, et al. CLEAR – Effect of contact lens materials and designs on the anatomy and physiology of the eye.
 5. Nichols KK, et al. The TFOS International Workshop on Contact Lens Discomfort: executive summary. *Invest Ophthalmol Vis Sci*. 2013;54:TFOS7-13.
 6. Holden BA, Mertz GW. Critical oxygen levels to avoid corneal edema for daily and extended wear contact lenses. *Invest Ophthalmol Vis Sci*. 1984;25:1161-7.
 7. Wichterle O, Lím D. Hydrophilic gels for biological use. *Nature*. 1960;185:117-8.

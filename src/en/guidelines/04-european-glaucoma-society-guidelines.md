@@ -10,7 +10,7 @@ rel: enfermedades/glaucoma-primario-de-angulo-abierto, enfermedades/hipertension
 ---
 **In brief**
 
-- **Reference guideline:** *Terminology and Guidelines for Glaucoma* from the **European Glaucoma Society (EGS)**, **6th edition (2025)**, published as a supplement to the *British Journal of Ophthalmology* and free to download from the EGS website. It is the guideline used by most ophthalmology departments in Spain and across Europe.
+- **Reference guideline:** *Terminology and Guidelines for Glaucoma* from the **European Glaucoma Society (EGS)**, **6th edition (2025)**, published in the *British Journal of Ophthalmology* in September 2025 and free to download from the EGS website. It is the guideline used by most ophthalmology departments in Spain and across Europe.
 - **Aim of treatment:** To preserve the person's **quality of life** and visual function over their lifetime, at the lowest cost and with the fewest side effects; not to "normalise" a number.
 - **First step:** A full assessment (pressure, [gonioscopy](../../pruebas/gonioscopia/), optic nerve, [visual field](../../pruebas/campimetria/) and [OCT](../../pruebas/tomografia-de-coherencia-optica/)), risk estimation and an **individual target pressure**. First line: **prostaglandin analogues** or **selective laser trabeculoplasty**.
 - **When to get help:** A very painful red eye with blurred vision, haloes, headache and nausea (possible [acute angle-closure glaucoma](../../enfermedades/glaucoma-agudo-de-angulo-cerrado/)) needs eye casualty or A&E the same day, or call **112 in Europe, or your local emergency number**.
@@ -94,7 +94,7 @@ See [NICE and the Royal College of Ophthalmologists](../nice-y-royal-college-of-
 
 ## Sources
 
-1. European Glaucoma Society. Terminology and Guidelines for Glaucoma, 6th edition. *Br J Ophthalmol*. 2025;109(Suppl 1). [eugs.org](https://www.eugs.org/).
+1. European Glaucoma Society. Terminology and Guidelines for Glaucoma, 6th edition. *Br J Ophthalmol*. 2025 (published September 2025). [eugs.org](https://www.eugs.org/).
 2. European Glaucoma Society. Terminology and Guidelines for Glaucoma, 5th edition. *Br J Ophthalmol*. 2021;105(Suppl 1):1-169.
 3. Tham YC, Li X, Wong TY, et al. Global prevalence of glaucoma and projections of glaucoma burden through 2040. *Ophthalmology*. 2014;121:2081-90.
 4. Kass MA, et al. The Ocular Hypertension Treatment Study. *Arch Ophthalmol*. 2002;120:701-13.

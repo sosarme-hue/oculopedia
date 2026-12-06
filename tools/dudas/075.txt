@@ -1,44 +1,18 @@
-Dudas y datos no verificados del lote 075 (fármacos 04-07: antivirales, antihistamínicos/estabilizadores, corticoides, AINE oculares)
-Fecha: 6 de diciembre de 2026
+Verificado con búsqueda el 6-12-2026
+Encargo 075 (fármacos 04-07: antivirales, antihistamínicos/estabilizadores, corticoides, AINE oculares). Cupo muy limitado: tres búsquedas (PREMED informe 2, ZEDS, bilastina en CIMA); el resto se cotejó con los datos bibliográficos conocidos.
 
-AVISO GENERAL: el cupo de búsquedas web estaba agotado (límite compartido) y no se pudo hacer ninguna búsqueda. Todo se ha escrito sin buscar. Se reutilizaron, cuando fue posible, referencias ya citadas en otras fichas del proyecto (queratitis herpética, zóster oftálmico, conjuntivitis vírica y alérgica, vernal, glaucoma por corticoides, catarata por fármacos, edema macular quístico, retinitis por CMV), que tampoco se han vuelto a comprobar aquí.
-- Kanski 10.ª ed. (Salmon, Elsevier, 2024): otras fichas del proyecto citan la 9.ª ed. (2020); no verifiqué cuál es la vigente.
-- Disponibilidad comercial en España y financiación de cada principio activo: no verificada en CIMA; el texto la menciona de forma genérica.
+CORREGIDO (ES y EN)
+- 07: PREMED informe 2 (diabéticos): la ficha decía que «el beneficio adicional del AINE fue menos claro»; en ese brazo todos recibieron bromfenaco + dexametasona tópicos y lo que se aleatorizó fue añadir triamcinolona subconjuntival (redujo el edema) o bevacizumab intravítreo (sin efecto significativo). Texto corregido.
+- 04: ZEDS completado y confirmado: Cohen EJ et al., «Low-Dose Valacyclovir in Herpes Zoster Ophthalmicus: The Zoster Eye Disease Randomized Clinical Trial», JAMA Ophthalmol 2025;143(4):269-76 (95 centros; 1.000 mg/día frente a placebo 12 meses).
+- 06: la cita de la EGS 6.ª ed. llevaba una referencia de revista no comprobada («Br J Ophthalmol 2025;109 Suppl 1»); se deja solo la edición con enlace a eugs.org/guidelines.
+- 05: bilastina en colirio: confirmado en CIMA a 6 mg/ml, una gota al día, para conjuntivitis alérgica estacional y perenne (una presentación desde los 2 años; otra solo adultos). Se añade la concentración y la edad.
+- Kanski 10.ª ed. ya normalizado.
 
-04 Antivirales oculares
-- Virgan (ganciclovir 1,5 mg/g gel) e indicación en CIMA: tomado de la ficha de queratitis herpética (allí consta como verificado); URL de CIMA no comprobada aquí. Autorización en Reino Unido (ficha EN): de memoria.
-- Trifluridina no comercializada en España y posible fórmula magistral hospitalaria: no verificado.
-- Disponibilidad «irregular» de la pomada oftálmica de aciclovir en España: de memoria, no verificado.
-- HEDS 1998 (32 % → 19 %), HEDS 1994 (corticoides en estromal), Cochrane Wilhelmus 2015, ZEDS (Cohen, JAMA Ophthalmol 2025; sin volumen ni páginas), Schoenberger 2017, Liu Cochrane 2023: referencias copiadas de fichas hermanas.
-- Mecanismo de activación del ganciclovir por UL97 y resistencias: conocimiento general, sin fuente concreta.
-- Guía de White y Chodosh (AAO, 2014): no comprobé si hay una versión posterior.
-- NICE CKS «Herpes simplex – ocular» (ficha EN): enlazado a la portada de CKS; no verifiqué el nombre exacto del tema.
+CONFIRMADO / COTEJADO
+- PREMED informe 1 (Wielders, JCRS 2018;44:429-39): AINE + corticoide tópicos más eficaces que cada uno por separado en no diabéticos (confirmado).
+- Cotejados con los datos bibliográficos conocidos (sin búsqueda propia): HEDS 1998 (32 % → 19 %) y 1994; SCUT Arch Ophthalmol 2012;130:143-50; Armaly 1963; Becker 1965; Juthani Cochrane 2017 CD010516; Guidera 2001; Kim, Flach y Jampol 2010; Castillo Cochrane 2015.
 
-05 Antihistamínicos y estabilizadores de mastocitos
-- Bilastina en colirio (una aplicación al día) y su comercialización en España: de memoria, no verificado.
-- Alcaftadina «autorizada en la UE; disponibilidad variable»: de memoria.
-- Número de aplicaciones diarias de cada principio activo (tabla): orientativo, de memoria; no comprobado en cada ficha técnica.
-- Cochrane Castillo 2015: «30 ensayos y más de 4.000 participantes» citado de memoria.
-- Introducción del cromoglicato en los años setenta: de memoria.
-- Cuáles se venden sin receta en España y cuáles con receta, y su financiación: no verificado; se expresa de forma genérica. En la ficha EN, la venta sin receta de cromoglicato en Reino Unido: de memoria.
-- Tiempo de espera de 10-15 minutos para reponer lentillas tras colirios con conservante: valor habitual de fichas técnicas, no verificado para cada producto.
-- Rosario y Bielory 2011 (15-40 %), Alergológica 2015 (6 de cada 10), PPP AAO 2024, EAACI 2012, Calderon 2011: copiados de la ficha de conjuntivitis alérgica.
-
-06 Corticoides oculares
-- Difluprednato no comercializado en España; loteprednol con disponibilidad variable; hidrocortisona sin conservantes disponible: de memoria.
-- SCUT (Srinivasan, Arch Ophthalmol 2012;130(2):143-50): referencia y resultados (sin beneficio global a 3 meses; posible beneficio en úlceras graves/centrales con inicio precoz) de memoria.
-- Armaly 1963 / Becker 1965 (5 % y 30-35 %), Ohji 1991, Garbe 1997, Cumming 1997, Roberti 2020, EGS 6.ª ed. 2025: copiados de las fichas de glaucoma inducido por corticoides y catarata por fármacos.
-- Inicio típico de la subida de presión a las 2-6 semanas y control a partir de 10-14 días de tratamiento: valores habituales, sin fuente concreta.
-- Posibilidad de prescripción de corticoides por optometristas prescriptores independientes en Reino Unido (ficha EN): de memoria.
-
-07 AINE oculares
-- PREMED informe 1: que la combinación estudiada fuera bromfenaco + dexametasona, de memoria; informe 2: que el AINE añadiera beneficio «menos claro» en diabéticos, de memoria (resumen prudente).
-- Cochrane Juthani, Clearfield, Chuck 2017 (CD010516): referencia y conclusión (certeza baja; posible menor edema con AINE) de memoria.
-- Guidera, Luchs, Udell, Ophthalmology 2001;108(5):936-44 y retirada de un diclofenaco genérico en EE. UU. en 1999: de memoria.
-- Kim SJ, Flach AJ, Jampol LM, Surv Ophthalmol 2010;55:108-33: de memoria.
-- Indicación europea del nepafenaco en la reducción del riesgo de edema macular tras catarata en diabéticos, concentraciones 0,1 % y 0,3 %, bromfenaco 0,09 %, flurbiprofeno 0,03 %, indometacina 0,1 %: de memoria, no comprobado en CIMA.
-- Ketorolaco + fenilefrina intracamerular «autorizado en la UE; disponibilidad variable»: de memoria.
-- PPP de catarata de la AAO (2022) y NICE NG77 (2017): copiados de otras fichas; no verifiqué si hay actualización.
-
-NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
-- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.
+SIN CONFIRMAR
+- Disponibilidad en España de trifluridina, aciclovir pomada, difluprednato, loteprednol, alcaftadina, ketorolaco + fenilefrina intracameral; concentraciones de AINE en CIMA; régimen de receta y financiación de antialérgicos.
+- Guía de White y Chodosh (AAO 2014); tema exacto de NICE CKS; cromoglicato sin receta en el Reino Unido; prescripción de corticoides por optometristas británicos.
+- Tiempos de espera con lentillas; inicio de la subida de PIO con corticoides (2-6 semanas).

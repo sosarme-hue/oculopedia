@@ -149,6 +149,6 @@ En el Reino Unido, la guía **NICE NG81** recomienda repetir la medida, preferen
 6. Leske MC, Heijl A, Hussein M, et al. Factors for glaucoma progression and the effect of treatment: the Early Manifest Glaucoma Trial. *Arch Ophthalmol*. 2003;121(1):48-56.
 7. Garway-Heath DF, Crabb DP, Bunce C, et al. Latanoprost for open-angle glaucoma (UKGTS): a randomised, multicentre, placebo-controlled trial. *Lancet*. 2015;385(9975):1295-1304.
 8. Gazzard G, Konstantakopoulou E, Garway-Heath D, et al. Selective laser trabeculoplasty versus eye drops for first-line treatment of ocular hypertension and glaucoma (LiGHT): a multicentre randomised controlled trial. *Lancet*. 2019;393(10180):1505-1516.
-9. European Glaucoma Society. *Terminology and Guidelines for Glaucoma*. 5.ª ed. *Br J Ophthalmol*. 2021;105(Suppl 1):1-169.
+9. European Glaucoma Society. *Terminology and Guidelines for Glaucoma*. 6.ª ed. Disponible en [eugs.org](https://www.eugs.org/guidelines) (sustituye a la 5.ª ed., *Br J Ophthalmol*. 2021;105(Suppl 1):1-169).
 10. National Institute for Health and Care Excellence. Glaucoma: diagnosis and management (NG81). 2017, actualizada en 2022. [NICE](https://www.nice.org.uk/guidance/ng81).
 11. Gedde SJ, Vinod K, Wright MM, et al. Primary Open-Angle Glaucoma Preferred Practice Pattern. *Ophthalmology*. 2021;128(1):P71-P150.

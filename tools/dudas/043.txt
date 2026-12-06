@@ -1,5 +1,16 @@
-Encargo 043 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
-No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado al primer intento. Lo marcado como «verificado» procede de búsquedas documentadas en dudas de encargos anteriores o de fichas ya escritas del proyecto; todo lo demás está citado de memoria. No he añadido DOI nuevos (solo los ya verificados en encargos previos).
+Verificado con búsqueda el 6-12-2026
+(Lote 043: síntomas 05-08. Cupo de búsquedas compartido y escaso: una búsqueda útil, más lo verificado en lotes anteriores de este mismo encargo.)
+
+CORREGIDO
+- 07: la prevalencia de disfunción de glándulas de Meibomio del 30,5 % en O Salnés se atribuía a Viso et al., Cornea 2011; corresponde al artículo de prevalencia Viso E, Rodríguez-Ares MT, Abelenda D, Oubiña B, Gude F. Invest Ophthalmol Vis Sci 2012;53(6):2601-6 (doi 10.1167/iovs.11-9228, PMID 22427596). Reescrita la atribución en ES y EN; el artículo de Cornea 2011 se mantiene como estudio de la asociación con el ojo seco.
+
+CONFIRMADO
+- 07: referencia completa de Viso 2012 (autores, revista, volumen, número, páginas, DOI).
+- 05: Tamhankar 2013 (16,5 %) y Fang 2017 (4,0/100.000; aneurisma 6 %), verificados en el lote 035.
+- 06: EGS 6.ª ed., Br J Ophthalmol 2025;109(Suppl 1), verificada en el lote 040.
+
+SIN CONFIRMAR (no buscado por cupo)
+- 07: la cifra del 30,5 % en sí no apareció en el resumen consultado (coincide con lo que se recuerda del resumen de IOVS 2012).
 
 GENERAL (las cuatro fichas)
 - Kanski's Clinical Ophthalmology, 10.ª ed. (Salmon, Elsevier 2024): confirmada en dudas previas.
@@ -10,8 +21,6 @@ GENERAL (las cuatro fichas)
 05 VISIÓN DOBLE / DOUBLE VISION
 - De Lott LB et al., JAMA Ophthalmol 2017;135:1339-44: citado solo de forma cualitativa (mayoría ambulatoria; parte de las visitas en urgencias con causas graves como ictus). Sin cifras; resumen de memoria.
 - Comer RM et al., Eye 2007;21(3):413-8: referencia, autores y conclusión (mayoría binocular, predominio de parálisis oculomotoras microvasculares con buena recuperación) de memoria. No comprobado.
-- Tamhankar 2013 (16,5 % con otra causa en ≥50 años): cifra de memoria; referencia tomada de fichas previas.
-- Fang 2017 (≈4/100.000/año de parálisis adquirida del III par; microvascular la más frecuente, aneurisma minoritario): cifra de memoria.
 - Recuperación de parálisis microvasculares en 2-3 meses: conocimiento clínico general.
 - RD 818/2009, anexo IV: «diplopía incompatible con la conducción mientras persista» sin releer el texto (igual que en dudas previas). Obligación de notificar la diplopía a la DVLA y URL de la guía DVLA: de memoria.
 - EUGOGO 2021 y consenso de miastenia 2020: referencias tomadas de fichas previas; no se citan cifras de ellas.
@@ -45,4 +54,3 @@ GENERAL (las cuatro fichas)
 - PEDIG 2012 y Petris 2017 (Cochrane sondaje): referencias tomadas de la ficha 97; en el texto solo se dice que el sondaje se reserva para los casos persistentes.
 - Estenosis canalicular por quimioterápicos, prueba de desaparición del colorante a los 5 minutos, dacriocele neonatal: conocimiento clínico general.
 
-NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado ni corregido.

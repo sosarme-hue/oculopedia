@@ -56,7 +56,7 @@ Antes de diagnosticar ojo seco hay que descartar otros problemas que pueden pare
 | Elemento | Umbral que apoya ojo seco (DEWS II) |
 |---|---|
 | Cuestionario **DEQ-5** | 6 o más puntos |
-| Cuestionario **OSDI** | 13 o más puntos |
+| Cuestionario **OSDI** | 13 o más puntos (DEWS III propone como cribado el **OSDI-6**, con punto de corte de 4 o más) |
 | Tiempo de rotura lagrimal **no invasivo** | Menos de 10 segundos |
 | **Osmolaridad** lagrimal | 308 mOsm/L o más en cualquier ojo, o diferencia de más de 8 mOsm/L entre ojos |
 | **Tinción** de la superficie ocular | Más de 5 puntos en la córnea, más de 9 en la conjuntiva, o tinción del borde palpebral de 2 mm de longitud o más |
@@ -111,14 +111,15 @@ El **óptico-optometrista** puede detectar el ojo seco, medir el tiempo de rotur
 ## Fuentes
 
 1. Tear Film & Ocular Surface Society. [TFOS DEWS III](https://www.tearfilm.org/). *Am J Ophthalmol*. 2025 (serie de informes de subcomités y resumen ejecutivo).
-2. Craig JP, Nichols KK, Akpek EK, et al. TFOS DEWS II Definition and Classification Report. *Ocul Surf*. 2017;15:276-83.
-3. Wolffsohn JS, Arita R, Chalmers R, et al. TFOS DEWS II Diagnostic Methodology report. *Ocul Surf*. 2017;15:539-74.
-4. Jones L, Downie LE, Korb D, et al. TFOS DEWS II Management and Therapy Report. *Ocul Surf*. 2017;15:575-628.
-5. Stapleton F, Alves M, Bunya VY, et al. TFOS DEWS II Epidemiology Report. *Ocul Surf*. 2017;15:334-65.
-6. Craig JP, Alves M, Wolffsohn JS, et al. TFOS Lifestyle Report Executive Summary: a lifestyle epidemic – ocular surface disease. *Ocul Surf*. 2023.
-7. Viso E, Rodríguez-Ares MT, Gude F. Prevalence of and associated factors for dry eye in a Spanish adult population (the Salnes Eye Study). *Ophthalmic Epidemiol*. 2009;16:15-21.
-8. American Academy of Ophthalmology. [Dry Eye Syndrome Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern/dry-eye-syndrome-ppp). Edición vigente.
-9. AEMPS. [CIMA: ficha técnica de ciclosporina colirio](https://cima.aemps.es/).
-10. NICE. [Clinical Knowledge Summaries: dry eye syndrome](https://cks.nice.org.uk/topics/dry-eye-syndrome/).
+2. Pérez VL, Chen W, Craig JP, et al. TFOS DEWS III: Executive Summary. *Am J Ophthalmol*. 2026;282:135-45.
+3. Craig JP, Nichols KK, Akpek EK, et al. TFOS DEWS II Definition and Classification Report. *Ocul Surf*. 2017;15:276-83.
+4. Wolffsohn JS, Arita R, Chalmers R, et al. TFOS DEWS II Diagnostic Methodology report. *Ocul Surf*. 2017;15:539-74.
+5. Jones L, Downie LE, Korb D, et al. TFOS DEWS II Management and Therapy Report. *Ocul Surf*. 2017;15:575-628.
+6. Stapleton F, Alves M, Bunya VY, et al. TFOS DEWS II Epidemiology Report. *Ocul Surf*. 2017;15:334-65.
+7. Craig JP, Alves M, Wolffsohn JS, et al. TFOS Lifestyle Report Executive Summary: a lifestyle epidemic – ocular surface disease. *Ocul Surf*. 2023.
+8. Viso E, Rodríguez-Ares MT, Gude F. Prevalence of and associated factors for dry eye in a Spanish adult population (the Salnes Eye Study). *Ophthalmic Epidemiol*. 2009;16:15-21.
+9. American Academy of Ophthalmology. [Dry Eye Syndrome Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern/dry-eye-syndrome-ppp). Edición vigente.
+10. AEMPS. [CIMA: ficha técnica de ciclosporina colirio](https://cima.aemps.es/).
+11. NICE. [Clinical Knowledge Summaries: dry eye syndrome](https://cks.nice.org.uk/topics/dry-eye-syndrome/).
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -27,7 +27,7 @@ The needle enters through the **pars plana**, part of the ciliary body about 3.5
 |---|---|---|
 | Anti-VEGF (anti-angiogenic) | Ranibizumab, aflibercept (2 mg and 8 mg), bevacizumab (off-label in the eye in many countries), brolucizumab, faricimab (anti-VEGF and anti-angiopoietin-2) and biosimilars | Wet AMD, diabetic macular oedema, oedema from vein occlusion, myopic neovascularisation, retinopathy of prematurity, proliferative diabetic retinopathy |
 | Corticosteroids | Dexamethasone implant, fluocinolone implant, triamcinolone | Persistent diabetic macular oedema, oedema from vein occlusion, non-infectious posterior uveitis |
-| Complement inhibitors | Pegcetacoplan, avacincaptad pegol | Geographic atrophy (approved in the United States; not in the European Union or the UK at the time of this review) |
+| Complement inhibitors | Pegcetacoplan, avacincaptad pegol | Geographic atrophy (approved in the United States in 2023; in Europe the EMA refused pegcetacoplan in 2024 and the avacincaptad application was withdrawn that year; the UK MHRA refused pegcetacoplan in 2025) |
 | Anti-infectives | Vancomycin, ceftazidime, ganciclovir, foscarnet, amphotericin, voriconazole | Endophthalmitis, cytomegalovirus retinitis, acute retinal necrosis, fungal infections |
 | Gases | Air, SF6, C3F8 | Pneumatic retinopexy, displacement of submacular haemorrhage |
 
@@ -127,7 +127,7 @@ In Spain, intravitreal injections of licensed drugs are **funded** by the nation
 6. Lanzetta P, et al. Intravitreal aflibercept 8 mg in neovascular age-related macular degeneration (PULSAR). *Lancet*. 2024;403:1141-52.
 7. McCannel CA. Meta-analysis of endophthalmitis after intravitreal injection of anti-vascular endothelial growth factor agents. *Retina*. 2011;31:654-61.
 8. Baker CW, et al. Effect of initial management with aflibercept vs laser photocoagulation vs observation on vision loss among patients with diabetic macular edema involving the center of the macula and good visual acuity (Protocol V). *JAMA*. 2019;321:1880-94.
-9. Schmidt-Erfurth U, et al. Guidelines for the management of neovascular age-related macular degeneration by the European Society of Retina Specialists (EURETINA). *Br J Ophthalmol*. 2014;98:1144-67, and later EURETINA updates.
+9. Schmidt-Erfurth U, et al. Guidelines for the management of neovascular age-related macular degeneration by the European Society of Retina Specialists (EURETINA). *Br J Ophthalmol*. 2014;98:1144-67 (later updated by EURETINA in *Ophthalmologica*).
 10. Royal College of Ophthalmologists. [Intravitreal injection therapy: guidelines](https://www.rcophth.ac.uk/). 2018.
 11. National Institute for Health and Care Excellence. [Age-related macular degeneration (NG82)](https://www.nice.org.uk/guidance/ng82). 2018.
 12. Spanish Retina and Vitreous Society (SERV). [Clinical practice guidelines](https://serv.es/). Current editions.

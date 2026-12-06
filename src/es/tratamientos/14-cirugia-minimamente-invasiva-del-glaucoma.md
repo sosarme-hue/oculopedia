@@ -76,7 +76,7 @@ Se usan colirios de antibiótico y de [corticoide](../../farmacos/corticoides-oc
 
 En conjunto, las MIGS trabeculares combinadas con catarata bajan la PIO **unos pocos mmHg más** que la catarata sola (que ya de por sí la baja algo) y permiten **retirar uno o dos colirios** en muchos pacientes. Las subconjuntivales consiguen bajadas mayores, cerca de las de la cirugía filtrante, pero con más riesgos. Un límite importante: muchos ensayos los han financiado los fabricantes y comparan con la catarata sola, no con otras alternativas como la [trabeculoplastia láser selectiva](../trabeculoplastia-laser-selectiva/), que en el ensayo **LiGHT** (Gazzard et al., *Lancet*, 2019) controló la presión sin colirios en tres de cada cuatro pacientes a 3 años.
 
-La guía de la **European Glaucoma Society** (5.ª edición, 2020) reconoce las MIGS como opción en el glaucoma leve o moderado, sobre todo combinadas con catarata, y advierte de la escasez de datos a largo plazo. La **AAO** (Preferred Practice Pattern de glaucoma primario de ángulo abierto, 2020) y **NICE** (guía NG81, actualizada en 2022, y sus guías de procedimientos intervencionistas) mantienen una postura parecida: opción razonable en casos seleccionados, dentro de una estrategia individual.
+La guía de la **European Glaucoma Society** (5.ª edición, 2020; ya existe una 6.ª edición) reconoce las MIGS como opción en el glaucoma leve o moderado, sobre todo combinadas con catarata, y advierte de la escasez de datos a largo plazo. La **AAO** (Preferred Practice Pattern de glaucoma primario de ángulo abierto, 2020) y **NICE** (guía NG81, actualizada en 2022, y sus guías de procedimientos intervencionistas) mantienen una postura parecida: opción razonable en casos seleccionados, dentro de una estrategia individual.
 
 ## Efectos adversos, complicaciones y contraindicaciones
 
@@ -138,7 +138,7 @@ Las técnicas MIGS más extendidas (iStent inject, Hydrus, XEN, PreserFlo, gonio
 ## Fuentes
 
 1. Saheb H, Ahmed IIK. Micro-invasive glaucoma surgery: current perspectives and future directions. *Curr Opin Ophthalmol*. 2012;23(2):96-104.
-2. European Glaucoma Society. [Terminology and Guidelines for Glaucoma, 5th edition](https://www.eugs.org/). *Br J Ophthalmol*. 2021;105(Suppl 1):1-169.
+2. European Glaucoma Society. [Terminology and Guidelines for Glaucoma, 6.ª ed.](https://www.eugs.org/guidelines) (sustituye a la 5.ª ed., *Br J Ophthalmol*. 2021;105(Suppl 1):1-169).
 3. American Academy of Ophthalmology. [Primary Open-Angle Glaucoma Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). 2020.
 4. National Institute for Health and Care Excellence. [Glaucoma: diagnosis and management (NG81)](https://www.nice.org.uk/guidance/ng81). 2017, actualizada en 2022.
 5. Samuelson TW, Katz LJ, Wells JM, et al. Randomized evaluation of the trabecular micro-bypass stent with phacoemulsification in patients with glaucoma and cataract. *Ophthalmology*. 2011;118(3):459-467.

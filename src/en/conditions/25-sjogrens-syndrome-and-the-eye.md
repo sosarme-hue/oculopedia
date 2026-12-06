@@ -202,7 +202,7 @@ Sjögren's is **chronic** and, in most patients, slowly progressive and **benign
 6. Bowman SJ, Everett CC, O'Dwyer JL, et al. Randomized controlled trial of rituximab and cost-effectiveness analysis in treating fatigue and oral dryness in primary Sjögren's syndrome (TRACTISS). *Arthritis Rheumatol*. 2017;69:1440-50.
 7. Devauchelle-Pensec V, Mariette X, Jousse-Joulin S, et al. Treatment of primary Sjögren syndrome with rituximab: a randomized trial (TEARS). *Ann Intern Med*. 2014;160:233-42.
 8. Novartis. [Ianalumab receives FDA Breakthrough Therapy designation for Sjögren's disease](https://www.novartis.com/news/media-releases/novartis-ianalumab-receives-fda-breakthrough-therapy-designation-sjogrens-disease). Press release, 16 January 2026.
-9. Akpek EK, Amescua G, Farid M, et al. Dry Eye Syndrome Preferred Practice Pattern. *Ophthalmology*. 2019;126:P286-P334.
+9. Amescua G, Ahmad S, Cheung AY, et al. Dry Eye Syndrome Preferred Practice Pattern. *Ophthalmology*. 2024;131(4):P1-P49.
 10. Mariette X, Criswell LA. Primary Sjögren's syndrome. *N Engl J Med*. 2018;378:931-9.
 11. Price EJ, Rauz S, Tappuni AR, et al. The British Society for Rheumatology guideline for the management of adults with primary Sjögren's syndrome. *Rheumatology (Oxford)*. 2017;56(10).
 

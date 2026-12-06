@@ -49,11 +49,11 @@ A preservative-free formulation approved by the FDA in **October 2023** after th
 
 ### Aceclidine
 
-**Aceclidine** is a cholinergic agonist that acts mainly on the **iris sphincter** and little on the ciliary muscle: it achieves a very small pupil (about 2 mm) with **less induced myopia** and, in theory, less traction on the retina. After the CLARITY trials, the FDA approved it in **2025** for presbyopia in adults.
+**Aceclidine** is a cholinergic agonist that acts mainly on the **iris sphincter** and little on the ciliary muscle: it achieves a very small pupil (about 2 mm) with **less induced myopia** and, in theory, less traction on the retina. After the CLARITY trials (CLARITY 1 and 2, with 466 participants dosed once daily for 42 days, and CLARITY 3, a 6-month safety study), the FDA approved aceclidine 1.44% (Vizz) at the **end of July 2025** for presbyopia in adults.
 
 ### Others in development
 
-- **Carbachol with brimonidine** (Brimochol): combines strong miosis with a drug that prolongs the effect.
+- **Carbachol with brimonidine** (Brimochol): combines strong miosis with a drug that prolongs the effect; its maker filed an application with the FDA in April 2025.
 - **Phentolamine**, alone or combined with low-dose pilocarpine.
 - **UNR844** (lipoic acid choline ester), intended to restore lens elasticity: it did not show sufficient benefit in phase 2.
 

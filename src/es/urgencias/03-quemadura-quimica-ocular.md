@@ -99,7 +99,7 @@ El tratamiento lo dirige el oftalmólogo y tiene tres objetivos: **favorecer la 
 - **Corticoides tópicos** intensivos durante la primera semana para frenar la inflamación, con reducción posterior porque, a partir de la segunda semana, pueden favorecer el adelgazamiento de la córnea. Ver [corticoides oculares](../../farmacos/corticoides-oculares/).
 - **Vitamina C** (ascorbato) y **doxiciclina** por su efecto sobre el colágeno y las enzimas que lo degradan; su uso se basa en estudios experimentales y series clínicas, no en grandes ensayos.
 - **Lágrimas sin conservantes** y control de la presión intraocular.
-- **Membrana amniótica** sobre la superficie ocular en quemaduras moderadas o graves. Un ensayo aleatorizado indio (Tandon y colaboradores, *Br J Ophthalmol*, 2011) mostró una curación epitelial más rápida en quemaduras moderadas, sin ventaja clara en las más graves; la revisión Cochrane (Clare y colaboradores, 2012) concluyó que la evidencia es insuficiente para conclusiones firmes.
+- **Membrana amniótica** sobre la superficie ocular en quemaduras moderadas o graves. Un ensayo aleatorizado indio (Tandon y colaboradores, *Br J Ophthalmol*, 2011) mostró una curación epitelial más rápida en quemaduras moderadas, sin ventaja clara en las más graves; la revisión Cochrane (Clare y colaboradores, actualizada en 2022) concluyó que la evidencia es insuficiente para conclusiones firmes.
 - En el Reino Unido y en otros países se usa también **suero autólogo** y lentes de contacto terapéuticas.
 
 ### Fase tardía y reconstrucción
@@ -160,7 +160,7 @@ El pronóstico depende del **grado inicial** y de la **rapidez del lavado**. Las
 4. Haring RS, Sheffield ID, Channa R, et al. Epidemiologic trends of chemical ocular burns in the United States. *JAMA Ophthalmol*. 2016;134:1119-24.
 5. Martin GC, Le Roux G, Guindolet D, et al. Pediatric eye injuries by hydroalcoholic gel in the context of the coronavirus disease 2019 pandemic. *JAMA Ophthalmol*. 2021;139:348-51.
 6. Tandon R, Gupta N, Kalaivani M, et al. Amniotic membrane transplantation as an adjunct to medical therapy in acute ocular burns. *Br J Ophthalmol*. 2011;95:199-204.
-7. Clare G, Suleman H, Bunce C, Dua H. Amniotic membrane transplantation for acute ocular burns. *Cochrane Database Syst Rev*. 2012;(9):CD009379.
+7. Clare G, Bunce C, Tuft S. Amniotic membrane transplantation for acute ocular burns. *Cochrane Database Syst Rev*. 2022;9(9):CD009379.
 8. Rama P, Matuska S, Paganoni G, et al. Limbal stem-cell therapy and long-term corneal regeneration. *N Engl J Med*. 2010;363:147-55.
 9. European Medicines Agency. [Holoclar: EPAR](https://www.ema.europa.eu/en/medicines/human/EPAR/holoclar).
 10. College of Optometrists. [Clinical Management Guidelines: Trauma, chemical](https://www.college-optometrists.org/clinical-guidance/clinical-management-guidelines). Edición vigente.

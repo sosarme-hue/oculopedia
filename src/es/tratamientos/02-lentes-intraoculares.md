@@ -152,7 +152,7 @@ La alternativa a una lente intraocular tras extraer el cristalino sería dejar e
 - Las lentes intraoculares son **productos sanitarios** con marcado CE, regulados por el Reglamento europeo de productos sanitarios y supervisados en España por la AEMPS.
 - La **SECOIR** (Sociedad Española de Cirugía Ocular Implanto-Refractiva) es la sociedad científica de referencia.
 
-En el **Reino Unido**, la guía NICE NG77 sobre catarata recomienda no ofrecer lentes multifocales en el NHS y contempla las tóricas para el astigmatismo corneal moderado o alto.
+En el **Reino Unido**, la guía NICE NG77 sobre catarata recomienda no ofrecer lentes multifocales en el NHS; el acceso a las lentes tóricas varía según el servicio y el área sanitaria.
 
 ## Preguntas para la consulta
 

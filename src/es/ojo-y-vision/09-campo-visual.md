@@ -12,7 +12,7 @@ rel: pruebas/campimetria, ojo-y-vision/el-nervio-optico-y-la-via-visual, enferme
 
 - **Qué es:** El **campo visual** es toda la porción del espacio que percibe un ojo (o los dos) mientras la mirada está fija en un punto. Con los dos ojos abarca unos **180 grados en horizontal**; el centro aporta el detalle y la periferia, el movimiento y la orientación.
 - **Por qué importa:** Muchas enfermedades graves (el [glaucoma](../../enfermedades/glaucoma-primario-de-angulo-abierto/), las lesiones del nervio óptico, los tumores de hipófisis o el ictus) **roban campo visual sin dolor y sin que la persona lo note**, porque el cerebro «rellena» los huecos y el otro ojo compensa. La OMS considera ceguera un campo reducido a menos de 10 grados alrededor del punto de fijación, aunque la agudeza visual sea buena.
-- **Qué recomiendan las guías:** Medirlo con **perimetría automatizada** cuando hay sospecha de glaucoma o de enfermedad neurológica, repetirlo para confirmar los defectos y valorar su progresión (European Glaucoma Society, 5.ª ed., 2020; NICE NG81), y comprobarlo para obtener y renovar el permiso de conducir (Reglamento General de Conductores, anexo IV).
+- **Qué recomiendan las guías:** Medirlo con **perimetría automatizada** cuando hay sospecha de glaucoma o de enfermedad neurológica, repetirlo para confirmar los defectos y valorar su progresión (European Glaucoma Society, 6.ª ed.; NICE NG81), y comprobarlo para obtener y renovar el permiso de conducir (Reglamento General de Conductores, anexo IV).
 - **Cuándo consultar:** Si tropiezas con objetos de un lado, te chocas con marcos de puertas, no ves coches que llegan por un lateral o te «faltan» palabras al leer. **El mismo día** si aparece de golpe una **sombra, cortina o mancha** en la visión, o si pierdes la mitad del campo de forma brusca (puede ser un [desprendimiento de retina](../../enfermedades/desprendimiento-de-retina-regmatogeno/) o un ictus: llama al **112**).
 
 ## Qué es el campo visual
@@ -136,7 +136,7 @@ En la consulta del médico de familia se pregunta por los síntomas, se mide la 
 ## Fuentes
 
 1. Traquair HM. *An Introduction to Clinical Perimetry*. Londres: Henry Kimpton; 1927.
-2. European Glaucoma Society. *Terminology and Guidelines for Glaucoma*. 5.ª ed. Savona: PubliComm; 2020. *Br J Ophthalmol*. 2021;105(Suppl 1):1-169. Disponible en [eugs.org](https://www.eugs.org/).
+2. European Glaucoma Society. *Terminology and Guidelines for Glaucoma*. 6.ª ed. Disponible en [eugs.org](https://www.eugs.org/guidelines) (sustituye a la 5.ª ed., *Br J Ophthalmol*. 2021;105(Suppl 1):1-169).
 3. National Institute for Health and Care Excellence. [Glaucoma: diagnosis and management (NG81)](https://www.nice.org.uk/guidance/ng81). Londres: NICE; 2017, actualizada en 2022.
 4. Heijl A, Patella VM, Bengtsson B. *Effective Perimetry*. 4.ª ed. Dublin (California): Carl Zeiss Meditec; 2012.
 5. Kerrigan-Baumrind LA, Quigley HA, Pease ME, Kerrigan DF, Mitchell RS. Number of ganglion cells in glaucoma eyes compared with threshold visual field tests in the same persons. *Invest Ophthalmol Vis Sci*. 2000;41:741-8.

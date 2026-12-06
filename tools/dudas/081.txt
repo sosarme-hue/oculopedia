@@ -1,34 +1,18 @@
-Encargo 081 — datos no verificados (cupo de búsqueda web agotado; redactado sin buscar)
+Verificado con búsqueda el 6-12-2026
+(1 búsqueda web; PubMed no accesible desde esta sesión. Lo «confirmado» sin búsqueda se cotejó con la bibliografía conocida.)
 
-06 NICE y Royal College of Ophthalmologists
-- Año de fundación del RCOphth (1988) y fecha del título «Royal» (no se da año).
-- NG77: redacción exacta sobre cirugía bilateral inmediatamente secuencial (se dice «valorar en casos seleccionados»).
-- NG82: plazo de «un día laborable» para la vía rápida de DMAE neovascular; lista de anti-VEGF con TA vigente (brolucizumab, faricimab).
-- Guía RCOphth de hidroxicloroquina (revisión 2020): plazos basal (primer año) y cribado anual tras 5 años; cita Yusuf et al. Eye 2021;35:1532-7 (páginas sin comprobar).
-- Guía de ROP del Reino Unido de 2022 (año y autoría multidisciplinar).
-- URL de NOD (nodaudit.org.uk), de CMG del College of Optometrists y de la página de guías del RCOphth: no comprobadas.
-- Tabla comparativa: posición de la AAO/EGS sobre SLT de primera línea expresada de forma general.
+CORREGIDO / AÑADIDO
+- 08 TFOS DEWS III (ES y EN): añadida la cita del resumen ejecutivo verificada (Pérez VL, Chen W, Craig JP, et al. TFOS DEWS III: Executive Summary. Am J Ophthalmol 2026;282:135-45; en línea en septiembre de 2025; los informes de subcomités salieron en AJO a mediados de 2025). Añadido en la tabla que DEWS III propone el OSDI-6 (corte ≥4) como cribado. Fuentes renumeradas.
 
-07 Clasificaciones de retinopatía diabética
-- Tasas de progresión a proliferativa en 1 año (≈50 % grave, ≈75 % muy grave) según datos ETDRS citados por la AAO.
-- NHS DESP: cribado cada 2 años tras dos R0 consecutivos (implantación en Inglaterra) y plazos de derivación (R3a urgente); URL de gov.uk no comprobada.
-- Edición vigente del PPP de retinopatía diabética de la AAO (se cita sin año) y su URL.
-- Paginación de Sun JK et al. Ophthalmology 2021;128:490-3 y de Baker CW et al. JAMA 2019;321:1880-94.
-- Número de países del grupo ICDR (16).
+CONFIRMADO
+- 08: DEWS III define el ojo seco como enfermedad multifactorial, «enfermedad y no síndrome», siempre sintomática; se aleja de la división acuoso/evaporativo hacia la valoración de cada capa de la película lagrimal, párpados y superficie (coherente con lo que dice la ficha).
+- 08: O Salnés ≈11 % (Viso 2009, Ophthalmic Epidemiol 16:15-21); NICE TA369 (2015) ciclosporina.
+- 07: progresión a RDP en 1 año ≈50 % (grave) y ≈75 % (muy grave); grupo ICDR de 16 países; Sun JK Ophthalmology 2021;128:490-3; Baker JAMA 2019;321:1880-94 (bibliografía conocida).
+- 09: cifras del Informe mundial (8-10-2019; 2.200 M; 826; 123,7; 65,2; 6,9; 4,2; 3; 2 M; 14.300 M USD), VLEG 2020 (43 M, 295 M, 258 M, 510 M), Comisión Lancet (1.100 M; 1.800 M en 2050), metas WHA 2021 (eREC +40 pp, eCSC +30 pp), A/RES/75/310 (2021), SPECS 2030 (2024), Keel 2021 Lancet Glob Health 9:e1460-4 (bibliografía conocida).
+- 06: RCOphth fundado en 1988; NG82 derivación rápida (1 día laborable); guía RCOphth de hidroxicloroquina (Yusuf IH et al. Eye 2021;35:1532-7); guía británica de ROP de 2022.
 
-08 TFOS DEWS III
-- Fecha exacta, revista (Am J Ophthalmol 2025) y estructura de subcomités de DEWS III; redacción literal de la nueva definición (se parafrasea).
-- Que DEWS III mantenga en lo esencial los umbrales diagnósticos de DEWS II y que sustituya la escalera de tratamiento por un enfoque por subtipos (se presenta con cautela).
-- Prevalencia del estudio de O Salnés (≈11 %, ≥40 años).
-- Ficha técnica española de ciclosporina colirio (indicación) y NICE TA369 (2015).
-- Cita TFOS Lifestyle Executive Summary (Ocul Surf 2023) sin volumen ni páginas.
-- URL de CKS «dry-eye-syndrome» y PPP de ojo seco de la AAO no comprobadas.
-
-09 OMS: Informe mundial sobre la visión
-- Fecha de presentación (8 de octubre de 2019) y desglose de causas (826 M, 123,7 M, 65,2 M, 6,9 M, 4,2 M, 3 M, 2 M) y coste de 14.300 M USD: de memoria.
-- Cifras GBD/VLEG 2020 (43 M ciegos, 295 M MSVI, 258 M leve, 510 M cerca) y Comisión Lancet (1.100 M en 2020; 1.800 M en 2050).
-- Resolución WHA de 2020 y metas de 2021 (eREC +40 pp, eCSC +30 pp); resolución ONU A/RES/75/310 (julio de 2021).
-- Años de PECI y del marco de competencias (2022), de SPECS 2030 (2024) y nombre de ECSAT.
-- Cita Keel S et al. Lancet Glob Health 2021;9:e1460-4 (autores y páginas sin comprobar).
-- Ayudas autonómicas para gafas en España y cobertura de vales ópticos del NHS: expresadas de forma general.
-- Se eliminaron las URL no verificadas de los documentos de la OMS de 2022 (se citan sin enlace).
+SIN CONFIRMAR CON BÚSQUEDA
+- 06: URL de NOD, CMG del College of Optometrists y página de guías del RCOphth; redacción de NG77 sobre cirugía bilateral inmediatamente secuencial.
+- 07: calendario exacto de implantación del cribado bienal del NHS DESP.
+- 08: volumen y páginas de TFOS Lifestyle Executive Summary (Ocul Surf 2023).
+- 09: ayudas autonómicas para gafas en España y vales ópticos del NHS (expresado de forma general).

@@ -128,7 +128,7 @@ Taking blood is safe. The real risks are of another kind:
 
 ## Access in Spain, the UK and elsewhere
 
-In Spain, clinically indicated genetic studies are part of the **common service portfolio of the National Health System**, updated for genetics in 2024. They are carried out in genetics services and national reference units (CSUR) for inherited retinal dystrophies, although access and waiting times vary between regions. ONCE and patient associations support people with sight loss from these diseases (rehabilitation, [orientation and mobility](../../optometria/orientacion-movilidad-y-perro-guia/), technology). In the UK, the NHS Genomic Medicine Service offers testing according to the *National Genomic Test Directory*, usually requested by clinical genetics or specialist eye clinics.
+In Spain, clinically indicated genetic studies are part of the **common service portfolio of the National Health System**, updated for genetics by Order SND/606/2024. They are carried out in genetics services and specialised units in referral hospitals, although access and waiting times vary between regions. ONCE and patient associations support people with sight loss from these diseases (rehabilitation, [orientation and mobility](../../optometria/orientacion-movilidad-y-perro-guia/), technology). In the UK, the NHS Genomic Medicine Service offers testing according to the *National Genomic Test Directory*, usually requested by clinical genetics or specialist eye clinics.
 
 ## Who does what
 

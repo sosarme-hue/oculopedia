@@ -142,7 +142,7 @@ En atención primaria no se suele hacer paquimetría. El médico y la enfermera 
 3. Ocular Hypertension Treatment Study Group; European Glaucoma Prevention Study Group. Validated prediction model for the development of primary open-angle glaucoma in individuals with ocular hypertension. *Ophthalmology*. 2007;114(1):10-19.
 4. Brandt JD, Beiser JA, Kass MA, Gordon MO. Central corneal thickness in the Ocular Hypertension Treatment Study (OHTS). *Ophthalmology*. 2001;108(10):1779-1788.
 5. Doughty MJ, Zaman ML. Human corneal thickness and its impact on intraocular pressure measures: a review and meta-analysis approach. *Surv Ophthalmol*. 2000;44(5):367-408.
-6. European Glaucoma Society. [Terminology and Guidelines for Glaucoma, 5.ª ed.](https://www.eugs.org/eng/guidelines.asp) *Br J Ophthalmol*. 2021;105(Suppl 1):1-169.
+6. European Glaucoma Society. [Terminology and Guidelines for Glaucoma, 6.ª ed.](https://www.eugs.org/guidelines) (sustituye a la 5.ª ed., *Br J Ophthalmol*. 2021;105(Suppl 1):1-169).
 7. American Academy of Ophthalmology. [Primary Open-Angle Glaucoma Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). 2020.
 8. NICE. [Glaucoma: diagnosis and management (NG81)](https://www.nice.org.uk/guidance/ng81). 2017, actualizada en 2022.
 9. Sun SY, Wacker K, Baratz KH, Patel SV. Determining subclinical edema in Fuchs endothelial corneal dystrophy: revised classification using Scheimpflug tomography for preoperative assessment. *Ophthalmology*. 2019;126(2):195-204.

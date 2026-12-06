@@ -125,7 +125,7 @@ Los resultados se comparan con los **valores normales del propio laboratorio**, 
 - **Dependen mucho de la técnica**: la posición del electrodo, la dilatación, la adaptación a la oscuridad, la fijación, la graduación y la colaboración modifican las respuestas. Un parpadeo o una mandíbula apretada pueden simular una anomalía.
 - El ERG de campo completo refleja la **retina entera**: puede ser **normal** aunque la mácula esté muy dañada, porque la mácula es una parte pequeña del total. Para la mácula se necesitan el mfERG o el PERG.
 - Los PEV **no son específicos**: un retraso de la latencia sugiere desmielinización, pero también aparece en compresiones, glaucoma avanzado o maculopatías. Una mala graduación o una catarata también los alteran.
-- En la neuritis óptica y la esclerosis múltiple, la **resonancia magnética** y la [OCT](../tomografia-de-coherencia-optica/) han ganado protagonismo; los PEV siguen siendo útiles para documentar lesiones del nervio óptico subclínicas, y las revisiones recientes de los criterios diagnósticos de esclerosis múltiple han dado más peso al nervio óptico como localización de la enfermedad.
+- En la neuritis óptica y la esclerosis múltiple, la **resonancia magnética** y la [OCT](../tomografia-de-coherencia-optica/) han ganado protagonismo; los PEV siguen siendo útiles para documentar lesiones del nervio óptico subclínicas, y la revisión de 2024 de los criterios de McDonald (Montalban y cols., *Lancet Neurology*, 2025) incorpora el **nervio óptico como quinta localización** para demostrar la diseminación en el espacio, documentada con resonancia, OCT o PEV.
 - En la **pérdida visual funcional**, unos PEV normales apoyan la integridad de la vía visual, pero unos PEV anormales en una persona que no colabora no prueban por sí solos una enfermedad.
 - **Disponibilidad**: en España se realizan en servicios de oftalmología, neurofisiología clínica y unidades de distrofias hereditarias de retina de hospitales de referencia; en el Reino Unido, en un número limitado de unidades de electrofisiología visual del NHS. Las listas de espera pueden ser largas.
 
@@ -159,13 +159,14 @@ Son pruebas **seguras**. Pueden producir:
 
 1. Robson AG, Frishman LJ, Grigg J, et al. ISCEV Standard for full-field clinical electroretinography (2022 update). *Doc Ophthalmol*. 2022;144(3).
 2. Hoffmann MB, Bach M, Kondo M, et al. ISCEV standard for clinical multifocal electroretinography (mfERG) (2021 update). *Doc Ophthalmol*. 2021;142(1):5-16.
-3. Odom JV, Bach M, Brigell M, et al. ISCEV standard for clinical visual evoked potentials: (2016 update). *Doc Ophthalmol*. 2016;133(1):1-9.
+3. International Society for Clinical Electrophysiology of Vision. [ISCEV standard for clinical visual evoked potentials (2025 update)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12436483/). *Doc Ophthalmol*. 2025 (sustituye a Odom JV et al., 2016;133(1):1-9).
 4. Constable PA, Bach M, Frishman LJ, Jeffrey BG, Robson AG; International Society for Clinical Electrophysiology of Vision. ISCEV Standard for clinical electro-oculography (2017 update). *Doc Ophthalmol*. 2017;134(1):1-9.
-5. Bach M, Brigell MG, Hawlina M, et al. ISCEV standard for clinical pattern electroretinography (PERG): 2012 update. *Doc Ophthalmol*. 2013;126(1):1-7.
+5. Thompson DA, Bach M, McAnany JJ, Šuštar Habjan M, Viswanathan S, Robson AG. ISCEV standard for clinical pattern electroretinography (2024 update). *Doc Ophthalmol*. 2024;148(2):75-85.
 6. Robson AG, Nilsson J, Li S, et al. ISCEV guide to visual electrodiagnostic procedures. *Doc Ophthalmol*. 2018;136(1):1-26.
 7. Halliday AM, McDonald WI, Mushin J. Delayed visual evoked response in optic neuritis. *Lancet*. 1972;1(7758):982-5.
 8. Marmor MF, Kellner U, Lai TY, Melles RB, Mieler WF; American Academy of Ophthalmology. Recommendations on screening for chloroquine and hydroxychloroquine retinopathy (2016 revision). *Ophthalmology*. 2016;123(6):1386-94.
 9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 10. International Society for Clinical Electrophysiology of Vision (ISCEV). Normas y guías vigentes, publicadas en *Documenta Ophthalmologica*.
+11. Montalban X, et al. Diagnosis of multiple sclerosis: 2024 revisions of the McDonald criteria. *Lancet Neurol*. 2025;24(10):850-65.
 
 *Fuentes revisadas en diciembre de 2026.*

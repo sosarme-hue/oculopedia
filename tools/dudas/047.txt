@@ -1,5 +1,16 @@
-Encargo 047 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
-No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado (la primera consulta ya fue rechazada). Todo lo que sigue está citado de memoria o de conocimiento clínico general; nada se ha comprobado en línea.
+Verificado con búsqueda el 6-12-2026
+(Lote 047: síntomas 21-22 y optometría 01-02. Cupo de búsquedas compartido y escaso: dos búsquedas útiles, más lo verificado en lotes anteriores.)
+
+CORREGIDO
+- 21: la supervivencia a 3 años (≈100 % frente a algo más de la mitad) se atribuía al estudio de presentación del Global Retinoblastoma Study Group (JAMA Oncol 2020; 4.351 niños de 153 países, leucocoria 62,8 %), pero procede de otro estudio del mismo grupo: Global Retinoblastoma Outcome Study, 4.064 niños de 149 países, Lancet Glob Health 2022;10(8):e1128-40 (99,5 % frente a 57,3 %). Corregida la atribución, añadidas las cifras exactas y la mediana de edad al diagnóstico (14,1 frente a 30,5 meses; 49,1 % extraocular en países de ingresos bajos), y añadida la referencia (ES y EN).
+- 02: atropina en baja dosis: la ficha decía de forma genérica que «se ha autorizado posteriormente»; precisado: la Comisión Europea autorizó Ryjunea (atropina 0,1 mg/ml = 0,01 %, Santen) el 2-6-2025 (opinión CHMP 27-3-2025) para niños de 3 a 14 años con progresión ≥0,5 D/año; ensayo STAR: −0,34 D frente a −0,54 D con placebo en 24 meses (ES y EN).
+- 22: retirado «(y actualización posterior)» de la cita EULAR 2018: no hay una actualización publicada (en 2025 estaba en preparación).
+
+CONFIRMADO
+- 21: JAMA Oncol 2020: 4.351 niños, 153 países, leucocoria como motivo de consulta en el 62,8 %.
+- 22: EULAR 2018 (Hellmich, Ann Rheum Dis 2020;79:19-30) sigue siendo la última publicada (búsqueda del lote 042).
+
+SIN CONFIRMAR (no buscado por cupo)
 
 GENERAL (las cuatro fichas)
 - Kanski's Clinical Ophthalmology, 10.ª ed. (Salmon, Elsevier 2024): confirmada en dudas de encargos anteriores.
@@ -8,7 +19,6 @@ GENERAL (las cuatro fichas)
 
 21 PUPILA BLANCA / WHITE PUPIL
 - Incidencia de retinoblastoma 1/15.000-20.000 nacidos vivos (Dimaras, Lancet 2012;379:1436-46): de memoria; volumen y páginas sin comprobar.
-- Global Retinoblastoma Study Group, JAMA Oncol 2020;6(5):685-95: «más de 4.000 niños de 153 países», leucocoria en «unas seis de cada diez», estrabismo segundo signo, supervivencia a 3 años cercana al 100 % en países de ingresos altos frente a algo más de la mitad en los de ingresos bajos: de memoria (recuerdo 4.351 niños, 62,8 % leucocoria, 99,5 % frente a 57,3 %); redactado de forma aproximada.
 - España: «unos 320.000 nacimientos al año (INE)» y «del orden de dos decenas de retinoblastomas anuales»: la segunda es un cálculo propio a partir de la incidencia, no una cifra publicada. Tratamiento en unidades CSUR: no comprobé qué hospitales están designados (por eso no se nombran).
 - Reino Unido: 40-50 casos/año y tratamiento centralizado en Londres (Royal London) y Birmingham: conocimiento general, no comprobado.
 - Catarata congénita «unos pocos casos por cada 10.000 nacimientos»: rango general de las series, sin fuente concreta citada.
@@ -25,7 +35,7 @@ GENERAL (las cuatro fichas)
 - ICHD-3 (Cephalalgia 2018;38:1-211): la lista de cefaleas atribuidas al ojo (11.3.1-11.3.4: glaucoma agudo, error refractivo, inflamación ocular, troclear) es de memoria.
 - Afirmación de que los estudios encuentran «pocas veces» un error refractivo que explique la cefalea: conocimiento general, sin estudio concreto citado.
 - SNNOOP10 (Do TP et al., Neurology 2019;92:134-44): de memoria.
-- BSR GCA (Mackie SL et al., Rheumatology 2020;59:e1-e23): de memoria. EULAR: cito la actualización de 2018 (Hellmich, Ann Rheum Dis 2020;79:19-30) «y actualización posterior»; creo que existe una actualización de 2023 publicada en 2024, pero no la pude confirmar.
+- BSR GCA (Mackie SL et al., Rheumatology 2020;59:e1-e23): de memoria.
 - IIH: Mollan SP et al., JNNP 2018;89:1088-100: de memoria.
 - Cochrane sobre lentes de filtro azul (Singh S et al., 2023;8:CD013244): de memoria; conclusión resumida como «no han demostrado prevenir la fatiga visual».
 - NICE CG150 (versión inglesa): número de guía de memoria; no comprobé si sigue vigente o si se ha sustituido.
@@ -68,9 +78,8 @@ GENERAL (las cuatro fichas)
 - Luz roja (Jiang Y et al., Ophthalmology 2022;129:509-19) y casos de lesión retiniana: de memoria; la afirmación «no recomendado fuera de estudios en Europa» es una síntesis prudente, no una recomendación oficial comprobada.
 - Cochrane (Lawrenson JG et al., 2023;2:CD014758): de memoria; número de fascículo no comprobado.
 - BCLA CLEAR Myopia (Wolffsohn JS et al., Cont Lens Anterior Eye 2021;44:132-56) e IMI Clinical trials and instrumentation (IOVS 2019;60:M132-M160): de memoria.
-- Situación regulatoria: creo que la Comisión Europea autorizó en 2025 un colirio de atropina 0,1 mg/ml (0,01 %) para frenar la miopía infantil (Santen, «Ryjunea»), pero no lo pude verificar; en la ficha se dice de forma genérica («se ha autorizado posteriormente») y se remite a CIMA. No comprobé su comercialización ni financiación en España.
+- Ryjunea: no comprobé su comercialización ni financiación en España (se remite a CIMA) ni su situación ante la MHRA en el Reino Unido.
 - «Gafas de desenfoque, lentillas de control y ortoqueratología no financiadas por el SNS»: conocimiento general, sin fuente.
 - Versión inglesa: guía del College of Optometrists sobre manejo de la miopía (URL general), atropina como preparado sin licencia en el Reino Unido y optometristas prescriptores independientes: conocimiento general, no comprobado.
 - Recomendación de «al menos 2 horas diarias al aire libre», regla del codo y pausas cada 20-30 min: recomendaciones habituales sin ensayo concreto que fije esas cifras.
 
-NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado ni corregido.

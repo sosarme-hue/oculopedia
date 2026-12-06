@@ -144,7 +144,7 @@ Timolol, carteolol and betaxolol are authorised and marketed in Spain, in preser
 
 ## Sources
 
-1. European Glaucoma Society. [Terminology and Guidelines for Glaucoma, 5th edition](https://www.eugs.org/). *Br J Ophthalmol*. 2021;105(Suppl 1):1-169.
+1. European Glaucoma Society. [Terminology and Guidelines for Glaucoma, 6th ed.](https://www.eugs.org/guidelines) (supersedes the 5th ed., *Br J Ophthalmol*. 2021;105(Suppl 1):1-169).
 2. American Academy of Ophthalmology. [Primary Open-Angle Glaucoma Preferred Practice Pattern](https://www.aao.org/preferred-practice-pattern). Current edition.
 3. National Institute for Health and Care Excellence. [Glaucoma: diagnosis and management (NG81)](https://www.nice.org.uk/guidance/ng81). 2017, updated 2022.
 4. Zimmerman TJ, Kaufman HE. Timolol: a beta-adrenergic blocking agent for the treatment of glaucoma. *Arch Ophthalmol*. 1977;95(4):601-604.

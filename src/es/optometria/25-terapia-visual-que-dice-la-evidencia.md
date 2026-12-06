@@ -137,7 +137,7 @@ En España, la terapia visual optométrica **no está incluida en la cartera de 
 7. Pollock A, Hazelton C, Rowe FJ, et al. Interventions for visual field defects in people with stroke. *Cochrane Database Syst Rev*. 2019;5:CD008388.
 8. Handler SM, Fierson WM, et al. Learning disabilities, dyslexia, and vision. *Pediatrics*. 2011;127(3):e818-56.
 9. Griffiths PG, Taylor RH, Henderson LM, Barrett BT. The effect of coloured overlays and lenses on reading: a systematic review of the literature. *Ophthalmic Physiol Opt*. 2016;36(5):519-44.
-10. American Academy of Ophthalmology. [Amblyopia Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). Edición vigente.
+10. American Academy of Ophthalmology. [Amblyopia Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern) (2022). *Ophthalmology*. 2023;130(3):P136-P178.
 11. Scheiman M, Wick B. *Clinical Management of Binocular Vision: Heterophoric, Accommodative, and Eye Movement Disorders*. 5.ª ed. Wolters Kluwer; 2019.
 
 *Fuentes revisadas en diciembre de 2026.*

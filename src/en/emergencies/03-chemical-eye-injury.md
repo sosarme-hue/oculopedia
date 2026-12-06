@@ -99,7 +99,7 @@ Treatment is led by an ophthalmologist and has three aims: **promote re-epitheli
 - Intensive **topical steroids** in the first week to curb inflammation, then tapered, because from the second week onwards they may encourage corneal thinning. See [ocular corticosteroids](../../farmacos/corticoides-oculares/).
 - **Vitamin C** (ascorbate) and **doxycycline** for their effects on collagen and on the enzymes that break it down; their use rests on experimental studies and clinical series, not large trials.
 - **Preservative-free lubricants** and intraocular pressure control.
-- **Amniotic membrane** over the ocular surface in moderate or severe burns. A randomised trial from India (Tandon and colleagues, *Br J Ophthalmol*, 2011) showed faster epithelial healing in moderate burns, without a clear advantage in the most severe; the Cochrane review (Clare and colleagues, 2012) concluded that the evidence was insufficient for firm conclusions.
+- **Amniotic membrane** over the ocular surface in moderate or severe burns. A randomised trial from India (Tandon and colleagues, *Br J Ophthalmol*, 2011) showed faster epithelial healing in moderate burns, without a clear advantage in the most severe; the Cochrane review (Clare and colleagues, updated in 2022) concluded that the evidence was insufficient for firm conclusions.
 - In the UK and elsewhere, **autologous serum** drops and bandage contact lenses are also used.
 
 ### Late phase and reconstruction
@@ -160,7 +160,7 @@ The outcome depends on the **initial grade** and on **how quickly the eye was ri
 4. Haring RS, Sheffield ID, Channa R, et al. Epidemiologic trends of chemical ocular burns in the United States. *JAMA Ophthalmol*. 2016;134:1119-24.
 5. Martin GC, Le Roux G, Guindolet D, et al. Pediatric eye injuries by hydroalcoholic gel in the context of the coronavirus disease 2019 pandemic. *JAMA Ophthalmol*. 2021;139:348-51.
 6. Tandon R, Gupta N, Kalaivani M, et al. Amniotic membrane transplantation as an adjunct to medical therapy in acute ocular burns. *Br J Ophthalmol*. 2011;95:199-204.
-7. Clare G, Suleman H, Bunce C, Dua H. Amniotic membrane transplantation for acute ocular burns. *Cochrane Database Syst Rev*. 2012;(9):CD009379.
+7. Clare G, Bunce C, Tuft S. Amniotic membrane transplantation for acute ocular burns. *Cochrane Database Syst Rev*. 2022;9(9):CD009379.
 8. Rama P, Matuska S, Paganoni G, et al. Limbal stem-cell therapy and long-term corneal regeneration. *N Engl J Med*. 2010;363:147-55.
 9. European Medicines Agency. [Holoclar: EPAR](https://www.ema.europa.eu/en/medicines/human/EPAR/holoclar).
 10. College of Optometrists. [Clinical Management Guidelines: Trauma, chemical](https://www.college-optometrists.org/clinical-guidance/clinical-management-guidelines). Current edition.

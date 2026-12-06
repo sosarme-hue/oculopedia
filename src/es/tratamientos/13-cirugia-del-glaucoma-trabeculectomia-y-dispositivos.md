@@ -129,7 +129,7 @@ En el [cierre angular](../../enfermedades/cierre-angular-primario/), la cirugía
 
 ## Situación en España y en el Reino Unido
 
-En España la cirugía del glaucoma se realiza en los servicios de oftalmología públicos, con unidades de glaucoma en los hospitales de referencia, y en centros privados; la **Sociedad Española de Glaucoma** es la sociedad de referencia. La **esclerectomía profunda no perforante** tiene una tradición especialmente arraigada en España. La guía de la **European Glaucoma Society** (6.ª edición, 2025) orienta sobre cuándo operar (ver [guía de la EGS](../../guias/european-glaucoma-society-guia-de-glaucoma/)). En el **Reino Unido**, la guía **NICE NG81** recomienda ofrecer **cirugía con antifibróticos** a las personas con glaucoma de ángulo abierto en riesgo de perder visión pese al tratamiento y valorarla desde el principio en el glaucoma avanzado, con tratamiento médico mientras esperan (ver [NICE y el Royal College of Ophthalmologists](../../guias/nice-y-royal-college-of-ophthalmologists/)).
+En España la cirugía del glaucoma se realiza en los servicios de oftalmología públicos, con unidades de glaucoma en los hospitales de referencia, y en centros privados; la **Sociedad Española de Glaucoma** es la sociedad de referencia. La **esclerectomía profunda no perforante** tiene una tradición especialmente arraigada en España. La guía de la **European Glaucoma Society** (6.ª edición) orienta sobre cuándo operar (ver [guía de la EGS](../../guias/european-glaucoma-society-guia-de-glaucoma/)). En el **Reino Unido**, la guía **NICE NG81** recomienda ofrecer **cirugía con antifibróticos** a las personas con glaucoma de ángulo abierto en riesgo de perder visión pese al tratamiento y valorarla desde el principio en el glaucoma avanzado, con tratamiento médico mientras esperan (ver [NICE y el Royal College of Ophthalmologists](../../guias/nice-y-royal-college-of-ophthalmologists/)).
 
 ## Preguntas para la consulta
 
@@ -150,7 +150,7 @@ En España la cirugía del glaucoma se realiza en los servicios de oftalmología
 6. Gedde SJ, Feuer WJ, Lim KS, et al. Treatment outcomes in the Primary Tube Versus Trabeculectomy Study after 5 years of follow-up. *Ophthalmology*. 2022.
 7. Christakis PG, Zhang D, Budenz DL, et al. Five-year pooled data analysis of the Ahmed Baerveldt Comparison study and the Ahmed Versus Baerveldt study. *Am J Ophthalmol*. 2017;176:118-126.
 8. Baker ND, Barnebey HS, Moster MR, et al. Ab-externo MicroShunt versus trabeculectomy in primary open-angle glaucoma: one-year results from a 2-year randomized, multicenter study. *Ophthalmology*. 2021;128(12):1710-1721.
-9. European Glaucoma Society. [Terminology and Guidelines for Glaucoma, 6.ª ed.](https://www.eugs.org/eng/guidelines.asp) 2025.
+9. European Glaucoma Society. [Terminology and Guidelines for Glaucoma, 6.ª ed.](https://www.eugs.org/guidelines).
 10. NICE. [Glaucoma: diagnosis and management (NG81)](https://www.nice.org.uk/guidance/ng81). 2017, actualizada en 2022.
 11. American Academy of Ophthalmology. [EyeWiki: Trabeculectomy](https://eyewiki.org/Trabeculectomy).
 12. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.

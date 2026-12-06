@@ -33,7 +33,7 @@ Ninguno de ellos es un lubricante ni un analgésico: por eso no alivian en el mo
 | **Ciclosporina 0,1 % emulsión catiónica** (Ikervis®) | Unidosis sin conservantes | Queratitis grave del ojo seco en adultos que no mejora con lágrimas artificiales | Autorizada por la EMA (2015) |
 | **Ciclosporina 0,1 % emulsión catiónica** (Verkazia®) | Unidosis sin conservantes | Queratoconjuntivitis vernal grave de los 4 años a la adolescencia | Autorizada por la EMA (2018) |
 | **Ciclosporina 0,05 % emulsión** (Restasis®) | Unidosis | Aumentar la producción de lágrima en el ojo seco con inflamación | FDA (2002); no comercializada en España |
-| **Ciclosporina 0,09 % en micelas** (Cequa®) y **0,1 % sin agua** (Vevye®) | Unidosis / multidosis sin conservantes | Ojo seco | FDA (2018 y 2023) |
+| **Ciclosporina 0,09 % en micelas** (Cequa®) y **0,1 % sin agua** (Vevye®; en la UE, Vevizye®) | Unidosis / multidosis sin conservantes | Ojo seco | FDA (2018 y 2023); la de 0,1 % sin agua, también Comisión Europea (2024) para ojo seco moderado o grave del adulto que no mejora con lágrimas artificiales |
 | **Ciclosporina en fórmula magistral** (0,05 %-2 %) | Preparada por farmacia hospitalaria | Usos fuera de ficha técnica: queratoconjuntivitis atópica, enfermedad injerto contra huésped, prevención del rechazo corneal | Según el hospital |
 | **Tacrolimus** (0,03 %-0,1 %, colirio o pomada magistral) | Fórmula magistral; uso de pomada dérmica en párpados | Queratoconjuntivitis vernal y atópica refractarias, dermatitis palpebral atópica | Uso fuera de ficha técnica en el ojo |
 | **Lifitegrast 5 %** (Xiidra®) | Unidosis | Signos y síntomas de ojo seco | FDA (2016); sin autorización en la UE |

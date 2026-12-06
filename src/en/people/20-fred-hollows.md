@@ -59,13 +59,13 @@ Hollows was a Communist Party member for years and clashed with governments, col
 ## Verified anecdotes and myths
 
 - **"His foundation was created after his death."** Not quite: **The Fred Hollows Foundation** was established in **1992**, when he was already ill with cancer, and Gabi Hollows carried it forward afterwards.
-- **"He wiped out trachoma in Australia."** False. Trachoma persists in some remote Aboriginal communities, and Australia remains the only high-income country with endemic trachoma according to the WHO; current programmes follow the **SAFE** strategy (surgery, antibiotics, facial cleanliness and environmental improvement), described in [the fight against trachoma and onchocerciasis](../../historia/la-lucha-contra-el-tracoma-y-la-oncocercosis/).
+- **"He wiped out trachoma in Australia."** False. Trachoma persisted for decades in remote Aboriginal communities, and for years Australia was the only high-income country with endemic trachoma; the WHO did not validate its elimination as a public health problem until **April 2026**, after years of programmes based on the **SAFE** strategy (surgery, antibiotics, facial cleanliness and environmental improvement), described in [the fight against trachoma and onchocerciasis](../../historia/la-lucha-contra-el-tracoma-y-la-oncocercosis/).
 
 He died on **10 February 1993** in Sydney, aged 63, of metastatic kidney cancer, and was given a state funeral.
 
 ## His legacy today
 
-According to the Vision Loss Expert Group (*Lancet Global Health*, 2021), cataract accounted for about **15 million cases of blindness** in 2020, most of them in low- and middle-income countries (see [blindness and visual impairment worldwide](../../ojo-y-vision/ceguera-y-discapacidad-visual-en-el-mundo/)). In 2021 the WHO set a target of a 30% increase in **effective cataract surgical coverage** by 2030. Hollows's idea that high-quality [cataract surgery](../../tratamientos/cirugia-de-catarata/) should be cheap and reach everyone is the same one that drove [Govindappa Venkataswamy](../govindappa-venkataswamy/) and the Aravind system in India. The Fred Hollows Foundation now works in more than 20 countries on cataract, trachoma, [diabetic retinopathy](../../enfermedades/retinopatia-diabetica/) and refractive error.
+According to the Vision Loss Expert Group (*Lancet Global Health*, 2021), cataract accounted for about **15 million cases of blindness** in 2020, most of them in low- and middle-income countries (see [blindness and visual impairment worldwide](../../ojo-y-vision/ceguera-y-discapacidad-visual-en-el-mundo/)). In 2021 the WHO set a target of a 30-percentage-point increase in **effective cataract surgical coverage** by 2030. Hollows's idea that high-quality [cataract surgery](../../tratamientos/cirugia-de-catarata/) should be cheap and reach everyone is the same one that drove [Govindappa Venkataswamy](../govindappa-venkataswamy/) and the Aravind system in India. The Fred Hollows Foundation now works in more than 20 countries on cataract, trachoma, [diabetic retinopathy](../../enfermedades/retinopatia-diabetica/) and refractive error.
 
 ## Sources
 

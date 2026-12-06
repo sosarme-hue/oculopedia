@@ -12,7 +12,7 @@ rel: pruebas/campimetria, ojo-y-vision/el-nervio-optico-y-la-via-visual, enferme
 
 - **What it is:** The **visual field** is the whole area of space that one eye (or both) can see while the gaze is fixed on a single point. With both eyes it spans about **180 degrees horizontally**; the centre provides detail and the periphery picks up movement and helps us find our way around.
 - **Why it matters:** Many serious conditions ([glaucoma](../../enfermedades/glaucoma-primario-de-angulo-abierto/), optic nerve disease, pituitary tumours or stroke) **steal visual field painlessly and without the person noticing**, because the brain "fills in" the gaps and the other eye compensates. The WHO counts a field narrowed to less than 10 degrees around the point of fixation as blindness, even when visual acuity is good.
-- **What the guidelines recommend:** Measuring it with **automated perimetry** when glaucoma or neurological disease is suspected, repeating the test to confirm defects and to assess progression (European Glaucoma Society, 5th edition, 2020; NICE NG81), and checking it to obtain and renew a driving licence (in Spain, the General Driver Regulations, annex IV; in the UK, the DVLA standards).
+- **What the guidelines recommend:** Measuring it with **automated perimetry** when glaucoma or neurological disease is suspected, repeating the test to confirm defects and to assess progression (European Glaucoma Society, 6th edition; NICE NG81), and checking it to obtain and renew a driving licence (in Spain, the General Driver Regulations, annex IV; in the UK, the DVLA standards).
 - **When to get help:** If you bump into things on one side, catch door frames, fail to see cars coming from the side or "lose" words when reading. **The same day** if a **shadow, curtain or patch** suddenly appears in your vision, or if you abruptly lose half of your field (this may be a [retinal detachment](../../enfermedades/desprendimiento-de-retina-regmatogeno/) or a stroke: call **112 in Europe, or your local emergency number**; 999 in the UK).
 
 ## What the visual field is
@@ -136,7 +136,7 @@ In general practice, the clinician asks about symptoms, measures visual acuity, 
 ## Sources
 
 1. Traquair HM. *An Introduction to Clinical Perimetry*. London: Henry Kimpton; 1927.
-2. European Glaucoma Society. *Terminology and Guidelines for Glaucoma*. 5th ed. Savona: PubliComm; 2020. *Br J Ophthalmol*. 2021;105(Suppl 1):1-169. Available at [eugs.org](https://www.eugs.org/).
+2. European Glaucoma Society. *Terminology and Guidelines for Glaucoma*. 6th ed. Available at [eugs.org](https://www.eugs.org/guidelines) (supersedes the 5th ed., *Br J Ophthalmol*. 2021;105(Suppl 1):1-169).
 3. National Institute for Health and Care Excellence. [Glaucoma: diagnosis and management (NG81)](https://www.nice.org.uk/guidance/ng81). London: NICE; 2017, updated 2022.
 4. Heijl A, Patella VM, Bengtsson B. *Effective Perimetry*. 4th ed. Dublin (California): Carl Zeiss Meditec; 2012.
 5. Kerrigan-Baumrind LA, Quigley HA, Pease ME, Kerrigan DF, Mitchell RS. Number of ganglion cells in glaucoma eyes compared with threshold visual field tests in the same persons. *Invest Ophthalmol Vis Sci*. 2000;41:741-8.

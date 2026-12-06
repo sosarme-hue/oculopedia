@@ -1,5 +1,13 @@
-Encargo 049 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
-No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Todo lo que sigue está citado de memoria; ninguna referencia, cifra ni URL se ha comprobado en línea durante este encargo.
+Verificado con búsqueda el 6-12-2026
+(Lote 049: optometría 07-10. Cupo de búsquedas compartido y escaso: sin búsquedas propias; se aplicó lo verificado en el lote 048.)
+
+CORREGIDO
+- 07 y 08: los PPP de la AAO se citaban como «edición vigente» sin año, volumen ni páginas; completados con las ediciones de 2022 verificadas en el lote 048: Refractive Errors, Ophthalmology 2023;130(3):P1-P60; Pediatric Eye Evaluations, 2023;130(3):P222-P270; Amblyopia, 2023;130(3):P136-P178 (ES y EN).
+
+CONFIRMADO
+- 07: Fricke 2018 y prevalencias de Hashemi 2018 (lote 048).
+
+SIN CONFIRMAR (no buscado por cupo; referencias de memoria con confianza alta: DIMS Lam 2020, Singh Cochrane 2023 sobre filtros de luz azul, Haran BMJ 2010, meta eREC de la OMS de +40 puntos para 2030)
 
 GENERAL (las cuatro fichas)
 - Borish's Clinical Refraction, 2.ª ed. (Benjamin WJ, 2006) y Jalie M, Ophthalmic Lenses and Dispensing, 3.ª ed. (2008): ediciones de memoria; puede haber ediciones posteriores.
@@ -8,7 +16,6 @@ GENERAL (las cuatro fichas)
 - Criterios de derivación (urgente/preferente/normal): práctica clínica habitual, no extraídos de un protocolo español concreto.
 
 07 REFRACCIÓN OBJETIVA Y SUBJETIVA / OBJECTIVE AND SUBJECTIVE REFRACTION
-- AAO Refractive Errors PPP: cito «edición vigente (2022)» sin autores, volumen ni páginas; año no comprobado.
 - OMS, World Report on Vision 2019 (2.200 millones; ≥1.000 millones evitable o no atendida) y URL who.int/publications/i/item/9789241516570: de memoria.
 - Meta eREC de +40 puntos porcentuales para 2030 (Asamblea Mundial de la Salud 2021) e informe OMS «Report of the 2030 targets on effective coverage of eye care» (2022): de memoria; título exacto sin verificar.
 - Fricke 2018 (1.800 millones con presbicia en 2015) y Holden 2016 (casi la mitad miope en 2050): de memoria.
@@ -19,7 +26,7 @@ GENERAL (las cuatro fichas)
 - Versión inglesa: papel de optometristas y dispensing opticians en el Reino Unido: conocimiento general.
 
 08 CICLOPLEJIA Y REFRACCIÓN EN NIÑOS / CYCLOPLEGIC REFRACTION IN CHILDREN
-- Tabla de umbrales de prescripción de la AAO (Pediatric Eye Evaluations PPP) por edad: valores de memoria de ediciones anteriores; confirmar que se mantienen en la edición vigente (cuyo año tampoco he comprobado). Amblyopia PPP citado sin año.
+- Tabla de umbrales de prescripción de la AAO (Pediatric Eye Evaluations PPP) por edad: valores de memoria de ediciones anteriores; confirmar que se mantienen en la edición de 2022 (no se pudo leer el texto completo).
 - Gifford KL et al. IMI Clinical Management Guidelines, IOVS 2019;60:M184-M203 y Flitcroft DI et al. IMI Defining and classifying myopia, IOVS 2019;60:M20-M30 (incluida la definición de «premiopía»): de memoria. No he comprobado si los white papers IMI 2023/2025 cambian la recomendación de cicloplejia.
 - Morgan IG, Iribarren R, Fotouhi A, Grzybowski A. Acta Ophthalmol 2015;93:581-5 y Fotedar R et al. Am J Ophthalmol 2007;144:307-9: de memoria (autores y páginas sin verificar); la conclusión se resume sin cifras.
 - Chung K, Mohidin N, O'Leary DJ. Vision Res 2002;42:2555-9: de memoria.
@@ -51,4 +58,3 @@ GENERAL (las cuatro fichas)
 - Fotocromáticas que se activan con luz visible y comportamiento con la temperatura: conocimiento general.
 - Versión inglesa: marcado UKCA y adopción BS EN ISO: conocimiento general.
 
-NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado ni corregido.

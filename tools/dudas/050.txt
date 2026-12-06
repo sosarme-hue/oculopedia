@@ -1,8 +1,17 @@
-Encargo 050 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
-No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Todo está citado de memoria salvo lo marcado como verificado en dudas de encargos anteriores.
+Verificado con búsqueda el 6-12-2026
+(Lote 050: optometría 11-14. Cupo de búsquedas compartido y escaso: una búsqueda útil.)
+
+CORREGIDO
+- 11, 12, 13 y 14: los informes CLEAR de 2021 se atribuían a la «Tear Film & Ocular Surface Society (TFOS CLEAR)»; son de la British Contact Lens Association (BCLA CLEAR, Cont Lens Anterior Eye 2021;44(2)). Corregido en referencias y texto (ES y EN); se mantiene la referencia correcta al taller TFOS de molestias con lentillas (2013). Añadidas las páginas del informe de complicaciones (Stapleton F et al., 44(2):330-67).
+- 12: Kanski citado como «edición vigente»; precisado a 10.ª ed. (Salmon, Elsevier 2024), ES y EN.
+
+CONFIRMADO
+- BCLA CLEAR – Contact lens complications: Stapleton F et al., Cont Lens Anterior Eye 2021;44(2):330-67 (doi 10.1016/j.clae.2021.02.010); las complicaciones afectan a alrededor de un tercio de los usuarios. «CLEAR – Medical use of contact lenses» (Jacobs DS et al.) existe en el mismo número.
+
+SIN CONFIRMAR (no buscado por cupo; referencias de memoria con confianza alta: Cope MMWR 2015, Bullimore 2013 orto-K 7,7 y 13,9/10.000, LORIC 2005, ROMIO 2012, Koppen 2018)
 
 GENERAL (las cuatro fichas)
-- TFOS CLEAR (Cont Lens Anterior Eye 2021;44(2)): existencia y volumen de memoria. Títulos y primeros autores de los informes citados (Stapleton «Contact lens complications», Morgan «Effect of contact lens materials and designs…», Jacobs «Medical use of contact lenses», Vincent «Orthokeratology») de memoria; páginas solo en Vincent (240-69), sin comprobar.
+- BCLA CLEAR: páginas de Morgan, Jacobs y Vincent (240-69) no comprobadas.
 - Stapleton F et al. Ophthalmology 2008;115:1655-62 (1,2 / 1,9 / 11,9 / 19,5 / 25,4 por 10.000): cifras verificadas en un encargo anterior (dudas 001 y siguientes); la cifra de RPG 1,2 y la de hidrogel diario 1,9 de memoria más esa verificación.
 - URL del College of Optometrists (Clinical Management Guidelines), EyeWiki (se enlaza a la portada) y FDA (página de lentes de contacto): supuestas por el patrón de los sitios.
 - Criterios de derivación (mismo día, 24-48 h): práctica clínica habitual, sin protocolo español concreto.
@@ -26,7 +35,6 @@ GENERAL (las cuatro fichas)
 - Rango de Dk de los materiales (30 a >150) y diámetros 8,5-10,5 mm: de libro de texto, sin fuente concreta.
 - Relación entre apoyo apical excesivo y cicatriz en el queratocono: mencionada sin cita concreta (no pude comprobar el estudio del CLEK correspondiente).
 - Ptosis tras años de uso de lentes rígidas: asociación conocida, sin cita concreta.
-- Kanski: cito «edición vigente» (en la ficha de queratocono figura la 9.ª de 2020; en dudas previas se dio por confirmada una 10.ª de 2024).
 
 13 LENTES ESCLERALES
 - Koppen C et al. Am J Ophthalmol 2018;185:43-7: referencia de memoria; no doy cifras del estudio porque no las recuerdo con seguridad.
@@ -48,4 +56,3 @@ GENERAL (las cuatro fichas)
 - Límite de 4-5 D para corrección completa; revisiones y reposición anual: práctica habitual.
 - Versión inglesa: orto-K en el Reino Unido generalmente privada: conocimiento general.
 
-NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado ni corregido.

@@ -71,7 +71,7 @@ El humo irrita la conjuntiva, altera la capa lipídica de la lágrima y empeora 
 
 ## Cuántas personas fuman
 
-Según la OMS, el tabaco mata a **más de 8 millones de personas al año**, de las que alrededor de 1,3 millones son no fumadores expuestos al humo ajeno. En España, la Encuesta Europea de Salud de 2020 (INE y Ministerio de Sanidad) situó la proporción de personas que fuman a diario en torno al **20 %** de la población adulta, más en hombres que en mujeres. Muchas personas que fuman desconocen que el tabaco puede dejarlas ciegas: la DMAE no da síntomas al principio y la relación no suele explicarse en la consulta (Kelly y colaboradores, *BMJ*, 2004).
+Según la OMS, el tabaco mata a **más de 8 millones de personas al año**, de las que alrededor de 1,3 millones son no fumadores expuestos al humo ajeno. En España, la Encuesta de Salud de España 2023 (INE y Ministerio de Sanidad) situó la proporción de personas de 15 años o más que fuman a diario en el **16,6 %** (20,2 % de los hombres y 13,3 % de las mujeres), más de 3 puntos menos que en 2020. Muchas personas que fuman desconocen que el tabaco puede dejarlas ciegas: la DMAE no da síntomas al principio y la relación no suele explicarse en la consulta (Kelly y colaboradores, *BMJ*, 2004).
 
 ## Qué se gana al dejarlo
 
@@ -141,7 +141,7 @@ No hay un calendario especial de revisiones para fumadores, pero el tabaco es un
 8. Age-Related Eye Disease Study 2 Research Group. Lutein + zeaxanthin and omega-3 fatty acids for age-related macular degeneration: the AREDS2 randomized clinical trial. *JAMA*. 2013;309:2005-15.
 9. Craig JP, Nelson JD, Azar DT, et al. TFOS DEWS II report executive summary. *Ocul Surf*. 2017;15:802-12.
 10. Organización Mundial de la Salud. [Tabaco: nota descriptiva](https://www.who.int/es/news-room/fact-sheets/detail/tobacco). Consultado en diciembre de 2026.
-11. Instituto Nacional de Estadística y Ministerio de Sanidad. Encuesta Europea de Salud en España 2020. Madrid; 2021.
+11. Instituto Nacional de Estadística y Ministerio de Sanidad. [Encuesta de Salud de España 2023](https://www.ine.es/dyngs/Prensa/ESdE2023.htm). Madrid; 2025.
 12. American Academy of Ophthalmology. Complementary therapy assessment: marijuana in the treatment of glaucoma. San Francisco: AAO (declaración vigente).
 13. NICE. [Tobacco: preventing uptake, promoting quitting and treating dependence (NG209)](https://www.nice.org.uk/guidance/ng209). 2021.
 

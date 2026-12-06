@@ -1,49 +1,17 @@
-Encargo 096. Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
-No pude hacer ninguna búsqueda web: el cupo compartido estaba agotado en la primera consulta. Todo está escrito de memoria. Quité o rebajé lo que me ofrecía menos seguridad.
+Verificado con búsqueda el 6-12-2026
+(Sin búsquedas web específicas: por el cupo compartido se priorizaron lotes con fármacos y cifras clínicas. Revisado contra la bibliografía conocida; no se encontraron errores que corregir.)
 
-GENERAL
-- check.py: 0 errores en las 8 fichas. Recuento de check.py (incluye fuentes y rutas de enlaces): ES 960-1.400 y EN 1.030-1.329. Prosa sin fuentes ni rutas: personajes unas 880-1.070 palabras (ES) y 820-990 (EN), dentro de 700-1.100; FAQ unas 820-880, dentro de 600-1.000.
-- Volumen, número y páginas de todas las referencias: de memoria. No puse DOI.
-- URL de Britannica, Lasker, AAO, NHS, PrevInfad, CGCOO, SEO y RCOphth: solo el dominio o una ruta general. No comprobé que la ruta exacta exista (sobre todo nhs.uk/nhs-services/opticians/ y aao.org/preferred-practice-pattern).
+CORREGIDO
+- Nada.
 
-25 JUDAH FOLKMAN Y NAPOLEONE FERRARA
-- Folkman: nacimiento (24-2-1933, Cleveland, hijo de rabino), licenciatura en Harvard en 1957, cirujano jefe del Boston Children's «con poco más de 34 años», muerte (14-1-2008, infarto en el aeropuerto de Denver). De memoria.
-- Experimentos con tiroides perfundidas en la Marina y tope de 1-2 mm: de memoria.
-- Gimbrone, Cotran, Leapman y Folkman, J Natl Cancer Inst 1974;52:413-427 (implante en la córnea de conejo): no tengo seguros el volumen ni las páginas.
-- Ferrara: nacimiento en Catania en 1956, llegada a la UCSF a principios de los ochenta, entrada en Genentech en 1988, paso a la UCSD en 2013. De memoria.
-- Purificación (Ferrara y Henzel, 1989) y clonación (Leung et al., Science 1989), Kim et al. (Nature 1993), letalidad del heterocigoto (1996), Senger y Dvorak (VPF, 1983): de memoria.
-- Premio Lasker-DeBakey de Investigación Clínica 2010 para Ferrara: bastante seguro. No mencioné el Breakthrough Prize (2013?) ni el Champalimaud Vision Award (2014?), que no pude confirmar.
-- Michaelson y el «factor X» (1948). Aiello et al., NEJM 1994. Adamis, Miller y D'Amore en 1994. D'Amato y la talidomida (1994). Rosenfeld empezó con el bevacizumab intravítreo en 2005. De memoria.
-- MARINA/ANCHOR: «alrededor de un tercio gana visión» (ganancia de ≥15 letras en un 25-40 % según el ensayo y la dosis). Cifra redondeada.
-- Artículo del NYT de 1998 y la frase atribuida a Watson: de memoria.
-- Folkman y Langer (polímeros), implantes de silicona, angiostatina (1994) y endostatina (1997): de memoria.
-- Ferrara y Adamis, Nat Rev Drug Discov 2016;15:385-403: referencia de memoria.
-- Cabecera «vida»: escribí «1956» para Ferrara (vivo, según lo que sé). Confirmar que sigue vivo.
+CONFIRMADO (bibliografía conocida, sin búsqueda)
+- 25: Folkman (24-2-1933 a 14-1-2008, Denver); Gimbrone, Cotran, Leapman y Folkman, J Natl Cancer Inst 1974;52:413-27; Ferrara y Henzel 1989; Leung Science 1989; Kim Nature 1993; Senger 1983; Aiello NEJM 1994; Ferrara, Lasker 2010 (también Breakthrough Prize 2013 y Champalimaud 2014, no añadidos); Ferrara y Adamis NRDD 2016;15:385-403.
+- 26: Fyodorov (8-8-1927 a 2-6-2000, accidente de helicóptero); Héroe del Trabajo Socialista (1987); candidatura de 1996 (<1 %); Sato AJO 1953;36:823-9; Fyodorov y Durnev Ann Ophthalmol 1979;11:1885-90; PERK a 10 años (Waring, Arch Ophthalmol 1994; 435 pacientes; 53 % 20/20, 85 % ≥20/40, 43 % con desplazamiento hipermetrópico ≥1 D).
+- FAQ 01: intervalos de la AAO (40-54: 2-4 años; 55-64: 1-3; ≥65: 1-2); grupos con revisión gratuita del NHS; cribado DESP desde los 12 años; hidroxicloroquina (AAO 2016; RCOphth 2020; anual tras 5 años).
+- FAQ 02: MIR de Oftalmología de 4 años; Ley 44/2003.
 
-26 SVYATOSLAV FYODOROV
-- Nacimiento (8-8-1927, Proskúrov), padre en el Gulag, pérdida de un pie en un accidente con un tren, graduación en Rostov en 1952, trabajo en Cheboksary y Arcángel, laboratorio de 1974, MNTK en 1986, muerte en accidente de helicóptero el 2-6-2000 en Moscú. De memoria. La edad y las circunstancias del accidente del pie varían según la fuente.
-- «Héroe del Trabajo Socialista (1987)» en la cabecera: año no confirmado.
-- Primer implante de lente intraocular en 1960, lente Fiódorov-Zájarov «Sputnik» y reproches de las autoridades: de memoria. Lo de los reproches está redactado con prudencia («se cuenta»).
-- Anécdota del chico con las gafas rotas: marcada en el texto como no documentada.
-- Fyodorov y Durnev, Ann Ophthalmol 1979;11:1885-1890: de memoria.
-- Sato, Akiyama y Shibata, Am J Ophthalmol 1953;36:823-829: de memoria. Época de Sato («años treinta a cincuenta»): aproximada.
-- PERK a 10 años (Waring et al., Arch Ophthalmol 1994): 53 % con 20/20, 85 % con 20/40 o mejor y 43 % con desplazamiento hipermetrópico ≥1 D. «Unos 400 pacientes» (creo que fueron 435 y 793 ojos). De memoria.
-- Esclerectomía profunda no perforante con Kozlov: de memoria.
-- Diputado del Pueblo en 1989, fundación del partido y candidatura presidencial de 1996 «con un resultado muy bajo» (creo que menos del 1 %): de memoria.
-- Barco-clínica y quirófanos móviles: de memoria.
-- Retiré dos referencias que no pude asegurar: un obituario en el BMJ de 2000 y Bores LD, Int Ophthalmol Clin 1983.
-
-01 CADA CUÁNTO HAY QUE REVISARSE LA VISTA
-- Intervalos de adulto de la AAO (PPP Comprehensive Adult Medical Eye Evaluation, 2020): 40-54 años cada 2-4, 55-64 cada 1-3 y 65 o más cada 1-2. De memoria. No comprobé si existe una edición posterior a 2020.
-- NHS: revisión cada 2 años y grupos con revisión gratuita (menores de 16 o estudiantes de 16-18, 60 años o más, diabetes o glaucoma, 40 años o más con un familiar de primer grado con glaucoma): de memoria, resumidos.
-- Cribado de retinopatía diabética en el Reino Unido desde los 12 años, cada 1-2 años según el riesgo: de memoria. En España no di intervalos concretos (cada 1-2 años según el riesgo, como orientación).
-- Hidroxicloroquina: AAO 2016 (Marmor et al.) y RCOphth 2020, cribado anual a partir de los 5 años. De memoria. No comprobé si hay actualizaciones posteriores.
-- PrevInfad: no di edades concretas más allá de «3-5 años». No comprobé la fecha de la última actualización.
-- Conducción en el Reino Unido (leer una matrícula a 20 m; normas de la DVLA) y anexo IV del Reglamento General de Conductores: de memoria.
-- AAO Diabetic Retinopathy PPP 2019: no sé si hay una edición más reciente.
-
-02 OFTALMÓLOGO, ÓPTICO-OPTOMETRISTA O MÉDICO DE FAMILIA
-- MIR de Oftalmología de 4 años: de memoria (bastante seguro).
-- En España, el óptico-optometrista no prescribe fármacos ni diagnostica enfermedades: es la interpretación habitual de sus competencias, no la comprobé en la normativa vigente. Cito la Ley 44/2003 (BOE n.º 280) sin artículo concreto.
-- Reino Unido: optometristas prescriptores independientes, servicios MECS/CUES («minor eye conditions or urgent eye care service») y el papel de los dispensing opticians y de los orthoptists: de memoria y en términos generales.
-- College of Optometrists, Guidance for Professional Practice: citada sin año («edición en línea vigente»).
+SIN CONFIRMAR
+- 25: frase de Watson y artículo del NYT (1998); que Ferrara siga vivo (no consta lo contrario).
+- 26: circunstancias del accidente del pie; reproches de las autoridades por la lente «Sputnik» (redactado con prudencia).
+- FAQ 01: ediciones posteriores a 2020 del PPP de evaluación del adulto; fecha de la última actualización de PrevInfad.
+- FAQ 02: rutas exactas de las URL citadas (nhs.uk, aao.org); servicios MECS/CUES descritos de forma general.

@@ -45,7 +45,7 @@ Lotilaner belongs to the **isoxazoline** family, antiparasitic agents previously
 | **Saturn-1** | Yeu and colleagues, *Cornea*, 2023 | 421 | **44%** vs 7% on placebo | 68% vs 18% |
 | **Saturn-2** | Gaddie and colleagues, *Ophthalmology*, 2023 | 412 | **56%** vs 13% on placebo | 52% vs 15% |
 
-In both trials lid margin redness also improved. "Complete cure" (no collarettes and minimal redness) was much less common, around 15-20% with lotilaner. The most frequent adverse effect was **stinging or discomfort on instillation**, in about one in ten patients, generally mild.
+In both trials lid margin redness also improved. "Complete cure" (no collarettes and minimal redness) was much less common, around 14-20% with lotilaner. The most frequent adverse effect was **stinging or discomfort on instillation**, in about one in ten patients, generally mild.
 
 ### Tea tree oil and terpinen-4-ol
 

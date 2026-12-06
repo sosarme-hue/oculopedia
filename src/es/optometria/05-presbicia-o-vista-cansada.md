@@ -108,7 +108,7 @@ No existe ninguna técnica que devuelva la acomodación natural, y la cirugía t
 
 ### Colirios
 
-Los **colirios mióticos** (como la [pilocarpina](../../farmacos/pilocarpina/) en baja concentración, aprobada por la FDA en 2021, o la aceclidina) cierran la pupila y aumentan la profundidad de foco durante unas horas. Pueden dar dolor de cabeza, visión oscura con poca luz y, raramente, desprendimiento de retina, por lo que se desaconseja conducir de noche tras su uso. Su disponibilidad en Europa y España debe consultarse en CIMA. Ver [colirios para la presbicia](../../novedades/colirios-para-la-presbicia/).
+Los **colirios mióticos** (como la [pilocarpina](../../farmacos/pilocarpina/) en baja concentración, aprobada por la FDA en 2021, o la aceclidina al 1,44 %, aprobada por la FDA en julio de 2025) cierran la pupila y aumentan la profundidad de foco durante unas horas. Pueden dar dolor de cabeza, visión oscura con poca luz y, raramente, desprendimiento de retina, por lo que se desaconseja conducir de noche tras su uso. Su disponibilidad en Europa y España debe consultarse en CIMA. Ver [colirios para la presbicia](../../novedades/colirios-para-la-presbicia/).
 
 ## Quién hace qué y cuándo derivar
 
@@ -153,7 +153,7 @@ La adición aumenta hasta los 60-65 años y después se estabiliza. Conviene rev
 2. GBD 2019 Blindness and Vision Impairment Collaborators; Vision Loss Expert Group of the Global Burden of Disease Study. Causes of blindness and vision impairment in 2020 and trends over 30 years. *Lancet Glob Health*. 2021;9(2):e144-60.
 3. Organización Mundial de la Salud. [Informe mundial sobre la visión](https://www.who.int/publications/i/item/9789241516570). Ginebra: OMS; 2019.
 4. Wolffsohn JS, Davies LN. Presbyopia: effectiveness of correction strategies. *Prog Retin Eye Res*. 2019;68:124-43.
-5. American Academy of Ophthalmology. [Refractive Errors Preferred Practice Pattern (2022)](https://www.aao.org/education/preferred-practice-pattern). *Ophthalmology*. 2023.
+5. American Academy of Ophthalmology. [Refractive Errors Preferred Practice Pattern (2022)](https://www.aao.org/education/preferred-practice-pattern). *Ophthalmology*. 2023;130(3):P1-P60.
 6. Waring GO 4th, Price FW Jr, Wirta D, et al. Safety and efficacy of AGN-190584 in individuals with presbyopia: the GEMINI 1 phase 3 randomized clinical trial. *JAMA Ophthalmol*. 2022;140(4):363-71.
 7. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: Centro de Información online de Medicamentos](https://cima.aemps.es/).
 8. College of Optometrists. [Guidance for Professional Practice](https://guidance.college-optometrists.org/).

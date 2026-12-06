@@ -1,5 +1,16 @@
-Encargo 044 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
-No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Las referencias marcadas como «tomadas de fichas del proyecto» proceden de fichas ya escritas (enfermedades 16, 17, 94, 114, 119, 72); todo lo demás está citado de memoria.
+Verificado con búsqueda el 6-12-2026
+(Lote 044: síntomas 09-12. Cupo de búsquedas compartido y escaso: una búsqueda útil, más lo verificado en lotes anteriores de este encargo.)
+
+CORREGIDO
+- 09 y 10: el PPP de conjuntivitis de 2024 estaba citado con los autores de la edición de 2019 (Varu DM, Rhee MK, Akpek EK); corregido a Cheung AY, Choi DS, Ahmad S, et al. Ophthalmology 2024;131(4):P134-P204 (ES y EN). Ver dudas/046.txt.
+- 11: la referencia del estudio PALM era incorrecta (Neurología 2011;26:195-204); sustituida por Matías-Guiu J et al. One-year prevalence of migraine in Spain: a nationwide population-based survey. Cephalalgia 2011;31(4):463-70 (comprobada en el lote 036), en la lista de fuentes y en el texto (ES y EN).
+
+CONFIRMADO
+- 12: Kim et al., Eye 2017 (KNHANES IV-V, 20.941 adultos ≥40 años): prevalencia de ptosis involutiva 13,5 % (MRD1 <2 mm), del 5,4 % a los 40-49 años al 32,8 % en >70 años. Coincide con la ficha.
+- 10: Chen YY et al., Cochrane 2023 (CD001211.pub4), comprobada en el lote 042.
+- 11: estudio PALM (12,6 %).
+
+SIN CONFIRMAR (no buscado por cupo; referencias de memoria con alta confianza: Rose 2005 Lancet, Golnik 1999 Ophthalmology, NICE NG240 2024)
 
 GENERAL (las cuatro fichas)
 - Kanski's Clinical Ophthalmology, 10.ª ed. (Salmon, Elsevier 2024): confirmada en dudas previas.
@@ -34,10 +45,9 @@ GENERAL (las cuatro fichas)
 - Versión inglesa: 999 en el Reino Unido; servicios urgentes de optometristas en el Reino Unido: conocimiento general.
 
 12 PÁRPADO CAÍDO (PTOSIS) / DROOPING EYELID (PTOSIS)
-- Kim 2017 (13,5 %, 32,8 % en ≥70 años, n = 20.941), Griepentrog 2011 (1/842), Slonim 2020 y aprobación FDA de oximetazolina en julio de 2020: tomados de ficha 119, no comprobados por mí.
+- Griepentrog 2011 (1/842), Slonim 2020 y aprobación FDA de oximetazolina en julio de 2020: tomados de ficha 119 (aprobación de julio de 2020 coincide con lo que se recuerda).
 - Golnik KC et al., «An ice test for the diagnosis of myasthenia gravis», Ophthalmology 1999;106(7):1282-6: referencia de memoria (título y páginas sin confirmar); no doy cifras de sensibilidad.
 - MRD1 normal 4-5 mm y umbral de 2 mm; 1-2 mm aportados por el músculo de Müller: libro de texto.
 - Proporción de miastenias que empiezan con síntomas oculares y que se generalizan: se dejó sin cifra por no poder verificarla.
 - Versión inglesa: financiación de la cirugía de párpados en el NHS según criterios funcionales locales: conocimiento general. Se retiró una referencia del Royal College of Ophthalmologists por no poder confirmar el título del documento.
 
-NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado ni corregido.

@@ -168,7 +168,7 @@ The disease itself cannot be prevented, but its complications can: control of in
 2. Leonardi A, Doan S, Amrane M, et al. A randomized, controlled trial of cyclosporine A cationic emulsion in pediatric vernal keratoconjunctivitis: the VEKTIS study. *Ophthalmology*. 2019;126(5):671-81.
 3. Bonini S, Bonini S, Lambiase A, et al. Vernal keratoconjunctivitis revisited: a case series of 195 patients with long-term followup. *Ophthalmology*. 2000;107:1157-63.
 4. Leonardi A, Bogacka E, Fauquert JL, et al. Ocular allergy: recognizing and diagnosing hypersensitivity disorders of the ocular surface. *Allergy*. 2012;67:1327-37.
-5. Varu DM, Rhee MK, Akpek EK, et al. Conjunctivitis Preferred Practice Pattern. *Ophthalmology*. 2024;131(4):P134-P204. doi:10.1016/j.ophtha.2023.12.037.
+5. Cheung AY, Choi DS, Ahmad S, et al. Conjunctivitis Preferred Practice Pattern. *Ophthalmology*. 2024;131(4):P134-P204. doi:10.1016/j.ophtha.2023.12.037.
 6. Akinlade B, Guttman-Yassky E, de Bruin-Weller M, et al. Conjunctivitis in dupilumab clinical trials. *Br J Dermatol*. 2019;181(3):459-73.
 7. European Medicines Agency. [Verkazia (ciclosporin): product information](https://www.ema.europa.eu/en/medicines/human/EPAR/verkazia).
 8. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: medicines information centre](https://cima.aemps.es/).

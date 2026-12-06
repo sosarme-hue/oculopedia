@@ -128,7 +128,7 @@ La extracción de sangre es segura. Los riesgos reales son de otro tipo:
 
 ## Situación en España y en otros países
 
-En España los estudios genéticos con indicación clínica forman parte de la **cartera común de servicios del Sistema Nacional de Salud**, actualizada en el área de genética en 2024. Se realizan en servicios de genética y unidades de referencia (CSUR) de distrofias hereditarias de retina, aunque el acceso y el tiempo de espera varían entre comunidades autónomas. La ONCE y las asociaciones de pacientes ofrecen apoyo (rehabilitación, [orientación y movilidad](../../optometria/orientacion-movilidad-y-perro-guia/), tecnología) a las personas con discapacidad visual por estas enfermedades. En el Reino Unido, el NHS Genomic Medicine Service ofrece estos estudios según el *National Genomic Test Directory*.
+En España los estudios genéticos con indicación clínica forman parte de la **cartera común de servicios del Sistema Nacional de Salud**, actualizada en el área de genética por la Orden SND/606/2024. Se realizan en servicios de genética y en unidades especializadas de hospitales de referencia, aunque el acceso y el tiempo de espera varían entre comunidades autónomas. La ONCE y las asociaciones de pacientes ofrecen apoyo (rehabilitación, [orientación y movilidad](../../optometria/orientacion-movilidad-y-perro-guia/), tecnología) a las personas con discapacidad visual por estas enfermedades. En el Reino Unido, el NHS Genomic Medicine Service ofrece estos estudios según el *National Genomic Test Directory*.
 
 ## Qué hace cada profesional
 

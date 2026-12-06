@@ -40,7 +40,7 @@ Las recomendaciones de intervalo varían entre guías; en general:
 | **Embarazo con diabetes previa** | Antes de la concepción o en el primer trimestre | En cada trimestre y en el posparto, porque el embarazo puede acelerar la retinopatía |
 | **Diabetes gestacional** | No precisa cribado de retinopatía durante el embarazo | — |
 
-Con retinopatía presente, el intervalo se acorta o se deriva según el grado (tabla de resultados). Las guías de la ADA (*Standards of Care*, edición anual) y el International Council of Ophthalmology (ICO) recogen pautas similares. En España, la Estrategia en Diabetes del Sistema Nacional de Salud y los programas de las comunidades autónomas organizan el cribado con retinógrafos en los centros de salud; ver [cribado de retinopatía diabética en España](../../guias/cribado-de-retinopatia-diabetica-en-espana/).
+Con retinopatía presente, el intervalo se acorta o se deriva según el grado (tabla de resultados). Las guías de la ADA (*Standards of Care*, edición anual) y el International Council of Ophthalmology (ICO) recogen pautas similares. En España, la Estrategia en Diabetes del Sistema Nacional de Salud y los programas de las comunidades autónomas organizan el cribado con retinógrafos en los centros de salud; ver [cribado de retinopatía diabética en España](../../guias/cribado-de-retinopatia-diabetica-en-espana/). En Inglaterra, desde octubre de 2023 el programa del NHS cita cada dos años a quienes no muestran retinopatía en dos cribados consecutivos.
 
 ## Cómo se prepara y cómo se hace
 
@@ -112,4 +112,4 @@ Prácticamente ninguno: es una fotografía con luz visible y flash, sin contacto
 7. American Diabetes Association Professional Practice Committee. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes, edición vigente. *Diabetes Care*.
 8. Ministerio de Sanidad. [Estrategia en Diabetes del Sistema Nacional de Salud](https://www.sanidad.gob.es/), actualización vigente.
 9. International Diabetes Federation. [IDF Diabetes Atlas, 11.ª edición](https://diabetesatlas.org/), 2025.
-10. NHS England. [Diabetic eye screening programme](https://www.gov.uk/topic/population-screening-programmes/diabetic-eye).
+10. UK Health Security Agency / NHS England. [Diabetic eye screening: intervals extended for people at lowest risk](https://www.gov.uk/government/publications/diabetic-eye-screening-longer-intervals-for-people-at-lowest-risk/diabetic-eye-screening-intervals-extended-for-people-at-lowest-risk). GOV.UK; 2023, actualizado en 2024.

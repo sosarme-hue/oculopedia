@@ -37,7 +37,7 @@ Many conditions cause similar symptoms (burning, grittiness, itching, watering):
   - **Osmolarity ≥ 308 mOsm/L** in either eye, or an inter-eye difference **> 8 mOsm/L**.
   - Ocular surface **staining**: more than 5 corneal spots, more than 9 conjunctival spots, or lid margin staining (≥ 2 mm long and ≥ 25% wide).
 
-The **TFOS DEWS III** reports (published in the *American Journal of Ophthalmology* in 2025) update this framework: they propose screening with a short questionnaire (OSDI-6) and keep confirmation by **signs of tear instability or hyperosmolarity**, with staining used to assess damage and severity. See [TFOS DEWS III](../../guias/tfos-dews-iii-ojo-seco/). The **Schirmer test is not a main diagnostic criterion** in either report; it is used to **classify** (aqueous deficiency) and in the work-up for Sjögren's.
+The **TFOS DEWS III** reports (published in the *American Journal of Ophthalmology* in 2025) update this framework: they propose screening with a short questionnaire (OSDI-6, positive at 4 points or more) and confirm the diagnosis with **one sign**: NIBUT < 10 s, osmolarity ≥ 308 mOsm/L or **ocular surface staining** (> 5 corneal spots, > 9 conjunctival spots or lid-margin staining); further tests then guide subtyping and treatment. See [TFOS DEWS III](../../guias/tfos-dews-iii-ojo-seco/). The **Schirmer test is not a main diagnostic criterion** in either report; it is used to **classify** (aqueous deficiency) and in the work-up for Sjögren's.
 
 ## The tests, one by one
 
@@ -163,7 +163,7 @@ These tests are **very safe**. The Schirmer strip can cause minor, temporary con
 ## Sources
 
 1. Tear Film & Ocular Surface Society. TFOS DEWS III: Executive Summary. *Am J Ophthalmol*. 2026;282:135-45. doi:10.1016/j.ajo.2025.09.035.
-2. Tear Film & Ocular Surface Society. TFOS DEWS III: Diagnostic Methodology. *Am J Ophthalmol*. 2025. [PubMed](https://pubmed.ncbi.nlm.nih.gov/40451408/).
+2. Wolffsohn JS, et al. TFOS DEWS III: Diagnostic Methodology. *Am J Ophthalmol*. 2025. [PubMed](https://pubmed.ncbi.nlm.nih.gov/40451408/).
 3. Wolffsohn JS, Arita R, Chalmers R, et al. TFOS DEWS II Diagnostic Methodology report. *Ocul Surf*. 2017;15(3):539-74.
 4. Craig JP, Nichols KK, Akpek EK, et al. TFOS DEWS II Definition and Classification Report. *Ocul Surf*. 2017;15(3):276-83.
 5. Shiboski CH, Shiboski SC, Seror R, et al. 2016 American College of Rheumatology/European League Against Rheumatism classification criteria for primary Sjögren's syndrome. *Ann Rheum Dis*. 2017;76(1):9-16.

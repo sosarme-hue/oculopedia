@@ -41,7 +41,7 @@ Para clasificar los traumatismos oculares se utiliza la **terminología de Birmi
 
 En España no hay un registro nacional de lesiones oculares por pirotecnia. Las fiestas con fuegos artificiales y petardos (Nochevieja, la verbena de San Juan, las Fallas, las fiestas patronales) concentran los casos en las urgencias de oftalmología, según la experiencia de los servicios hospitalarios. Los datos publicados de otros países europeos dan una idea del problema:
 
-- En el **Reino Unido**, un estudio prospectivo nacional de la **British Ophthalmological Surveillance Unit (BOSU)** sobre lesiones oculares graves por fuegos artificiales concluyó que son una causa importante de **discapacidad visual evitable**, sobre todo en **varones jóvenes**, con la mayoría de los casos en octubre y noviembre (en torno a la Noche de Guy Fawkes).
+- En el **Reino Unido**, un estudio prospectivo nacional de la **British Ophthalmological Surveillance Unit (BOSU)** sobre lesiones oculares graves por fuegos artificiales concluyó que son una causa importante de **discapacidad visual evitable**, sobre todo en **varones jóvenes**, con el 81 % de los casos en octubre y noviembre (en torno a la Noche de Guy Fawkes); el 27 % eran menores de 18 años, el 17 % perdió el ojo (enucleación o evisceración) y a los seis meses la mitad tenía una agudeza de 6/60 o peor (Knox y colaboradores, *Eye*, 2008).
 - En **Suiza**, un estudio retrospectivo multicéntrico de 2009 a 2020 describió estas lesiones como una causa importante de discapacidad visual prevenible, incluidos casos de rotura del globo ocular.
 - Una **revisión sistemática** de Wisse y colaboradores (*British Journal of Ophthalmology*, 2010) sobre el trauma ocular por pirotecnia mostró que una proporción considerable de los heridos son **espectadores** y **niños**, y que las restricciones legales en la venta se asocian con menos lesiones.
 - En la **India**, una serie de 96 pacientes atendidos en un hospital oftalmológico terciario durante dos años encontró que el 59 % de las lesiones ocurrieron durante la fiesta de Diwali y que **más de la mitad (54 %) eran espectadores**, no quienes manipulaban el artefacto.
@@ -151,7 +151,7 @@ El pronóstico va de excelente (restos superficiales y quemaduras leves, que se 
 
 ## Fuentes
 
-1. British Ophthalmological Surveillance Unit. A British Ophthalmological Surveillance Unit study on serious ocular injuries from fireworks in the UK. *Eye*. [PubMed 17347678](https://pubmed.ncbi.nlm.nih.gov/17347678/).
+1. Knox FA, Chan WC, Jackson AJ, et al. A British Ophthalmological Surveillance Unit study on serious ocular injuries from fireworks in the UK. *Eye (Lond)*. 2008;22(7):944-7. [PubMed 17347678](https://pubmed.ncbi.nlm.nih.gov/17347678/).
 2. Wisse RPL, Bijlsma WR, Stilma JS. Ocular firework trauma: a systematic review on incidence, severity, outcome and prevention. *Br J Ophthalmol*. 2010;94:1586-91.
 3. Occurrence and outcome of firework-related ocular injuries in Switzerland: a descriptive retrospective study (2009-2020). [PMC9260982](https://pmc.ncbi.nlm.nih.gov/articles/PMC9260982/).
 4. Ocular firework injuries among patients presented to the emergency department during festival season in a tertiary eye hospital. [PMC10924514](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10924514/).

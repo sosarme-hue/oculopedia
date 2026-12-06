@@ -1,8 +1,17 @@
-Encargo 053 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
-No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Todo lo que sigue está citado de memoria; no hay ningún dato comprobado en línea en este encargo.
+Verificado con búsqueda el 6-12-2026
+(Lote 053: optometría 23-26. Cupo de búsquedas compartido y escaso: dos búsquedas útiles, más lo verificado en lotes 048, 051 y 052.)
+
+CORREGIDO
+- 24, 25 y 26: los PPP de la AAO se citaban como «edición vigente»; completados con las ediciones de 2022: Pediatric Eye Evaluations, Ophthalmology 2023;130(3):P222-P270; Amblyopia, 2023;130(3):P136-P178; Vision Rehabilitation (Jackson ML, Virgili G, Shepherd JD, et al.), 2023;130(3):P271-P335 (doi 10.1016/j.ophtha.2022.10.033). ES y EN.
+
+CONFIRMADO
+- 23: Talens-Estarelles C et al. The effects of breaks on digital eye strain, dry eye and binocular vision: testing the 20-20-20 rule. Cont Lens Anterior Eye 2023;46(2):101744 (29 usuarios; mejoría de síntomas con los recordatorios que no se mantuvo una semana después; sin cambios en los signos). Coincide con la ficha.
+- 25: CITT 2008 (73 % frente a 33-43 % en los otros grupos; 35 % placebo), comprobado en el lote 052.
+- 25: Scheiman y Wick 5.ª ed. (Wolters Kluwer 2019/2020), lote 051.
+
+SIN CONFIRMAR (no buscado por cupo)
 
 GENERAL (las cuatro fichas)
-- AAO Preferred Practice Patterns (Pediatric Eye Evaluations, Amblyopia, Vision Rehabilitation): citados como «edición vigente», sin año ni paginación; URL general de la AAO.
 - College of Optometrists, Guidance for Professional Practice: URL general (guidance.college-optometrists.org), no comprobada la página concreta.
 - Se recortaron enlaces internos a 18 por ficha (guía: 8-18). Todos los slugs comprobados con CATALOGO.txt mediante check.py.
 
@@ -14,7 +23,6 @@ GENERAL (las cuatro fichas)
 - Singh S, Downie LE, Anderson AJ, Am J Ophthalmol 2021;226:243-51 (gafas de luz azul, ensayo doble ciego, 2 horas): de memoria.
 - Revisión Cochrane de filtros de luz azul (Singh S, Keller PR, Busija L et al., 2023;8:CD013244): autores y número de 2023 de memoria; la conclusión («probablemente no reducen la fatiga a corto plazo») recordada.
 - Seguí MM et al., J Clin Epidemiol 2015;68(6):662-73 (cuestionario CVS-Q) y «más de la mitad de la muestra cumplía criterios»: la prevalencia en su muestra no está comprobada.
-- Talens-Estarelles C et al., Cont Lens Anterior Eye 2023;46(2):101744 (regla 20-20-20; beneficio que no se mantuvo al retirar los recordatorios): autores, número de artículo y conclusión exacta de memoria. Es la cita menos segura de esta ficha.
 - Foreman J et al., Lancet Digit Health 2021;3(12):e806-18 (pantallas y miopía): de memoria.
 - Real Decreto 488/1997 y Guía técnica del INSST: existencia segura; no comprobé la edición vigente de la guía.
 - Recomendaciones ergonómicas (50-70 cm, mirada 15-20° hacia abajo): práctica habitual, no extraídas de un documento concreto.
@@ -34,7 +42,6 @@ GENERAL (las cuatro fichas)
 - Versión inglesa: cribado visual a los 4-5 años dirigido por ortoptistas (UK NSC) y revisión gratuita del NHS para menores de 16: conocimiento general; la cita del UK NSC va sin URL.
 
 25 TERAPIA VISUAL: QUÉ DICE LA EVIDENCIA / VISION THERAPY: WHAT THE EVIDENCE SAYS
-- CITT 2008: «en torno a tres de cada cuatro» curados o mejorados con terapia en consulta frente a «un tercio o algo más» en los demás grupos: cifras aproximadas de memoria (creo recordar 73 % frente a 33-43 %).
 - Esquema del CITT (12 semanas, sesión semanal de 60 minutos, 15 minutos en casa 5 días/semana): de memoria.
 - CITT 2009, Optom Vis Sci 2009;86(9):1096-103 (mantenimiento a un año): referencia de memoria.
 - Cochrane Scheiman M et al. 2020;12:CD006768 (metanálisis en red; prismas de base interna no mejores que placebo en niños): de memoria. La conclusión sobre los prismas procede sobre todo de un ensayo de 2005 (Br J Ophthalmol) que no cito.
@@ -42,7 +49,6 @@ GENERAL (las cuatro fichas)
 - Holmes JM et al., JAMA Ophthalmol 2016;134(12):1391-400 (iPad frente a oclusión): de memoria.
 - Xiao S et al., Ophthalmology 2022;129(1):77-85 y autorización FDA del dispositivo en 2021: de memoria; no comprobé su disponibilidad en Europa (no se afirma).
 - Pollock A et al., Cochrane 2019;5:CD008388 (hemianopsia tras ictus): de memoria; conclusión resumida de forma prudente.
-- Scheiman M, Wick B, Clinical Management of Binocular Vision, 5.ª ed., Wolters Kluwer 2019: año de la 5.ª edición no comprobado (podría figurar como 2020).
 - «La terapia visual optométrica no está en la cartera de servicios del SNS»: conocimiento general, no comprobado en el texto de la cartera común.
 - Versión inglesa: papel de los ortoptistas del NHS: conocimiento general.
 
@@ -58,4 +64,3 @@ GENERAL (las cuatro fichas)
 - Versión inglesa: Certificate of Vision Impairment (CVI), Eye Clinic Liaison Officers, rehabilitation officers, obligación de informar a la DVLA: conocimiento general, no comprobado.
 - No se dan cifras de afiliados a la ONCE ni de personas con baja visión en España o el Reino Unido por no poder verificarlas.
 
-NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado ni corregido.

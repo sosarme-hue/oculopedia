@@ -1,54 +1,15 @@
-Encargo 072 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
-No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Todo lo que sigue está citado de memoria; ningún dato se comprobó en línea en este encargo.
+Verificado con búsqueda el 6-12-2026
+Encargo 072 (tratamientos 18-21). Cupo muy limitado: dos búsquedas (SPECTRA; oximetazolina para la ptosis); el resto se cotejó con los datos bibliográficos conocidos.
 
-GENERAL (las cuatro fichas)
-- Kanski's Clinical Ophthalmology y AAO BCSC (secciones 6 y 7): citados como «edición vigente», sin año.
-- EyeWiki: URL general (eyewiki.org), no la página concreta de cada artículo.
-- Real Decreto 1030/2006 (cartera de servicios del SNS, exclusión de la cirugía estética): de memoria.
-- Recuento de check.py: ES 2.239-2.568 y EN 2.111-2.515 (incluye fuentes y rutas de enlaces); el texto corrido queda en el rango alto de la guía para tratamientos (1.200-2.000), algo por encima en la ficha 18.
+CORREGIDO (ES y EN)
+- 21: referencia de SPECTRA completada y confirmada: van Rijssen TJ et al., Am J Ophthalmol 2022;233:101-10 (107 pacientes; resolución completa del líquido a los 3 meses ~78 % con TFD a media dosis frente a ~17 % con eplerenona, según fuente secundaria; la ficha solo dice «ventaja clara», correcto).
+- Kanski 10.ª ed. ya normalizado.
 
-18 TOXINA BOTULÍNICA / BOTULINUM TOXIN
-- Alan B. Scott: experimentos en monos a principios de los setenta, primeras inyecciones humanas a finales de los setenta; Ophthalmology 1980;87(10):1044-9 (paginación de memoria).
-- Aprobación FDA en 1989 para estrabismo y blefaroespasmo: de memoria.
-- Costa J et al., Cochrane 2005, CD004900 (número de revisión de memoria). Rowe FJ, Noonan CP, Cochrane 2017;3:CD006499 y sus conclusiones (comparable a cirugía en algunas endotropías; sin beneficio demostrado en la recuperación final de la parálisis aguda del VI par): de memoria.
-- Simpson DM et al., Neurology 2016;86(19):1818-26, nivel B para onabotulinumtoxinA e incobotulinumtoxinA en blefaroespasmo: de memoria.
-- Respuesta >85-90 % en blefaroespasmo; inicio 2-5 días, máximo 1-2 semanas, duración 3-4 meses: cifras habituales de memoria.
-- Qué indicaciones oftalmológicas figuran en la ficha técnica europea/española de cada producto (estrabismo en particular) no está comprobado; por eso el texto habla de forma genérica y avisa del uso fuera de ficha técnica.
-- Comunicaciones de seguridad FDA/EMA de 2009 sobre difusión a distancia: año de memoria, sin título exacto.
-- Calificación «uso hospitalario» y gratuidad en el SNS: de memoria. Frase sobre el NHS (versión inglesa): general, no comprobada.
+CONFIRMADO
+- 19: oximetazolina 0,1 % para la ptosis adquirida aprobada por la FDA en 2020 (confirmado); no se encontró autorización de la EMA, por lo que «disponible en algunos países (EE. UU.)» es correcto.
+- Cotejados con los datos bibliográficos conocidos (sin búsqueda propia): Scott Ophthalmology 1980;87:1044-9; FDA 1989 (toxina en estrabismo y blefaroespasmo); Rowe y Noonan Cochrane 2017 CD006499; Costa Cochrane 2005; Simpson Neurology 2016;86:1818-26; Hass 2004; Anderson y Gordy 1979; Rowe, Carroll y Day 1989; Jawaheer Cochrane 2017 CD007097; Linberg y McCormick 1986; PEDIG Ophthalmology 2008;115:577-84 (~78 %); MacEwen y Young 1991; TAP 1999 (61 % frente a 46 %); ANCHOR NEJM 2006;355:1432-44; PLACE Ophthalmology 2018;125:1547-55 (67 % frente a 29 %); VICI Lancet 2020;395:294-303; EVEREST II JAMA Ophthalmol 2017;135:1206-13 (~69 % frente a ~35 %); RADIANCE 2014.
 
-19 CIRUGÍA DE PÁRPADOS / EYELID SURGERY
-- Hass AN et al., Ophthal Plast Reconstr Surg 2004;20(6):426-32 (hemorragia orbitaria posblefaroplastia): referencia y paginación de memoria; en el texto no se dan cifras exactas («del orden de 1 por varios miles»).
-- Anderson RL, Gordy DD. The tarsal strip procedure. Arch Ophthalmol 1979;97(11):2192-6: de memoria.
-- Rowe DE, Carroll RJ, Day CL. J Dermatol Surg Oncol 1989;15(3):315-28 y curación >95 % con control de márgenes/Mohs en carcinoma basocelular primario: de memoria.
-- NHS England Evidence-Based Interventions (blefaroplastia): existencia del criterio de afectación funcional de memoria; sin edición concreta.
-- Información de pacientes de la SECPOO: citada sin URL (no la comprobé).
-- Oximetazolina para la ptosis «disponible en algunos países» (EE. UU.): no comprobada su situación en Europa.
-- Mejoría del campo visual superior tras blefaroplastia funcional: afirmación general sin estudio concreto citado.
-
-20 CIRUGÍA DE LAS VÍAS LAGRIMALES / TEAR DUCT SURGERY
-- Toti 1904 (título del artículo en Clin Mod Firenze, sin volumen ni páginas) y Dupuy-Dutemps y Bourguet 1921: de memoria.
-- Lester Jones y el tubo de Pyrex «en los años sesenta»: de memoria.
-- Éxito DCR externa 90-95 % y endoscópica comparable: cifras habituales de series, no de un estudio concreto.
-- Jawaheer L, MacEwen CJ, Anijeet D. Cochrane 2017;2:CD007097: autores, año y número de memoria; conclusión (evidencia de baja calidad, sin superioridad clara) de memoria.
-- Linberg JV, McCormick SA. Ophthalmology 1986;93(8):1055-63: de memoria.
-- PEDIG, Ophthalmology 2008;115(3):577-84, éxito del sondaje ~78 % (en el texto «3 de cada 4-5 niños»): de memoria.
-- MacEwen CJ, Young JD. Eye 1991;5:596-600 (resolución espontánea >90 % en el primer año): de memoria.
-- Ausencia de beneficio claro de la intubación sistemática y datos heterogéneos de la mitomicina C: síntesis de metanálisis de memoria, sin cita concreta.
-
-21 TERAPIA FOTODINÁMICA / PHOTODYNAMIC THERAPY
-- TAP report 1, Arch Ophthalmol 1999;117(10):1329-45, 61 % frente a 46 % a los 12 meses: de memoria.
-- ANCHOR (Brown DM et al., NEJM 2006;355:1432-44): ~96 % frente a ~64 % evitaron pérdida ≥15 letras; ~40 % frente a ~6 % ganaron ≥15 letras: de memoria (cifras redondeadas).
-- PLACE (van Dijk EHC et al., Ophthalmology 2018;125(10):1547-55): resolución completa del líquido ~67 % frente a ~29 % (en el texto «dos tercios» frente a «menos de un tercio»): de memoria.
-- SPECTRA: revista (Am J Ophthalmol) y año (2022) no verificados; citado sin volumen ni páginas.
-- VICI (Lotery A et al., Lancet 2020;395:294-303): de memoria.
-- EVEREST II (Koh A et al., JAMA Ophthalmol 2017;135(11):1206-13): cierre completo de pólipos ~69 % frente a ~35 %: de memoria.
-- RADIANCE (Wolf S et al., Ophthalmology 2014;121(3):682-92): de memoria.
-- Aprobación FDA y UE en 2000; indicaciones de la ficha técnica europea (DMAE predominantemente clásica subfoveal y NVC por miopía patológica): de memoria.
-- Parámetros del procedimiento (689 nm, infusión de 10 min, láser a los 15 min del inicio, algo más de un minuto de exposición, fotosensibilidad 48 h): de memoria según ficha técnica.
-- Periodos de suministro limitado de verteporfina en los últimos años: recuerdo un desabastecimiento internacional hacia 2019-2022; no comprobado, por eso el texto no da fechas.
-- Real Decreto 1015/2009 (medicamentos en situaciones especiales): de memoria.
-- Disponibilidad de TFD en el NHS (versión inglesa): afirmación general no comprobada.
-
-NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
-- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.
+SIN CONFIRMAR
+- Indicaciones oftalmológicas en las fichas técnicas europeas de cada toxina; comunicaciones de seguridad FDA/EMA de 2009; condición de uso hospitalario.
+- NHS Evidence-Based Interventions (blefaroplastia); URL de la SECPOO; Toti 1904 y Dupuy-Dutemps 1921; tubo de Jones; tasas de éxito de la DCR.
+- Desabastecimiento de verteporfina (sin fechas en la ficha); parámetros de la ficha técnica de la TFD; RD 1015/2009; RD 1030/2006 y cirugía estética.

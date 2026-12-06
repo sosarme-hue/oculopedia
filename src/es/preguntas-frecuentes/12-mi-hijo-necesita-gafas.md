@@ -86,6 +86,6 @@ Que el niño vea bien también tiene beneficios escolares: en un ensayo en zonas
 6. Chung K, Mohidin N, O'Leary DJ. Undercorrection of myopia enhances rather than inhibits myopia progression. *Vision Res*. 2002;42(22):2555-9.
 7. He M, Xiang F, Zeng Y, et al. Effect of time spent outdoors at school on the development of myopia among children in China: a randomized clinical trial. *JAMA*. 2015;314(11):1142-8.
 8. American Academy of Ophthalmology. Pediatric Eye Evaluations y Amblyopia Preferred Practice Pattern (ediciones vigentes). [aao.org](https://www.aao.org/education/preferred-practice-patterns).
-9. International Myopia Institute. White papers (2019, 2021, 2023 y 2025). *Invest Ophthalmol Vis Sci*. [myopiainstitute.org](https://myopiainstitute.org/).
+9. International Myopia Institute. White papers (2019, 2021, 2023 y 2025). *Invest Ophthalmol Vis Sci*; resumen de 2025: Tahhan N, et al. IMI 2025 Digest. *Invest Ophthalmol Vis Sci*. 2025;66(12):27. [myopiainstitute.org](https://myopiainstitute.org/).
 
 *Fuentes revisadas en diciembre de 2026.*

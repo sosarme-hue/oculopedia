@@ -172,7 +172,7 @@ The outlook depends mainly on the **cause** and the **time to treatment**. Acute
 1. Leibowitz HM. The red eye. *N Engl J Med*. 2000;343:345-51.
 2. National Institute for Health and Care Excellence. [Clinical Knowledge Summaries: Red eye](https://cks.nice.org.uk/topics/red-eye/). Current revision.
 3. Gedde SJ, Chen PP, Muir KW, et al. Primary Angle-Closure Disease Preferred Practice Pattern. *Ophthalmology*. 2021;128:P30-P70.
-4. European Glaucoma Society. *Terminology and Guidelines for Glaucoma*. 5th ed. 2020.
+4. European Glaucoma Society. *Terminology and Guidelines for Glaucoma*. 6th ed. *Br J Ophthalmol*. 2025;109(Suppl 1).
 5. Lin A, et al. Bacterial Keratitis Preferred Practice Pattern. *Ophthalmology*. 2024;131:P87-P133.
 6. Stapleton F, et al. The incidence of contact lens-related microbial keratitis in Australia. *Ophthalmology*. 2008;115:1655-62.
 7. Srinivasan M, et al. Corticosteroids for bacterial keratitis: the Steroids for Corneal Ulcers Trial (SCUT). *Arch Ophthalmol*. 2012;130:143-50.

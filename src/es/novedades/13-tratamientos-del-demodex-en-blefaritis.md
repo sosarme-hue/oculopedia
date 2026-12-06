@@ -45,7 +45,7 @@ El lotilaner pertenece a la familia de las **isoxazolinas**, antiparasitarios qu
 | **Saturn-1** | Yeu y colaboradores, *Cornea*, 2023 | 421 | **44 %** frente a 7 % con placebo | 68 % frente a 18 % |
 | **Saturn-2** | Gaddie y colaboradores, *Ophthalmology*, 2023 | 412 | **56 %** frente a 13 % con placebo | 52 % frente a 15 % |
 
-En ambos ensayos también mejoró el enrojecimiento del borde palpebral. La «curación completa» (sin collaretes y con enrojecimiento mínimo) fue mucho menos frecuente, en torno al 15-20 % con lotilaner. El efecto adverso más frecuente fue **escozor o molestia al instilarlo**, en alrededor de uno de cada diez pacientes, en general leve.
+En ambos ensayos también mejoró el enrojecimiento del borde palpebral. La «curación completa» (sin collaretes y con enrojecimiento mínimo) fue mucho menos frecuente, en torno al 14-20 % con lotilaner. El efecto adverso más frecuente fue **escozor o molestia al instilarlo**, en alrededor de uno de cada diez pacientes, en general leve.
 
 ### Aceite de árbol de té y terpinen-4-ol
 

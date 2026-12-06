@@ -32,7 +32,7 @@ Su trayecto largo y fino, en contacto con el borde de la tienda del cerebelo, ex
 
 ## Cuánto afecta
 
-- **Incidencia**: en el condado de Olmsted (Minnesota), el estudio poblacional de **Dosunmu y colaboradores** (*American Journal of Ophthalmology*, 2018) estimó una incidencia anual de unos **5,7 casos por 100.000 habitantes**. Las causas más habituales fueron la **congénita descompensada**, la **asociada a factores de riesgo vascular** y la **traumática**.
+- **Incidencia**: en el condado de Olmsted (Minnesota), el estudio poblacional de **Dosunmu y colaboradores** (*American Journal of Ophthalmology*, 2018) estimó una incidencia anual de unos **5,7 casos por 100.000 habitantes**. Las causas más habituales fueron la **congénita descompensada** (49 %), la **hipertensión arterial** (18 %) y el **traumatismo** (18 %); en ningún caso la parálisis aislada fue el primer signo de un tumor intracraneal.
 - **Series hospitalarias**: en la gran serie de la Clínica Mayo (Richards y colaboradores, 1992), el **traumatismo** fue la causa identificada con más frecuencia, y en una proporción importante no se encontró la causa.
 - **Congénita**: es probablemente la causa más frecuente de estrabismo vertical en niños y adultos; muchas se diagnostican en la edad adulta, cuando el sistema que mantenía el ojo alineado (las **reservas fusionales verticales**) «se agota».
 - **España y Europa**: no hay datos poblacionales publicados de incidencia; se extrapolan los datos anteriores.

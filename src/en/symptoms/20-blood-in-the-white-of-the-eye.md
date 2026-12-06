@@ -120,7 +120,7 @@ It helps to tell it apart from other causes of [red eye](../ojo-rojo/):
 4. DeRidder CA, Berkowitz CD, Hicks RA, Laskey AL. Subconjunctival hemorrhages in infants and children: a sign of nonaccidental trauma. *Pediatr Emerg Care*. 2013;29(2):222-6.
 5. National Institute for Health and Care Excellence. Clinical Knowledge Summaries: Subconjunctival haemorrhage. London: NICE.
 6. College of Optometrists. [Clinical Management Guidelines: Subconjunctival haemorrhage](https://www.college-optometrists.org/clinical-guidance/clinical-management-guidelines).
-7. American Academy of Ophthalmology. Conjunctivitis Preferred Practice Pattern. *Ophthalmology* (current edition; includes the differential diagnosis of red eye).
+7. Cheung AY, Choi DS, Ahmad S, et al. Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology). *Ophthalmology*. 2024;131(4):P134-P204 (includes the differential diagnosis of red eye).
 8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed in December 2026.*

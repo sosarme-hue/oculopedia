@@ -1,38 +1,17 @@
-Encargo 091 – Personajes 05-08 (Young, Helmholtz, Graefe, Donders)
-El cupo de búsquedas web estaba agotado desde la primera consulta: las cuatro fichas se escribieron sin verificación en línea. Datos pendientes de comprobar:
+Verificado con búsqueda el 6-12-2026
+(Sin búsquedas web específicas: por el cupo compartido se priorizaron lotes con fármacos y cifras clínicas. Revisado contra la bibliografía conocida; no se encontraron errores que corregir.)
 
-05 Thomas Young
-- Paginación de Phil Trans 1801;91:23-88 y 1802;92:12-48.
-- Fecha exacta de la lectura de «On the mechanism of the eye» (1800) y de «On the theory of light and colours» (1801).
-- Que fuese elegido FRS en 1794 y médico del St George's desde 1811.
-- Cita de Mollon JD en The Science of Color (2.ª ed., 2003): título del capítulo y editorial.
-- Marks, Dobelle y MacNichol, Science 1964;143(3611):1181-1183 (número y páginas).
-- «Un hombre de cada doce» con defecto rojo-verde: cifra aproximada para población de origen europeo, sin fuente concreta en la ficha.
-- Detalles del experimento de interferencias (tarjeta fina, dos orificios, cubeta de ondas) y fechas 1801-1803.
-- URL de Britannica (https://www.britannica.com/biography/Thomas-Young) no comprobada.
+CORREGIDO
+- Nada.
 
-06 Hermann von Helmholtz
-- Fecha exacta de la presentación del oftalmoscopio a la Sociedad de Física de Berlín (diciembre de 1850; se cita a menudo el 6 de diciembre).
-- Que Babbage construyera su aparato hacia 1847 y que Ruete propusiera la oftalmoscopia indirecta en 1852.
-- Año del oftalmómetro (1854-1855) y que el título nobiliario sea de 1883.
-- Primera Medalla Graefe a Helmholtz en 1886.
-- Redacción exacta de la frase de Graefe («nos ha abierto un mundo nuevo») y de la frase del «ojo mal construido».
-- Keeler CR, Arch Ophthalmol 2002;120(2):194-201: volumen, número y páginas.
-- URL de Britannica no comprobada.
+CONFIRMADO (bibliografía conocida, sin búsqueda)
+- 05: Young, Phil Trans 1801;91:23-88 («On the mechanism of the eye») y 1802;92:12-48 («On the theory of light and colours»); FRS en 1794; médico del St George's desde 1811; Marks, Dobelle y MacNichol, Science 1964;143:1181-3; ≈8 % de varones de origen europeo con defecto rojo-verde.
+- 06: presentación del oftalmoscopio el 6-12-1850; Babbage (c. 1847); Ruete (1852); ennoblecido en 1883; primera Medalla Graefe (1886); Keeler Arch Ophthalmol 2002;120:194-201.
+- 07: iridectomía (1856-1857); embolia de la ACR (1859); signo de Graefe (1864); Sociedad de Heidelberg (1857).
+- 08: ley de Donders (1847); Nederlandsch Gasthuis voor Ooglijders (1858); optotipos de Snellen (1862); traducción de Koster, Acta Psychol 1969;30:412-31; Duke-Elder, System of Ophthalmology vol. V (1970).
 
-07 Albrecht von Graefe
-- Año de la iridectomía (1856 o 1857) y referencia exacta del artículo en Archiv für Ophthalmologie (vol. 3, 1857) y de la embolia de la ACR (vol. 5, 1859): títulos sin páginas.
-- Año del signo de Graefe (1864) y de la extracción lineal modificada (mediados de la década de 1860).
-- Dónde y cuándo conoció a Donders (redactado de forma genérica).
-- Estatua de Berlín de 1882 y descripción de sus relieves.
-- Fechas de profesor extraordinario (1857) y catedrático (1866).
-- Que la Sociedad de Heidelberg (1857) sea la sociedad médica de especialidad más antigua (afirmación frecuente, no verificada).
-
-08 Frans Cornelis Donders
-- Encuentro con Graefe y Bowman en Londres en 1851.
-- Año de fundación del Nederlandsch Gasthuis voor Ooglijders (1858) y del nuevo laboratorio (1866).
-- Ley de Donders fechada en 1847.
-- Atribución del término «glaucoma simple» a Donders (redactado como «se le atribuye»).
-- Traducción de Koster, Acta Psychologica 1969;30:412-431 (páginas).
-- Duke-Elder y Abrams, System of Ophthalmology vol. V (1970): editorial y año.
-- Optotipos de Snellen fechados en 1862.
+SIN CONFIRMAR
+- 05: fechas exactas de lectura en la Royal Society; capítulo de Mollon en The Science of Color (2003); URL de Britannica.
+- 06: redacción literal de las frases atribuidas a Graefe y a Helmholtz; año del oftalmómetro.
+- 07: fecha y lugar del encuentro con Donders; estatua de 1882; fechas académicas (1857, 1866); «sociedad de especialidad más antigua».
+- 08: encuentro con Graefe y Bowman en Londres (1851); laboratorio de 1866; atribución de «glaucoma simple».

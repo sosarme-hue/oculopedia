@@ -147,7 +147,7 @@ A normal screening result **does not exclude** moderate hyperopia or a convergen
 7. Scheiman M, Mitchell GL, Cotter SA, et al.; CITT-ART Investigator Group. Effect of vision therapy on reading performance in children with convergence insufficiency (CITT-ART). *JAMA Ophthalmol*. 2019 (randomised trial).
 8. Griffiths PG, Taylor RH, Henderson LM, Barrett BT. The effect of coloured overlays and lenses on reading: a systematic review of the literature. *Ophthalmic Physiol Opt*. 2016;36(5):519-44.
 9. PrevInfad (AEPap). Screening for visual disorders in childhood. Current recommendations.
-10. American Academy of Ophthalmology. [Pediatric Eye Evaluations Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). Current edition.
+10. American Academy of Ophthalmology. [Pediatric Eye Evaluations Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern) (2022). *Ophthalmology*. 2023;130(3):P222-P270.
 11. UK National Screening Committee. Recommendation on vision screening in children aged 4 to 5 years. Current recommendation.
 
 *Sources reviewed in December 2026.*

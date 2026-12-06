@@ -1,5 +1,14 @@
-Encargo 045 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
-No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado (primer intento rechazado). Todo lo que sigue está citado de memoria o tomado de fichas ya escritas del proyecto (que a su vez lo marcaron en sus dudas).
+Verificado con búsqueda el 6-12-2026
+(Lote 045: síntomas 13-16. Cupo de búsquedas compartido y escaso: una búsqueda útil.)
+
+CORREGIDO
+- 13: el PPP de ojo seco citado (Akpek EK et al., Ophthalmology 2019;126(1):P286-P334) estaba superado; sustituido por la edición vigente: Amescua G, Ahmad S, Cheung AY, et al. Dry Eye Syndrome Preferred Practice Pattern. Ophthalmology 2024;131(4):P1-P49 (aprobado en septiembre de 2023; PMID 38349301), en ES y EN.
+- AVISO para otros lotes: las fichas enfermedades/25 (Sjögren, ES y EN) siguen citando el PPP de 2019; no se tocaron por no ser de este lote.
+
+CONFIRMADO
+- 15: EGS 6.ª ed. (Br J Ophthalmol 2025;109 Suppl 1), comprobada en el lote 040.
+
+SIN CONFIRMAR (no buscado por cupo)
 
 GENERAL (las cuatro fichas)
 - Kanski's Clinical Ophthalmology, 10.ª ed. (Salmon, Elsevier 2024): confirmada en dudas de encargos anteriores.
@@ -9,7 +18,6 @@ GENERAL (las cuatro fichas)
 13 TIC O TEMBLOR DEL PÁRPADO / EYELID TWITCHING
 - Defazio y Livrea 2002 (16-133 por millón) y Auger y Whisnant 1990 (14,5/100.000 mujeres; 7,4/100.000 hombres): tomados de la ficha 122 (blefaroespasmo); no comprobados por mí.
 - Cochrane Duarte 2020 (CD004900.pub3) y Simpson 2016 (Neurology): referencias de la ficha 122; conclusión resumida de memoria.
-- Akpek EK et al., Dry Eye Syndrome PPP, Ophthalmology 2019;126(1):P286-P334: de memoria (volumen y páginas sin verificar). Podría haber una edición posterior (2023-2024) que no pude comprobar.
 - «Signo de Babinski de la cara» (other Babinski sign) en espasmo hemifacial; pérdida de audición como riesgo de la descompresión microvascular; ausencia de ensayos con magnesio: conocimiento general sin fuente concreta.
 - No se da ninguna cifra de prevalencia de la mioquimia (no hay estudio poblacional que conozca con seguridad).
 
@@ -35,4 +43,3 @@ GENERAL (las cuatro fichas)
 - Retiré el plazo concreto de «dos semanas» para los circuitos rápidos de DMAE húmeda porque no pude comprobar lo que dicen NICE NG82 ni los protocolos españoles; queda como «en pocos días» / «circuitos de derivación rápida».
 - Síndrome de Alicia en el País de las Maravillas, macropsia en membranas y micropsia en CSC: conocimiento general (Kanski).
 
-NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado ni corregido.

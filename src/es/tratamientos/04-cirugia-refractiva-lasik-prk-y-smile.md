@@ -153,7 +153,7 @@ La cirugía refractiva por motivos estéticos o de comodidad **no está financia
 5. Randleman JB, Woodward M, Lynn MJ, Stulting RD. Risk assessment for ectasia after corneal refractive surgery. *Ophthalmology*. 2008;115:37-50.
 6. Sekundo W, Kunert KS, Blum M. Small incision corneal refractive surgery using the small incision lenticule extraction (SMILE) procedure for the correction of myopia and myopic astigmatism: results of a 6 month prospective study. *Br J Ophthalmol*. 2011;95:335-9.
 7. National Institute for Health and Care Excellence. [Photorefractive (laser) surgery for the correction of refractive errors (IPG164)](https://www.nice.org.uk/guidance/ipg164). 2006.
-8. Royal College of Ophthalmologists. [Professional standards for refractive surgery](https://www.rcophth.ac.uk/). Edición vigente.
+8. Royal College of Ophthalmologists. [Professional standards for refractive surgery](https://www.rcophth.ac.uk/resources-listing/professional-standards-for-refractive-surgery/). Londres: RCOphth; 2024.
 9. Pallikaris IG, Papatzanaki ME, Stathi EZ, Frenschock O, Georgiadis A. Laser in situ keratomileusis. *Lasers Surg Med*. 1990;10:463-8.
 10. American Academy of Ophthalmology. EyeWiki: [LASIK](https://eyewiki.org/Main_Page).
 11. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.

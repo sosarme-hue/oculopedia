@@ -49,7 +49,7 @@ Es una guía general para personas **sin síntomas ni enfermedades oculares cono
 | **Lactante (hasta 12 meses)** | Fijación y seguimiento, alineación, reflejo rojo | Revisiones del programa de salud infantil |
 | **De 3 a 5 años** | Agudeza visual con optotipos, estrabismo, visión en relieve | Al menos una vez, mejor en dos ocasiones (pediatría; óptico-optometrista u oftalmólogo si hay dudas). Ver [cribado visual infantil](../cribado-visual-infantil/) |
 | **Edad escolar y adolescencia** | Agudeza de lejos y de cerca, graduación, visión binocular; vigilancia de la miopía | Cada 1-2 años o si aparecen síntomas (dificultad para ver la pizarra, dolor de cabeza con la lectura) |
-| **De 18 a 39 años** | Graduación y salud ocular general | Cada pocos años si no hay síntomas (la AAO habla de cada 5-10 años de 20 a 29 y de 2-4 años de 30 a 39); antes si hay miopía alta, lentillas o enfermedades generales |
+| **De 18 a 39 años** | Graduación y salud ocular general | Cada pocos años si no hay síntomas (la AAO aconseja cada 5-10 años antes de los 40 en adultos sin factores de riesgo); antes si hay miopía alta, lentillas o enfermedades generales |
 | **40 años** | Exploración completa de referencia: presbicia, presión intraocular, papila y fondo de ojo | Una vez como punto de partida |
 | **De 40 a 54 años** | Graduación, glaucoma, fondo de ojo | Cada 2-4 años |
 | **De 55 a 64 años** | Además, catarata y mácula | Cada 1-3 años |

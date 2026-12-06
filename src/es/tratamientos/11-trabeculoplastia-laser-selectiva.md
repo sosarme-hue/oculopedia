@@ -29,7 +29,7 @@ No se conoce del todo. Se cree que el láser **activa a los macrófagos** y libe
 
 | Situación | Papel de la SLT |
 |---|---|
-| **Glaucoma primario de ángulo abierto** recién diagnosticado | **Primera opción** (NICE 2022, EGS 2025), o alternativa a los colirios según preferencias |
+| **Glaucoma primario de ángulo abierto** recién diagnosticado | **Primera opción** (NICE 2022; EGS, 6.ª ed.), o alternativa a los colirios según preferencias |
 | **Hipertensión ocular** con riesgo suficiente para tratar | Primera opción; NICE la recomienda cuando la presión es ≥ 24 mmHg y hay riesgo de pérdida visual |
 | Glaucoma ya tratado con colirios con control insuficiente | **Tratamiento añadido** para evitar más colirios o retrasar la cirugía |
 | **Intolerancia o alergia** a los colirios, mala adherencia, dificultad para ponerse gotas | Muy útil para reducir o retirar medicación |
@@ -55,7 +55,7 @@ La mayoría lo describe como **molesto pero no doloroso**: presión de la lente,
 
 ### Una variante nueva: la SLT directa
 
-La **SLT directa (DSLT)** aplica los impactos **a través de la esclera**, sin lente de contacto, con un equipo automatizado que dirige el láser al limbo. En el ensayo multicéntrico **GLAUrious** logró una reducción de presión **no inferior** a la SLT convencional a los 6 meses; la FDA la autorizó a finales de 2023. Puede facilitar el acceso, pero aún hay menos experiencia a largo plazo.
+La **SLT directa (DSLT)** aplica los impactos **a través de la esclera**, sin lente de contacto, con un equipo automatizado que dirige el láser al limbo. En el ensayo multicéntrico **GLAUrious** (192 participantes) fue bien tolerada y redujo la presión de forma mantenida a 12 meses, aunque a los 6 meses **no alcanzó la no inferioridad estadística** frente a la SLT convencional. Puede facilitar el acceso, pero aún hay menos experiencia a largo plazo.
 
 ## Eficacia: qué dicen los estudios
 
@@ -115,7 +115,7 @@ Las contraindicaciones son las situaciones citadas arriba (ángulo cerrado, infl
 
 ## Situación en España y en el Reino Unido
 
-En España la SLT se ofrece en servicios de oftalmología públicos y en centros privados; su disponibilidad y el lugar que ocupa (primera línea o tratamiento añadido) varían entre hospitales. La **European Glaucoma Society**, en la 6.ª edición de su guía (2025), la considera una opción de primera línea equivalente a los fármacos (ver [guía de la EGS](../../guias/european-glaucoma-society-guia-de-glaucoma/)). En el **Reino Unido**, la guía **NICE NG81** (actualizada en 2022) recomienda **ofrecer SLT como primer tratamiento** a las personas con glaucoma de ángulo abierto recién diagnosticado y a las que tienen hipertensión ocular con riesgo.
+En España la SLT se ofrece en servicios de oftalmología públicos y en centros privados; su disponibilidad y el lugar que ocupa (primera línea o tratamiento añadido) varían entre hospitales. La **European Glaucoma Society**, en la 6.ª edición de su guía, la considera una opción de primera línea equivalente a los fármacos (ver [guía de la EGS](../../guias/european-glaucoma-society-guia-de-glaucoma/)). En el **Reino Unido**, la guía **NICE NG81** (actualizada en 2022) recomienda **ofrecer SLT como primer tratamiento** a las personas con glaucoma de ángulo abierto recién diagnosticado y a las que tienen hipertensión ocular con riesgo.
 
 ## Preguntas para la consulta
 
@@ -132,9 +132,9 @@ En España la SLT se ofrece en servicios de oftalmología públicos y en centros
 3. Gazzard G, Konstantakopoulou E, Garway-Heath D, et al. Laser in Glaucoma and Ocular Hypertension (LiGHT) trial: six-year results of primary selective laser trabeculoplasty versus eye drops for the treatment of glaucoma and ocular hypertension. *Ophthalmology*. 2023;130(2):139-151.
 4. The Glaucoma Laser Trial Research Group. The Glaucoma Laser Trial (GLT) and Glaucoma Laser Trial Follow-up Study: 7. Results. *Am J Ophthalmol*. 1995;120(6):718-731.
 5. Rolim-de-Moura CR, Paranhos A Jr, Loutfi M, Burton D, Wormald R, Evans JR. Laser trabeculoplasty for open-angle glaucoma and ocular hypertension. *Cochrane Database Syst Rev*. 2022;(8):CD003919.
-6. Congdon N, et al. Direct selective laser trabeculoplasty in open angle glaucoma: the GLAUrious randomized controlled trial. *Ophthalmology*. 2024.
+6. Gazzard G, Congdon N, et al. Ensayo aleatorizado GLAUrious: trabeculoplastia láser selectiva directa frente a SLT convencional. *Ophthalmology*. 2025 (protocolo: *Br J Ophthalmol*. 2023;107(1):62).
 7. NICE. [Glaucoma: diagnosis and management (NG81)](https://www.nice.org.uk/guidance/ng81). 2017, actualizada en 2022.
-8. European Glaucoma Society. [Terminology and Guidelines for Glaucoma, 6.ª ed.](https://www.eugs.org/eng/guidelines.asp) 2025.
+8. European Glaucoma Society. [Terminology and Guidelines for Glaucoma, 6.ª ed.](https://www.eugs.org/guidelines).
 9. American Academy of Ophthalmology. [Primary Open-Angle Glaucoma Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). Edición vigente.
 10. American Academy of Ophthalmology. [EyeWiki: Selective Laser Trabeculoplasty](https://eyewiki.org/Selective_Laser_Trabeculoplasty).
 11. Wise JB, Witter SL. Argon laser therapy for open-angle glaucoma: a pilot study. *Arch Ophthalmol*. 1979;97(2):319-322.

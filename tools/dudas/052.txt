@@ -1,9 +1,18 @@
-Encargo 052 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
-No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Todo lo que sigue está citado de memoria; nada de esta lista se ha comprobado en la fuente original.
+Verificado con búsqueda el 6-12-2026
+(Lote 052: optometría 19-22. Cupo de búsquedas compartido y escaso: dos búsquedas útiles, más lo verificado en lotes 048 y 051.)
+
+CORREGIDO
+- 19 y 21: Pickwell's Binocular Vision Anomalies citado como «edición vigente»; precisado a 6.ª ed. (Evans BJW, Elsevier 2021; algunos catálogos dan 2022), ES y EN.
+- 22: PPP Pediatric Eye Evaluations citado como «edición vigente»; completado: (2022) Ophthalmology 2023;130(3):P222-P270 (verificado en el lote 048), ES y EN.
+- 20: añadidas las cifras exactas del CITT (éxito o mejoría: 73 % terapia en consulta, 35 % placebo, 43 % lápiz en casa, 33 % ordenador en casa), ES y EN.
+
+CONFIRMADO
+- 20: CITT, Arch Ophthalmol 2008;126(10):1336-49: 221 niños de 9-17 años, cuatro brazos, 12 semanas; cifras de la ficha correctas.
+- Scheiman y Wick 5.ª ed., Wolters Kluwer 2019/2020 (lote 051).
+
+SIN CONFIRMAR (no buscado por cupo)
 
 GENERAL (las cuatro fichas)
-- Scheiman M, Wick B. Clinical Management of Binocular Vision: 5.ª ed., Wolters Kluwer, 2019: edición y año de memoria.
-- Evans BJW. Pickwell's Binocular Vision Anomalies: se cita como «edición vigente» porque no sé si la última es la 5.ª (2007) o una 6.ª posterior.
 - Von Noorden y Campos, Binocular Vision and Ocular Motility, 6.ª ed. (Mosby, 2002): de memoria.
 - AAO Esotropia and Exotropia PPP (Sprunger et al., Ophthalmology 2023;130(3):P179-P221): tomada de la ficha 108 del proyecto, no comprobada por mí.
 - Kanski's Clinical Ophthalmology 10.ª ed. (Salmon, 2024): confirmada en dudas de encargos anteriores.
@@ -20,7 +29,6 @@ GENERAL (las cuatro fichas)
 
 20 INSUFICIENCIA DE CONVERGENCIA / CONVERGENCE INSUFFICIENCY
 - Prevalencia 2-8 % en escolares atribuida a la revisión Cochrane 2020 (CD006768.pub3): intervalo de memoria; autores y número de la revisión de memoria.
-- CITT 2008 (Arch Ophthalmol 2008;126(10):1336-1349): 221 niños de 9-17 años, 12 semanas, cuatro brazos; ≈73 % de éxito o mejoría con terapia en consulta frente a ≈1/3 con placebo; terapias domiciliarias no superiores al placebo: cifras de memoria.
 - Pauta de la terapia en consulta (1 hora semanal + ejercicios en casa): de memoria.
 - Mantenimiento de la mejoría al año (seguimiento CITT, 2009): de memoria, citado sin cifra.
 - Criterios CITT (exoforia cerca ≥ 4 Δ mayor que lejos, PPC ≥ 6 cm, fallo de Sheard o ruptura BE ≤ 15 Δ) y umbrales del CISS (≥ 16 niños, ≥ 21 adultos): de memoria.
@@ -48,6 +56,4 @@ GENERAL (las cuatro fichas)
 - Edad mínima de los visores de realidad virtual «en torno a 10-13 años según la marca»: de memoria; las políticas de los fabricantes cambian.
 - Conducción con visión monocular en España (requisitos específicos y período de adaptación, RD 818/2009) y en el Reino Unido (DVLA): de memoria, descrito sin cifras.
 - Cribado preescolar en el Reino Unido hecho por ortoptistas y uso del test de Lang en algunos programas españoles: conocimiento general.
-- AAO Pediatric Eye Evaluations PPP: citado sin año ni autores (edición vigente no comprobada).
 
-NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado ni corregido.

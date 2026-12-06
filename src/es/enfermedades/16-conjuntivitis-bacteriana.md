@@ -165,7 +165,7 @@ La forma aguda tiene **muy buen pronóstico**: se cura en **una o dos semanas** 
 
 ## Fuentes
 
-1. Varu DM, Rhee MK, Akpek EK, et al. Conjunctivitis Preferred Practice Pattern. *Ophthalmology*. 2024;131(4):P134-P204. doi:10.1016/j.ophtha.2023.12.037.
+1. Cheung AY, Choi DS, Ahmad S, et al. Conjunctivitis Preferred Practice Pattern. *Ophthalmology*. 2024;131(4):P134-P204. doi:10.1016/j.ophtha.2023.12.037.
 2. Chen YY, Liu SH, Nurmatov U, van Schayck OCP, Kuo IC. Antibiotics versus placebo for acute bacterial conjunctivitis. *Cochrane Database Syst Rev*. 2023;3:CD001211. doi:10.1002/14651858.CD001211.pub4.
 3. Azari AA, Barney NP. Conjunctivitis: a systematic review of diagnosis and treatment. *JAMA*. 2013;310(16):1721-9.
 4. Everitt HA, Little PS, Smith PWF. A randomised controlled trial of management strategies for acute infective conjunctivitis in general practice. *BMJ*. 2006;333:321.

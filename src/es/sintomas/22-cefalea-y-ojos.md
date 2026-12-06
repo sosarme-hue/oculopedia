@@ -109,7 +109,7 @@ El **óptico-optometrista** detecta y corrige los defectos de graduación y de v
 2. Stovner LJ, Hagen K, Linde M, Steiner TJ. The global prevalence of headache: an update, with analysis of the influences of methodological factors on prevalence estimates. *J Headache Pain*. 2022;23(1):34.
 3. Do TP, Remmers A, Schytz HW, et al. Red and orange flags for secondary headaches in clinical practice: SNNOOP10 list. *Neurology*. 2019;92(3):134-44.
 4. Mackie SL, Dejaco C, Appenzeller S, et al. British Society for Rheumatology guideline on diagnosis and treatment of giant cell arteritis. *Rheumatology (Oxford)*. 2020;59(3):e1-e23.
-5. Hellmich B, Agueda A, Monti S, et al. 2018 Update of the EULAR recommendations for the management of large vessel vasculitis. *Ann Rheum Dis*. 2020;79(1):19-30 (y actualización posterior).
+5. Hellmich B, Agueda A, Monti S, et al. 2018 Update of the EULAR recommendations for the management of large vessel vasculitis. *Ann Rheum Dis*. 2020;79(1):19-30.
 6. Mollan SP, Davies B, Silver NC, et al. Idiopathic intracranial hypertension: consensus guidelines on management. *J Neurol Neurosurg Psychiatry*. 2018;89(10):1088-100.
 7. Singh S, Keller PR, Busija L, et al. Blue-light filtering spectacle lenses for visual performance, sleep, and macular health in adults. *Cochrane Database Syst Rev*. 2023;8:CD013244.
 8. Sociedad Española de Neurología. [Guía oficial de práctica clínica en cefaleas](https://www.sen.es/). Edición vigente.

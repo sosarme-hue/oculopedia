@@ -63,7 +63,7 @@ This is their main use. [Cataract surgery](../../tratamientos/cirugia-de-catarat
 The European **ESCRS PREMED** study is the key reference:
 
 - In **people without diabetes** (*report 1*, Wielders and colleagues, *J Cataract Refract Surg*, 2018), the **combination of a topical NSAID (bromfenac) and a steroid (dexamethasone)** reduced clinical macular oedema compared with steroid alone.
-- In **people with diabetes** (*report 2*, 2018), a **subconjunctival triamcinolone** injection at the end of surgery reduced oedema; the added benefit of the NSAID was less clear in this group.
+- In **people with diabetes** (*report 2*, 2018), everyone received a topical NSAID and steroid; adding a **subconjunctival triamcinolone** injection at the end of surgery reduced oedema, whereas intravitreal bevacizumab had no significant effect.
 
 The **Cochrane review of NSAIDs versus steroids** after uncomplicated cataract surgery (Juthani and colleagues, 2017) found **low-certainty** evidence that NSAIDs may reduce macular oedema slightly more, with no clear difference in anterior chamber inflammation. In practice, many units use a combined regimen for people at risk (diabetes, previous uveitis, epiretinal membrane) and steroid alone for others; the choice depends on local protocols. In the UK, NICE guideline NG77 covers cataract care, including post-operative management.
 

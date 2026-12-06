@@ -63,7 +63,7 @@ Es su uso principal. La [cirugía de catarata](../../tratamientos/cirugia-de-cat
 El estudio europeo **ESCRS PREMED** es la referencia en este punto:
 
 - En **personas sin diabetes** (*informe 1*, Wielders y colaboradores, *J Cataract Refract Surg*, 2018), la **combinación de AINE (bromfenaco) y corticoide (dexametasona)** tópicos redujo el edema macular clínico frente al corticoide solo.
-- En **personas con diabetes** (*informe 2*, 2018), la inyección **subconjuntival de triamcinolona** al final de la operación redujo el edema; el beneficio adicional del AINE fue menos claro en esa población.
+- En **personas con diabetes** (*informe 2*, 2018), todos recibieron AINE y corticoide tópicos; añadir una inyección **subconjuntival de triamcinolona** al final de la operación redujo el edema, mientras que el bevacizumab intravítreo no tuvo un efecto significativo.
 
 La **revisión Cochrane sobre AINE frente a corticoides** tras la cirugía de catarata no complicada (Juthani y colaboradores, 2017) encontró una evidencia de **certeza baja** a favor de que los AINE puedan reducir algo más el edema macular, sin diferencias claras en la inflamación de la cámara anterior. En la práctica, muchos servicios usan una pauta combinada en personas con riesgo (diabetes, uveítis previa, membrana epirretiniana) y solo corticoide en las demás; la elección depende de protocolos locales.
 

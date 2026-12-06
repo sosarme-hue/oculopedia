@@ -141,8 +141,8 @@ El astigmatismo regular suele ser **estable** durante la vida adulta, con un gir
 3. Hoffmann PC, Hütz WW. Analysis of biometry and prevalence data for corneal astigmatism in 23,239 eyes. *J Cataract Refract Surg*. 2010;36(9):1479-85.
 4. Kessel L, Andresen J, Tendal B, Erngaard D, Flesner P, Hjortdal J. Toric intraocular lenses in the correction of astigmatism during cataract surgery: a systematic review and meta-analysis. *Ophthalmology*. 2016;123(2):275-86.
 5. Read SA, Collins MJ, Carney LG. A review of astigmatism and its possible genesis. *Clin Exp Optom*. 2007;90(1):5-19.
-6. American Academy of Ophthalmology. [Refractive Errors Preferred Practice Pattern (2022)](https://www.aao.org/education/preferred-practice-pattern). *Ophthalmology*. 2023.
-7. American Academy of Ophthalmology. [Pediatric Eye Evaluations Preferred Practice Pattern (2022)](https://www.aao.org/education/preferred-practice-pattern). *Ophthalmology*. 2023.
+6. American Academy of Ophthalmology. [Refractive Errors Preferred Practice Pattern (2022)](https://www.aao.org/education/preferred-practice-pattern). *Ophthalmology*. 2023;130(3):P1-P60.
+7. American Academy of Ophthalmology. [Pediatric Eye Evaluations Preferred Practice Pattern (2022)](https://www.aao.org/education/preferred-practice-pattern). *Ophthalmology*. 2023;130(3):P222-P270.
 8. Gomes JAP, Tan D, Rapuano CJ, et al. Global consensus on keratoconus and ectatic diseases. *Cornea*. 2015;34(4):359-69.
 9. College of Optometrists. [Guidance for Professional Practice](https://guidance.college-optometrists.org/).
 10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.

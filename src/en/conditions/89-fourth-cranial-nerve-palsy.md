@@ -32,7 +32,7 @@ Its long, thin course, in contact with the edge of the tentorium, explains why i
 
 ## How common it is
 
-- **Incidence**: in Olmsted County (Minnesota), the population-based study by **Dosunmu and colleagues** (*American Journal of Ophthalmology*, 2018) estimated an annual incidence of about **5.7 cases per 100,000 people**. The commonest causes were **decompensated congenital palsy**, palsy **associated with vascular risk factors**, and **trauma**.
+- **Incidence**: in Olmsted County (Minnesota), the population-based study by **Dosunmu and colleagues** (*American Journal of Ophthalmology*, 2018) estimated an annual incidence of about **5.7 cases per 100,000 people**. The commonest causes were **decompensated congenital palsy** (49%), **hypertension** (18%) and **trauma** (18%); in no case was an isolated palsy the first sign of an intracranial tumour.
 - **Hospital series**: in the large Mayo Clinic series (Richards and colleagues, 1992), **trauma** was the most frequently identified cause, and in a significant proportion no cause was found.
 - **Congenital**: probably the commonest cause of vertical strabismus in children and adults; many are diagnosed in adulthood, when the mechanism that kept the eyes aligned (the **vertical fusional reserves**) "runs out".
 - **Spain, the UK and Europe**: there are no published population-based incidence data; the figures above are used as a reference.

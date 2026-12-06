@@ -167,7 +167,7 @@ Las formas estacional y perenne son **benignas** y **no dañan la visión**, per
 
 ## Fuentes
 
-1. Varu DM, Rhee MK, Akpek EK, et al. Conjunctivitis Preferred Practice Pattern. *Ophthalmology*. 2024;131(4):P134-P204. doi:10.1016/j.ophtha.2023.12.037.
+1. Cheung AY, Choi DS, Ahmad S, et al. Conjunctivitis Preferred Practice Pattern. *Ophthalmology*. 2024;131(4):P134-P204. doi:10.1016/j.ophtha.2023.12.037.
 2. Leonardi A, Bogacka E, Fauquert JL, et al. Ocular allergy: recognizing and diagnosing hypersensitivity disorders of the ocular surface. *Allergy*. 2012;67:1327-37.
 3. Rosario N, Bielory L. Epidemiology of allergic conjunctivitis. *Curr Opin Allergy Clin Immunol*. 2011;11:471-6.
 4. Ojeda P, Sastre J, Olaguibel JM, Chivato T. Alergológica 2015: a national survey on allergic diseases in the adult Spanish population. *J Investig Allergol Clin Immunol*. 2018;28(3):151-64. doi:10.18176/jiaci.0264.

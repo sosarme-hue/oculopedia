@@ -189,7 +189,7 @@ The GP or nurse **recognises** the hyphaema with a pen torch (a red level at the
 
 ## Sources
 
-1. Cochrane Eyes and Vision. Medical interventions for traumatic hyphema. *Cochrane Database Syst Rev*. 2023;(3):CD005431. [doi:10.1002/14651858.CD005431.pub5](https://doi.org/10.1002/14651858.CD005431.pub5).
+1. Woreta FA, et al. Medical interventions for traumatic hyphema. *Cochrane Database Syst Rev*. 2023;(3):CD005431. [doi:10.1002/14651858.CD005431.pub5](https://doi.org/10.1002/14651858.CD005431.pub5).
 2. Gharaibeh A, Savage HI, Scherer RW, Goldberg MF, Lindsley K. Medical interventions for traumatic hyphema. *Cochrane Database Syst Rev*. 2013;(12):CD005431. [doi:10.1002/14651858.CD005431.pub3](https://doi.org/10.1002/14651858.CD005431.pub3).
 3. Read J, Goldberg MF. Comparison of medical treatment for traumatic hyphema. *Trans Am Acad Ophthalmol Otolaryngol*. 1974;78:799-815.
 4. Kuhn F, Morris R, Witherspoon CD, et al. A standardized classification of ocular trauma. *Ophthalmology*. 1996;103:240-3.

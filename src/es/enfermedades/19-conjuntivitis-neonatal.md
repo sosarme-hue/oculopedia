@@ -164,7 +164,7 @@ El **pediatra**, la **enfermera pediátrica** y la **matrona** suelen ser los pr
 
 ## Fuentes
 
-1. Varu DM, Rhee MK, Akpek EK, et al. Conjunctivitis Preferred Practice Pattern. *Ophthalmology*. 2024;131(4):P134-P204. doi:10.1016/j.ophtha.2023.12.037.
+1. Cheung AY, Choi DS, Ahmad S, et al. Conjunctivitis Preferred Practice Pattern. *Ophthalmology*. 2024;131(4):P134-P204. doi:10.1016/j.ophtha.2023.12.037.
 2. US Preventive Services Task Force. Ocular prophylaxis for gonococcal ophthalmia neonatorum: US Preventive Services Task Force reaffirmation recommendation statement. *JAMA*. 2019;321(4):394-8.
 3. Workowski KA, Bachmann LH, Chan PA, et al. Sexually transmitted infections treatment guidelines, 2021. *MMWR Recomm Rep*. 2021;70(4):1-187.
 4. World Health Organization. *WHO guidelines for the treatment of Neisseria gonorrhoeae*. Ginebra: OMS; 2016.

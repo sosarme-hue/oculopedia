@@ -137,7 +137,7 @@ Treatment depends on the type of disorder and, above all, on the **symptoms**:
 4. Scheiman M, Cotter S, Rouse M, et al. Randomised clinical trial of the effectiveness of base-in prism reading glasses versus placebo reading glasses for symptomatic convergence insufficiency in children. *Br J Ophthalmol*. 2005;89(10):1318-1323.
 5. CITT-ART Investigator Group. Effect of vergence/accommodative therapy on reading in children with convergence insufficiency: a randomized clinical trial. *Optom Vis Sci*. 2019;96(11):836-849.
 6. Morgan MW. Analysis of clinical data. *Am J Optom Arch Am Acad Optom*. 1944;21:477-491.
-7. Evans BJW. *Pickwell's Binocular Vision Anomalies*. Elsevier (current edition).
+7. Evans BJW. *Pickwell's Binocular Vision Anomalies*. 6th ed. Elsevier; 2021.
 8. Sprunger DT, Lambert SR, Hercinovic A, et al. Esotropia and Exotropia Preferred Practice Pattern. *Ophthalmology*. 2023;130(3):P179-P221. [AAO](https://www.aao.org/education/preferred-practice-pattern/esotropia-exotropia-ppp)
 9. Von Noorden GK, Campos EC. *Binocular Vision and Ocular Motility: Theory and Management of Strabismus*. 6th ed. Mosby; 2002.
 10. College of Optometrists. Guidance for Professional Practice. [college-optometrists.org](https://guidance.college-optometrists.org/)

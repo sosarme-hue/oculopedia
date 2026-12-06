@@ -120,7 +120,7 @@ Es útil distinguirlo de otras causas de [ojo rojo](../ojo-rojo/):
 4. DeRidder CA, Berkowitz CD, Hicks RA, Laskey AL. Subconjunctival hemorrhages in infants and children: a sign of nonaccidental trauma. *Pediatr Emerg Care*. 2013;29(2):222-6.
 5. National Institute for Health and Care Excellence. Clinical Knowledge Summaries: Subconjunctival haemorrhage. Londres: NICE.
 6. College of Optometrists. [Clinical Management Guidelines: Subconjunctival haemorrhage](https://www.college-optometrists.org/clinical-guidance/clinical-management-guidelines).
-7. American Academy of Ophthalmology. Conjunctivitis Preferred Practice Pattern. *Ophthalmology* (edición vigente; incluye el diagnóstico diferencial del ojo rojo).
+7. Cheung AY, Choi DS, Ahmad S, et al. Conjunctivitis Preferred Practice Pattern (American Academy of Ophthalmology). *Ophthalmology*. 2024;131(4):P134-P204 (incluye el diagnóstico diferencial del ojo rojo).
 8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas en diciembre de 2026.*

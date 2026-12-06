@@ -125,7 +125,7 @@ Results are compared with the **laboratory's own normal values**, adjusted for a
 - **Highly technique-dependent**: electrode position, dilation, dark adaptation, fixation, refractive correction and cooperation all change the responses. A blink or a clenched jaw can mimic an abnormality.
 - The full-field ERG reflects the **whole retina**: it can be **normal** even when the macula is badly damaged, because the macula is a small part of the total. The macula needs mfERG or PERG.
 - VEPs are **not specific**: a delayed latency suggests demyelination, but it also occurs with compression, advanced glaucoma or maculopathy. Uncorrected refractive error or cataract also affect them.
-- In optic neuritis and multiple sclerosis, **MRI** and [OCT](../tomografia-de-coherencia-optica/) have become more prominent; VEPs remain useful to document subclinical optic nerve lesions, and recent revisions of the diagnostic criteria for multiple sclerosis have given more weight to the optic nerve as a site of disease.
+- In optic neuritis and multiple sclerosis, **MRI** and [OCT](../tomografia-de-coherencia-optica/) have become more prominent; VEPs remain useful to document subclinical optic nerve lesions, and the 2024 revision of the McDonald criteria (Montalban and colleagues, *Lancet Neurology*, 2025) adds the **optic nerve as a fifth location** for showing dissemination in space, documented by MRI, OCT or VEPs.
 - In **functional visual loss**, normal VEPs support an intact visual pathway, but abnormal VEPs in someone who is not cooperating do not on their own prove disease.
 - **Availability**: in Spain these tests are done in ophthalmology, clinical neurophysiology and inherited retinal disease units of referral hospitals; in the UK, in a limited number of NHS visual electrophysiology units. Waiting times can be long.
 
@@ -159,14 +159,15 @@ These are **safe** tests. They can cause:
 
 1. Robson AG, Frishman LJ, Grigg J, et al. ISCEV Standard for full-field clinical electroretinography (2022 update). *Doc Ophthalmol*. 2022;144(3).
 2. Hoffmann MB, Bach M, Kondo M, et al. ISCEV standard for clinical multifocal electroretinography (mfERG) (2021 update). *Doc Ophthalmol*. 2021;142(1):5-16.
-3. Odom JV, Bach M, Brigell M, et al. ISCEV standard for clinical visual evoked potentials: (2016 update). *Doc Ophthalmol*. 2016;133(1):1-9.
+3. International Society for Clinical Electrophysiology of Vision. [ISCEV standard for clinical visual evoked potentials (2025 update)](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12436483/). *Doc Ophthalmol*. 2025 (supersedes Odom JV et al., 2016;133(1):1-9).
 4. Constable PA, Bach M, Frishman LJ, Jeffrey BG, Robson AG; International Society for Clinical Electrophysiology of Vision. ISCEV Standard for clinical electro-oculography (2017 update). *Doc Ophthalmol*. 2017;134(1):1-9.
-5. Bach M, Brigell MG, Hawlina M, et al. ISCEV standard for clinical pattern electroretinography (PERG): 2012 update. *Doc Ophthalmol*. 2013;126(1):1-7.
+5. Thompson DA, Bach M, McAnany JJ, Šuštar Habjan M, Viswanathan S, Robson AG. ISCEV standard for clinical pattern electroretinography (2024 update). *Doc Ophthalmol*. 2024;148(2):75-85.
 6. Robson AG, Nilsson J, Li S, et al. ISCEV guide to visual electrodiagnostic procedures. *Doc Ophthalmol*. 2018;136(1):1-26.
 7. Halliday AM, McDonald WI, Mushin J. Delayed visual evoked response in optic neuritis. *Lancet*. 1972;1(7758):982-5.
 8. Marmor MF, Kellner U, Lai TY, Melles RB, Mieler WF; American Academy of Ophthalmology. Recommendations on screening for chloroquine and hydroxychloroquine retinopathy (2016 revision). *Ophthalmology*. 2016;123(6):1386-94.
 9. Yusuf IH, Foot B, Lotery AJ. The Royal College of Ophthalmologists recommendations on monitoring for hydroxychloroquine and chloroquine users in the United Kingdom (2020 revision): executive summary. *Eye (Lond)*. 2021;35(6):1532-7.
 10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 11. International Society for Clinical Electrophysiology of Vision (ISCEV). Current standards and guidelines, published in *Documenta Ophthalmologica*.
+12. Montalban X, et al. Diagnosis of multiple sclerosis: 2024 revisions of the McDonald criteria. *Lancet Neurol*. 2025;24(10):850-65.
 
 *Sources reviewed in December 2026.*

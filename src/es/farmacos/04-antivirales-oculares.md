@@ -150,7 +150,7 @@ El gel oftálmico de **ganciclovir** y los antivirales orales están autorizados
 2. Wilhelmus KR, et al. Herpetic Eye Disease Study: a controlled trial of topical corticosteroids for herpes simplex stromal keratitis. *Ophthalmology*. 1994;101:1883-96.
 3. Wilhelmus KR. Antiviral treatment and other therapeutic interventions for herpes simplex virus epithelial keratitis. *Cochrane Database Syst Rev*. 2015;(1):CD002898.
 4. White ML, Chodosh J. Herpes simplex virus keratitis: a treatment guideline. American Academy of Ophthalmology; 2014.
-5. Cohen EJ, et al. Low-dose valacyclovir in herpes zoster ophthalmicus: the Zoster Eye Disease Study randomized clinical trial. *JAMA Ophthalmol*. 2025.
+5. Cohen EJ, et al. Low-dose valacyclovir in herpes zoster ophthalmicus: the Zoster Eye Disease randomized clinical trial. *JAMA Ophthalmol*. 2025;143(4):269-76.
 6. Schoenberger SD, et al. Diagnosis and treatment of acute retinal necrosis: a report by the American Academy of Ophthalmology. *Ophthalmology*. 2017;124:382-92.
 7. Liu SH, Hawkins BS, Ng SM, et al. Topical pharmacologic interventions versus placebo for epidemic keratoconjunctivitis. *Cochrane Database Syst Rev*. 2023; CD013520.pub2.
 8. Panel on Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents with HIV. [Cytomegalovirus disease](https://clinicalinfo.hiv.gov/en/guidelines/hiv-clinical-guidelines-adult-and-adolescent-opportunistic-infections/cytomegalovirus). Versión vigente en línea.

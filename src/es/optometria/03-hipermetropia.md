@@ -139,8 +139,8 @@ En los niños, la hipermetropía suele **disminuir lentamente** durante la infan
 
 1. Hashemi H, Fotouhi A, Yekta A, Pakzad R, Ostadimoghaddam H, Khabazkhoob M. Global and regional estimates of prevalence of refractive errors: systematic review and meta-analysis. *J Curr Ophthalmol*. 2018;30(1):3-22.
 2. Williams KM, Verhoeven VJ, Cumberland P, et al. Prevalence of refractive error in Europe: the European Eye Epidemiology (E3) Consortium. *Eur J Epidemiol*. 2015;30(4):305-15.
-3. American Academy of Ophthalmology. [Refractive Errors Preferred Practice Pattern (2022)](https://www.aao.org/education/preferred-practice-pattern). *Ophthalmology*. 2023.
-4. American Academy of Ophthalmology. [Pediatric Eye Evaluations Preferred Practice Pattern (2022)](https://www.aao.org/education/preferred-practice-pattern). *Ophthalmology*. 2023.
+3. American Academy of Ophthalmology. [Refractive Errors Preferred Practice Pattern (2022)](https://www.aao.org/education/preferred-practice-pattern). *Ophthalmology*. 2023;130(3):P1-P60.
+4. American Academy of Ophthalmology. [Pediatric Eye Evaluations Preferred Practice Pattern (2022)](https://www.aao.org/education/preferred-practice-pattern). *Ophthalmology*. 2023;130(3):P222-P270.
 5. VIP-HIP Study Group (Kulp MT, et al.). Uncorrected hyperopia and preschool early literacy: results of the Vision in Preschoolers–Hyperopia in Preschoolers (VIP-HIP) Study. *Ophthalmology*. 2016;123(4):681-9.
 6. Pediatric Eye Disease Investigator Group (PEDIG). Estudios sobre hipermetropía moderada en la infancia (Jaeb Center for Health Research).
 7. Organización Mundial de la Salud. [Informe mundial sobre la visión](https://www.who.int/publications/i/item/9789241516570). Ginebra: OMS; 2019.

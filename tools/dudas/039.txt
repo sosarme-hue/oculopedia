@@ -1,5 +1,15 @@
-Encargo 039 — Datos no verificados o verificados solo parcialmente
-(Solo pude hacer 3 búsquedas web: el cupo compartido de búsquedas se agotó. Solo vi resúmenes de resultados, no los textos completos.)
+Verificado con búsqueda el 6-12-2026
+(Lote 039: urgencias 05-08. Cupo de búsquedas compartido y escaso: una búsqueda útil para el lote.)
+
+CORREGIDO
+- 06: la revisión Cochrane de 2023 (CD005431.pub5, publicada el 13-3-2023, 30 estudios, 2.969 participantes) estaba citada como «Cochrane Eyes and Vision»; el primer autor es Woreta FA. Cita cambiada a «Woreta FA, et al.» en ES y EN.
+- 04 (lote 038, misma revisión): se citaba la versión de 2019 (Gharaibeh y colaboradores); sustituida por la vigente de 2023 (Woreta FA, et al., Cochrane Database Syst Rev 2023;3:CD005431) en ES y EN, texto incluido.
+- Kanski actualizado a la 10.ª ed. (Salmon, Elsevier 2024) (cambio previo).
+
+CONFIRMADO
+- 06: Cochrane 2023: 30 estudios, casi 3.000 participantes; ninguna intervención mejora la agudeza visual; certeza de la evidencia baja. El RR de resangrado con ácido tranexámico (~0,3) no apareció en el resumen consultado y se mantiene tal como se verificó en la redacción.
+
+SIN CONFIRMAR (no buscado por cupo; referencias clásicas que se conservan)
 
 GENERAL (las cuatro fichas)
 - Kanski's Clinical Ophthalmology: se cita la 9.ª ed. (Salmon, Elsevier, 2020), como en las fichas anteriores. No he comprobado si hay una 10.ª edición vigente.
@@ -36,4 +46,3 @@ GENERAL (las cuatro fichas)
 - Ausencia de beneficio claro de los ciclopléjicos, curación en 24-48 h y epitelio de 5-7 capas: conocimiento general.
 - Servicios comunitarios de optometría del NHS para molestias oculares menores (MECS/CUES): de memoria, sin fuente citada.
 
-NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado. Único cambio aplicado: Kanski actualizado a la 10.ª ed. (Salmon, Elsevier 2024), edición ya confirmada en dudas/007.txt.

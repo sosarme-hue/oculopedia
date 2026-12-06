@@ -62,7 +62,7 @@ El procedimiento dura en total alrededor de una hora.
 
 ### Variantes
 
-- **Transepitelial (*epi-on*)**: no se retira el epitelio; es más cómodo y se recupera antes, pero la riboflavina penetra peor. Las formulaciones y la iontoforesis buscan mejorar su eficacia; en varios estudios ha sido menos eficaz que el *epi-off*, aunque las técnicas más recientes reducen esa diferencia.
+- **Transepitelial (*epi-on*)**: no se retira el epitelio; es más cómodo y se recupera antes, pero la riboflavina penetra peor. Las formulaciones y la iontoforesis buscan mejorar su eficacia; en varios estudios ha sido menos eficaz que el *epi-off*, aunque las técnicas más recientes reducen esa diferencia. En octubre de 2025 la FDA aprobó en Estados Unidos el primer sistema *epi-on* (riboflavina formulada para atravesar el epitelio con oxígeno suplementario), a partir de dos ensayos de fase 3 con más de 400 pacientes de 13 años o más.
 - **Acelerado**: misma dosis en menos tiempo. Algunos estudios sugieren un efecto algo menor en profundidad, compensado con luz pulsada o mayor energía total.
 - **Personalizado o topoguiado**: concentra la energía en la zona del cono; busca, además de frenar, una cierta regularización de la córnea.
 

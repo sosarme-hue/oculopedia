@@ -12,7 +12,7 @@ rel: enfermedades/orbitopatia-tiroidea, farmacos/farmacos-biologicos-en-uveitis-
 
 - **Qué es:** Un **anticuerpo monoclonal** que bloquea el **receptor del factor de crecimiento similar a la insulina tipo 1 (IGF-1R)** en los fibroblastos de la órbita. Se administra en **8 infusiones intravenosas**, una cada 3 semanas, en hospital de día.
 - **Qué ha demostrado:** En el ensayo **OPTIC** (Douglas y colaboradores, *NEJM*, 2020), el **83 %** de los tratados redujo la proptosis 2 mm o más, frente al **10 %** con placebo; también mejoró la visión doble y la inflamación. Es el primer fármaco que reduce la proptosis de forma comparable a una cirugía moderada.
-- **Estado actual:** Aprobado por la **FDA** en **enero de 2020** y por la **Comisión Europea** en **2025**. En España su uso y financiación dependen de las condiciones que fije el Ministerio de Sanidad; se indica en unidades hospitalarias de órbita y endocrinología.
+- **Estado actual:** Aprobado por la **FDA** en **enero de 2020** y por la **Comisión Europea** en **junio de 2025** (dictamen favorable del CHMP en abril de 2025, para adultos con orbitopatía tiroidea moderada a grave). En España su uso y financiación dependen de las condiciones que fije el Ministerio de Sanidad; se indica en unidades hospitalarias de órbita y endocrinología.
 - **Qué falta por saber:** Cuánto dura la respuesta (hay **recaídas**), cómo prevenir y vigilar la **pérdida de audición**, cómo se compara cara a cara con los corticoides intravenosos y si los nuevos anti-IGF-1R subcutáneos lo superarán en comodidad y seguridad.
 
 ## Qué problema resuelve
@@ -78,7 +78,7 @@ El **médico de familia** suele ser quien diagnostica y controla el hipertiroidi
 ## Estado actual
 
 - **EE. UU.**: aprobado por la **FDA** el **21 de enero de 2020** para la orbitopatía tiroidea; en **2023** la indicación se amplió para dejar claro que puede usarse **con independencia de la actividad o de la duración** de la enfermedad, y se reforzó la advertencia sobre la audición.
-- **Unión Europea**: la **Comisión Europea** lo autorizó en **2025** (información de producto en el EPAR de la [EMA](https://www.ema.europa.eu/)). También está aprobado en otros países, como Japón.
+- **Unión Europea**: la **Comisión Europea** lo autorizó el **19 de junio de 2025** (información de producto en el EPAR de la [EMA](https://www.ema.europa.eu/)). También está aprobado en otros países, como Japón.
 - **España**: la autorización europea es válida, pero su uso en el Sistema Nacional de Salud depende de la **decisión de financiación** y del informe de posicionamiento terapéutico de la AEMPS, que deben consultarse en [CIMA](https://cima.aemps.es/) y en BIFIMED. En cualquier caso, se prescribe y administra en el **hospital**.
 - **Coste**: muy elevado; en EE. UU., un ciclo completo cuesta **cientos de miles de dólares**, lo que limita su uso en muchos sistemas sanitarios.
 

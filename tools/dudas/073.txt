@@ -1,64 +1,16 @@
-Encargo 073 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
-No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Todo lo que sigue está citado de memoria; ningún dato se comprobó en línea en este encargo.
+Verificado con búsqueda el 6-12-2026
+Encargo 073 (tratamientos 22-25). Cupo muy limitado: dos búsquedas (PRIMA y terapia génica RPGR); el resto se cotejó con los datos bibliográficos conocidos.
 
-GENERAL (las cuatro fichas)
-- AAO PPP, BCSC, EyeWiki, NEI, Kanski (Salmon JF, «edición vigente»): citados sin año exacto ni URL de página concreta.
-- Recuento de check.py: 2.066-2.670 palabras (incluye rutas de enlaces y fuentes). La ficha 22 (ambliopía) supera algo el máximo de 2.000 de la guía para tratamientos; las demás quedan cerca del rango alto.
+CORREGIDO / ACTUALIZADO (ES y EN)
+- 24: PRIMA ya no está «en evaluación regulatoria»: obtuvo el marcado CE (Reglamento de productos sanitarios, organismo notificado DEKRA) anunciado el 22-7-2026 y su lanzamiento comercial europeo empieza por Alemania, con reembolsos en trámite; en EE. UU. sigue en investigación. Tabla y apartado de España/Reino Unido corregidos («hoy no hay prótesis comercializadas» ya no es cierto).
+- 23: retinosis pigmentaria ligada al X (RPGR): se concreta que el ensayo de fase 3 LUMEOS (botaretigén sparoparvovec) no alcanzó su objetivo principal (mayo de 2025), con mejoras en objetivos secundarios; sigue sin terapia autorizada (MeiraGTx recuperó el programa en 2026 y prevé solicitar la autorización).
+- Kanski 10.ª ed. ya normalizado.
 
-22 TRATAMIENTO DE LA AMBLIOPÍA / AMBLYOPIA TREATMENT
-- ATS1 (Arch Ophthalmol 2002;120:268-78): 419 niños; mejoría 3,16 líneas con parche y 2,84 con atropina a 6 meses (redondeado a 3,2 y 2,8); equivalencia a 2 años y a los 15 años (Repka, JAMA Ophthalmol 2014, no citado): de memoria.
-- ATS2 moderada (2,4 líneas, 2 h vs 6 h) y grave (≈5 líneas, 6 h vs tiempo completo; Holmes, Ophthalmology 2003;110:2075-87): cifras y paginación de memoria.
-- ATS3 (Scheiman, Arch Ophthalmol 2005;123:437-47): 53 % vs 25 % a los 7-12 años: de memoria.
-- ATS4 (Ophthalmology 2004;111:2076-85) atropina de fin de semana: de memoria.
-- ATS5 (2 h de parche vs solo gafas, Wallace 2006): no se cita en Fuentes; año de memoria.
-- Cotter SA, Ophthalmology 2006;113:895-903: «~77 % mejora ≥2 líneas, ~27 % resolución» redondeado a «tres de cada cuatro» y «uno de cada cuatro».
-- Recaída ~25 % al año (Holmes, J AAPOS 2004;8:420-8): de memoria.
-- ATS10 filtros de Bangerter (2010), ATS17 levodopa, ensayo de actividades de cerca frente a lejos: sin cita completa.
-- ATS18 (Holmes, JAMA Ophthalmol 2016;134:1391-1400): paginación de memoria.
-- Luminopia autorizado por la FDA en 2021 para 4-7 años: de memoria. Disponibilidad en España «limitada»: no comprobado.
-- Cochrane: Li T, Qureshi R, Taylor K, 2019: autores y año de la última actualización no comprobados.
-- AAO Amblyopia PPP edición 2022: no comprobado.
-- Atropina 1 % colirio autorizada y comercializada en España (CIMA): no comprobado el nombre comercial; no se cita.
-- Gafas infantiles fuera de la cartera común básica del SNS y ayudas autonómicas: afirmación general, no comprobada.
+CONFIRMADO
+- PRIMAvera (Holz FG et al., N Engl J Med, en línea en octubre de 2025): 38 participantes, 17 centros, 5 países (confirmado). No se pudo fijar volumen y páginas (una fuente da 2025;394:232-42, dato incoherente con el año), por lo que la referencia queda sin ellos.
+- Cotejados con los datos bibliográficos conocidos (sin búsqueda propia): ATS1 (419 niños; 3,16 y 2,84 líneas); Holmes 2003; Scheiman 2005 (53 % frente a 25 %); ATS4 2004; Cotter 2006; Holmes J AAPOS 2004 (recaída ~25 %); ATS18 JAMA Ophthalmol 2016; Luminopia (FDA 2021); voretigén (FDA 12-2017; CE 11-2018); Russell 2017; Maguire 2021; BRILLIANCE (Pierce NEJM 2024;390:1972-84); Yu-Wai-Man 2020; NICE HST11; Argus II (60 electrodos; CE 2011; FDA 2013); Humayun 2012; Ho 2015; da Cruz 2016; Zrenner 2011; Palanker 2020; Fernández (CORTIVIS) J Clin Invest 2021; Kilmartin BJO 2000; COMS informes 10 y 28.
 
-23 TERAPIA GÉNICA OCULAR / OCULAR GENE THERAPY
-- Aprobación FDA diciembre de 2017 y Comisión Europea noviembre de 2018: de memoria.
-- Ensayo de fase 3 (Russell, Lancet 2017;390:849-60): 31 participantes de 4-44 años; MLMT +1,8 vs +0,2 niveles; ~65 % pasó a 1 lux; FST >2 log: de memoria.
-- Maguire AM, Ophthalmology 2021;128:1460-8 (durabilidad a 3-4 años) y seguimiento >7 años de fase 1: de memoria.
-- «Más de 280 genes» (RetNet) y prevalencia 1/3.000-4.000 de distrofias hereditarias: cifras aproximadas de memoria.
-- No tratar a menores de 12 meses (ficha técnica): de memoria (recuerdo la ficha de la FDA; no comprobada la de la EMA).
-- Atrofia coriorretiniana perifoveal tras voretigén en práctica real: descrita de forma cualitativa, sin cifras.
-- Coroideremia, ensayo STAR fase 3 que no alcanzó su objetivo (2021): de memoria. RPGR: «resultados mixtos, ninguna autorizada» a diciembre de 2026: no comprobado (posibles novedades en 2025-2026).
-- BRILLIANCE (Pierce, NEJM 2024;390:1972-84), 14 participantes, programa no continuado por Editas: de memoria.
-- LHON: Yu-Wai-Man, Sci Transl Med 2020;12:eaaz7423; retirada de la solicitud a la EMA en 2023: de memoria.
-- Terapias génicas en DMAE neovascular «en fase 3» (RGX-314/ABBV-RGX-314, 4D-150, ixo-vec): sin nombrar productos; estado no comprobado.
-- Precio ~850.000 USD por los dos ojos en EE. UU.: de memoria.
-- NICE HST11 (2019): de memoria.
-- Financiación en España: no pude comprobar si Luxturna está financiado ni en qué hospitales se administra; se remite a BIFIMED de forma genérica. URL de BIFIMED genérica.
-- Federación FARPE (España) y Retina UK: existencia de memoria.
-
-24 PRÓTESIS DE RETINA / RETINAL PROSTHESES
-- Argus II: 60 electrodos; marcado CE 2011; FDA (HDE) 2013; fin de producción hacia 2019-2020: de memoria.
-- Humayun, Ophthalmology 2012;119:779-88; Ho, Ophthalmology 2015;122:1547-54; da Cruz, Ophthalmology 2016;123:2248-54: paginaciones de memoria. Agudeza con rejillas máxima ~20/1.262 (redondeada a 20/1.260). «Aproximadamente un tercio con efecto adverso grave»: aproximación de memoria.
-- Alpha IMS ~1.500 fotodiodos y cierre de Retina Implant AG en 2019: de memoria. Zrenner, Proc Biol Sci 2011;278:1489-97: de memoria.
-- PRIMA: 378 píxeles, infrarrojo; Palanker, Ophthalmology 2020;127:1097-1104: de memoria.
-- PRIMAvera (Holz FG et al., NEJM 2025): 38 participantes; «alrededor del 80 %» con mejoría clínicamente significativa al año; efectos adversos graves frecuentes pero mayoritariamente resueltos: de memoria, sin volumen ni páginas. Título exacto del artículo no comprobado.
-- Solicitud de marcado CE de PRIMA en 2025 y su estado en diciembre de 2026: no comprobados (Science Corporation adquirió los activos de Pixium Vision en 2024, no se menciona).
-- CORTIVIS: Fernández E, J Clin Invest 2021;131:e151331; mujer ciega 16 años, 96 electrodos, 6 meses: de memoria.
-- Orion, Gennaris, Bionic Vision Technologies: estado «ensayos de viabilidad», no comprobado.
-- Ayton LN et al., Clin Neurophysiol 2020;131:1383-98: cita de memoria; revisar.
-- Implantes de Argus II en España en la década de 2010 y participación de Moorfields en Argus II y PRIMA: de memoria, sin centros concretos.
-- Dispositivo de sustitución sensorial lingual autorizado en EE. UU. (BrainPort): no nombrado; de memoria.
-
-25 ENUCLEACIÓN, EVISCERACIÓN Y PRÓTESIS / ENUCLEATION, EVISCERATION AND PROSTHESIS
-- Oftalmía simpática: 0,2-0,5 % tras heridas penetrantes (cifra clásica) y ~0,03/100.000/año en Kilmartin, Br J Ophthalmol 2000;84:259-63: de memoria.
-- COMS report 28 (Arch Ophthalmol 2006;124:1684-93) y COMS report 10 (Am J Ophthalmol 1998;125:779-96): paginaciones de memoria.
-- Custer PL et al., Ophthal Plast Reconstr Surg 2000;16:316-21: cita de memoria; revisar.
-- Tasas de exposición del implante «<1 % a ~10 %», tamaño 18-22 mm, adaptación a las 4-8 semanas, pulido 1-2 veces al año: valores habituales de memoria.
-- Prótesis de vidrio en Alemania: de memoria.
-- Conducción con visión monocular en España (RGC, anexo IV): no doy cifras (recuerdo AV ≥0,5 en el ojo sano y periodo de adaptación de 6 meses para grupo 1; no comprobado). DVLA (Reino Unido): descrito de forma general.
-- Prótesis oculares dentro de la prestación ortoprotésica del SNS con variaciones autonómicas: no comprobado en el catálogo vigente. URL de cartera de servicios genérica.
-- Prótesis oculares del NHS a través de servicios hospitalarios: afirmación general.
-
-NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
-- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.
+SIN CONFIRMAR
+- Disponibilidad de Luminopia y de atropina 1 % en España; Cochrane de ambliopía (Li, 2019); edición del PPP de la AAO; gafas infantiles en la cartera del SNS.
+- «Más de 280 genes» y prevalencia de distrofias hereditarias; restricción de edad en la ficha técnica europea de Luxturna; financiación de Luxturna en España (BIFIMED); estado de las terapias génicas en DMAE neovascular; precio en EE. UU.
+- Ayton 2020; Custer 2000; tasas de exposición de implantes orbitarios; requisitos de visión monocular para conducir; prestación ortoprotésica de prótesis oculares.

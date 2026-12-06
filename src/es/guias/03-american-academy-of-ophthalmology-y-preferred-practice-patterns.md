@@ -46,7 +46,7 @@ Las **Preferred Practice Patterns (PPP)** son las guías clínicas de la AAO. De
 | Glaucoma | Primary Open-Angle Glaucoma; Primary Open-Angle Glaucoma Suspect; Primary Angle-Closure Disease | 2020 (publicadas en 2021) |
 | Catarata | Cataract in the Adult Eye | 2021 (publicada en 2022) |
 | Retina | Age-Related Macular Degeneration; Retinal Vein Occlusions; Retinal and Ophthalmic Artery Occlusions; Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration | Actualizadas y publicadas en 2025 |
-| Retina | Diabetic Retinopathy; Idiopathic Macular Hole; Idiopathic Epiretinal Membrane and Vitreomacular Traction | 2019 (publicadas en 2020); comprobar si hay versión posterior |
+| Retina | Diabetic Retinopathy; Idiopathic Macular Hole; Idiopathic Epiretinal Membrane and Vitreomacular Traction | 2019 (publicadas en 2020; la de retinopatía diabética tuvo una actualización en 2022); comprobar si hay versión posterior |
 | Córnea y superficie ocular | Dry Eye Syndrome; Blepharitis; Conjunctivitis; Bacterial Keratitis; Corneal Ectasia | 2023 (publicadas en 2023-2024) |
 | Pediatría y estrabismo | Amblyopia; Esotropia and Exotropia; Pediatric Eye Evaluations | 2022 (publicadas en 2023) |
 | Refracción y revisiones | Refractive Errors; Comprehensive Adult Medical Eye Evaluation | Refractive Errors 2022; Comprehensive Adult 2020 |

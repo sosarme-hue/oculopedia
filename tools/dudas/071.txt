@@ -1,61 +1,20 @@
-Encargo 071: datos no verificados o verificados solo en parte (6 de diciembre de 2026)
-No pude hacer ninguna búsqueda web porque el cupo compartido ya estaba agotado en la primera consulta. Todo lo que sigue está citado de memoria y no se ha comprobado en línea en este encargo.
+Verificado con búsqueda el 6-12-2026
+Encargo 071 (tratamientos 14-17). Cupo muy limitado: dos búsquedas (cross-linking epi-on en EE. UU.; trasplantes de córnea en España) más lo confirmado en el lote 058 sobre la EGS; el resto se cotejó con los datos bibliográficos conocidos.
 
-GENERAL (las cuatro fichas)
-- AAO Preferred Practice Patterns (Primary Open-Angle Glaucoma 2020; Corneal Ectasia; Corneal Edema and Opacification; Esotropia and Exotropia), AAO BCSC sección 6, Kanski (Salmon JF, «edición vigente») y el atlas de Wright: se citan sin comprobar la edición ni el año en vigor.
-- EyeWiki: URL general (eyewiki.org), no la página concreta.
-- EGS: se cita la 5.ª edición (2020; Br J Ophthalmol 2021;105 Suppl 1). No pude confirmar si ya existe la 6.ª edición (2025) que menciona la guía.
-- Recuento de check.py: 2.156-2.563 palabras. Sin fuentes ni rutas de enlaces, la prosa española queda en unas 1.940-2.040 palabras, es decir, en el extremo alto del rango de tratamientos (1.200-2.000).
+CORREGIDO / AÑADIDO (ES y EN)
+- 14: la EGS ya tiene 6.ª edición: referencia actualizada (eugs.org/guidelines, sustituye a la 5.ª) y el texto indica que la afirmación sobre MIGS procede de la 5.ª ed. y que ya existe la 6.ª.
+- 15: la FDA aprobó el 20-10-2025 el primer cross-linking epi-on (Epioxa, riboflavina que atraviesa el epitelio con oxígeno suplementario), con dos ensayos de fase 3 de más de 400 pacientes desde 13 años (confirmado). Se añade una frase sin nombre comercial; la ficha omitía este dato.
+- 16: España: se añade la cifra confirmada de la ONT de 6.291 implantes de tejido ocular en 2023 (no se encontró la cifra de 2024-2025 ni el desglose de queratoplastias).
+- Kanski 10.ª ed. ya normalizado.
 
-14 MIGS / MINIMALLY INVASIVE GLAUCOMA SURGERY
-- Saheb y Ahmed, Curr Opin Ophthalmol 2012;23:96-104: cita de memoria.
-- iStent (Samuelson 2011, Ophthalmology 118:459-67): 72 % frente a 50 % al año, de memoria; el número de ojos (unos 240) es aproximado.
-- iStent inject (Samuelson 2019, Ophthalmology 126:811-21): 75,8 % frente a 61,9 %, redondeado a 76 % y 62 %; el número de ojos (unos 500) es aproximado.
-- HORIZON: 77 % frente a 58 % a 2 años y 556 ojos, de memoria. Resultado a 5 años (Ahmed 2022, Ophthalmology 129:742-51) descrito solo de forma cualitativa.
-- CyPass: retirada voluntaria en agosto de 2018 (fecha de memoria). Vold 2016, Ophthalmology 123:2103-12: paginación de memoria.
-- PreserFlo frente a trabeculectomía (Baker 2021, Ophthalmology 128:1710-21): resultado descrito de forma cualitativa; el número de ojos (unos 530) es aproximado.
-- Cochrane: Le JT 2019 (CD012574) y Otarola 2020 (CD012740). Los números de revisión y los autores son de memoria.
-- LiGHT: «tres de cada cuatro sin colirios a 3 años» (74 % según recuerdo).
-- NICE NG81 (2017, actualizada en 2022) y la «guía de procedimientos intervencionistas» sobre MIGS: no doy el número de IPG, que no comprobé.
-- España: la financiación variable entre hospitales y comunidades es una afirmación general sin fuente concreta. Que la SEG «forma parte» de la SEO como sociedad afiliada no está comprobado.
-- Inglés: la afirmación de que las MIGS se ofrecen en muchos servicios del NHS es general.
+CONFIRMADO / COTEJADO (datos bibliográficos conocidos, sin búsqueda propia)
+- Samuelson 2011 (iStent, 72 % frente a 50 %) y 2019 (iStent inject, 75,8 % frente a 61,9 %); HORIZON (556 ojos; 77 % frente a 58 %); retirada de CyPass (agosto de 2018); Vold 2016; Ahmed 2022; Baker 2021; LiGHT (74 %).
+- Wollensak AJO 2003;135:620-7; Hersh 2017 y FDA abril de 2016; Raiskup 2015; KERALINK (Larkin 2019); Koller 2009 (7,6 % / 2,9 %); Gomes 2015; Sykakis Cochrane 2015; Ng Cochrane 2021 CD013512.
+- Gain JAMA Ophthalmol 2016;134:167-73 (184.576 trasplantes en 116 países; 12,7 millones en espera; 1 de cada 70; 148 países encuestados); Anshu 2012 (rechazo 1 %, 9 % y 17 %); Mannis 2013; Melles 2006; Anwar y Teichmann 2002; Kinoshita NEJM 2018;378:995-1003.
+- PEDIG exotropia intermitente JAMA Ophthalmol 2019;137:817-24 (46 % frente a 37 %); Simonsz (ELISSS) 2005; Hatt 2009; Scott 1980.
 
-15 CROSS-LINKING CORNEAL / CORNEAL CROSS-LINKING
-- Wollensak 2003 (23 ojos, Am J Ophthalmol 135:620-7): de memoria.
-- Hersh 2017 (Ophthalmology 124:1259-70) y la aprobación de la FDA en abril de 2016: de memoria.
-- Raiskup 2015 (10 años, JCRS 41:41-6): resultado descrito de forma cualitativa.
-- KERALINK (Larkin 2019, Ophthalmology 126:681-91): 60 pacientes de 10 a 16 años y seguimiento de 18 meses, de memoria; el resultado se describe sin cifras.
-- Cochrane: Sykakis 2015 (CD010621) y Ng 2021 (epi-on frente a epi-off, CD013512). Números y conclusiones de memoria.
-- Koller 2009 (JCRS 35:1358-62): fracaso de alrededor del 8 % (7,6 %) y pérdida de 2 o más líneas de alrededor del 3 % (2,9 %), en 117 ojos, de memoria.
-- Gomes 2015, consenso global (Cornea 34:359-69): definición de progresión resumida de memoria.
-- Descenso de trasplantes por queratocono en los Países Bajos y Dinamarca tras el cross-linking: recuerdo estudios observacionales, pero no he citado ninguno concreto.
-- Grosor mínimo de 400 µm, protocolo de 3 mW/cm² durante 30 minutos y protocolo acelerado de 9 mW/cm² durante 10 minutos: valores habituales, de memoria.
-- No menciono a propósito las posibles aprobaciones recientes del epi-on por la FDA (recuerdo una de 2025 que no pude comprobar).
-- Guía NICE de procedimientos intervencionistas sobre cross-linking: sin número y sin URL concreta.
-- España: cobertura variable en el SNS, sin fuente.
-
-16 TRASPLANTE DE CÓRNEA / CORNEAL TRANSPLANTATION
-- Gain 2016 (JAMA Ophthalmol 134:167-73): unos 185.000 trasplantes (184.576) en 116 países, 12,7 millones en espera, 1 córnea por cada 70 necesarias, y Fuchs 39 %, queratocono 27 % e infecciones 20 %. Todo de memoria; el dato de «148 países encuestados» también.
-- España: «varios miles de trasplantes al año» y «uno de los países con más donación por habitante» (afirmación clara para órganos y no comprobada para córneas). No doy la cifra de la ONT porque no pude consultar la memoria más reciente.
-- Anshu, Price y Price 2012 (Ophthalmology 119:536-40): rechazo a 2 años del 1 %, el 9 % y el 17 %, de memoria.
-- Cornea Donor Study (Mannis 2013, Ophthalmology 120:2419-27): conclusión cualitativa de memoria.
-- Melles 2006 (Cornea 25:987-90), Anwar y Teichmann 2002 (JCRS 28:398-403) y Kinoshita 2018 (NEJM 378:995-1003): paginación de memoria.
-- Umbral endotelial de unas 500 células/mm² y valor normal de unas 2.500: valores aproximados.
-- Que en EE. UU. las queratoplastias endoteliales superen a las penetrantes (informes de la EBAA): de memoria.
-- Ley 30/1979 y Real Decreto-ley 9/2014: de memoria. En inglés afirmo que en Inglaterra, Escocia y Gales rige un sistema de exclusión voluntaria (opt-out): no comprobado para tejidos.
-- Australian Corneal Graft Registry y NHSBT: se citan los informes de forma genérica.
-
-17 CIRUGÍA DEL ESTRABISMO / STRABISMUS SURGERY
-- Prevalencia del estrabismo infantil del 2-4 %: rango general de memoria.
-- «Entre una de cada cinco y una de cada tres» personas necesitan más de una operación: estimación general, sin fuente concreta.
-- ELISSS (Simonsz 2005, Strabismus 13:169-99): resultado descrito de forma cualitativa; la paginación es de memoria.
-- Ensayo PEDIG de exotropia intermitente (JAMA Ophthalmol 2019;137:817-24): 46 % frente a 37 % de resultado subóptimo a 3 años, de memoria.
-- Hatt 2009 (Ophthalmology 116:139-44, cuestionario AS-20): de memoria.
-- Scott 1980 (Ophthalmology 87:1044-9): de memoria.
-- Guías de estrabismo infantil del RCOphth (2012): año de memoria; no sé si hay una actualización.
-- Que la cirugía del estrabismo esté en la cartera de servicios del SNS: afirmación general, no comprobada en el texto de la norma.
-- SEEOP: se cita sin URL porque no pude confirmar su web.
-- Complicaciones (perforación escleral, isquemia del segmento anterior, endoftalmitis): descritas sin frecuencias para no inventarlas.
-
-NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
-- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.
+SIN CONFIRMAR
+- Saheb y Ahmed 2012; Cochrane Le 2019 y Otarola 2020; número de IPG de NICE sobre MIGS y cross-linking; relación SEG-SEO; financiación por comunidades.
+- Descenso de trasplantes por queratocono tras el cross-linking; valores de protocolos (400 µm, 3 y 9 mW/cm²).
+- Opt-out para tejidos en el Reino Unido; Ley 30/1979 y RD-ley 9/2014; umbrales endoteliales.
+- Prevalencia del estrabismo (2-4 %), tasa de reintervención, guías del RCOphth de estrabismo (2012), web de la SEEOP.

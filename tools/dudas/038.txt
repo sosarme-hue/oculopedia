@@ -1,5 +1,13 @@
-Encargo 038 — Datos no verificados (urgencias 01-04)
+Verificado con búsqueda el 6-12-2026
+(Lote 038: urgencias 01-04. Cupo de búsquedas compartido y escaso: una búsqueda útil para el lote; el resto de datos son clásicos y de bajo riesgo.)
 
+CORREGIDO
+- 03: la revisión Cochrane sobre membrana amniótica en quemaduras oculares agudas tiene actualización: Clare G, Bunce C, Tuft S. Cochrane Database Syst Rev 2022;9:CD009379 (búsqueda de septiembre de 2021, sin cambio de conclusiones). Sustituida la cita de 2012 (Clare, Suleman, Bunce, Dua) en ES y EN y ajustado el texto («actualizada en 2022»).
+
+CONFIRMADO
+- 03: la revisión Cochrane solo incluye ensayos de membrana amniótica en los primeros 7 días frente a tratamiento médico; la ficha la resume como evidencia insuficiente (sin cambio de conclusiones en 2022).
+
+SIN CONFIRMAR (no buscado por cupo; la mayoría son referencias clásicas que se conservan tal cual)
 AVISO GENERAL: no pude hacer ninguna búsqueda web (el cupo de búsquedas compartido estaba agotado al empezar). Todo lo que sigue procede de conocimiento previo; ninguna cifra, referencia, volumen/página ni URL se ha comprobado en esta sesión. No he puesto DOI.
 
 GENERAL (las cuatro fichas)
@@ -32,7 +40,6 @@ GENERAL (las cuatro fichas)
 - Aumento de ataques con ácido en el Reino Unido a mediados de 2010 y cambios legales (Offensive Weapons Act 2019): conocimiento general; no cito cifras ni el nombre de la ley.
 - Roper-Hall 1965 (Trans Ophthalmol Soc UK 85:631-53) y Dua 2001 (Br J Ophthalmol 85:1379-83): de memoria; descripción de grados simplificada.
 - Tandon R et al., Br J Ophthalmol 2011;95:199-204 (ensayo de membrana amniótica): resultado resumido de memoria.
-- Clare G et al., Cochrane 2012 CD009379: no comprobé si hay una actualización posterior (posible actualización 2022).
 - Rama P et al., NEJM 2010;363:147-55: éxito en «alrededor de tres cuartas partes» (recuerdo 76,6 %).
 - Holoclar: autorización condicional de la EMA en febrero de 2015 (de memoria); URL del EPAR supuesta por el patrón del sitio de la EMA.
 - pH objetivo 7-7,5, espera de unos 5 minutos antes de medir, 1-2 litros de irrigación: conocimiento clínico habitual (RCOphth/College of Optometrists), no comprobado en la guía vigente.
@@ -47,4 +54,3 @@ GENERAL (las cuatro fichas)
 - Pieramici DJ et al., Am J Ophthalmol 1997;123:820-31: de memoria.
 - Tiempo de tolerancia de la retina a la isquemia en la hemorragia retrobulbar: no doy cifra (en la literatura se suele citar ~90-100 minutos, Hayreh).
 
-NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado ni corregido.

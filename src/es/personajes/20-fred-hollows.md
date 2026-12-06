@@ -59,13 +59,13 @@ Hollows fue militante comunista durante años y se enfrentó a gobiernos, a cole
 ## Anécdotas verificadas y mitos
 
 - **«Su fundación la creó tras su muerte».** No exactamente: la **Fundación Fred Hollows** se constituyó en **1992**, cuando él ya estaba enfermo de cáncer, y Gabi Hollows la impulsó después.
-- **«Curó el tracoma en Australia».** Falso. El tracoma persiste en algunas comunidades aborígenes remotas, y Australia sigue siendo el único país de altos ingresos con tracoma endémico según la OMS; los programas actuales siguen la estrategia **SAFE** (cirugía, antibióticos, limpieza facial y mejora ambiental), descrita en [la lucha contra el tracoma y la oncocercosis](../../historia/la-lucha-contra-el-tracoma-y-la-oncocercosis/).
+- **«Curó el tracoma en Australia».** Falso. El tracoma persistió durante décadas en comunidades aborígenes remotas, y Australia fue durante años el único país de altos ingresos con tracoma endémico; la OMS no validó su eliminación como problema de salud pública hasta **abril de 2026**, tras años de programas basados en la estrategia **SAFE** (cirugía, antibióticos, limpieza facial y mejora ambiental), descrita en [la lucha contra el tracoma y la oncocercosis](../../historia/la-lucha-contra-el-tracoma-y-la-oncocercosis/).
 
 Murió el **10 de febrero de 1993** en Sídney, a los 63 años, de un cáncer renal con metástasis. Recibió un funeral de Estado.
 
 ## Su legado hoy
 
-Según el Vision Loss Expert Group (*Lancet Global Health*, 2021), la catarata causaba en 2020 unos **15 millones de casos de ceguera**, la mayoría en países de ingresos bajos y medios (véase [ceguera y discapacidad visual en el mundo](../../ojo-y-vision/ceguera-y-discapacidad-visual-en-el-mundo/)). La OMS fijó en 2021 la meta de aumentar un 30 % la **cobertura eficaz de la cirugía de catarata** para 2030. La idea de Hollows, la de que la [cirugía de catarata](../../tratamientos/cirugia-de-catarata/) de calidad sea barata y llegue a todos, es la misma que movió a [Govindappa Venkataswamy](../govindappa-venkataswamy/) y al sistema Aravind en la India. La Fundación Fred Hollows trabaja hoy en más de 20 países en catarata, tracoma, [retinopatía diabética](../../enfermedades/retinopatia-diabetica/) y errores refractivos.
+Según el Vision Loss Expert Group (*Lancet Global Health*, 2021), la catarata causaba en 2020 unos **15 millones de casos de ceguera**, la mayoría en países de ingresos bajos y medios (véase [ceguera y discapacidad visual en el mundo](../../ojo-y-vision/ceguera-y-discapacidad-visual-en-el-mundo/)). La OMS fijó en 2021 la meta de aumentar en 30 puntos porcentuales la **cobertura eficaz de la cirugía de catarata** para 2030. La idea de Hollows, la de que la [cirugía de catarata](../../tratamientos/cirugia-de-catarata/) de calidad sea barata y llegue a todos, es la misma que movió a [Govindappa Venkataswamy](../govindappa-venkataswamy/) y al sistema Aravind en la India. La Fundación Fred Hollows trabaja hoy en más de 20 países en catarata, tracoma, [retinopatía diabética](../../enfermedades/retinopatia-diabetica/) y errores refractivos.
 
 ## Fuentes
 

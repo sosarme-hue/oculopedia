@@ -71,7 +71,7 @@ Smoke irritates the conjunctiva, disrupts the lipid layer of the tears and worse
 
 ## How many people smoke
 
-According to the WHO, tobacco kills **more than 8 million people a year**, around 1.3 million of them non-smokers exposed to second-hand smoke. In Spain, the 2020 European Health Survey (INE and Ministry of Health) put the proportion of adults who smoke daily at around **20%**, higher in men than in women. In the UK, the Office for National Statistics estimates that around 12% of adults smoked in 2023. Many people who smoke do not know that tobacco can cause blindness: AMD gives no symptoms at first and the link is rarely explained in the consulting room (Kelly and colleagues, *BMJ*, 2004).
+According to the WHO, tobacco kills **more than 8 million people a year**, around 1.3 million of them non-smokers exposed to second-hand smoke. In Spain, the 2023 Spanish Health Survey (INE and Ministry of Health) put the proportion of people aged 15 and over who smoke daily at **16.6%** (20.2% of men and 13.3% of women), more than 3 points lower than in 2020. In the UK, the Office for National Statistics estimates that 10.6% of adults (about 5.3 million people) smoked cigarettes in 2024, the lowest figure since records began in 2011. Many people who smoke do not know that tobacco can cause blindness: AMD gives no symptoms at first and the link is rarely explained in the consulting room (Kelly and colleagues, *BMJ*, 2004).
 
 ## What you gain by stopping
 
@@ -141,8 +141,8 @@ There is no special check-up schedule for smokers, but smoking is one more reaso
 8. Age-Related Eye Disease Study 2 Research Group. Lutein + zeaxanthin and omega-3 fatty acids for age-related macular degeneration: the AREDS2 randomized clinical trial. *JAMA*. 2013;309:2005-15.
 9. Craig JP, Nelson JD, Azar DT, et al. TFOS DEWS II report executive summary. *Ocul Surf*. 2017;15:802-12.
 10. World Health Organization. [Tobacco: fact sheet](https://www.who.int/news-room/fact-sheets/detail/tobacco). Accessed December 2026.
-11. Instituto Nacional de Estadística and Ministerio de Sanidad. Encuesta Europea de Salud en España 2020. Madrid; 2021.
-12. Office for National Statistics. Adult smoking habits in the UK: 2023. ONS; 2024.
+11. Instituto Nacional de Estadística and Ministerio de Sanidad. [Encuesta de Salud de España 2023](https://www.ine.es/dyngs/Prensa/ESdE2023.htm). Madrid; 2025.
+12. Office for National Statistics. [Adult smoking habits in the UK: 2024](https://www.ons.gov.uk/peoplepopulationandcommunity/healthandsocialcare/healthandlifeexpectancies/bulletins/adultsmokinghabitsingreatbritain/2024). ONS; 2025.
 13. American Academy of Ophthalmology. Complementary therapy assessment: marijuana in the treatment of glaucoma. San Francisco: AAO (current statement).
 14. NICE. [Tobacco: preventing uptake, promoting quitting and treating dependence (NG209)](https://www.nice.org.uk/guidance/ng209). 2021.
 

@@ -12,7 +12,7 @@ rel: enfermedades/queratocono, optometria/lentes-esclerales, optometria/lentes-d
 
 - **Qué es:** Lentes de contacto pequeñas (unos 8,5 a 10,5 mm), de un plástico rígido que deja pasar el oxígeno (siliconas y fluorosiliconas acrílicas). Como no se deforman, la lágrima que queda entre la lente y la córnea forma una «lente líquida» que **neutraliza las irregularidades** de la superficie corneal.
 - **Por qué importa:** Son la opción clásica para ver bien con [queratocono](../../enfermedades/queratocono/), tras un [trasplante de córnea](../../tratamientos/trasplante-de-cornea/) o una cirugía refractiva irregular y en astigmatismos altos. Tienen la **tasa de queratitis infecciosa más baja** de todas las lentillas (1,2 por 10.000 usuarios al año; Stapleton, *Ophthalmology*, 2008). Suponen hoy en torno a una de cada diez adaptaciones.
-- **Qué recomiendan las guías:** Adaptación con topografía y fluoresceína por un profesional con experiencia; periodo de adaptación progresivo; revisiones periódicas; cuidados con soluciones específicas y nunca agua (TFOS CLEAR 2021, College of Optometrists).
+- **Qué recomiendan las guías:** Adaptación con topografía y fluoresceína por un profesional con experiencia; periodo de adaptación progresivo; revisiones periódicas; cuidados con soluciones específicas y nunca agua (BCLA CLEAR 2021, College of Optometrists).
 - **Cuándo consultar:** El mismo día si aparecen ojo rojo con dolor, fotofobia o baja de visión; de forma programada si la lente se descentra, se cae a menudo, molesta más de lo habitual o la visión empeora.
 
 ## Qué son
@@ -138,13 +138,13 @@ En el queratocono, un apoyo excesivo de la lente sobre el vértice del cono se h
 ## Fuentes
 
 1. Stapleton F, et al. The incidence of contact lens-related microbial keratitis in Australia. *Ophthalmology*. 2008;115:1655-62.
-2. Tear Film & Ocular Surface Society. Contact Lens Evidence-based Academic Reports (TFOS CLEAR). *Cont Lens Anterior Eye*. 2021;44(2). Incluye Jacobs DS, et al. CLEAR – Medical use of contact lenses; y Stapleton F, et al. CLEAR – Contact lens complications.
+2. British Contact Lens Association. Contact Lens Evidence-based Academic Reports (BCLA CLEAR). *Cont Lens Anterior Eye*. 2021;44(2). Incluye Jacobs DS, et al. CLEAR – Medical use of contact lenses; y Stapleton F, et al. CLEAR – Contact lens complications (44(2):330-67).
 3. Zadnik K, et al. Baseline findings in the Collaborative Longitudinal Evaluation of Keratoconus (CLEK) Study. *Invest Ophthalmol Vis Sci*. 1998;39:2537-46.
 4. Walline JJ, et al. A randomized trial of the effects of rigid contact lenses on myopia progression (CLAMP). *Arch Ophthalmol*. 2004;122:1760-6.
 5. Gomes JAP, et al. Global consensus on keratoconus and ectatic diseases. *Cornea*. 2015;34:359-69.
 6. Morgan PB, et al. International contact lens prescribing (encuesta anual). *Contact Lens Spectrum*, edición vigente.
 7. American Academy of Ophthalmology. [EyeWiki: Rigid gas permeable contact lenses](https://eyewiki.org/).
 8. College of Optometrists. [Clinical Management Guidelines](https://www.college-optometrists.org/clinical-guidance/clinical-management-guidelines).
-9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. Elsevier, edición vigente.
+9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas en diciembre de 2026.*

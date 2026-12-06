@@ -66,7 +66,7 @@ In **Spain** and in the **UK** there is no published national register of acute 
 | **Brain** | Occipital stroke, haemorrhage, seizure; migraine aura (reversible) | Loss on the same side of the field in both eyes; neurological symptoms |
 | **Drugs and toxins** | Methanol; some medicines in rare cases | Both eyes, toxic context |
 
-Risk factors for the vascular causes: **age**, **high blood pressure**, **diabetes**, **cholesterol**, **smoking**, **atrial fibrillation**, carotid stenosis and sleep apnoea; for ischaemic optic neuropathy, also a **small, "crowded" optic disc**. In June 2025 the European Medicines Agency's safety committee (PRAC) concluded that non-arteritic anterior ischaemic optic neuropathy is a **very rare side effect** of **semaglutide**; anyone taking it who loses vision should mention it in A&E, and should never stop or change a treatment on their own.
+Risk factors for the vascular causes: **age**, **high blood pressure**, **diabetes**, **cholesterol**, **smoking**, **atrial fibrillation**, carotid stenosis and sleep apnoea; for ischaemic optic neuropathy, also a **small, "crowded" optic disc**. In June 2025 the European Medicines Agency's safety committee (PRAC) concluded that non-arteritic anterior ischaemic optic neuropathy is a **very rare side effect** of **semaglutide** (about twice the risk of non-users, roughly one extra case per 10,000 person-years of treatment); anyone taking it who loses vision should mention it in A&E, and should never stop or change a treatment on their own.
 
 ## Symptoms
 
@@ -175,7 +175,7 @@ Afterwards, follow-up includes eye reviews (in occlusions, to detect **new vesse
 9. Biousse V, Newman NJ. Diagnosis and clinical features of common optic neuropathies. *Lancet Neurol*. 2016;15:1355-67.
 10. Mitry D, Charteris DG, Fleck BW, Campbell H, Singh J. The epidemiology of rhegmatogenous retinal detachment: geographical variation and clinical associations. *Br J Ophthalmol*. 2010;94:678-84.
 11. Optic Neuritis Study Group. Beck RW, et al. A randomized, controlled trial of corticosteroids in the treatment of acute optic neuritis. *N Engl J Med*. 1992;326:581-8.
-12. European Medicines Agency (EMA). PRAC meeting of June 2025: semaglutide and non-arteritic anterior ischaemic optic neuropathy (very rare side effect).
+12. European Medicines Agency (EMA). PRAC concludes eye condition NAION is a very rare side effect of semaglutide medicines Ozempic, Rybelsus and Wegovy. June 2025. [ema.europa.eu](https://www.ema.europa.eu/en/news/prac-concludes-eye-condition-naion-very-rare-side-effect-semaglutide-medicines-ozempic-rybelsus-wegovy).
 13. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
 
 *Sources reviewed in December 2026.*

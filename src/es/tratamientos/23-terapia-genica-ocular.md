@@ -87,7 +87,7 @@ Los seguimientos posteriores de los ensayos de fase 1 y 3 muestran que el efecto
 | Enfermedad | Situación (diciembre de 2026) |
 |---|---|
 | **Coroideremia** (gen CHM) | El ensayo de fase 3 STAR no alcanzó su objetivo principal (2021) |
-| **Retinosis pigmentaria ligada al X** (gen RPGR) | Varios ensayos de fase 2/3; resultados mixtos, ninguna terapia autorizada |
+| **Retinosis pigmentaria ligada al X** (gen RPGR) | Varios ensayos de fase 2/3; el de fase 3 LUMEOS (botaretigén sparoparvovec) no alcanzó su objetivo principal en 2025, aunque mejoró objetivos secundarios; ninguna terapia autorizada |
 | **Acromatopsia** (CNGA3, CNGB3) | Seguras en fases iniciales, con beneficio funcional limitado |
 | **Amaurosis congénita de Leber por CEP290** | Edición con CRISPR (ensayo BRILLIANCE, *N Engl J Med*, 2024): mejoría en algunos de 14 participantes; programa no continuado por la empresa |
 | **[Neuropatía óptica hereditaria de Leber](../../enfermedades/neuropatias-opticas-hereditarias/)** (gen ND4 mitocondrial) | Inyección intravítrea con mejoría en ambos ojos en los ensayos; la solicitud a la EMA se retiró en 2023 |

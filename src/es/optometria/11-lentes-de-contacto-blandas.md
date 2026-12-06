@@ -12,7 +12,7 @@ rel: optometria/higiene-y-complicaciones-de-las-lentillas, enfermedades/queratit
 
 - **Qué es:** Lentes finas y flexibles de un polímero que contiene agua (hidrogel) o silicona y agua (silicona-hidrogel). Se apoyan sobre la córnea y la conjuntiva cercana y corrigen la miopía, la hipermetropía, el astigmatismo y la presbicia. Son el tipo de lentilla más usado: alrededor de nueve de cada diez adaptaciones nuevas en el mundo.
 - **Por qué importa:** Dan buena visión sin gafas y gran comodidad desde el primer día, pero son un **producto sanitario** que se coloca sobre un tejido vivo. Su principal riesgo, la **queratitis infecciosa**, es poco frecuente (unos 2 casos por cada 10.000 usuarios al año con uso diario; Stapleton, *Ophthalmology*, 2008), pero se multiplica unas diez veces si se duerme con ellas y aumenta con el contacto con el agua.
-- **Qué recomiendan las guías:** Adaptación y revisiones por un óptico-optometrista u oftalmólogo; respetar el tiempo de uso y de reposición; no dormir con ellas salvo indicación expresa; nunca agua del grifo, piscina ni mar; lavarse las manos; estuche limpio y renovado (TFOS CLEAR 2021, FDA, College of Optometrists).
+- **Qué recomiendan las guías:** Adaptación y revisiones por un óptico-optometrista u oftalmólogo; respetar el tiempo de uso y de reposición; no dormir con ellas salvo indicación expresa; nunca agua del grifo, piscina ni mar; lavarse las manos; estuche limpio y renovado (BCLA CLEAR 2021, FDA, College of Optometrists).
 - **Cuándo consultar:** Quítate la lentilla y consulta **el mismo día** si tienes ojo rojo, dolor, sensibilidad a la luz, lagrimeo intenso o visión borrosa que no mejoran al retirarla. No vuelvas a ponértela hasta que te valoren.
 
 ## Qué son las lentes de contacto blandas
@@ -91,7 +91,7 @@ La graduación de las lentillas **no es la misma que la de las gafas**: la dista
 
 ## Uso y cuidados
 
-**Normas básicas** (FDA, CDC, College of Optometrists y TFOS CLEAR 2021):
+**Normas básicas** (FDA, CDC, College of Optometrists y BCLA CLEAR 2021):
 
 - **Lavarse y secarse las manos** antes de tocarlas.
 - Las reutilizables, **frotar y aclarar** con la solución indicada y guardarlas en **solución nueva** cada noche. Nunca «rellenar» sobre la solución vieja.
@@ -173,7 +173,7 @@ El médico y la enfermera de familia ven a menudo a usuarios de lentillas con [o
 1. Stapleton F, et al. The incidence of contact lens-related microbial keratitis in Australia. *Ophthalmology*. 2008;115:1655-62.
 2. Dart JKG, et al. Risk factors for microbial keratitis with contemporary contact lenses: a case-control study. *Ophthalmology*. 2008;115:1647-54.
 3. Cope JR, et al. Contact lens wearer demographics and risk behaviors for contact lens-related eye infections: United States, 2014. *MMWR Morb Mortal Wkly Rep*. 2015;64:865-70.
-4. Tear Film & Ocular Surface Society. Contact Lens Evidence-based Academic Reports (TFOS CLEAR). *Cont Lens Anterior Eye*. 2021;44(2). Incluye Stapleton F, et al. CLEAR – Contact lens complications; y Morgan PB, et al. CLEAR – Effect of contact lens materials and designs on the anatomy and physiology of the eye.
+4. British Contact Lens Association. Contact Lens Evidence-based Academic Reports (BCLA CLEAR). *Cont Lens Anterior Eye*. 2021;44(2). Incluye Stapleton F, et al. CLEAR – Contact lens complications (44(2):330-67); y Morgan PB, et al. CLEAR – Effect of contact lens materials and designs on the anatomy and physiology of the eye.
 5. Nichols KK, et al. The TFOS International Workshop on Contact Lens Discomfort: executive summary. *Invest Ophthalmol Vis Sci*. 2013;54:TFOS7-13.
 6. Holden BA, Mertz GW. Critical oxygen levels to avoid corneal edema for daily and extended wear contact lenses. *Invest Ophthalmol Vis Sci*. 1984;25:1161-7.
 7. Wichterle O, Lím D. Hydrophilic gels for biological use. *Nature*. 1960;185:117-8.

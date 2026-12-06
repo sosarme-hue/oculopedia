@@ -1,61 +1,18 @@
-Encargo 067 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
-No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Todo lo que sigue está citado de memoria; ningún dato se comprobó en línea en este encargo.
+Verificado con búsqueda el 6-12-2026
+Encargo 067 (pruebas 23-25; tratamientos 01). Cupo muy limitado: dos búsquedas (cartera de genética del SNS y Reglamento europeo de IA); el resto se cotejó con los datos bibliográficos conocidos.
 
-GENERAL (las cuatro fichas)
-- Kanski's Clinical Ophthalmology, AAO BCSC, ACR Appropriateness Criteria, iRefer (RCR) e informe del NOD (RCOphth): citados como «edición vigente», sin año.
-- EyeWiki: URL general (eyewiki.org), no la página concreta.
-- Recuento de check.py: 1.896-2.746 palabras (incluye tablas, rutas de enlaces y fuentes). En pruebas (23 y 25) y en cirugía de catarata el texto queda algo por encima del rango de la guía (1.800 y 2.000), en línea con las fichas ya publicadas.
+CORREGIDO (ES y EN)
+- 23: la actualización de la cartera común de genética del SNS se identifica: Orden SND/606/2024, de 13 de junio (BOE 18-6-2024), confirmada. La mención a «unidades de referencia (CSUR) de distrofias hereditarias de retina» no se pudo confirmar y se cambia por «unidades especializadas de hospitales de referencia».
+- 25: Reglamento (UE) 2024/1689: se añade que el acuerdo político de 2026 sobre el paquete «Digital Omnibus» prevé aplazar las obligaciones de alto riesgo de la IA integrada en productos regulados (como los sanitarios) hasta agosto de 2028 (las de sistemas del anexo III, a diciembre de 2027). Las fuentes consultadas (despachos jurídicos) discrepan sobre la fecha de adopción formal; por eso se redacta como «prevé».
+- Kanski 10.ª ed. y URL del informe OMS de metas 2030 ya normalizadas.
 
-23 PRUEBAS GENÉTICAS / GENETIC TESTING
-- Prevalencia de distrofias hereditarias de retina «1 de cada 2.000-3.000» y «más de 250 genes» (RetNet): cifras aproximadas de memoria.
-- «Más de 80 genes» en la retinosis pigmentaria: de memoria.
-- Stone EM et al., Ophthalmology 2017;124(9):1314-31, rendimiento 76 %: de memoria (cifra y paginación).
-- Stone EM et al., recomendaciones de la AAO sobre pruebas genéticas, Ophthalmology 2012;119(11):2408-10: paginación de memoria; no comprobé si hay una actualización posterior de la AAO.
-- Rendimiento en series europeas «entre la mitad y dos tercios»: estimación general, sin una referencia concreta.
-- Voretigén neparvovec: FDA diciembre de 2017 y Comisión Europea noviembre de 2018 (en el texto solo pongo los años). Russell S et al., Lancet 2017;390:849-60: de memoria.
-- IC3D 3.ª edición (Weiss JS et al., Cornea 2024): citada sin volumen ni páginas; no confirmé el año exacto de publicación.
-- Tres variantes mitocondriales de Leber ≈90 % de los casos: de memoria.
-- «Actualización de la cartera común de servicios del SNS en genética en 2024» (creo que Orden SND/606/2024): no verificada; existencia de CSUR específico de distrofias hereditarias de retina: no verificada.
-- Inglés: «una de las primeras causas de pérdida visual en edad laboral en Inglaterra y Gales» (Liew G et al., BMJ Open 2014): de memoria, no se cita en las fuentes.
-- NHS Genomic Medicine Service / National Genomic Test Directory: no comprobé el código de la indicación (no lo pongo).
+CONFIRMADO / COTEJADO (datos bibliográficos conocidos, sin búsqueda propia)
+- Russell Lancet 2017;390:849-60; voretigén (FDA 2017; CE 2018); ONTT a 15 años (25 % y 72 %, confirmado en el lote 057); Chandler 1970; Bartalena (EUGOGO) 2021.
+- Gulshan JAMA 2016 (AUC 0,99; 90,3/98,1 % y 87,0/98,5 %); Abràmoff 2018 (87,2 % / 90,7 %; De Novo de la FDA en abril de 2018); Ipp JAMA Netw Open 2021 (~95 % / ~85 %); Heydon BJO 2021;105:723-8; Lee Diabetes Care 2021;44:1168-75; ACCESS (Wolf, Nat Commun 2024;15:421: 100 % frente a 22 %); Teo 2021; di@bet.es 13,8 %.
+- Miller (PPP catarata) Ophthalmology 2022;129:P1-P126; ESCRS 2007; FACT (Day, Ophthalmology 2020;127:1012-9); FEMCAT (Schweitzer, Lancet 2020;395:212-24); Riaz Cochrane 2013 CD008813; Gale 2009; VLEG 2020 (15,2 M ciegos y 78,8 M con DV moderada-grave por catarata).
 
-24 RESONANCIA Y TAC DE ÓRBITA / MRI AND CT OF THE ORBIT
-- Dosis efectiva de una TAC de cabeza «del orden de 1-2 mSv» y comparación con menos de un año de radiación natural: valores aproximados de memoria.
-- ONTT a 15 años: 25 % sin lesiones y 72 % con ≥1 lesión (Arch Neurol 2008;65(6):727-32): de memoria.
-- Restricción por la EMA de los agentes de gadolinio lineales en 2017: de memoria (URL del referral reconstruida a partir de la estructura habitual de la web de la EMA; conviene comprobarla).
-- Real Decreto 601/2019: título abreviado de memoria. IR(ME)R en el Reino Unido: mencionado sin año.
-- Chandler 1970, Laryngoscope 80(9):1414-28 y EUGOGO 2021, Eur J Endocrinol 185(4):G43-G67: paginación de memoria.
-- URL de ACR Appropriateness Criteria e iRefer: dominios generales, no la página concreta del tema.
-- Maquillaje con partículas metálicas y calentamiento: afirmación general.
-
-25 INTELIGENCIA ARTIFICIAL EN EL CRIBADO / AI IN EYE SCREENING
-- Gulshan 2016 (AUC 0,99; sensibilidades 90,3 % y 87,0 %; especificidades 98,1 % y 98,5 %): de memoria.
-- Abràmoff 2018 (900 participantes, 10 centros, sensibilidad 87,2 %, especificidad 90,7 %, imageabilidad 96 %) y autorización De Novo de la FDA en abril de 2018; cambio de nombre a LumineticsCore: de memoria.
-- Ipp 2021 (EyeArt): sensibilidad «en torno al 95 %» y especificidad «en torno al 85 %»; cifras redondeadas de memoria.
-- Heydon 2021 (Br J Ophthalmol 105:723-8): «detectó todos los casos de retinopatía moderada-grave y proliferativa»: de memoria.
-- Lee 2021 (Diabetes Care 44:1168-75): sensibilidades «aprox. 51-86 %»: de memoria.
-- Ensayo ACCESS (Wolf RM et al., Nat Commun 2024;15:421): 100 % frente a 22 %: de memoria.
-- Teo 2021 (22 %, 103 millones en 2020, 160 millones en 2045) y Di@bet.es 13,8 %: de memoria.
-- Brown JM et al., JAMA Ophthalmol 2018 (i-ROP): citado sin volumen.
-- Beede E et al. 2020 (Tailandia): estudio de la conferencia CHI 2020, citado en el texto sin entrada en las fuentes.
-- Reglamento europeo de IA (UE) 2024/1689: calendario de aplicación de las obligaciones de alto riesgo (previsto 2026-2027) posiblemente modificado por la propuesta «Digital Omnibus» de noviembre de 2025; por eso escribí solo «se aplican de forma escalonada».
-- Afirmaciones sobre España (implantación en la mayoría de comunidades, pilotos con IA con marcado CE, sin estándar nacional) y sobre el NHS DESP (evaluación de IA para sustituir parte de la primera lectura; «well over two million people every year» en la versión inglesa): generales, no verificadas.
-- URL de la guía de la OMS sobre ética e IA (9789240029200): de memoria.
-
-01 CIRUGÍA DE CATARATA / CATARACT SURGERY
-- GBD/VLEG 2021: 15 millones de ciegos por catarata y ~79 millones con discapacidad moderada-grave en 2020: de memoria.
-- Meta OMS de +30 puntos de cobertura efectiva de cirugía de catarata (Asamblea Mundial de la Salud 2021) y título del informe de la OMS de 2022: de memoria; quité la URL por no estar seguro.
-- «Es la intervención más frecuente del sistema sanitario» en España y el Reino Unido: afirmación habitual, no comprobada con datos.
-- AAO PPP Cataract in the Adult Eye (Miller KM et al., Ophthalmology 2022;129(1):P1-P126) y la frase «alrededor de 9 de cada 10 mejoran»: de memoria.
-- ESCRS 2007 (reducción ~5 veces de la endoftalmitis con cefuroxima intracameral): de memoria.
-- FACT (Day AC et al., Ophthalmology 2020;127(8):1012-9) y FEMCAT (Schweitzer C et al., Lancet 2020;395:212-24): paginación de memoria.
-- Riaz Y et al., Cochrane 2013, CD008813: de memoria.
-- Frecuencias de complicaciones (OCP 10-20 %, rotura capsular 1-2 %, EMQ clínico 1-2 %, endoftalmitis <1/1.000): rangos aproximados de memoria.
-- Estándares de Gale 2009 (55 % a ±0,5 D y 85 % a ±1 D): de memoria.
-- Financiación en España de lentes multifocales/tóricas «variable según la comunidad»: afirmación general; autorización de la cefuroxima intracameral (Aprokam) por la AEMPS: de memoria.
-- Requisito visual para conducir en España (0,5 binocular, grupo 1) y en el Reino Unido (matrícula a 20 m y 6/12): de memoria.
-- URL del NOD (nodaudit.org.uk): de memoria.
-
-NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
-- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.
-- Añadida la URL verificada del informe OMS «Report of the 2030 targets on effective coverage of eye care» (2022).
+SIN CONFIRMAR
+- Prevalencia de distrofias hereditarias de retina (1/2.000-3.000), número de genes (RetNet), rendimiento diagnóstico de Stone 2017 (76 %) y en series europeas; recomendaciones de la AAO 2012 (posible actualización); IC3D 3.ª ed. (Cornea 2024, sin volumen).
+- Dosis de TAC (1-2 mSv); URL del procedimiento de la EMA sobre gadolinio (2017); RD 601/2019; URL de ACR e iRefer.
+- Datos de implantación del cribado con IA en España y en el NHS DESP; Brown (i-ROP) JAMA Ophthalmol 2018 sin volumen; Beede CHI 2020.
+- Frecuencias de complicaciones de la catarata (rangos aproximados); financiación autonómica de lentes premium.

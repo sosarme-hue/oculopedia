@@ -52,7 +52,7 @@ Para contarlo bien en la consulta, ayuda responder a estas preguntas y **llevar 
 
 Dos cifras ayudan a dimensionarlo:
 
-- El **retinoblastoma** es el tumor maligno intraocular más frecuente de la infancia, con una incidencia de alrededor de **1 por cada 15.000-20.000 recién nacidos** (Dimaras y colaboradores, *Lancet*, 2012). En el mayor estudio mundial de presentación (Global Retinoblastoma Study Group, *JAMA Oncology*, 2020, más de 4.000 niños de 153 países), la **leucocoria fue el primer signo en unas seis de cada diez** casos, seguida del estrabismo. En los países de ingresos altos la supervivencia a tres años rozaba el **100 %**, frente a algo más de la mitad en los de ingresos bajos, sobre todo por el **retraso en el diagnóstico**.
+- El **retinoblastoma** es el tumor maligno intraocular más frecuente de la infancia, con una incidencia de alrededor de **1 por cada 15.000-20.000 recién nacidos** (Dimaras y colaboradores, *Lancet*, 2012). En el mayor estudio mundial de presentación (Global Retinoblastoma Study Group, *JAMA Oncology*, 2020, más de 4.000 niños de 153 países), la **leucocoria fue el primer signo en unas seis de cada diez** casos, seguida del estrabismo. La mediana de edad al diagnóstico fue de unos 14 meses en los países de ingresos altos y de unos 30 en los de ingresos bajos, donde casi la mitad de los niños tenía ya un tumor extraocular. En un segundo estudio del mismo grupo (4.064 niños de 149 países; *Lancet Global Health*, 2022), la supervivencia a tres años fue del **99,5 %** en los países de ingresos altos frente al **57,3 %** en los de ingresos bajos, sobre todo por el **retraso en el diagnóstico**.
 - La **catarata congénita** es más frecuente que el retinoblastoma (del orden de unos pocos casos por cada 10.000 nacimientos, según las series) y es una causa importante de ceguera infantil tratable en el mundo.
 
 En **España**, con unos 320.000 nacimientos al año (INE), cabría esperar del orden de **dos decenas de retinoblastomas anuales**; su tratamiento se concentra en **unidades de referencia (CSUR)** designadas por el Ministerio de Sanidad.
@@ -111,5 +111,6 @@ En el **cribado visual infantil** español (PrevInfad, AEPap), la exploración d
 6. National Institute for Health and Care Excellence. [Suspected cancer: recognition and referral (NG12)](https://www.nice.org.uk/guidance/ng12). Actualización vigente.
 7. American Academy of Ophthalmology. [EyeWiki: Leukocoria](https://eyewiki.aao.org/).
 8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
+9. Global Retinoblastoma Study Group. The Global Retinoblastoma Outcome Study: a prospective, cluster-based analysis of 4064 patients from 149 countries. *Lancet Glob Health*. 2022;10(8):e1128-40.
 
 *Fuentes revisadas en diciembre de 2026.*

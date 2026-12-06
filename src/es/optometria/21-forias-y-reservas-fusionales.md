@@ -154,7 +154,7 @@ Ve a urgencias **el mismo día** si aparece **visión doble de golpe**, si se ac
 ## Fuentes
 
 1. Scheiman M, Wick B. *Clinical Management of Binocular Vision: Heterophoric, Accommodative, and Eye Movement Disorders*. 5.ª ed. Wolters Kluwer; 2019.
-2. Evans BJW. *Pickwell's Binocular Vision Anomalies*. Elsevier (edición vigente).
+2. Evans BJW. *Pickwell's Binocular Vision Anomalies*. 6.ª ed. Elsevier; 2021.
 3. Morgan MW. Analysis of clinical data. *Am J Optom Arch Am Acad Optom*. 1944;21:477-491.
 4. Sheard C. Zones of ocular comfort. *Am J Optom*. 1930;7:9-25.
 5. Convergence Insufficiency Treatment Trial Study Group. Randomized clinical trial of treatments for symptomatic convergence insufficiency in children. *Arch Ophthalmol*. 2008;126(10):1336-1349.

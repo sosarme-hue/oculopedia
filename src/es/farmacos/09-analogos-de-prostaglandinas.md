@@ -128,7 +128,7 @@ Latanoprost, travoprost, bimatoprost y tafluprost, y sus combinaciones con timol
 
 ## Fuentes
 
-1. European Glaucoma Society. [Terminology and Guidelines for Glaucoma, 5th edition](https://www.eugs.org/). *Br J Ophthalmol*. 2021;105(Suppl 1):1-169.
+1. European Glaucoma Society. [Terminology and Guidelines for Glaucoma, 6.ª ed.](https://www.eugs.org/guidelines) (sustituye a la 5.ª ed., *Br J Ophthalmol*. 2021;105(Suppl 1):1-169).
 2. American Academy of Ophthalmology. [Primary Open-Angle Glaucoma Preferred Practice Pattern](https://www.aao.org/preferred-practice-pattern). Edición vigente.
 3. National Institute for Health and Care Excellence. [Glaucoma: diagnosis and management (NG81)](https://www.nice.org.uk/guidance/ng81). 2017, actualizada en 2022.
 4. Garway-Heath DF, Crabb DP, Bunce C, et al. Latanoprost for open-angle glaucoma (UKGTS): a randomised, multicentre, placebo-controlled trial. *Lancet*. 2015;385(9975):1295-1304.

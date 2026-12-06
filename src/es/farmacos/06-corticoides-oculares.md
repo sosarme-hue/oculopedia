@@ -128,7 +128,7 @@ Los colirios de corticoide y sus combinaciones son **medicamentos de prescripci�
 7. Ohji M, et al. Marked intraocular pressure response to instillation of corticosteroids in children. *Am J Ophthalmol*. 1991;112:450-4.
 8. Garbe E, et al. Inhaled and nasal glucocorticoids and the risks of ocular hypertension or open-angle glaucoma. *JAMA*. 1997;277:722-7.
 9. Cumming RG, Mitchell P, Leeder SR. Use of inhaled corticosteroids and the risk of cataracts. *N Engl J Med*. 1997;337:8-14.
-10. European Glaucoma Society. Terminology and Guidelines for Glaucoma, 6th edition. *Br J Ophthalmol*. 2025;109(Suppl 1). [Web de la EGS](https://www.eugs.org/).
+10. European Glaucoma Society. [Terminology and Guidelines for Glaucoma, 6.ª ed.](https://www.eugs.org/guidelines)
 11. Agencia Española de Medicamentos y Productos Sanitarios. [CIMA: fichas técnicas de colirios de corticoides](https://cima.aemps.es/).
 12. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 

@@ -49,7 +49,7 @@ This is general guidance for people **without symptoms or known eye disease**. I
 | **Infant (up to 12 months)** | Fixing and following, alignment, red reflex | Routine child health checks |
 | **3 to 5 years** | Visual acuity with charts, squint, depth perception | At least once, ideally twice; in the UK, orthoptist-led screening at 4-5 years. See [children's vision screening](../cribado-visual-infantil/) |
 | **School age and adolescence** | Distance and near vision, prescription, binocular vision; myopia monitoring | Every 1-2 years or if symptoms appear (trouble seeing the board, headaches with reading) |
-| **18 to 39 years** | Prescription and general eye health | Every few years if symptom-free (the AAO suggests every 5-10 years in the twenties and every 2-4 years in the thirties); sooner with high myopia, contact lenses or systemic disease |
+| **18 to 39 years** | Prescription and general eye health | Every few years if symptom-free (the AAO suggests every 5-10 years before the age of 40 in adults without risk factors); sooner with high myopia, contact lenses or systemic disease |
 | **40 years** | Baseline comprehensive examination: presbyopia, eye pressure, optic disc and fundus | Once, as a starting point |
 | **40 to 54 years** | Prescription, glaucoma, fundus | Every 2-4 years |
 | **55 to 64 years** | Plus cataract and macula | Every 1-3 years |

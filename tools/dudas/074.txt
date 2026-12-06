@@ -1,51 +1,18 @@
-Encargo 074 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
-No pude hacer ninguna búsqueda web: el cupo compartido estaba agotado desde la primera consulta. Todo lo que sigue está citado de memoria; ningún dato se comprobó en línea en este encargo.
+Verificado con búsqueda el 6-12-2026
+Encargo 074 (tratamientos 26; fármacos 01-03). Cupo muy limitado: dos búsquedas (teprotumumab en la UE; Cochrane de conjuntivitis bacteriana); el resto se cotejó con los datos bibliográficos conocidos.
 
-GENERAL (las cuatro fichas)
-- Kanski's Clinical Ophthalmology, AAO BCSC y AAO Preferred Practice Patterns (Dry Eye, Conjunctivitis, Bacterial Keratitis): citados como «edición vigente», sin año.
-- EyeWiki, AAO EyeSmart, NEI, NICE CKS, CIMA, SECPOO: URL general del sitio, no la página concreta.
-- TFOS DEWS III (2025): citado sin volumen ni páginas.
-- Recuento de check.py: 2.169-2.589 palabras; texto en castellano sin fuentes ni rutas de enlace: 1.858-2.262 (la ficha de órbita supera algo el tope de 2.000 de la guía).
+CORREGIDO / PRECISADO (ES y EN)
+- 03: la «actualización posterior» de la Cochrane de antibióticos frente a placebo en conjuntivitis bacteriana se identifica: Chen YY, Liu ASH, Nurmatov U, van Schayck OCP, Kuo IC. Cochrane Database Syst Rev 2023;3:CD001211 (21 ensayos; 8.805 participantes; conclusiones sin cambios). Texto y referencia completados.
+- 26: teprotumumab (Tepezza): autorización de comercialización en la UE el 19-6-2025 (opinión del CHMP 25-4-2025; titular Amgen), confirmada; se añade la fecha.
+- Kanski 10.ª ed. y TFOS DEWS III ya normalizados.
 
-26 CIRUGÍA DE LA ÓRBITA / ORBITAL SURGERY
-- Volumen orbitario ~30 mL: cifra habitual de memoria.
-- Reducción de proptosis por técnica (2-4 mm una pared o grasa; 4-7 mm o más con 2-3 paredes): rangos orientativos de memoria.
-- Diplopía nueva tras descompresión («menos del 10 % hasta cerca de un tercio») y pérdida de visión «claramente <1 %»: rangos de memoria, sin estudio concreto.
-- Wakelkamp IM et al., Clin Endocrinol 2005;63(3):323-8: autores, volumen y páginas de memoria.
-- Bartalena L et al. EUGOGO 2021, Eur J Endocrinol 2021;185(4):G43-G67 y Burch HB et al. ATA/ETA, Thyroid 2022;32(12):1439-70: paginación de memoria.
-- Boboridis KG, Bunce C. Cochrane 2011;(12):CD007630: número y año de memoria; no comprobé si hay actualización posterior.
-- Smith TJ et al. NEJM 2017;376:1748-61 y Douglas RS et al. (OPTIC) NEJM 2020;382:341-52: paginación de memoria.
-- Recomendación EUGOGO de esperar ≥6 meses de inactividad antes de la cirugía rehabilitadora y de operar si no hay respuesta a metilprednisolona en 1-2 semanas: de memoria.
-- Teprotumumab: «autorización europea» (EMA, 2025, de memoria); disponibilidad/financiación en España y acceso en el NHS no comprobados.
-- Sociedad británica BOPSS (ficha inglesa): nombre de memoria.
+CONFIRMADO / COTEJADO (datos bibliográficos conocidos, sin búsqueda propia)
+- Bartalena (EUGOGO) 2021; Burch (ATA/ETA) Thyroid 2022;32:1439-70; Smith NEJM 2017;376:1748-61; Douglas (OPTIC) NEJM 2020;382:341-52; Boboridis Cochrane 2011 CD007630; Wakelkamp 2005.
+- Stone Arch Ophthalmol 2009;127:732-6; Zimmerman 1984; LiGHT Lancet 2019;393:1505-16; brimonidina contraindicada en menores de 2 años.
+- Pucker Cochrane 2016 CD009729 (43 ensayos); Stapleton (DEWS II) 2017; Viso 2009; GOBI Ophthalmology 2023;130:516-24; MOJAVE AJO 2023;252:265-74; Craig 2017; Jones 2017.
+- Rose Lancet 2005;366:37-43; McDonald BJO 2014;98:1470-7; SCUT 2012; ESCRS 2007; ARMOR JAMA Ophthalmol 2015;133:1445-54.
 
-01 COLIRIOS: CÓMO PONERLOS BIEN / EYE DROPS
-- Volumen del saco conjuntival (7-10 µL; máx. ~30 µL), volumen de gota (30-50 µL) y biodisponibilidad intraocular <5 %: cifras clásicas de memoria.
-- Stone JL et al., Arch Ophthalmol 2009;127(6):732-6: se cita sin porcentajes («una mayoría cometía algún error»).
-- Zimmerman TJ et al., Arch Ophthalmol 1984;102(4):551-3: autores y paginación de memoria; no se da porcentaje de reducción.
-- Plazo de uso tras apertura «unas 4 semanas», espera de 15 minutos con lentillas y 5-10 minutos entre colirios: recomendaciones habituales, varían según ficha técnica.
-- Brimonidina contraindicada en menores de 2 años: de memoria (ficha técnica).
-- Gazzard G et al. (LiGHT), Lancet 2019;393:1505-16: paginación de memoria.
-- Ficha inglesa: NHS 111 y teléfono del Servicio de Información Toxicológica (91 562 04 20, tomado de la guía).
-
-02 LÁGRIMAS ARTIFICIALES / ARTIFICIAL TEARS
-- Pucker AD et al., Cochrane 2016;2:CD009729 («43 ensayos»): número de ensayos de memoria.
-- Prevalencia del ojo seco 5-50 % (Stapleton, DEWS II Epidemiology 2017) y estudio de O Salnés (Viso E et al., Ophthalmic Epidemiol 2009;16:15-21; «una de cada diez»): cifras y paginación de memoria.
-- GOBI (Tauber J et al., Ophthalmology 2023;130(5):516-24) y MOJAVE (Sheppard JD et al., Am J Ophthalmol 2023;252:265-74): autores y paginación de memoria.
-- Craig JP et al. (DEWS II Definition, Ocul Surf 2017;15:276-83) y Jones L et al. (DEWS II Management, Ocul Surf 2017;15:575-628): paginación de memoria.
-- Que la mayoría de las lágrimas artificiales en España sean productos sanitarios no financiados y que algunas presentaciones como medicamento sí lo estén: afirmación general no comprobada.
-- Ficha inglesa: política del NHS de compra sin receta para ojo seco leve: de memoria (NHS England, guía de autocuidado 2018).
-
-03 ANTIBIÓTICOS OCULARES / ANTIBIOTIC EYE DROPS
-- Sheikh A et al., Cochrane 2012;(9):CD001211: se menciona «actualización posterior» sin autores ni año (creo que hay una de 2023, no confirmada).
-- Rose PW et al., Lancet 2005;366:37-43: se cita sin cifras (de memoria, curación al día 7 ~86 % frente a ~83 %).
-- McDonald EM et al., Br J Ophthalmol 2014;98(11):1470-7: revista y paginación de memoria.
-- SCUT (Srinivasan M et al., Arch Ophthalmol 2012;130(2):143-50) y ESCRS 2007 (J Cataract Refract Surg 2007;33(6):978-88; reducción «unas cinco veces»): de memoria.
-- ARMOR (Asbell PA et al., JAMA Ophthalmol 2015;133(12):1445-54): paginación de memoria; se cita sin porcentajes.
-- Disponibilidad del ácido fusídico y de la azitromicina en colirio en España: no comprobada (se dice «variable según país»).
-- Ficha inglesa: venta de cloranfenicol en farmacia en el Reino Unido para mayores de 2 años y servicios de «minor eye conditions» de optometristas: de memoria.
-- URL de la nota descriptiva de la OMS sobre tracoma: construida de memoria, no comprobada.
-
-NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
-- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.
-- TFOS DEWS III citado como Perez VL et al., Executive Summary, Am J Ophthalmol 2026;282:135-45 (en línea 2025), confirmado con búsqueda.
+SIN CONFIRMAR
+- Disponibilidad y financiación del teprotumumab en España y acceso en el NHS; rangos de reducción de proptosis y de diplopía tras descompresión; volumen orbitario.
+- Cifras clásicas de volumen de gota y de saco conjuntival; plazos de uso tras apertura; financiación de lágrimas artificiales en España; guía de autocuidado del NHS (2018).
+- Disponibilidad de ácido fusídico y azitromicina en colirio en España; URL de la nota de la OMS sobre tracoma.

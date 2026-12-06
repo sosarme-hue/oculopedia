@@ -11,7 +11,7 @@ rel: sintomas/cefalea-y-ojos, sintomas/moscas-volantes-y-destellos, enfermedades
 **In brief**
 
 - **What it is:** A type of migraine in which, before or during the headache, **reversible visual symptoms** appear: zigzag lights, shimmering or a blind patch that **spreads gradually** and clears within **5 to 60 minutes**. It starts in the visual cortex of the brain, not in the eye.
-- **How common it is:** Migraine affects more than **1 billion people** worldwide and **12.6%** of the population in Spain (PALM study, *Neurología*, 2011). About **one in three** people with migraine have aura, and in over 90% the aura is visual.
+- **How common it is:** Migraine affects more than **1 billion people** worldwide and **12.6%** of the population in Spain (PALM study, *Cephalalgia*, 2011). About **one in three** people with migraine have aura, and in over 90% the aura is visual.
 - **Symptoms or how it is found:** The diagnosis is clinical, using the International Classification of Headache Disorders (ICHD-3, 2018). An atypical aura calls for an eye examination, fundoscopy and imaging.
 - **Treatment and follow-up:** Treatment of attacks (anti-inflammatories, triptans and others), preventive treatment if attacks are frequent, and control of vascular risk factors. Migraine with aura **rules out oestrogen-containing contraceptives**.
 - **When to get help:** Call **112 (in Europe, or your local emergency number)** if visual symptoms start **suddenly** (rather than spreading), last **more than an hour**, come with **weakness, difficulty speaking or a drooping face**, or appear **for the first time after 50**.
@@ -51,7 +51,7 @@ Variants exist: **typical aura without headache** (more common in older people),
 ## How common it is
 
 - Migraine affects more than **1 billion people** worldwide and is among the leading causes of **years lived with disability**, especially in young women, according to the Global Burden of Disease study.
-- In **Spain**, the **PALM** study (Matías-Guiu and colleagues, *Neurología*, 2011) estimated a prevalence of **12.6%**, about three times more common in women than in men. In the **UK**, migraine is estimated to affect around one in seven people (The Migraine Trust).
+- In **Spain**, the **PALM** study (Matías-Guiu and colleagues, *Cephalalgia*, 2011) estimated a prevalence of **12.6%**, about twice as common in women as in men. In the **UK**, migraine is estimated to affect around one in seven people (The Migraine Trust).
 - Between **25 and 30%** of people with migraine have aura in some attacks, and the aura is **visual in over 90%** of cases.
 - It usually begins in adolescence or early adulthood. With age, headache attacks tend to lessen, but **auras without headache** may persist.
 
@@ -177,7 +177,7 @@ A **headache diary** helps identify triggers and measure response to treatment. 
 ## Sources
 
 1. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38:1-211. [ICHD-3](https://ichd-3.org/).
-2. Matías-Guiu J, et al. Epidemiological study of migraine in Spain (PALM study). *Neurología*. 2011;26:195-204.
+2. Matías-Guiu J, Porta-Etessam J, Mateos V, Díaz-Insa S, López-Gil A, Fernández C; Scientific Committee of the PALM Program. One-year prevalence of migraine in Spain: a nationwide population-based survey. *Cephalalgia*. 2011;31(4):463-70.
 3. Schürks M, et al. Migraine and cardiovascular disease: systematic review and meta-analysis. *BMJ*. 2009;339:b3914.
 4. GBD 2016 Headache Collaborators. Global, regional, and national burden of migraine and tension-type headache, 1990-2016. *Lancet Neurol*. 2018;17:954-76.
 5. Sacco S, et al. European Headache Federation guideline on the use of monoclonal antibodies targeting the calcitonin gene related peptide pathway for migraine prevention – 2022 update. *J Headache Pain*. 2022;23:67.

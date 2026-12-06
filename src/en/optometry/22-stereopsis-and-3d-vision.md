@@ -152,5 +152,5 @@ Go to A&E or eye casualty **the same day** if you suddenly **see double**, lose 
 7. Levi DM, Knill DC, Bavelier D. Stereopsis and amblyopia: a mini-review. *Vision Res*. 2015;114:17-30.
 8. Hoffman DM, Girshick AR, Akeley K, Banks MS. Vergence-accommodation conflicts hinder visual performance and cause visual fatigue. *J Vis*. 2008;8(3):33.
 9. Shibata T, Kim J, Hoffman DM, Banks MS. The zone of comfort: predicting visual discomfort with stereo displays. *J Vis*. 2011;11(8):11.
-10. American Academy of Ophthalmology. Pediatric Eye Evaluations Preferred Practice Pattern. San Francisco: AAO; current edition. [AAO](https://www.aao.org/preferred-practice-pattern)
+10. American Academy of Ophthalmology. Pediatric Eye Evaluations Preferred Practice Pattern (2022). *Ophthalmology*. 2023;130(3):P222-P270. [AAO](https://www.aao.org/preferred-practice-pattern)
 11. Scheiman M, Wick B. *Clinical Management of Binocular Vision*. 5th ed. Wolters Kluwer; 2019.

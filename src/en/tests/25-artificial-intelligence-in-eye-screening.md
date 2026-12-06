@@ -87,7 +87,7 @@ The lesson from the Lee study matters: **not all algorithms are equal**, and a g
 - **Bias:** systems trained on narrow populations may perform worse in other ethnic groups, ages or with other cameras ("domain shift").
 - **Ungradable images:** more common with small pupils, cataract and in older people; these are the people at greatest risk.
 - **Automation bias:** professionals may over-trust the machine and lower their guard.
-- **Accountability and regulation:** in the European Union these programs are **medical devices** (Regulation (EU) 2017/745) and, as high-risk AI systems, are also subject to the EU Artificial Intelligence Act (Regulation (EU) 2024/1689), whose obligations apply in stages. In the UK they are regulated by the MHRA as software as a medical device. The World Health Organization published guidance on the ethics and governance of AI for health in 2021.
+- **Accountability and regulation:** in the European Union these programs are **medical devices** (Regulation (EU) 2017/745) and, as high-risk AI systems, are also subject to the EU Artificial Intelligence Act (Regulation (EU) 2024/1689), whose obligations apply in stages; the 2026 political agreement on the "Digital Omnibus" package provides for postponing the high-risk obligations for AI embedded in regulated products, such as medical devices, until August 2028. In the UK they are regulated by the MHRA as software as a medical device. The World Health Organization published guidance on the ethics and governance of AI for health in 2021.
 - **Privacy:** retinal images are health data; ask where they are processed and stored.
 
 ## Risks

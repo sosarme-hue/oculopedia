@@ -12,7 +12,7 @@ rel: enfermedades/retinosis-pigmentaria, tratamientos/terapia-genica-ocular, nov
 
 - **Qué es:** Una terapia génica que no repara el gen enfermo, sino que **convierte en sensibles a la luz** a células de la retina que siguen vivas (células ganglionares o células bipolares) cuando los fotorreceptores (conos y bastones) ya han muerto. Se administra con una inyección en el ojo de un virus modificado (AAV) que lleva el gen de una proteína fotosensible, la **opsina**.
 - **Qué ha demostrado:** En 2021, un equipo dirigido por José-Alain Sahel publicó en *Nature Medicine* el primer caso de recuperación parcial de visión con optogenética: un hombre de 58 años con retinosis pigmentaria avanzada pudo **localizar, tocar y contar objetos** con unas gafas especiales. Otros ensayos, con distintas opsinas, han comunicado mejoras modestas de la agudeza visual y de la movilidad.
-- **Estado actual:** A fecha de redacción **no hay ninguna terapia optogenética aprobada** por la EMA en Europa ni disponible en España fuera de ensayos clínicos. Una de ellas (MCO-010, de Nanoscope) completó un ensayo de fase 2b/3 y su fabricante ha iniciado el proceso regulatorio en Estados Unidos.
+- **Estado actual:** A fecha de redacción **no hay ninguna terapia optogenética aprobada** por la EMA en Europa ni disponible en España fuera de ensayos clínicos. Una de ellas (MCO-010, de Nanoscope) completó un ensayo de fase 2b/3 y en **septiembre de 2026** la FDA aceptó a trámite su solicitud de autorización (con el nombre de sonpiretigén isteparvovec), con decisión prevista para el primer semestre de 2027.
 - **Qué falta por saber:** Cuánta visión útil se consigue de verdad, cuánto dura, si es segura a largo plazo y para qué pacientes compensa. La visión que se recupera, de momento, es **muy limitada**: percibir luz, formas y movimiento, no leer ni reconocer caras.
 
 ## El problema: cuando ya no quedan fotorreceptores
@@ -53,7 +53,7 @@ Un reto clave es la **sensibilidad**: las opsinas microbianas necesitan mucha m�
 ### MCO-010 (Nanoscope Therapeutics)
 
 - Usa una **opsina multicaracterística** (sensible a un amplio rango de colores) dirigida a las **células bipolares**, con el objetivo de funcionar con **luz ambiental**, sin gafas.
-- El ensayo **RESTORE**, de fase 2b/3, aleatorizado y con grupo control, incluyó a personas con retinosis pigmentaria avanzada. El fabricante comunicó mejoras de la agudeza visual mejor corregida frente al grupo control, mantenidas durante el seguimiento, y la empresa ha iniciado el proceso de solicitud de autorización ante la FDA.
+- El ensayo **RESTORE**, de fase 2b/3, aleatorizado y con grupo control, incluyó a personas con retinosis pigmentaria avanzada. El fabricante comunicó mejoras de la agudeza visual mejor corregida frente al grupo control, mantenidas durante el seguimiento, Incluyó a **27 pacientes** con grupo de inyección simulada y continúa en el estudio de extensión REMAIN; en septiembre de 2026 la FDA aceptó a trámite la solicitud de autorización, y en Japón está en revisión prioritaria.
 - Los resultados completos revisados por pares deben valorarse con cautela: las mejoras descritas son **modestas** y medidas en personas con visión de partida muy baja.
 
 ### Otros programas
@@ -74,7 +74,7 @@ Un reto clave es la **sensibilidad**: las opsinas microbianas necesitan mucha m�
 ## Estado actual
 
 - **Europa y España**: a fecha de redacción, **ninguna terapia optogenética tiene autorización de la EMA**. Solo se puede recibir dentro de ensayos clínicos. Para saber si hay ensayos abiertos, el oftalmólogo especialista en retina hereditaria puede consultar los registros de ensayos (EU Clinical Trials, ClinicalTrials.gov).
-- **Estados Unidos**: MCO-010 ha recibido designaciones de medicamento huérfano y de vía rápida por parte de la FDA y su fabricante ha iniciado la solicitud de autorización; conviene comprobar en qué punto está antes de dar por hecha su aprobación.
+- **Estados Unidos**: MCO-010 ha recibido designaciones de medicamento huérfano y de vía rápida por parte de la FDA y la agencia aceptó a trámite su solicitud de autorización en septiembre de 2026, con decisión prevista en el primer semestre de 2027; conviene comprobar en qué punto está antes de dar por hecha su aprobación.
 - **Requisitos previos razonables**: diagnóstico confirmado con [pruebas genéticas](../../pruebas/pruebas-geneticas-en-oftalmologia/) y estudio funcional ([electrorretinograma](../../pruebas/electrorretinograma-y-potenciales-evocados-visuales/)), visión muy baja y un nervio óptico conservado.
 
 **Importante**: desconfía de clínicas que ofrezcan «terapias génicas» o «con células madre» para la retinosis pigmentaria fuera de ensayos clínicos registrados y a cambio de dinero. Se han descrito pérdidas graves de visión tras tratamientos no regulados.

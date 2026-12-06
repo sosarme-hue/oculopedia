@@ -147,7 +147,7 @@ Dorzolamide, brinzolamide and their fixed combinations with timolol or brimonidi
 
 ## Sources
 
-1. European Glaucoma Society. [Terminology and Guidelines for Glaucoma, 5th edition](https://www.eugs.org/). *Br J Ophthalmol*. 2021;105(Suppl 1):1-169.
+1. European Glaucoma Society. [Terminology and Guidelines for Glaucoma, 6th ed.](https://www.eugs.org/guidelines) (supersedes the 5th ed., *Br J Ophthalmol*. 2021;105(Suppl 1):1-169).
 2. American Academy of Ophthalmology. [Primary Open-Angle Glaucoma Preferred Practice Pattern](https://www.aao.org/preferred-practice-pattern) and [Primary Angle-Closure Disease Preferred Practice Pattern](https://www.aao.org/preferred-practice-pattern). Current editions.
 3. Becker B. Decrease in intraocular pressure in man by a carbonic anhydrase inhibitor, Diamox; a preliminary report. *Am J Ophthalmol*. 1954;37(1):13-15.
 4. NORDIC Idiopathic Intracranial Hypertension Study Group Writing Committee; Wall M, McDermott MP, Kieburtz KD, et al. Effect of acetazolamide on visual function in patients with idiopathic intracranial hypertension and mild visual loss: the idiopathic intracranial hypertension treatment trial. *JAMA*. 2014;311(16):1641-1651.

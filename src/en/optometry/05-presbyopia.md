@@ -108,7 +108,7 @@ No technique restores natural accommodation, and surgery carries risks: the deci
 
 ### Eye drops
 
-**Miotic drops** (such as low-concentration [pilocarpine](../../farmacos/pilocarpina/), approved by the FDA in 2021, or aceclidine) constrict the pupil and increase depth of focus for a few hours. They can cause headache, dim vision in low light and, rarely, retinal detachment, so night driving after use is discouraged. Availability in Europe should be checked with the EMA or national regulators (in Spain, CIMA; in the UK, the MHRA). See [eye drops for presbyopia](../../novedades/colirios-para-la-presbicia/).
+**Miotic drops** (such as low-concentration [pilocarpine](../../farmacos/pilocarpina/), approved by the FDA in 2021, or 1.44% aceclidine, approved by the FDA in July 2025) constrict the pupil and increase depth of focus for a few hours. They can cause headache, dim vision in low light and, rarely, retinal detachment, so night driving after use is discouraged. Availability in Europe should be checked with the EMA or national regulators (in Spain, CIMA; in the UK, the MHRA). See [eye drops for presbyopia](../../novedades/colirios-para-la-presbicia/).
 
 ## Who does what and when to refer
 
@@ -153,7 +153,7 @@ The addition increases until about 60-65 years and then stabilises. It is sensib
 2. GBD 2019 Blindness and Vision Impairment Collaborators; Vision Loss Expert Group of the Global Burden of Disease Study. Causes of blindness and vision impairment in 2020 and trends over 30 years. *Lancet Glob Health*. 2021;9(2):e144-60.
 3. World Health Organization. [World report on vision](https://www.who.int/publications/i/item/9789241516570). Geneva: WHO; 2019.
 4. Wolffsohn JS, Davies LN. Presbyopia: effectiveness of correction strategies. *Prog Retin Eye Res*. 2019;68:124-43.
-5. American Academy of Ophthalmology. [Refractive Errors Preferred Practice Pattern (2022)](https://www.aao.org/education/preferred-practice-pattern). *Ophthalmology*. 2023.
+5. American Academy of Ophthalmology. [Refractive Errors Preferred Practice Pattern (2022)](https://www.aao.org/education/preferred-practice-pattern). *Ophthalmology*. 2023;130(3):P1-P60.
 6. Waring GO 4th, Price FW Jr, Wirta D, et al. Safety and efficacy of AGN-190584 in individuals with presbyopia: the GEMINI 1 phase 3 randomized clinical trial. *JAMA Ophthalmol*. 2022;140(4):363-71.
 7. Spanish Agency of Medicines and Medical Devices (AEMPS). [CIMA: online medicines information centre](https://cima.aemps.es/).
 8. College of Optometrists. [Guidance for Professional Practice](https://guidance.college-optometrists.org/).

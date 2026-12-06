@@ -12,7 +12,7 @@ rel: enfermedades/retinosis-pigmentaria, tratamientos/terapia-genica-ocular, nov
 
 - **What it is:** A gene therapy that does not repair the faulty gene but instead **makes light-sensitive** the retinal cells that are still alive (ganglion cells or bipolar cells) once the photoreceptors (cones and rods) have died. It is given as an injection into the eye of a modified virus (AAV) carrying the gene for a light-sensitive protein, an **opsin**.
 - **What it has shown:** In 2021 a team led by José-Alain Sahel published in *Nature Medicine* the first case of partial recovery of vision with optogenetics: a 58-year-old man with advanced retinitis pigmentosa was able to **locate, touch and count objects** wearing special goggles. Other trials, using different opsins, have reported modest gains in visual acuity and mobility.
-- **Current status:** At the time of writing **no optogenetic therapy is approved** by the EMA in Europe or the MHRA in the UK, and none is available in Spain or on the NHS outside clinical trials. One of them (MCO-010, from Nanoscope) has completed a phase 2b/3 trial and its manufacturer has begun the regulatory process in the United States.
+- **Current status:** At the time of writing **no optogenetic therapy is approved** by the EMA in Europe or the MHRA in the UK, and none is available in Spain or on the NHS outside clinical trials. One of them (MCO-010, from Nanoscope) has completed a phase 2b/3 trial and in **September 2026** the FDA accepted its marketing application (under the name sonpiretigene isteparvovec), with a decision expected in the first half of 2027.
 - **What we still need to know:** How much useful vision is really gained, how long it lasts, whether it is safe in the long term and which patients benefit. The vision restored so far is **very limited**: perceiving light, shapes and movement, not reading or recognising faces.
 
 ## The problem: when no photoreceptors are left
@@ -53,7 +53,7 @@ A key challenge is **sensitivity**: microbial opsins need much more light than a
 ### MCO-010 (Nanoscope Therapeutics)
 
 - Uses a **multi-characteristic opsin** (sensitive to a broad range of colours) targeted at **bipolar cells**, with the aim of working in **ambient light**, without goggles.
-- The **RESTORE** trial, a randomised, controlled phase 2b/3 study, enrolled people with advanced retinitis pigmentosa. The manufacturer reported improvements in best-corrected visual acuity compared with the control group, sustained over follow-up, and the company has begun the application process with the FDA.
+- The **RESTORE** trial, a randomised, controlled phase 2b/3 study, enrolled people with advanced retinitis pigmentosa. The manufacturer reported improvements in best-corrected visual acuity compared with the control group, sustained over follow-up, It enrolled **27 patients** with a sham-injection control group and continues in the REMAIN extension study; in September 2026 the FDA accepted the marketing application, and it is under priority review in Japan.
 - Full peer-reviewed results should be interpreted with caution: the improvements described are **modest** and measured in people with very low starting vision.
 
 ### Other programmes
@@ -74,7 +74,7 @@ A key challenge is **sensitivity**: microbial opsins need much more light than a
 ## Current status
 
 - **Europe, Spain and the UK**: at the time of writing, **no optogenetic therapy has EMA or MHRA authorisation**. It can only be received within clinical trials. To find open trials, an ophthalmologist specialising in inherited retinal disease can check trial registries (EU Clinical Trials, ClinicalTrials.gov, the ISRCTN registry).
-- **United States**: MCO-010 has received orphan drug and fast-track designations from the FDA and its manufacturer has begun the marketing application; check its current status before assuming it is approved.
+- **United States**: MCO-010 has received orphan drug and fast-track designations from the FDA and the agency accepted its marketing application in September 2026, with a decision expected in the first half of 2027; check its current status before assuming it is approved.
 - **Reasonable prerequisites**: a diagnosis confirmed by [genetic testing](../../pruebas/pruebas-geneticas-en-oftalmologia/) and functional assessment ([electroretinography](../../pruebas/electrorretinograma-y-potenciales-evocados-visuales/)), very low vision and a preserved optic nerve.
 
 **Important**: be wary of clinics offering paid "gene therapy" or "stem cell" treatments for retinitis pigmentosa outside registered clinical trials. Severe loss of vision has been reported after unregulated treatments.

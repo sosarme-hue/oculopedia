@@ -76,7 +76,7 @@ Antibiotic and [steroid](../../farmacos/corticoides-oculares/) drops are used fo
 
 Overall, trabecular MIGS combined with cataract surgery lower IOP by **a few mmHg more** than cataract surgery alone (which itself lowers it a little) and allow **one or two drops to be stopped** in many patients. Subconjunctival devices achieve larger reductions, closer to filtering surgery, but with more risk. An important limitation: many trials were industry-funded and compared with cataract surgery alone rather than with other options such as [selective laser trabeculoplasty](../trabeculoplastia-laser-selectiva/), which in the **LiGHT** trial (Gazzard et al., *Lancet*, 2019) kept pressure controlled without drops in three out of four patients at 3 years.
 
-The **European Glaucoma Society** guidelines (5th edition, 2020) recognise MIGS as an option in mild to moderate glaucoma, especially combined with cataract surgery, and warn about the lack of long-term data. The **AAO** (Primary Open-Angle Glaucoma Preferred Practice Pattern, 2020) and **NICE** (NG81, updated 2022, and its interventional procedures guidance) take a similar line: a reasonable option in selected cases within an individual plan.
+The **European Glaucoma Society** guidelines (5th edition, 2020; a 6th edition is now available) recognise MIGS as an option in mild to moderate glaucoma, especially combined with cataract surgery, and warn about the lack of long-term data. The **AAO** (Primary Open-Angle Glaucoma Preferred Practice Pattern, 2020) and **NICE** (NG81, updated 2022, and its interventional procedures guidance) take a similar line: a reasonable option in selected cases within an individual plan.
 
 ## Adverse effects, complications and contraindications
 
@@ -138,7 +138,7 @@ In Spain, the most widely used MIGS devices (iStent inject, Hydrus, XEN, PreserF
 ## Sources
 
 1. Saheb H, Ahmed IIK. Micro-invasive glaucoma surgery: current perspectives and future directions. *Curr Opin Ophthalmol*. 2012;23(2):96-104.
-2. European Glaucoma Society. [Terminology and Guidelines for Glaucoma, 5th edition](https://www.eugs.org/). *Br J Ophthalmol*. 2021;105(Suppl 1):1-169.
+2. European Glaucoma Society. [Terminology and Guidelines for Glaucoma, 6th ed.](https://www.eugs.org/guidelines) (supersedes the 5th ed., *Br J Ophthalmol*. 2021;105(Suppl 1):1-169).
 3. American Academy of Ophthalmology. [Primary Open-Angle Glaucoma Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). 2020.
 4. National Institute for Health and Care Excellence. [Glaucoma: diagnosis and management (NG81)](https://www.nice.org.uk/guidance/ng81). 2017, updated 2022.
 5. Samuelson TW, Katz LJ, Wells JM, et al. Randomized evaluation of the trabecular micro-bypass stent with phacoemulsification in patients with glaucoma and cataract. *Ophthalmology*. 2011;118(3):459-467.

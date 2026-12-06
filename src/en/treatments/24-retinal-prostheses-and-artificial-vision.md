@@ -28,7 +28,7 @@ This is therefore **artificial vision**, not natural sight: low-resolution, colo
 | Implant site | How it works | Examples | Status |
 |---|---|---|---|
 | **Epiretinal** (on the inner surface of the retina) | Camera on glasses, processor and an electrode array fixed to the retina that stimulates ganglion cells | **Argus II** (60 electrodes) | CE mark in 2011 and FDA approval in 2013 (humanitarian exemption); **production stopped around 2019-2020** |
-| **Subretinal** (under the retina, where photoreceptors sit) | Microchip with photodiodes that stimulate bipolar cells; uses the retina's own processing | **Alpha IMS/AMS** (about 1,500 photodiodes); **PRIMA** (378 photovoltaic pixels, wireless, powered by infrared light projected from glasses) | Alpha IMS withdrawn when the company closed (2019); **PRIMA** under regulatory review after the PRIMAvera trial |
+| **Subretinal** (under the retina, where photoreceptors sit) | Microchip with photodiodes that stimulate bipolar cells; uses the retina's own processing | **Alpha IMS/AMS** (about 1,500 photodiodes); **PRIMA** (378 photovoltaic pixels, wireless, powered by infrared light projected from glasses) | Alpha IMS withdrawn when the company closed (2019); **PRIMA**: CE mark in July 2026 (European commercial launch starting in Germany); still investigational in the US |
 | **Suprachoroidal** (between choroid and sclera) | Electrodes further from the retina; less aggressive surgery | Bionic Vision Technologies prosthesis (Australia) | Feasibility trials |
 | **Optic nerve** | Electrodes around or inside the nerve | Several prototypes | Preclinical research and very few patients |
 | **Cortical** (visual cortex) | Electrodes on or in the occipital cortex; does not need a working eye or optic nerve | **Orion**; **CORTIVIS** (Miguel Hernández University, Elche, Spain); Gennaris (Australia) | Feasibility trials with few participants |
@@ -123,7 +123,7 @@ GPs and practice nurses look after many people with advanced retinitis pigmentos
 
 ## Situation in Spain, Europe and the UK
 
-In **Spain**, a few **Argus II** devices were implanted in the 2010s through hospital and private programmes. Today no retinal prosthesis is marketed or funded by the National Health System: access is through **clinical trials**. The maker of PRIMA applied for the European **CE mark** in 2025 after the PRIMAvera trial; its status should be checked at any given time. Spain is also a notable player in **cortical prosthesis** research (the CORTIVIS project in Elche). In the **UK**, Moorfields Eye Hospital took part in the Argus II and PRIMA trials; there too, no prosthesis is routinely funded by the NHS.
+In **Spain**, a few **Argus II** devices were implanted in the 2010s through hospital and private programmes. The **PRIMA** implant received the **CE mark** in July 2026 under the EU Medical Device Regulation, and its commercial launch is starting in Germany, with reimbursement applications under way; its availability and funding in the Spanish National Health System are yet to be decided, and for other prostheses access is still through **clinical trials**. Spain is also a notable player in **cortical prosthesis** research (the CORTIVIS project in Elche). In the **UK**, Moorfields Eye Hospital took part in the Argus II and PRIMA trials; there too, no prosthesis is routinely funded by the NHS.
 
 ## Sources
 

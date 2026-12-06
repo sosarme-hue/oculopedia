@@ -146,8 +146,8 @@ Children's glasses have their own requirements (polycarbonate lenses, flexible f
 
 ## Sources
 
-1. American Academy of Ophthalmology. Pediatric Eye Evaluations Preferred Practice Pattern. San Francisco: AAO; current edition. Available at [aao.org](https://www.aao.org/preferred-practice-pattern).
-2. American Academy of Ophthalmology. Amblyopia Preferred Practice Pattern. San Francisco: AAO; current edition.
+1. American Academy of Ophthalmology. Pediatric Eye Evaluations Preferred Practice Pattern (2022). *Ophthalmology*. 2023;130(3):P222-P270. Available at [aao.org](https://www.aao.org/preferred-practice-pattern).
+2. American Academy of Ophthalmology. Amblyopia Preferred Practice Pattern (2022). *Ophthalmology*. 2023;130(3):P136-P178.
 3. Gifford KL, et al. IMI – Clinical Management Guidelines Report. *Invest Ophthalmol Vis Sci*. 2019;60:M184-M203.
 4. Flitcroft DI, et al. IMI – Defining and classifying myopia: a proposed set of standards for clinical and epidemiological studies. *Invest Ophthalmol Vis Sci*. 2019;60:M20-M30.
 5. Morgan IG, Iribarren R, Fotouhi A, Grzybowski A. Cycloplegic refraction is the gold standard for epidemiological studies. *Acta Ophthalmol*. 2015;93:581-5.

@@ -45,7 +45,7 @@ Anti-allergy drops act on these two phases in different ways, which explains whe
 | **Ketotifen** | Dual-action | 2 | Preservative-free single-dose units available |
 | **Azelastine** | Dual-action | 2 (up to 4) | Also a nasal spray; bitter taste |
 | **Epinastine** | Dual-action | 2 | Well tolerated |
-| **Bilastine** | Dual-action | 1 | Recently introduced as eye drops; the same drug exists as tablets |
+| **Bilastine** | Dual-action | 1 | Recently introduced as eye drops (6 mg/mL, authorised in Spain from age 2 depending on the product); the same drug exists as tablets |
 | **Alcaftadine** | Dual-action | 1 | Licensed in the EU; availability varies |
 | **Emedastine, levocabastine** | Antihistamines | 2 | Fast relief |
 | **Sodium cromoglicate** | Stabiliser | 4 | Preventive; start before the season |
@@ -67,7 +67,7 @@ They do not help the red eye of [viral](../../enfermedades/conjuntivitis-virica/
 
 - The **Cochrane review by Castillo and colleagues (2015)**, with 30 trials and more than 4,000 participants, concluded that topical antihistamines and stabilisers **reduce symptoms** of seasonal and perennial allergic conjunctivitis compared with placebo, but that the quality of head-to-head comparisons is **low** and does not single out a clearly superior drug.
 - Much of the data come from the **conjunctival allergen challenge model**, in which allergen is instilled into volunteers' eyes and itching is measured minutes later. In that model, dual-action drops reduce itching quickly and for several hours.
-- The **AAO Conjunctivitis Preferred Practice Pattern** (Varu and colleagues, *Ophthalmology*, 2024) and the **EAACI** position on ocular allergy recommend dual-action drops as first-line topical treatment, with stabilisers as a preventive alternative and steroids only in short courses for severe flares.
+- The **AAO Conjunctivitis Preferred Practice Pattern** (Cheung and colleagues, *Ophthalmology*, 2024) and the **EAACI** position on ocular allergy recommend dual-action drops as first-line topical treatment, with stabilisers as a preventive alternative and steroids only in short courses for severe flares.
 - Compared with **oral antihistamines**, eye drops act faster on eye symptoms and do not cause drowsiness; tablets are useful when there is also rhinitis but can **dry the eyes**.
 
 ## Side effects and contraindications
@@ -128,7 +128,7 @@ In Spain, several dual-action, stabiliser and antihistamine eye drops are licens
 ## Sources
 
 1. Castillo M, Scott NW, Mustafa MZ, Mustafa MS, Azuara-Blanco A. Topical antihistamines and mast cell stabilisers for treating seasonal and perennial allergic conjunctivitis. *Cochrane Database Syst Rev*. 2015;(6):CD009566.
-2. Varu DM, Rhee MK, Akpek EK, et al. Conjunctivitis Preferred Practice Pattern. *Ophthalmology*. 2024;131(4):P134-P204. doi:10.1016/j.ophtha.2023.12.037.
+2. Cheung AY, Choi DS, Ahmad S, et al. Conjunctivitis Preferred Practice Pattern. *Ophthalmology*. 2024;131(4):P134-P204. doi:10.1016/j.ophtha.2023.12.037.
 3. Leonardi A, Bogacka E, Fauquert JL, et al. Ocular allergy: recognizing and diagnosing hypersensitivity disorders of the ocular surface. *Allergy*. 2012;67:1327-37.
 4. Rosario N, Bielory L. Epidemiology of allergic conjunctivitis. *Curr Opin Allergy Clin Immunol*. 2011;11:471-6.
 5. Ojeda P, Sastre J, Olaguibel JM, Chivato T. Alergológica 2015: a national survey on allergic diseases in the adult Spanish population. *J Investig Allergol Clin Immunol*. 2018;28(3):151-64. doi:10.18176/jiaci.0264.

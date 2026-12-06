@@ -116,7 +116,7 @@ El médico de familia y el óptico-optometrista pueden sospechar una **cámara a
 
 ## Situación en España y en Europa
 
-La iridotomía láser se realiza en los servicios de oftalmología del Sistema Nacional de Salud y en centros privados, en consulta y sin ingreso. Las guías de referencia son la de la **European Glaucoma Society** (6.ª edición, 2025; ver [guía de la EGS](../../guias/european-glaucoma-society-guia-de-glaucoma/)) y el *Preferred Practice Pattern* de la AAO sobre la enfermedad por cierre angular primario (2020) (ver [AAO y sus guías](../../guias/american-academy-of-ophthalmology-y-preferred-practice-patterns/)). En Europa el cierre angular es menos frecuente que en Asia oriental, pero es una causa importante de ceguera por glaucoma porque, cuando da síntomas, el daño puede ser rápido.
+La iridotomía láser se realiza en los servicios de oftalmología del Sistema Nacional de Salud y en centros privados, en consulta y sin ingreso. Las guías de referencia son la de la **European Glaucoma Society** (6.ª edición; ver [guía de la EGS](../../guias/european-glaucoma-society-guia-de-glaucoma/)) y el *Preferred Practice Pattern* de la AAO sobre la enfermedad por cierre angular primario (2020) (ver [AAO y sus guías](../../guias/american-academy-of-ophthalmology-y-preferred-practice-patterns/)). En Europa el cierre angular es menos frecuente que en Asia oriental, pero es una causa importante de ceguera por glaucoma porque, cuando da síntomas, el daño puede ser rápido.
 
 ## Preguntas para la consulta
 
@@ -134,7 +134,7 @@ La iridotomía láser se realiza en los servicios de oftalmología del Sistema N
 3. Azuara-Blanco A, Burr J, Ramsay C, et al. Effectiveness of early lens extraction for the treatment of primary angle-closure glaucoma (EAGLE): a randomised controlled trial. *Lancet*. 2016;388(10052):1389-1397.
 4. Baskaran M, et al. The Singapore Asymptomatic Narrow Angles Laser Iridotomy Study (ANA-LIS): five-year results of a randomized controlled trial. *Ophthalmology*. 2022.
 5. Michelessi M, Lindsley K. Peripheral iridotomy for pigmentary glaucoma. *Cochrane Database Syst Rev*. 2016;(2):CD005655.
-6. European Glaucoma Society. [Terminology and Guidelines for Glaucoma, 6.ª ed.](https://www.eugs.org/eng/guidelines.asp) 2025.
+6. European Glaucoma Society. [Terminology and Guidelines for Glaucoma, 6.ª ed.](https://www.eugs.org/guidelines).
 7. American Academy of Ophthalmology. [Primary Angle Closure Disease Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). 2020.
 8. American Academy of Ophthalmology. [EyeWiki: Laser Peripheral Iridotomy](https://eyewiki.org/Laser_Peripheral_Iridotomy).
 9. NICE. [Glaucoma: diagnosis and management (NG81)](https://www.nice.org.uk/guidance/ng81). 2017, actualizada en 2022.

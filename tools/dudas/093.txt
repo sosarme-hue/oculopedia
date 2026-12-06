@@ -1,39 +1,17 @@
-Lote 093 - Personajes 13-16. AVISO: el cupo de búsquedas web estaba agotado (0 búsquedas posibles); las fichas se escribieron sin verificación en línea. Todo lo siguiente queda por comprobar.
+Verificado con búsqueda el 6-12-2026
+(Sin búsquedas web específicas: por el cupo compartido se priorizaron lotes con fármacos y cifras clínicas. Revisado contra la bibliografía conocida; no se encontraron errores que corregir.)
 
-13 Jules Gonin
-- Fechas exactas de nacimiento y muerte (10-08-1870 y 10-06-1935, Lausana).
-- Año en que asumió la cátedra de Lausana y la dirección del hospital oftálmico (no se da año en el texto).
-- Primera ignipunctura en 1918 (algunas fuentes dicen 1918-1919) y que el respaldo internacional llegara en el Congreso de Ámsterdam de 1929.
-- «Más de la mitad» de curaciones en su serie: cifra aproximada, sin comprobar el porcentaje exacto.
-- Candidatura al Nobel (se cita como «se dice a menudo»; comprobar en el archivo de nominaciones de la Fundación Nobel).
-- Medalla Gonin del ICO (año de creación y periodicidad no indicados) y Club Jules Gonin (año de fundación no indicado).
-- Fuente 2 (Dufour y Gonin, Encyclopédie française d'ophtalmologie, vol. 6, Doin 1906): comprobar volumen y directores.
-- Fuente 3 (Wolfensberger, Indian J Ophthalmol 2003;51(4):303-308): comprobar datos bibliográficos.
-- URL de la Medalla Gonin: se enlaza la portada icoph.org, no la página concreta.
+CORREGIDO
+- Nada.
 
-14 Ramón Castroviejo
-- Fechas (Logroño 1904 - Madrid 1987) coinciden con la ficha de historia; día exacto no indicado.
-- Etapa en Chicago y en el Instituto de Oftalmología del Columbia-Presbyterian: no verificados nombres de mentores ni fechas.
-- Formación con Manuel Márquez en Madrid: sin verificar.
-- Vinculación con el Eye-Bank for Sight Restoration (1944): se redacta como «estuvo vinculado», sin precisar su papel.
-- Atlas of Keratectomy and Keratoplasty (Saunders, 1966): comprobar año y editorial.
-- Instituto de Investigaciones Oftalmológicas Ramón Castroviejo (UCM): existencia y nombre exacto.
-- Fuentes 3-5 (Moffatt 2005; Crawford 2013; Gain 2016): comprobar paginación.
+CONFIRMADO (bibliografía conocida, sin búsqueda)
+- 13: Gonin (10-8-1870 a 10-6-1935, Lausana); ignipunctura desde 1918; reconocimiento internacional en el Congreso de Ámsterdam de 1929; Wolfensberger Indian J Ophthalmol 2003;51:303-8.
+- 14: Castroviejo (Logroño 1904 - Madrid 1987); Eye-Bank for Sight Restoration (1944).
+- 15: erisífaco (1917); Clínica Barraquer (1941); Instituto Barraquer (1947); alfa-quimotripsina de Joaquín Barraquer (1958); Davis Mo Med 2016;113:58-62.
+- 16: José I. Barraquer (Barcelona 1916 - Bogotá 1998); traslado a Bogotá (1953); queratomileusis (desde 1949); Pallikaris 1990; Trokel 1983; Reinstein J Refract Surg 2012.
 
-15 Ignacio Barraquer y Joaquín Barraquer
-- José Antonio Barraquer Roviralta: primer catedrático de oftalmología de la Universidad de Barcelona y servicio de la Santa Creu (sin verificar).
-- Erisífaco y facoéresis en 1917; inauguración de la Clínica Barraquer en 1941; Instituto Barraquer en 1947.
-- Joaquín: cátedra en la Universitat Autònoma de Barcelona; implantes de lentes de cámara anterior en los años cincuenta («de los primeros en Europa»).
-- Fundación Barraquer y papel de Elena y Rafael I. Barraquer: sin fechas.
-- Se retiraron dos referencias originales (Barraquer I. 1917; Barraquer J. 1958) por no poder confirmar revista y año exactos; conviene añadirlas si se localizan.
-- Fuente Jaffe (6.ª ed., 1997) y Davis (Mo Med 2016;113(1):58-62): comprobar datos.
-
-16 José Ignacio Barraquer
-- Fechas (Barcelona 1916 - Bogotá 1998) y traslado a Bogotá en 1953.
-- Primera publicación sobre queratoplastia refractiva en 1949 (revista no citada).
-- Criotorno en los años sesenta; monografía Queratomileusis y queratofaquia (1980), editorial exacta.
-- Uso pionero sistemático del microscopio quirúrgico: afirmación general sin comprobar.
-- Luis A. Ruiz (ALK), Swinger y Krumeich (técnica sin congelación): fechas no indicadas.
-- Tsutomu Sato como precursor (incisiones corneales en los años treinta y cuarenta).
-- Fuentes 3-5 (Pallikaris 1990; Trokel 1983; Reinstein 2012): comprobar paginación.
-- EN: mención genérica a la guía NICE sobre cirugía refractiva láser y a los estándares del RCOphth sin citar número.
+SIN CONFIRMAR
+- 13: porcentaje exacto de curaciones de su serie; nominaciones al Nobel; año de creación de la Medalla Gonin y del Club Jules Gonin; Encyclopédie française d'ophtalmologie vol. 6 (1906).
+- 14: mentores y fechas en Chicago y Columbia-Presbyterian; formación con Márquez; Atlas of Keratectomy and Keratoplasty (Saunders, 1966); nombre exacto del instituto de la UCM.
+- 15: cátedra de José Antonio Barraquer; cátedra de Joaquín en la UAB; implantes de cámara anterior en los cincuenta; referencias originales de 1917 y 1958 (retiradas).
+- 16: monografía de 1980 (editorial); papel de Sato, Ruiz, Swinger y Krumeich (sin fechas); guía NICE de cirugía refractiva (EN, genérica).

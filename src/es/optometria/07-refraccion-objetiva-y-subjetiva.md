@@ -155,7 +155,7 @@ En la consulta de primaria basta con medir la agudeza de cada ojo con y sin gafa
 
 1. Organización Mundial de la Salud. [World report on vision](https://www.who.int/publications/i/item/9789241516570). Ginebra: OMS; 2019.
 2. Organización Mundial de la Salud. Report of the 2030 targets on effective coverage of eye care. Ginebra: OMS; 2022.
-3. American Academy of Ophthalmology. Refractive Errors Preferred Practice Pattern. San Francisco: AAO; edición vigente (2022). Disponible en [aao.org](https://www.aao.org/preferred-practice-pattern).
+3. American Academy of Ophthalmology. Refractive Errors Preferred Practice Pattern (2022). *Ophthalmology*. 2023;130(3):P1-P60. Disponible en [aao.org](https://www.aao.org/preferred-practice-pattern).
 4. College of Optometrists. [Guidance for Professional Practice](https://guidance.college-optometrists.org/): The routine eye examination.
 5. Benjamin WJ, ed. *Borish's Clinical Refraction*. 2.ª ed. St. Louis: Butterworth-Heinemann Elsevier; 2006.
 6. Bullimore MA, Fusaro RE, Adams CW. The repeatability of automated and clinician refraction. *Optom Vis Sci*. 1998;75:617-22.

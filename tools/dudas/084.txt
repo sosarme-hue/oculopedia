@@ -1,46 +1,18 @@
-Encargo 084 — Novedades 06-09 (ES + EN)
-Nota general: el cupo de búsquedas web estaba agotado al empezar; ninguna cifra se ha podido comprobar en línea. Todo se ha escrito de memoria con cautela; los puntos siguientes son los que conviene verificar.
+Verificado con búsqueda el 6-12-2026
+(2 búsquedas web. Lo «confirmado» sin búsqueda se cotejó con la bibliografía conocida.)
 
-06 Control de la miopía: lentes DIMS, atropina y luz roja
-- Colirio industrial de atropina 0,1 mg/mL (0,01 %) autorizado en la UE para la miopía infantil (creo que es Ryjunea, de Santen, autorizado hacia finales de 2024 o 2025): confirmar nombre, fecha de la Comisión Europea, comercialización y financiación en España (CIMA/BIFIMED). En el texto no se da nombre ni fecha.
-- Que a fecha de diciembre de 2026 la FDA no haya aprobado ningún colirio de atropina para la miopía (se escribe «no nos consta»).
-- Situación de la autorización FDA de las gafas Stellest/HAL (creo que hubo autorización en 2025); no se menciona en el texto.
-- HAL (Bao, JAMA Ophthalmol 2022): cifras exactas de reducción a 2 años; se dejó en «la mitad o algo más».
-- Seguimiento DIMS a 6 años (Lam, Br J Ophthalmol, 2023?): referencia y conclusión sobre «sin rebote claro» no comprobadas; no se cita en Fuentes.
-- Ortoqueratología «40-50 % menos elongación axial» (metaanálisis): cifra aproximada.
-- Liu H, et al. JAMA Ophthalmol 2023 (daño retiniano por luz roja): título aproximado, sin volumen ni páginas.
-- Repka (PEDIG MTS1) JAMA Ophthalmol 2023: tamaño (187 niños) y páginas no comprobados (se quitaron las páginas).
-- LAMP2: 474 niños; incidencias 28,4 % frente a 53 %: de memoria.
-- Programas de recreo al aire libre en Taiwán (~2 h/día): sin cita formal.
-- EN: en el Reino Unido la atropina como «unlicensed special»; marcado UKCA de las gafas: no verificado.
+CORREGIDO / AÑADIDO
+- 06 miopía (ES y EN): identificado el colirio industrial de la UE: Ryjunea (atropina 0,1 mg/mL, Santen); CHMP favorable el 27-3-2025 y autorización el 2-6-2025; indicado en niños de 3 a 14 años con progresión ≥0,5 D/año y miopía de −0,5 a −6,0 D; ensayo principal de 852 niños (progresión de 0,34 D frente a 0,54 D con placebo a 24 meses). Añadido al texto.
+- 07 presbicia (ES y EN): aceclidina 1,44 % (Vizz, LENZ) aprobada por la FDA a finales de julio de 2025 (noticias del 31-7/5-8-2025); CLARITY 1 y 2 con 466 participantes (una vez al día, 42 días) y CLARITY 3 de seguridad a 6 meses con 217. Brimochol PF: NDA presentada el 8-4-2025, sin aprobación confirmada a junio de 2025. Añadido al texto.
 
-07 Colirios para la presbicia
-- Aceclidina (VIZZ, LENZ Therapeutics): aprobación FDA en 2025 (creo que 31 de julio de 2025); ensayos CLARITY. No comprobado.
-- Aprobación FDA de la pauta de dos veces al día de Vuity (ensayo VIRGO) en 2023: no comprobada.
-- Qlosi (pilocarpina 0,4 %, Orasis) aprobada en octubre de 2023 tras NEAR-1/NEAR-2: de memoria.
-- Que no haya ningún colirio para la presbicia autorizado por la EMA, la AEMPS ni la MHRA a diciembre de 2026 (se escribe «no nos consta»).
-- GEMINI 1: 30,7 % frente a 8,1 %; ~750 participantes entre GEMINI 1 y 2; cefalea ~15 %; duración ~6 h: de memoria.
-- UNR844 (Novartis): que no mostró beneficio suficiente en fase 2 y su desarrollo se frenó: no comprobado.
-- Brimochol y fentolamina+pilocarpina: estado regulatorio actual no comprobado (se dejan como «en desarrollo»).
-- Grzybowski A, et al. Asia Pac J Ophthalmol 2020;9:226-233: volumen y páginas de memoria.
+CONFIRMADO
+- 06: LAMP (Ophthalmology 2019), LAMP2 (JAMA 2023;329:472-81; 474 niños; 28 % frente a 53 %), CHAMP (28,5 % frente a 17,5 %), MiSight (FDA noviembre de 2019): bibliografía conocida.
+- 07: GEMINI 1 (JAMA Ophthalmol 2022;140:363-71; 31 % frente a 8 %), Qlosi 2023, pauta de dos veces al día de Vuity 2023: bibliografía conocida.
+- 08: IDF Atlas 11.ª ed. (589 millones), Tufail Ophthalmology 2017;124:343-51, ACCESS (Nat Commun 2024; 100 % frente a 22 %): bibliografía conocida.
+- 09: Holoclar (autorización condicional en febrero de 2015), Vyznova (Japón, 2023).
 
-08 Inteligencia artificial y retinografía autónoma
-- IDF Diabetes Atlas 11.ª ed. (2025): 589 millones de adultos con diabetes; de memoria.
-- EyeArt (Ipp, JAMA Netw Open 2021): sensibilidad ~96 % y especificidad ~86-88 %, ~900 participantes: aproximado.
-- ARDA Tailandia (Ruamviboonsuk, Lancet Digit Health 2022): número de participantes (se dejó «miles»).
-- ACCESS (Wolf, Nat Commun 2024): 100 % frente a 22 % y edad 8-21 años: de memoria.
-- Calendario de aplicación del Reglamento de IA (UE) 2024/1689 para sistemas de alto riesgo que son productos sanitarios («entre 2025 y 2027»): conviene precisar (posibles aplazamientos por el paquete «ómnibus digital»).
-- España: grupos españoles con algoritmos validados (p. ej., Romero-Aroca, Reus) y uso como apoyo en algunas comunidades: no se nombran; no verificado qué comunidades lo usan.
-- ADA Standards of Care: aceptación de la IA autónoma para el cribado (sección de retinopatía): de memoria.
-- Tufail A, et al. Ophthalmology 2017;124:343-351: páginas de memoria.
-
-09 Terapia celular en córnea y retina
-- CALEC (Jurkunas, ensayo de fase 1/2; publicado hacia 2025 en Nature Communications?): tasas de éxito no citadas con cifras; referencia no incluida en Fuentes.
-- Producto japonés de endotelio corneal cultivado (neltependocel, Vyznova) aprobado en 2023: año de memoria.
-- Productos japoneses de mucosa oral cultivada (Ocural, Sakracy) aprobados: no se nombran ni se da fecha.
-- Holoclar: situación actual de comercialización (dificultades de Holostem en 2022-2023) y disponibilidad en España: no comprobada; se dice «se usa en pocos centros de referencia». Autorización condicional en febrero de 2015: de memoria.
-- Calonge M, et al. Transl Res 2019: título aproximado, sin volumen ni páginas.
-- Córnea artificial de bioingeniería de Granada (fibrina-agarosa): estado de los ensayos no comprobado.
-- OpRegen (Genentech/Lineage): fase 2a en curso; estado a diciembre de 2026 no comprobado.
-- Ensayos de progenitores retinianos (jCyte) que no cumplieron objetivo principal y fotorreceptores derivados de iPS en fase inicial: de memoria.
-- EN: vía de exención hospitalaria en el Reino Unido (MHRA) y ausencia de terapias celulares oculares en el NHS fuera de investigación: no comprobado.
+SIN CONFIRMAR
+- 06: si la FDA ha aprobado algún colirio de atropina o las gafas Stellest a diciembre de 2026 (no buscado); comercialización y financiación de Ryjunea en España (CIMA/BIFIMED); seguimiento DIMS a 6 años; ortoqueratología 40-50 %; Liu JAMA Ophthalmol 2023 (luz roja).
+- 07: fecha exacta de la aprobación de Vizz (31-7-2025 según el fabricante; algunas noticias del 5-8); decisión final de la FDA sobre Brimochol; ausencia de colirios autorizados en la UE/MHRA a diciembre de 2026; UNR844; Grzybowski 2020.
+- 08: calendario del Reglamento de IA para productos sanitarios de alto riesgo (agosto de 2027 en el texto original; posibles aplazamientos por el «ómnibus digital»); ARDA Tailandia (nº de participantes); comunidades españolas que usan IA.
+- 09: resultados de CALEC (Nat Commun 2025), Ocural/Sakracy, Holoclar en España, córnea de Granada, OpRegen, jCyte; exención hospitalaria de la MHRA.

@@ -45,7 +45,7 @@ Los de **doble acción** se han convertido en la **primera elección** porque co
 | **Ketotifeno** | Doble acción | 2 | Presentaciones en monodosis sin conservantes |
 | **Azelastina** | Doble acción | 2 (hasta 4) | También en spray nasal; sabor amargo |
 | **Epinastina** | Doble acción | 2 | Bien tolerado |
-| **Bilastina** | Doble acción | 1 | Incorporación reciente como colirio; el mismo principio activo existe en comprimidos |
+| **Bilastina** | Doble acción | 1 | Incorporación reciente como colirio (6 mg/ml, autorizado en España desde los 2 años según la presentación); el mismo principio activo existe en comprimidos |
 | **Alcaftadina** | Doble acción | 1 | Autorizada en la UE; disponibilidad variable |
 | **Emedastina, levocabastina** | Antihistamínicos | 2 | Alivio rápido |
 | **Cromoglicato sódico** | Estabilizador | 4 | Preventivo; empezar antes de la temporada |
@@ -67,7 +67,7 @@ No sirven para el ojo rojo de una [conjuntivitis vírica](../../enfermedades/con
 
 - La revisión **Cochrane de Castillo y colaboradores (2015)**, con 30 ensayos y más de 4.000 participantes, concluyó que los antihistamínicos y los estabilizadores tópicos **reducen los síntomas** de la conjuntivitis alérgica estacional y perenne frente a placebo, pero que la calidad de las comparaciones directas entre fármacos es **baja** y no permite señalar uno claramente superior.
 - Gran parte de los datos procede del **modelo de provocación conjuntival con alérgeno**, en el que se instila el alérgeno en voluntarios y se mide el picor a los pocos minutos. En ese modelo, los de doble acción reducen el picor de forma rápida y mantenida durante horas.
-- La **guía de conjuntivitis de la AAO** (Preferred Practice Pattern, Varu y colaboradores, *Ophthalmology*, 2024) y el documento de la **EAACI** sobre alergia ocular recomiendan los de doble acción como tratamiento tópico de primera línea, con estabilizadores como alternativa preventiva y corticoides solo en tandas cortas para los brotes graves.
+- La **guía de conjuntivitis de la AAO** (Preferred Practice Pattern, Cheung y colaboradores, *Ophthalmology*, 2024) y el documento de la **EAACI** sobre alergia ocular recomiendan los de doble acción como tratamiento tópico de primera línea, con estabilizadores como alternativa preventiva y corticoides solo en tandas cortas para los brotes graves.
 - Frente a los **antihistamínicos orales**, los colirios actúan más rápido sobre los síntomas oculares y no producen somnolencia; los orales son útiles cuando también hay rinitis, pero pueden **secar el ojo**.
 
 ## Efectos adversos y contraindicaciones
@@ -128,7 +128,7 @@ Hay varios colirios de doble acción, estabilizadores y antihistamínicos autori
 ## Fuentes
 
 1. Castillo M, Scott NW, Mustafa MZ, Mustafa MS, Azuara-Blanco A. Topical antihistamines and mast cell stabilisers for treating seasonal and perennial allergic conjunctivitis. *Cochrane Database Syst Rev*. 2015;(6):CD009566.
-2. Varu DM, Rhee MK, Akpek EK, et al. Conjunctivitis Preferred Practice Pattern. *Ophthalmology*. 2024;131(4):P134-P204. doi:10.1016/j.ophtha.2023.12.037.
+2. Cheung AY, Choi DS, Ahmad S, et al. Conjunctivitis Preferred Practice Pattern. *Ophthalmology*. 2024;131(4):P134-P204. doi:10.1016/j.ophtha.2023.12.037.
 3. Leonardi A, Bogacka E, Fauquert JL, et al. Ocular allergy: recognizing and diagnosing hypersensitivity disorders of the ocular surface. *Allergy*. 2012;67:1327-37.
 4. Rosario N, Bielory L. Epidemiology of allergic conjunctivitis. *Curr Opin Allergy Clin Immunol*. 2011;11:471-6.
 5. Ojeda P, Sastre J, Olaguibel JM, Chivato T. Alergológica 2015: a national survey on allergic diseases in the adult Spanish population. *J Investig Allergol Clin Immunol*. 2018;28(3):151-64. doi:10.18176/jiaci.0264.

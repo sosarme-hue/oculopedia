@@ -41,7 +41,7 @@ Eye injuries are classified using the **Birmingham Eye Trauma Terminology (BETT)
 
 Spain has no national register of firework eye injuries. Celebrations with fireworks and bangers (New Year's Eve, St John's Eve, the Fallas in Valencia, local festivals) concentrate cases in eye emergency departments, according to hospital experience. Published data from other European countries give an idea of the problem:
 
-- In the **United Kingdom**, a national prospective study by the **British Ophthalmological Surveillance Unit (BOSU)** on serious eye injuries from fireworks concluded that they are an important cause of **preventable visual disability**, especially in **young males**, with most cases in October and November (around Bonfire Night).
+- In the **United Kingdom**, a national prospective study by the **British Ophthalmological Surveillance Unit (BOSU)** on serious eye injuries from fireworks concluded that they are an important cause of **preventable visual disability**, especially in **young males**, with 81% of cases in October and November (around Bonfire Night); 27% were under 18, 17% lost the eye (enucleation or evisceration) and at six months half had vision of 6/60 or worse (Knox and colleagues, *Eye*, 2008).
 - In **Switzerland**, a multicentre retrospective study from 2009 to 2020 described these injuries as a major cause of preventable visual impairment, including cases of globe rupture.
 - A **systematic review** by Wisse and colleagues (*British Journal of Ophthalmology*, 2010) on ocular firework trauma showed that a considerable proportion of those injured are **bystanders** and **children**, and that legal restrictions on sales are associated with fewer injuries.
 - In **India**, a series of 96 patients seen at a tertiary eye hospital over two years found that 59% of injuries occurred during the Diwali festival and that **over half (54%) were bystanders**, not the people handling the firework.
@@ -151,7 +151,7 @@ The outlook ranges from excellent (superficial debris and mild burns, which heal
 
 ## Sources
 
-1. British Ophthalmological Surveillance Unit. A British Ophthalmological Surveillance Unit study on serious ocular injuries from fireworks in the UK. *Eye*. [PubMed 17347678](https://pubmed.ncbi.nlm.nih.gov/17347678/).
+1. Knox FA, Chan WC, Jackson AJ, et al. A British Ophthalmological Surveillance Unit study on serious ocular injuries from fireworks in the UK. *Eye (Lond)*. 2008;22(7):944-7. [PubMed 17347678](https://pubmed.ncbi.nlm.nih.gov/17347678/).
 2. Wisse RPL, Bijlsma WR, Stilma JS. Ocular firework trauma: a systematic review on incidence, severity, outcome and prevention. *Br J Ophthalmol*. 2010;94:1586-91.
 3. Occurrence and outcome of firework-related ocular injuries in Switzerland: a descriptive retrospective study (2009-2020). [PMC9260982](https://pmc.ncbi.nlm.nih.gov/articles/PMC9260982/).
 4. Ocular firework injuries among patients presented to the emergency department during festival season in a tertiary eye hospital. [PMC10924514](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC10924514/).

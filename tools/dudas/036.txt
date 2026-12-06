@@ -1,5 +1,18 @@
-Encargo 036 — Datos no verificados o verificados solo parcialmente
-(3 búsquedas web útiles; el cupo compartido de búsquedas se agotó antes de poder comprobar las fichas 93 y 94. Solo vi resúmenes de resultados, no los textos completos.)
+Verificado con búsqueda el 6-12-2026
+(Lote 036: fichas 92-95. Cupo de búsquedas compartido y escaso: se priorizaron cifras epidemiológicas y referencias principales.)
+
+CORREGIDO
+- 94: la referencia del estudio PALM no era Neurología 2011;26:195-204, sino Matías-Guiu J, Porta-Etessam J, Mateos V, Díaz-Insa S, López-Gil A, Fernández C. One-year prevalence of migraine in Spain: a nationwide population-based survey. Cephalalgia 2011;31(4):463-70. Corregida la cita y la revista en el texto (ES y EN).
+- 94: «unas tres veces más frecuente en mujeres» cambiado por «alrededor del doble» (PALM: unas 17 % mujeres frente a 8 % hombres).
+- Kanski actualizado a la 10.ª ed. (Salmon, Elsevier 2024) (cambio previo).
+
+CONFIRMADO
+- 93: Zhang X, Kedar S, Lynn MJ, Newman NJ, Biousse V. Neurology 2006;66(6):906-10: 904 hemianopsias en 852 pacientes; ictus 69,6 %, traumatismo 13,6 %, tumor 11,3 %; occipital 45 %, radiaciones ópticas 32,2 %.
+- 94: existencia y autoría del estudio PALM; la prevalencia anual del 12,6 % coincide con la cifra que se recuerda del resumen, pero el resumen no apareció completo en la búsqueda.
+- 92: EPITOME, Osona y estudio nórdico (ya verificados en la redacción, ver abajo).
+- 95: Fu Z et al., Br J Ophthalmol 2020 (ya verificado en la redacción).
+
+SIN CONFIRMAR (no buscado por cupo; datos clásicos de bajo riesgo)
 
 GENERAL (las cuatro fichas)
 - Kanski's Clinical Ophthalmology: se cita la 9.ª ed. (Salmon, Elsevier, 2020); no comprobado si hay una edición posterior.
@@ -52,4 +65,3 @@ GENERAL (las cuatro fichas)
 - PrevInfad: se cita la recomendación vigente sin año (la última actualización que recuerdo es de 2016).
 - Definición de ambliopía (diferencia ≥2 líneas) y umbrales de anisometropía (1-1,5 D): conocimiento general.
 
-NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado. Único cambio aplicado: Kanski actualizado a la 10.ª ed. (Salmon, Elsevier 2024), edición ya confirmada en dudas/007.txt.

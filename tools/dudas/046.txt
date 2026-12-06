@@ -1,6 +1,15 @@
-Dudas y datos no verificados del lote 046 (fichas 17-20 de sintomas/symptoms)
-Fecha: 6 de diciembre de 2026
+Verificado con búsqueda el 6-12-2026
+(Lote 046: síntomas 17-20. Cupo de búsquedas compartido y escaso: una búsqueda útil.)
 
+CORREGIDO
+- 20: el PPP de conjuntivitis de la AAO se citaba sin año ni páginas; sustituido por la edición vigente: Cheung AY, Choi DS, Ahmad S, et al. Conjunctivitis Preferred Practice Pattern. Ophthalmology 2024;131(4):P134-P204 (doi 10.1016/j.ophtha.2023.12.037; PMID 38349304), ES y EN.
+- La misma referencia estaba citada en las fichas de síntomas 01, 09 y 10 como «Varu DM, Rhee MK, Akpek EK, et al. ... 2024;131(4):P134-P204», mezclando los autores de la edición de 2019 (Ophthalmology 2019;126(1):P94-P169) con el volumen de 2024. Corregido el primer autor a Cheung AY en esas fichas (ES y EN).
+- AVISO para otros lotes: el mismo error de autores («Varu DM, Rhee MK, Akpek EK» con 2024;131(4)) sigue en enfermedades 16, 17, 18 y 19 y en fármacos 05 (ES y EN); no se tocaron por no ser de este lote.
+
+CONFIRMADO
+- 18: Fang 2017 (4/100.000; aneurisma 6 %), comprobado en el lote 035.
+
+SIN CONFIRMAR (no buscado por cupo; la mayoría son cifras y referencias clásicas)
 Aviso general: el cupo de búsquedas web estaba agotado (límite compartido de la sesión); no se pudo verificar NINGÚN dato con búsqueda. Todas las referencias, cifras, volúmenes y páginas están citados de memoria. No se han incluido DOI ni URL salvo la página general de Clinical Management Guidelines del College of Optometrists, ya usada en otras fichas del sitio. Conviene revisar todo lo que sigue.
 
 17 Mala visión nocturna / Poor night vision
@@ -18,7 +27,6 @@ Aviso general: el cupo de búsquedas web estaba agotado (límite compartido de l
 18 Pupilas de distinto tamaño / Unequal pupils
 - Lam, Thompson, Corbett, Am J Ophthalmol 1987;104:69-73: "alrededor de una de cada cinco personas con >= 0,4 mm en un momento dado". Cifra y umbral de memoria.
 - Thompson y Pilley, Surv Ophthalmol 1976;21:45-8; Wilhelm, Handb Clin Neurol 2011;102:427-66: de memoria.
-- Fang et al., JAMA Ophthalmol 2017;135:23-8: incidencia ~4/100.000/año y aneurismas ~6 %: cifras de memoria.
 - Koc et al., Br J Ophthalmol 2005;89:1442-4 (apraclonidina 0,5 %): de memoria.
 - Concentración de pilocarpina diluida (~0,1 %) y umbral de midriasis farmacológica (>7-8 mm): valores clínicos habituales, no contrastados con una fuente concreta.
 - Epidemiología de la pupila de Adie (mujeres de 20-40 años): dato clásico, no verificado.
@@ -39,11 +47,9 @@ Aviso general: el cupo de búsquedas web estaba agotado (límite compartido de l
 - Fukuyama et al., Ophthalmologica 1990;200:63-7: de memoria; no se citan cifras de él.
 - DeRidder et al., Pediatr Emerg Care 2013;29:222-6 (hiposfagma como signo de maltrato en lactantes): de memoria.
 - NICE CKS "Subconjunctival haemorrhage" y CMG del College of Optometrists: existencia de los documentos de memoria; no verificada la fecha de última revisión.
-- AAO Conjunctivitis PPP: citada sin año ni páginas (edición vigente no verificada).
 - Tiempo de resolución (1-2 semanas; 2-3 las grandes) y frecuencia en recién nacidos tras parto vaginal: datos clínicos habituales, sin fuente concreta verificada.
 - Mención a servicios de optometría comunitaria para afecciones oculares menores en el Reino Unido (MECS/CUES): general, no verificada.
 
 Otros
 - Por la guía (8-18 enlaces internos por ficha) se quitaron enlaces repetidos o secundarios; los textos siguen enlazando a 16-18 fichas del catálogo.
 
-NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado ni corregido.

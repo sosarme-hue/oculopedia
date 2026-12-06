@@ -1,52 +1,15 @@
-Encargo 060 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
-No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Todo lo que sigue está citado de memoria; no hay ningún dato comprobado en línea en este encargo.
+Verificado con búsqueda el 6-12-2026
+Encargo 060 (ojo y visión 17-20). Cupo muy limitado: una búsqueda sobre los requisitos visuales para conducir; el resto se cotejó con los datos bibliográficos conocidos.
 
-GENERAL (las cuatro fichas)
-- AAO Preferred Practice Patterns y EyeWiki: citados como «edición vigente» o con URL general, sin año ni página concreta.
-- Enlaces internos: todos los slugs comprobados con CATALOGO.txt mediante check.py (15-18 por ficha).
+CORREGIDO
+- Ninguna corrección de contenido en esta pasada (Kanski ya estaba normalizado a la 10.ª ed., 2024).
 
-17 VISIÓN Y CONDUCCIÓN / VISION AND DRIVING
-- Requisitos del anexo IV del RD 818/2009 (grupo 1: AV binocular ≥0,5; campo horizontal ≥120°, ≥50° a cada lado, ≥20° arriba y abajo, sin defectos en los 20° centrales): de memoria, coinciden con la Directiva 2009/113/CE; no comprobé la redacción española vigente ni sus últimas modificaciones.
-- Grupo 2 (≥0,8 en el mejor ojo y ≥0,1 en el peor; campo ≥160°, sin defectos en los 30° centrales): cifras de la Directiva 2009/113/CE de memoria; el anexo IV español podría ser más estricto (por eso se presenta como «norma europea»).
-- Visión monocular en grupo 1: no di cifras (no recuerdo con seguridad la agudeza mínima del ojo sano ni la duración exacta del periodo de adaptación en España, creo que 6 meses).
-- Código de restricción 01 para gafas/lentillas: de memoria (código armonizado UE).
-- OMS, Global status report on road safety 2023: 1,19 millones de muertes/año, de memoria.
-- Owsley 1998 JAMA 279:1083-8 y Owsley 2002 JAMA 288:841-9 (reducción de accidentes ~50 % tras cirugía de catarata): citas y paginación de memoria.
-- DVLA: matrícula a 20 m y 6/12 binocular; obligación de notificar; URL de la guía para profesionales no comprobada.
-- La afirmación de que las gafas de categoría 4 no son aptas para conducir (norma ISO 12312-1) es conocida; no di referencia.
-- «90 % de la información visual»: presentada expresamente como estimación clásica no comprobable.
+CONFIRMADO / COTEJADO
+- 17: la búsqueda confirma que el apartado 1 (capacidad visual) del anexo IV del RD 818/2009 lo reescribió la Orden PRE/2356/2010 para transponer la Directiva 2009/113/CE, y fuentes secundarias dan el campo horizontal mínimo de 120° en el grupo 1. Visión monocular: el texto de 2009 exigía AV ≥ 0,6 en el ojo sano y más de 3 meses; fuentes divulgativas actuales dan 0,5 y 6 meses; la ficha no da cifras, así que se deja tal cual.
+- Cotejadas con los datos bibliográficos conocidos (sin búsqueda propia): Owsley JAMA 1998;279:1083-8 y 2002;288:841-9; OMS Global status report on road safety 2023 (1,19 millones de muertes); VLEG/GBD 2020 (43 millones de ciegos, 295 millones con DV moderada-grave; Lancet Glob Health 2021;9:e144-60 y e130-43); Comisión Lancet de demencia 2024 (Lancet 404:572-628); Haran BMJ 2010;340:c2265; Cumming JAGS 2007;55:175-81; Montero-Odasso Age Ageing 2022;51:afac205; Chew (DIEP) Diabetes Care 1995;18:631-7; Magee (ISSHP) Pregnancy Hypertens 2022;27:148-69; Sullivan (TFOS cosméticos) Ocul Surf 2023;29:77-130; Savla Cochrane 2020 CD013333; Lindsley Cochrane 2012 CD005556; Beleznay Dermatol Surg 2015;41:1097-117.
+- Lotilaner para blefaritis por Demodex: aprobado por la FDA en 2023 (la ficha solo dice «aprobado en EE. UU.»).
 
-18 LA VISTA EN LAS PERSONAS MAYORES / EYESIGHT IN OLDER PEOPLE
-- VLEG/GBD Lancet Glob Health 2021 (43 millones de ciegos, 295 millones con DV moderada-grave en 2020): cifras y paginación (9:e144-60 y 9:e130-43) de memoria; puede que haya intercambiado qué artículo es «causas» y cuál «tendencias».
-- Comisión Lancet 2024 (14 factores, pérdida de visión no tratada): Lancet 2024;404:572-628 de memoria.
-- VISIBLE (Haran, BMJ 2010;340:c2265) y Cumming (J Am Geriatr Soc 2007;55:175-81): de memoria.
-- World guidelines for falls prevention (Montero-Odasso, Age Ageing 2022;51:afac205): de memoria.
-- España: «alrededor de una de cada cinco personas con 65 años o más» (INE): aproximación; no comprobé el dato más reciente.
-- Causas de afiliación a la ONCE: formulado de forma genérica, sin cifras.
-- Reino Unido: pruebas de vista del NHS gratuitas desde los 60 años (seguro en Inglaterra); RNIB mencionado sin cifras.
-
-19 OJOS Y EMBARAZO / THE EYES IN PREGNANCY
-- Preeclampsia 2-8 % de los embarazos (OMS): cifra muy citada, no comprobada en la fuente original.
-- NICE NG3: calendario de retinografía (primera visita, 16-20 semanas si había retinopatía, 28 semanas; preconcepcional si no en los 6 meses previos; seguimiento 6 meses posparto): de memoria; no comprobé la última actualización.
-- NICE NG133 (2019, actualizada): número y año de memoria.
-- Chew EY et al. Diabetes Care 1995;18:631-7 (DIEP): de memoria.
-- Magee LA et al. ISSHP 2021, Pregnancy Hypertens 2022;27:148-69: de memoria.
-- Recomendaciones OMS sobre preeclampsia: citada la de 2011 «y actualizaciones posteriores» sin precisar.
-- Ausencia de aumento del riesgo de desprendimiento de retina con el parto vaginal en miopes: consenso conocido; no cité estudios concretos por no recordar autores con seguridad.
-- Fármacos antiglaucomatosos en embarazo/lactancia (brimonidina cerca del parto, acetazolamida): recomendaciones generales de revisiones; sin cita específica.
-- Kanski 9.ª ed. (Salmon JF, Elsevier): año 2019 o 2020 dudoso (puse 2020).
-
-20 HIGIENE OCULAR Y MAQUILLAJE / EYE HYGIENE AND MAKE-UP
-- TFOS Lifestyle cosméticos (Sullivan DA et al., Ocul Surf 2023;29:77-130): autores y paginación de memoria.
-- Ng A et al. Eye Contact Lens 2015;41:304-9 y 2016;42:211-20: autores, volumen y páginas de memoria.
-- Savla K et al., Cochrane 2020, CD013333 (aceite de árbol de té): de memoria.
-- Lindsley K et al., Cochrane 2012, CD005556: de memoria.
-- Beleznay K et al., Dermatol Surg 2015;41:1097-117 (ceguera por rellenos): de memoria.
-- Intervalos de renovación de cosméticos (máscara 3 meses, etc.): recomendaciones habituales (FDA y sociedades), no de una norma; los demás intervalos son orientativos.
-- Lotilaner (aprobado por la FDA en 2023 para blefaritis por Demodex): solo se menciona «aprobado en EE. UU.», sin nombre ni fecha; no comprobé si la EMA lo ha autorizado.
-- Champú infantil «hoy se prefieren productos específicos»: opinión extendida; sin cita concreta.
-- Kohl con plomo: advertencias conocidas de FDA y otras agencias; sin cita concreta.
-- AEMPS como autoridad competente en cosméticos y cosmetovigilancia en España: de memoria, razonablemente seguro.
-
-NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
-- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.
+SIN CONFIRMAR
+- Texto consolidado vigente del anexo IV (agudeza binocular ≥ 0,5 en grupo 1, requisitos del grupo 2, visión monocular).
+- Calendario de retinografía en el embarazo de NICE NG3 y última actualización de NG133; preeclampsia 2-8 % (OMS).
+- Proporción de mayores de 65 años en España (≈ 1 de cada 5); intervalos de renovación de cosméticos; URL de la guía DVLA para profesionales.

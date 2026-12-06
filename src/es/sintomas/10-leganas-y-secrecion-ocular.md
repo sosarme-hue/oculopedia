@@ -112,7 +112,7 @@ Si el ojo además está rojo, mira [ojo rojo](../ojo-rojo/); si sobre todo lagri
 
 ## Fuentes
 
-1. Varu DM, Rhee MK, Akpek EK, et al. Conjunctivitis Preferred Practice Pattern. *Ophthalmology*. 2024;131(4):P134-P204. doi:10.1016/j.ophtha.2023.12.037.
+1. Cheung AY, Choi DS, Ahmad S, et al. Conjunctivitis Preferred Practice Pattern. *Ophthalmology*. 2024;131(4):P134-P204. doi:10.1016/j.ophtha.2023.12.037.
 2. Azari AA, Barney NP. Conjunctivitis: a systematic review of diagnosis and treatment. *JAMA*. 2013;310(16):1721-9.
 3. Chen YY, Liu SH, Nurmatov U, van Schayck OCP, Kuo IC. Antibiotics versus placebo for acute bacterial conjunctivitis. *Cochrane Database Syst Rev*. 2023;3:CD001211. doi:10.1002/14651858.CD001211.pub4.
 4. Rose PW, Harnden A, Brueggemann AB, et al. Chloramphenicol treatment for acute infective conjunctivitis in children in primary care. *Lancet*. 2005;366:37-43.

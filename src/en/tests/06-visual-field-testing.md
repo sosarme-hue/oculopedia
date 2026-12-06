@@ -144,7 +144,7 @@ In the European Union, Directive 2009/113/EC requires, for car and motorcycle li
 
 ## Sources
 
-1. European Glaucoma Society. *Terminology and Guidelines for Glaucoma*. 5th ed. *Br J Ophthalmol*. 2021;105(Suppl 1):1-169.
+1. European Glaucoma Society. *Terminology and Guidelines for Glaucoma*. 6th ed. Available at [eugs.org](https://www.eugs.org/guidelines) (supersedes the 5th ed., *Br J Ophthalmol*. 2021;105(Suppl 1):1-169).
 2. Heijl A, Patella VM, Bengtsson B. *The Field Analyzer Primer: Effective Perimetry*. 4th ed. Dublin (California): Carl Zeiss Meditec; 2012.
 3. Hodapp E, Parrish RK II, Anderson DR. *Clinical Decisions in Glaucoma*. St Louis: Mosby; 1993.
 4. Chauhan BC, Garway-Heath DF, Goñi FJ, et al. Practical recommendations for measuring rates of visual field change in glaucoma. *Br J Ophthalmol*. 2008;92(4):569-573.

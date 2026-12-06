@@ -87,7 +87,7 @@ Later follow-up of the phase 1 and phase 3 trials shows that the effect **lasts 
 | Disease | Status (December 2026) |
 |---|---|
 | **Choroideremia** (CHM gene) | The phase 3 STAR trial did not meet its primary endpoint (2021) |
-| **X-linked retinitis pigmentosa** (RPGR gene) | Several phase 2/3 trials; mixed results, no therapy authorised |
+| **X-linked retinitis pigmentosa** (RPGR gene) | Several phase 2/3 trials; the phase 3 LUMEOS trial (botaretigene sparoparvovec) missed its primary endpoint in 2025, although secondary endpoints improved; no therapy authorised |
 | **Achromatopsia** (CNGA3, CNGB3) | Safe in early phases, with limited functional benefit |
 | **Leber congenital amaurosis due to CEP290** | CRISPR editing (BRILLIANCE trial, *N Engl J Med*, 2024): improvement in some of 14 participants; programme not continued by the company |
 | **[Leber hereditary optic neuropathy](../../enfermedades/neuropatias-opticas-hereditarias/)** (mitochondrial ND4 gene) | Intravitreal injection with improvement in both eyes in trials; the EMA application was withdrawn in 2023 |

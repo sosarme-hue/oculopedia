@@ -76,7 +76,7 @@ Almost all are done under **local anaesthetic** (peribulbar or sub-Tenon) with s
 - **PIVOT trial** (Hillier and colleagues, *Ophthalmology*, 2019), with 176 people whose detachments suited both techniques: **pneumatic retinopexy** gave **better vision at one year** (about 4-5 letters more) and **less metamorphopsia** than vitrectomy, although it needed more additional procedures (primary success about 81% versus 93%); final success was similar (close to 99% in both arms).
 - **Cochrane reviews**: those comparing pneumatic retinopexy with buckling (2015) and vitrectomy with buckling (2019) conclude that the evidence is of **low to moderate** certainty and that no single technique is best for every case: the choice is tailored to the person and the detachment.
 - **Final vision**: what patients worry about most. If the **macula never detached**, most keep vision close to their previous level. If it did, vision usually improves considerably, but some [distortion](../../sintomas/vision-distorsionada/) (metamorphopsia) or loss of sharpness often remains; observational studies link more days of macula-off detachment with worse outcomes.
-- **Posturing after vitrectomy**: the UK **PostRD** trial (Casswell and colleagues, *JAMA Ophthalmology*, 2024) compared one week of face-down posturing with "support-the-break" posturing in macula-involving detachments; face-down posturing reduced **retinal displacement**, with no clear difference in visual acuity. Posturing advice varies between surgeons.
+- **Posturing after vitrectomy**: the UK **PostRD** trial (Casswell and colleagues, *JAMA Ophthalmology*, 2020) compared face-down posturing with "support-the-break" posturing in macula-involving detachments; face-down posturing reduced **retinal displacement** (about 42% versus 58% of eyes), with no difference in visual acuity or distortion. Posturing advice varies between surgeons.
 
 ## Adverse effects and complications
 
@@ -164,7 +164,7 @@ In Spain, retinal detachment surgery is performed in public hospital ophthalmolo
 3. Hillier RJ, Felfeli T, Berger AR, et al. The Pneumatic Retinopexy versus Vitrectomy for the Management of Primary Rhegmatogenous Retinal Detachment Outcomes Randomized Trial (PIVOT). *Ophthalmology*. 2019;126(4):531-539.
 4. Hatef E, Sena DF, Fallano KA, Crews J, Do DV. Pneumatic retinopexy versus scleral buckle for repairing simple rhegmatogenous retinal detachments. *Cochrane Database Syst Rev*. 2015;(5):CD008350.
 5. Znaor L, Medic A, Binder S, Vucinovic A, Marin Lovric J, Puljak L. Pars plana vitrectomy versus scleral buckling for repairing simple rhegmatogenous retinal detachments. *Cochrane Database Syst Rev*. 2019;(3):CD009562.
-6. Casswell EJ, et al. Effect of face-down positioning vs support-the-break positioning after macula-involving retinal detachment repair: the PostRD randomized clinical trial. *JAMA Ophthalmol*. 2024.
+6. Casswell EJ, et al. Effect of face-down positioning vs support-the-break positioning after macula-involving retinal detachment repair: the PostRD randomized clinical trial. *JAMA Ophthalmol*. 2020;138(6):634-42.
 7. American Academy of Ophthalmology. [Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). Current edition.
 8. American Academy of Ophthalmology. [EyeWiki: Retinal Detachment](https://eyewiki.org/Retinal_Detachment).
 9. American Academy of Ophthalmology. *Basic and Clinical Science Course, Section 12: Retina and Vitreous*. Current edition.

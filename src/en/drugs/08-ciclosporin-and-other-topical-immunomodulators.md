@@ -33,7 +33,7 @@ None of them is a lubricant or a painkiller, which is why they give no immediate
 | **Ciclosporin 0.1% cationic emulsion** (Ikervis®) | Preservative-free single-dose units | Severe keratitis in adults with dry eye not improved by tear substitutes | Authorised by the EMA (2015) |
 | **Ciclosporin 0.1% cationic emulsion** (Verkazia®) | Preservative-free single-dose units | Severe vernal keratoconjunctivitis from 4 years of age to adolescence | Authorised by the EMA (2018) |
 | **Ciclosporin 0.05% emulsion** (Restasis®) | Single-dose units | Increasing tear production in dry eye with inflammation | FDA (2002); not marketed in Spain or the UK |
-| **Ciclosporin 0.09% micellar** (Cequa®) and **0.1% water-free** (Vevye®) | Preservative-free single-dose / multidose | Dry eye | FDA (2018 and 2023) |
+| **Ciclosporin 0.09% micellar** (Cequa®) and **0.1% water-free** (Vevye®; Vevizye® in the EU) | Preservative-free single-dose / multidose | Dry eye | FDA (2018 and 2023); the 0.1% water-free product also European Commission (2024) for moderate to severe dry eye in adults not improved by tear substitutes |
 | **Compounded ciclosporin** (0.05%-2%) | Prepared by hospital pharmacy | Off-label uses: atopic keratoconjunctivitis, graft-versus-host disease, prevention of corneal graft rejection | Varies by hospital |
 | **Tacrolimus** (0.03%-0.1%, compounded drops or ointment) | Special formulation; skin ointment used on the eyelids | Refractory vernal and atopic keratoconjunctivitis, atopic eyelid dermatitis | Off-label in the eye |
 | **Lifitegrast 5%** (Xiidra®) | Single-dose units | Signs and symptoms of dry eye | FDA (2016); not authorised in the EU |

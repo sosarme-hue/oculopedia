@@ -56,7 +56,7 @@ Before diagnosing dry eye, other problems that can mimic it must be ruled out: [
 | Element | Threshold supporting dry eye (DEWS II) |
 |---|---|
 | **DEQ-5** questionnaire | 6 points or more |
-| **OSDI** questionnaire | 13 points or more |
+| **OSDI** questionnaire | 13 points or more (DEWS III proposes the **OSDI-6** for screening, with a cut-off of 4 or more) |
 | **Non-invasive** tear break-up time | Less than 10 seconds |
 | Tear **osmolarity** | 308 mOsm/L or more in either eye, or a difference of more than 8 mOsm/L between eyes |
 | Ocular surface **staining** | More than 5 spots on the cornea, more than 9 on the conjunctiva, or lid margin staining 2 mm or more in length |
@@ -111,14 +111,15 @@ The **optometrist** can detect dry eye, measure tear break-up time, fit suitable
 ## Sources
 
 1. Tear Film & Ocular Surface Society. [TFOS DEWS III](https://www.tearfilm.org/). *Am J Ophthalmol*. 2025 (series of subcommittee reports and executive digest).
-2. Craig JP, Nichols KK, Akpek EK, et al. TFOS DEWS II Definition and Classification Report. *Ocul Surf*. 2017;15:276-83.
-3. Wolffsohn JS, Arita R, Chalmers R, et al. TFOS DEWS II Diagnostic Methodology report. *Ocul Surf*. 2017;15:539-74.
-4. Jones L, Downie LE, Korb D, et al. TFOS DEWS II Management and Therapy Report. *Ocul Surf*. 2017;15:575-628.
-5. Stapleton F, Alves M, Bunya VY, et al. TFOS DEWS II Epidemiology Report. *Ocul Surf*. 2017;15:334-65.
-6. Craig JP, Alves M, Wolffsohn JS, et al. TFOS Lifestyle Report Executive Summary: a lifestyle epidemic – ocular surface disease. *Ocul Surf*. 2023.
-7. Viso E, Rodríguez-Ares MT, Gude F. Prevalence of and associated factors for dry eye in a Spanish adult population (the Salnes Eye Study). *Ophthalmic Epidemiol*. 2009;16:15-21.
-8. American Academy of Ophthalmology. [Dry Eye Syndrome Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern/dry-eye-syndrome-ppp). Current edition.
-9. NICE. [Ciclosporin for treating dry eye disease that has not improved despite treatment with artificial tears (TA369)](https://www.nice.org.uk/guidance/ta369). 2015.
-10. NICE. [Clinical Knowledge Summaries: dry eye syndrome](https://cks.nice.org.uk/topics/dry-eye-syndrome/).
+2. Pérez VL, Chen W, Craig JP, et al. TFOS DEWS III: Executive Summary. *Am J Ophthalmol*. 2026;282:135-45.
+3. Craig JP, Nichols KK, Akpek EK, et al. TFOS DEWS II Definition and Classification Report. *Ocul Surf*. 2017;15:276-83.
+4. Wolffsohn JS, Arita R, Chalmers R, et al. TFOS DEWS II Diagnostic Methodology report. *Ocul Surf*. 2017;15:539-74.
+5. Jones L, Downie LE, Korb D, et al. TFOS DEWS II Management and Therapy Report. *Ocul Surf*. 2017;15:575-628.
+6. Stapleton F, Alves M, Bunya VY, et al. TFOS DEWS II Epidemiology Report. *Ocul Surf*. 2017;15:334-65.
+7. Craig JP, Alves M, Wolffsohn JS, et al. TFOS Lifestyle Report Executive Summary: a lifestyle epidemic – ocular surface disease. *Ocul Surf*. 2023.
+8. Viso E, Rodríguez-Ares MT, Gude F. Prevalence of and associated factors for dry eye in a Spanish adult population (the Salnes Eye Study). *Ophthalmic Epidemiol*. 2009;16:15-21.
+9. American Academy of Ophthalmology. [Dry Eye Syndrome Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern/dry-eye-syndrome-ppp). Current edition.
+10. NICE. [Ciclosporin for treating dry eye disease that has not improved despite treatment with artificial tears (TA369)](https://www.nice.org.uk/guidance/ta369). 2015.
+11. NICE. [Clinical Knowledge Summaries: dry eye syndrome](https://cks.nice.org.uk/topics/dry-eye-syndrome/).
 
 *Sources reviewed in December 2026.*

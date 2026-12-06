@@ -125,6 +125,6 @@ OCTA is a hospital or specialist-clinic test. In general practice and [community
 2. Jia Y, Tan O, Tokayer J, et al. Split-spectrum amplitude-decorrelation angiography with optical coherence tomography. *Opt Express*. 2012;20(4):4710-4725.
 3. Spaide RF, Jaffe GJ, Sarraf D, et al. Consensus nomenclature for reporting neovascular age-related macular degeneration data: Consensus on Neovascular Age-Related Macular Degeneration Nomenclature Study Group. *Ophthalmology*. 2020;127(5):616-636.
 4. Kashani AH, Chen CL, Gahm JK, et al. Optical coherence tomography angiography: a comprehensive review of current methods and clinical applications. *Prog Retin Eye Res*. 2017;60:66-100.
-5. Schmidt-Erfurth U, Chong V, Loewenstein A, et al. Guidelines for the management of neovascular age-related macular degeneration by the European Society of Retina Specialists (EURETINA). *Br J Ophthalmol*. 2014;98(9):1144-1167 (and the 2025 EURETINA AMD update).
+5. Schmidt-Erfurth U, Chong V, Loewenstein A, et al. Guidelines for the management of neovascular age-related macular degeneration by the European Society of Retina Specialists (EURETINA). *Br J Ophthalmol*. 2014;98(9):1144-1167 (later updated by EURETINA in *Ophthalmologica*, with treat-and-extend as the preferred regimen and OCT as the central follow-up test).
 6. American Academy of Ophthalmology. [EyeWiki: Optical Coherence Tomography Angiography](https://eyewiki.org/).
 7. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.

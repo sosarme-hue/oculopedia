@@ -42,7 +42,7 @@ Existen como **colirio** (más cómodo de día), **pomada** (más duradera, úti
 
 La [conjuntivitis bacteriana](../../enfermedades/conjuntivitis-bacteriana/) se caracteriza por ojo rojo con **secreción purulenta** (legañas amarillas que pegan los párpados por la mañana), sin dolor intenso ni pérdida de visión. Es **autolimitada**: la mayoría se cura en una o dos semanas sin tratamiento.
 
-- La revisión **Cochrane** sobre antibióticos frente a placebo en la conjuntivitis bacteriana aguda (Sheikh y colaboradores, versión de 2012, con actualizaciones posteriores) encontró que los antibióticos **aumentan modestamente** la probabilidad de curación clínica y microbiológica temprana, pero que una gran proporción de pacientes mejora también con placebo, y que no tratar no se asocia a complicaciones graves.
+- La revisión **Cochrane** sobre antibióticos frente a placebo en la conjuntivitis bacteriana aguda (Sheikh y colaboradores, 2012; actualizada por Chen y colaboradores en 2023 con 21 ensayos y 8.805 participantes) encontró que los antibióticos **aumentan modestamente** la probabilidad de curación clínica y microbiológica temprana, pero que una gran proporción de pacientes mejora también con placebo, y que no tratar no se asocia a complicaciones graves.
 - El ensayo de Rose y colaboradores (*Lancet*, 2005), en niños tratados en atención primaria del Reino Unido, comparó cloranfenicol con placebo: a los 7 días se habían curado la gran mayoría en ambos grupos, con una diferencia pequeña a favor del antibiótico.
 - Por eso las guías de atención primaria (como las CKS del **NICE**) proponen, en la conjuntivitis leve, **medidas generales y esperar** o una **receta diferida**, y reservar el antibiótico para los casos moderados o graves, los que no mejoran en unos días, los usuarios de **lentes de contacto** y las personas inmunodeprimidas.
 
@@ -136,7 +136,7 @@ En España, los antibióticos oculares son **medicamentos con receta**; las fich
 
 ## Fuentes
 
-1. Sheikh A, Hurwitz B, van Schayck CP, McLean S, Nurmatov U. Antibiotics versus placebo for acute bacterial conjunctivitis. *Cochrane Database Syst Rev*. 2012;(9):CD001211 (y actualización posterior).
+1. Sheikh A, Hurwitz B, van Schayck CP, McLean S, Nurmatov U. Antibiotics versus placebo for acute bacterial conjunctivitis. *Cochrane Database Syst Rev*. 2012;(9):CD001211. Actualización: Chen YY, Liu ASH, Nurmatov U, van Schayck OCP, Kuo IC. *Cochrane Database Syst Rev*. 2023;3:CD001211.
 2. Rose PW, Harnden A, Brueggemann AB, et al. Chloramphenicol treatment for acute infective conjunctivitis in children in primary care: a randomised double-blind placebo-controlled trial. *Lancet*. 2005;366(9479):37-43.
 3. McDonald EM, Ram FS, Patel DV, McGhee CN. Topical antibiotics for the management of bacterial keratitis: an evidence-based review of high quality randomised controlled trials. *Br J Ophthalmol*. 2014;98(11):1470-1477.
 4. Srinivasan M, Mascarenhas J, Rajaraman R, et al. Corticosteroids for bacterial keratitis: the Steroids for Corneal Ulcers Trial (SCUT). *Arch Ophthalmol*. 2012;130(2):143-150.

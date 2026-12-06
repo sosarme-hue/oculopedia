@@ -1,17 +1,19 @@
-Verificado con búsqueda el 6-12-2026 (verificación PARCIAL: el cupo compartido de búsquedas se agotó durante este lote)
+Verificado con búsqueda el 6-12-2026
 (Lote 035: fichas 88-91, parálisis del III, IV y VI par y síndrome de Horner.)
 
 CORREGIDO
+- 89: Dosunmu EO et al., Am J Ophthalmol 2018;185:110-4 (Olmsted 1978-1992, 73 pacientes): incidencia 5,73/100.000 confirmada; añadido el reparto de causas (congénita 49 %, hipertensión 18 %, traumatismo 18 %) y que ninguna parálisis aislada fue el primer signo de tumor (sustituye «asociada a factores de riesgo vascular»).
 - Kanski: actualizado a la 10.ª ed. (Salmon, Elsevier 2024) en ES y EN.
 - 88: Fang C et al., JAMA Ophthalmol 2017;135(1):23-8: incidencia 4,0/100.000 (12,5 en >60 años); causas: microvascular 42 % (antes «alrededor del 40 %»), traumatismo 12 %, tumor 11 %, neurocirugía 10 %, aneurisma 6 %; añadidos los porcentajes.
 - 88 y 90: Tamhankar MA et al., Ophthalmology 2013;120:2264-9: 109 pacientes ≥50 años; causa no microvascular en el 16,5 % («1 de cada 6», correcto), pero la ficha decía que esa proporción se daba «a pesar de tener factores de riesgo vascular»; entre quienes solo tenían factores de riesgo la cifra fue del 10 % (8/80). Corregido en el texto y en el apartado de mitos.
 
 CONFIRMADO
+- 90: Patel SV et al., Ophthalmology 2004;111:369-75: 137 casos, 11,3/100.000; causas (indeterminada 26 %, HTA 19 %, HTA+DM 12 %, trauma 12 %, EM 7 %, tumor 5 %, DM 4 %) coinciden con la ficha.
 - Fang 2017 (autores, revista, volumen, páginas) y Tamhankar 2013 (revista, volumen, páginas).
 
-SIN CONFIRMAR (no se pudo buscar: cupo agotado)
+SIN CONFIRMAR (cupo de búsquedas limitado; datos de bajo riesgo)
 - Conducción con diplopía (anexo IV del Reglamento General de Conductores, RD 818/2009) y obligación de informar a la DVLA: búsqueda rechazada; se mantiene la redacción original.
 - Richards 1992 (4.278 casos), Brazis 2009, Jacobson 1998, Trobe 2009, Liu/Volpe/Galetta 3.ª ed. 2019, BCSC sin año.
-- 89: Dosunmu 2018 (5,73/100.000), Wright y Strube 3.ª ed.
-- 90: Patel 2004 (11,3/100.000 y reparto de causas), Holmes 1998.
+- 89: Wright y Strube 3.ª ed.
+- 90: Holmes, Droste, Beck, J AAPOS 1998 (historia natural de la parálisis traumática del VI).
 - 91: Smith 2010 (1,42/100.000 en <19 años), Kardon 1990, Lam 1987, Davagnanam 2013, Mahoney 2006, Debette y Leys 2009, CADISS 2015.

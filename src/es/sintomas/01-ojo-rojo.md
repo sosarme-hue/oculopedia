@@ -109,18 +109,18 @@ Un ojo rojo **sin dolor, con visión normal y sin fotofobia**, en una persona qu
 
 | Mito | Realidad |
 |---|---|
-| «Toda conjuntivitis necesita antibiótico» | La mayoría son víricas o alérgicas. En la bacteriana leve, la revisión Cochrane (Chen y colaboradores, 2023) muestra que el antibiótico acelera algo la curación, pero muchas curan solas en una semana; se puede esperar y tratar solo si no mejora (estrategia validada en atención primaria por Everitt y colaboradores, *BMJ*, 2006) |
+| «Toda conjuntivitis necesita antibiótico» | La mayoría son víricas o alérgicas. En la bacteriana leve, la revisión Cochrane (Chen y colaboradores, 2023) muestra que el antibiótico acelera algo la curación (a los 4-9 días, curación en torno al 68 % con antibiótico frente al 55 % con placebo), pero muchas curan solas en una semana; se puede esperar y tratar solo si no mejora (estrategia validada en atención primaria por Everitt y colaboradores, *BMJ*, 2006) |
 | «El derrame en el ojo es una subida de tensión peligrosa» | El hiposfagma suele aparecer sin causa o tras un esfuerzo; se toma la tensión, pero rara vez indica algo grave |
 
 ## Fuentes
 
-1. Varu DM, Rhee MK, Akpek EK, et al. Conjunctivitis Preferred Practice Pattern. *Ophthalmology*. 2024;131(4):P134-P204. doi:10.1016/j.ophtha.2023.12.037.
+1. Cheung AY, Choi DS, Ahmad S, et al. Conjunctivitis Preferred Practice Pattern. *Ophthalmology*. 2024;131(4):P134-P204. doi:10.1016/j.ophtha.2023.12.037.
 2. Azari AA, Barney NP. Conjunctivitis: a systematic review of diagnosis and treatment. *JAMA*. 2013;310(16):1721-9.
 3. Chen YY, Liu SH, Nurmatov U, van Schayck OCP, Kuo IC. Antibiotics versus placebo for acute bacterial conjunctivitis. *Cochrane Database Syst Rev*. 2023;3:CD001211. doi:10.1002/14651858.CD001211.pub4.
 4. Everitt HA, Little PS, Smith PWF. A randomised controlled trial of management strategies for acute infective conjunctivitis in general practice. *BMJ*. 2006;333:321.
 5. Jefferis J, Perera R, Everitt H, et al. Acute infective conjunctivitis in primary care: who needs antibiotics? An individual patient data meta-analysis. *Br J Gen Pract*. 2011;61:e542-8.
 6. Stapleton F, Keay L, Edwards K, et al. The incidence of contact lens-related microbial keratitis in Australia. *Ophthalmology*. 2008;115:1655-62.
-7. Incidence of non-traumatic subconjunctival hemorrhage in a nationwide study in Taiwan from 2000 to 2011. *PLoS One*. 2015.
+7. Hu et al. Incidence of non-traumatic subconjunctival hemorrhage in a nationwide study in Taiwan from 2000 to 2011. *PLoS One*. 2015;10:e0132762. doi:10.1371/journal.pone.0132762.
 8. National Institute for Health and Care Excellence. [Clinical Knowledge Summaries: Red eye](https://cks.nice.org.uk/topics/red-eye/).
 9. College of Optometrists. [Clinical Management Guidelines](https://www.college-optometrists.org/clinical-guidance/clinical-management-guidelines).
 10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.

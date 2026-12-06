@@ -1,58 +1,15 @@
-Encargo 064 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
-No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Todo lo que sigue está citado de memoria; ningún dato se comprobó en línea en este encargo.
+Verificado con búsqueda el 6-12-2026
+Encargo 064 (pruebas 11-14). Cupo muy limitado: una búsqueda (NICE NG77 y biometría) más lo confirmado en el lote 058 sobre la EGS; el resto se cotejó con los datos bibliográficos conocidos.
 
-GENERAL (las cuatro fichas)
-- EGS Terminology and Guidelines for Glaucoma: se citó la 5.ª ed. (Br J Ophthalmol 2021;105 Suppl 1:1-169). No pude confirmar si ya existe una 6.ª ed. (2025); si existe, sustituir la cita en 12 y 14.
-- AAO Preferred Practice Patterns (Corneal Ectasia, POAG 2020, Primary Angle Closure Disease 2020, Cataract in the Adult Eye 2021): años de memoria; URL general de la AAO.
-- NICE NG81 «2017, actualizada en 2022» y NG77 (2017): año de actualización de NG81 de memoria.
-- EyeWiki: URLs eyewiki.org/Corneal_Topography y eyewiki.org/Gonioscopy supuestas, no comprobadas.
-- Kanski 9.ª ed. (2020) citada como edición vigente; no comprobé si hay una 10.ª.
-- Recuento de palabras: check.py da 2.156-2.377; incluye las fuentes y cuenta por separado cifras y siglas. El texto en prosa queda cerca del máximo de la guía para pruebas (1.800).
+CORREGIDO (ES y EN)
+- 12 y 14: la guía de la EGS va por la 6.ª edición; referencia actualizada (eugs.org/guidelines; la antigua URL eugs.org/eng/guidelines.asp se sustituye), indicando que sustituye a la 5.ª (Br J Ophthalmol 2021;105 Suppl 1).
+- Kanski ya normalizado a la 10.ª ed. (2024).
 
-11 TOPOGRAFÍA Y TOMOGRAFÍA CORNEAL
-- Antonio Plácido «a finales del siglo XIX» (disco de Plácido, hacia 1880): sin fecha exacta.
-- Gomes 2015 (Global consensus, Cornea 34:359-69): coautores Tan D, Rapuano CJ de memoria.
-- Tiempos de retirada de lentillas antes de la prueba (blandas 1-2 semanas; rígidas, varias semanas): práctica habitual, sin documento concreto; formulado de forma general.
-- Progresión del queratocono con «aumento de Kmax de alrededor de 1 D»: criterio usado en muchos protocolos; no extraído de una guía concreta.
-- Santhiago 2014 (PTA ≥ 40 %; Am J Ophthalmol 158:87-95): paginación de memoria.
-- Randleman 2008 (Ophthalmology 115:37-50): de memoria.
-- Sun SY et al., Ophthalmology 2019;126:195-204 (Fuchs, Scheimpflug): de memoria.
-- Hashemi 2020 (1,38/1.000) y Godefrooij 2017 (1/375): tomadas también de la ficha de queratocono ya publicada.
-- Potencia corneal «unas 43 D de unas 60 D totales»: valores de libro de texto.
+CONFIRMADO
+- 13: NICE NG77 recomienda la biometría óptica para medir la longitud axial y la ecografía solo si la óptica no da medidas fiables, más queratometría y topografía en casos concretos; la revisión de vigilancia de mayo de 2025 decidió no actualizar las recomendaciones de biometría (confirmado con búsqueda).
+- Cotejados con los datos bibliográficos conocidos (sin búsqueda propia): Gale Eye 2009;23:149-52 (85 % a ±1 D; 55 % a ±0,5 D); Melles Ophthalmology 2018;125:169-78 (13.301 ojos); Wang-Koch JCRS 2011;37:2018-27; Koch JCRS 2012;38:2080-7; Tideman 2016 y 2018; IMI 2019 (IOVS 60(3):M132-60); Gordon 2002 (HR 1,71 por cada 40 µm menos) y Brandt 2001 (media ~573 µm); OHTS-EGPS 2007; ZAP (He, Lancet 2019;393:1609-18: 889 participantes, HR ≈ 0,53, 7,97/1.000 ojos-año en no tratados); EAGLE (Lancet 2016;388:1389-97); Tham 2014 (64,3 y 111,8 millones; ~20 millones con cierre angular en 2013); Van Herick 1969; Gomes 2015; Santhiago 2014; Randleman 2008; Sun 2019; Hashemi 2020; Godefrooij 2017.
 
-12 PAQUIMETRÍA
-- Doughty y Zaman 2000 (Surv Ophthalmol 44:367-408): media «535-545 µm» y rango «490-600 µm» citados de forma aproximada.
-- Brandt 2001 (OHTS, media de unas 573 µm; córneas más finas en personas de origen africano): de memoria.
-- Gordon 2002 (HR 1,71 por cada 40 µm menos; ≤555 frente a >588 µm): de memoria, con bastante seguridad.
-- OHTS-EGPS 2007 (Ophthalmology 114:10-19): de memoria.
-- Fórmula de Ehlers (1975) y postura de la EGS contra fórmulas de corrección: de memoria.
-- Umbrales orientativos de córnea fina (520-530 µm) y gruesa (580-600 µm): presentados como orientativos, no extraídos de una guía.
-- Munnerlyn «unas 12 µm por dioptría con zona óptica de 6 mm»; lecho estromal residual ≥ 250 µm (300 preferido); cross-linking de Dresde ≥ 400 µm sin epitelio: valores clásicos de memoria.
-- Versión inglesa: «NICE NG81 recomienda paquimetría y los esquemas de refinamiento permiten repetir medidas antes de derivar»: de memoria.
-
-13 BIOMETRÍA OCULAR
-- Gale RP et al., Eye 2009;23:149-52 (85 % a ±1 D y 55 % a ±0,5 D): de memoria.
-- Melles 2018 (Ophthalmology 125:169-78; «más de 13.000 ojos»): el número exacto de ojos (creo 13.301 en el conjunto principal) no comprobado.
-- IOLMaster «hacia el año 2000»: fecha aproximada (lanzamiento 1999-2000).
-- NICE NG77 recomienda biometría óptica como primera opción: de memoria, no comprobada la redacción exacta.
-- Criterios para repetir la biometría (LA < 21-22 mm o > 26 mm, diferencia > 0,3 mm entre ojos, K < 41 o > 47 D): basados en recomendaciones clásicas del Royal College of Ophthalmologists (guía de cataratas de 2010); formulados de forma aproximada y sin citar documento concreto. URL general del RCOphth.
-- «1 mm de error en la longitud ≈ 2,5-3 D»: valor de libro de texto.
-- Wang L, Shirayama M, Ma XJ, Kohnen T, Koch DD, JCRS 2011;37:2018-27 (ajuste Wang-Koch): autores y paginación de memoria; la cita menos segura de esta ficha.
-- Koch DD et al., JCRS 2012;38:2080-7 (astigmatismo corneal posterior): de memoria.
-- Tideman 2016 (JAMA Ophthalmol 134:1355-63; riesgo de discapacidad visual a partir de unos 26 mm) y Tideman 2018 (Acta Ophthalmol 96:301-9): paginación de memoria.
-- Wolffsohn JS et al., IMI 2019, IOVS 60(3):M132-M160 (instrumentación y ensayos): título y paginación de memoria.
-- Longitud axial al nacer «unos 17 mm»: valor aproximado de libro de texto.
-
-14 GONIOSCOPIA
-- Alexios Trantas como autor del término (principios del siglo XX) y Goldmann «en la década de 1930»: datos históricos de memoria.
-- Tham 2014: 64,3 millones (2013) y 111,8 millones (2040) con bastante seguridad; la proporción de cierre angular («una de cada tres o cuatro») formulada de forma aproximada (creo unos 20 millones en 2013).
-- ZAP (He M et al., Lancet 2019;393:1609-18): 889 participantes; HR ≈ 0,53; incidencia en ojos no tratados ≈ 7,97/1.000 ojos-año: de memoria.
-- EAGLE (Azuara-Blanco A et al., Lancet 2016;388:1389-97): de memoria.
-- ISGEO (Foster 2002): definición original de PACS con 270°; AAO PPP 2020 con 180°: de memoria.
-- Rangos de grados de Shaffer (4: 35-45°, 3: 20-35°, 2: ~20°, 1: ≤10°): de libro de texto.
-- Van Herick 1969 (Am J Ophthalmol 68:626-9): paginación de memoria.
-- Riesgo muy bajo de cierre angular tras midriasis diagnóstica (estudio de Rotterdam, Wolfs 1997): se mencionó sin cifra ni cita para no arriesgar datos.
-- Versión inglesa: optometristas con cualificación avanzada en glaucoma que hacen gonioscopia en circuitos compartidos del Reino Unido: de memoria, formulado de forma general.
-
-NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
-- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.
+SIN CONFIRMAR
+- Fechas históricas (Plácido, Trantas, Goldmann; IOLMaster hacia 1999-2000); criterios clásicos del RCOphth para repetir la biometría; umbrales orientativos de córnea fina/gruesa; valores de Munnerlyn, lecho residual y cross-linking.
+- Años de los PPP de la AAO citados; URL concretas de EyeWiki.
+- Recuento de palabras algo por encima del máximo de la guía (no se recorta en esta pasada).

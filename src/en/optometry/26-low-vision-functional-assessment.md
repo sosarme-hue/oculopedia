@@ -131,7 +131,7 @@ The options are explained in their own pages:
 
 1. GBD 2019 Blindness and Vision Impairment Collaborators; Vision Loss Expert Group of the Global Burden of Disease Study. Causes of blindness and vision impairment in 2020 and trends over 30 years, and prevalence of avoidable blindness in relation to VISION 2020: the Right to Sight. *Lancet Glob Health*. 2021;9(2):e144-60.
 2. World Health Organization. [World report on vision](https://www.who.int/publications/i/item/9789241516570). Geneva: WHO; 2019.
-3. American Academy of Ophthalmology. [Vision Rehabilitation Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). Current edition.
+3. American Academy of Ophthalmology. [Vision Rehabilitation Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern) (2022). Jackson ML, Virgili G, Shepherd JD, et al. *Ophthalmology*. 2023;130(3):P271-P335.
 4. Stelmack JA, Tang XC, Reda DJ, et al. Outcomes of the Veterans Affairs Low Vision Intervention Trial (LOVIT). *Arch Ophthalmol*. 2008;126(5):608-17.
 5. Virgili G, Acosta R, Bentley SA, et al. Reading aids for adults with low vision. *Cochrane Database Syst Rev*. 2018;4:CD003303.
 6. van Nispen RM, Virgili G, Hoeben M, et al. Low vision rehabilitation for better quality of life in visually impaired adults. *Cochrane Database Syst Rev*. 2020;1:CD006543.

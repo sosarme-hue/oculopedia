@@ -87,7 +87,7 @@ La lección del estudio de Lee es importante: **no todos los algoritmos son igua
 - **Sesgos:** los sistemas entrenados con poblaciones poco diversas pueden rendir peor en otras etnias, edades o con otras cámaras («cambio de dominio»).
 - **Imágenes no valorables:** más frecuentes con pupilas pequeñas, catarata y en personas mayores; son las que más riesgo tienen.
 - **Sesgo de automatización:** los profesionales pueden confiar en exceso en la máquina y bajar la guardia.
-- **Responsabilidad y regulación:** en la Unión Europea, estos programas son **productos sanitarios** (Reglamento (UE) 2017/745) y, como sistemas de IA de alto riesgo, quedan sujetos además al Reglamento europeo de inteligencia artificial (Reglamento (UE) 2024/1689), cuyas obligaciones se aplican de forma escalonada. La Organización Mundial de la Salud publicó en 2021 una guía sobre ética y gobernanza de la IA en salud.
+- **Responsabilidad y regulación:** en la Unión Europea, estos programas son **productos sanitarios** (Reglamento (UE) 2017/745) y, como sistemas de IA de alto riesgo, quedan sujetos además al Reglamento europeo de inteligencia artificial (Reglamento (UE) 2024/1689), cuyas obligaciones se aplican de forma escalonada; el acuerdo político de 2026 sobre el paquete «Digital Omnibus» prevé aplazar las de alto riesgo para la IA integrada en productos regulados, como los sanitarios, hasta agosto de 2028. La Organización Mundial de la Salud publicó en 2021 una guía sobre ética y gobernanza de la IA en salud.
 - **Privacidad:** las retinografías son datos de salud; pregunta dónde se procesan y se guardan.
 
 ## Riesgos

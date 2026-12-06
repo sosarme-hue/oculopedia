@@ -1,29 +1,17 @@
-Encargo 085 — datos no verificados (el cupo de búsquedas web estaba agotado: las 4 fichas se redactaron sin búsqueda web)
+Verificado con búsqueda el 6-12-2026
+(1 búsqueda web. Lo «confirmado» sin búsqueda se cotejó con la bibliografía conocida.)
 
-10 · Implantes de liberación sostenida para el glaucoma
-- Situación regulatoria en la UE/España (EMA, CIMA) y Reino Unido (MHRA) de Durysta e iDose TR: se da como «no consta» a fecha de redacción; sin comprobar.
-- iDose TR: número total de participantes en los dos ensayos de fase 3 («más de 1.100»), descenso de 6-8 mmHg y «gran mayoría sin colirios a los 12 meses» (cifra del fabricante, ~81 %, no citada); referencia de la publicación revisada por pares de esos ensayos no incluida.
-- Si la FDA ha autorizado ya la readministración de Durysta o el recambio/readministración de iDose TR (se menciona solo la ficha técnica inicial de dosis única de Durysta).
-- Fase actual de los sistemas en desarrollo (Ocular Therapeutix, Envisia, PolyActiva, tapones de latanoprost, lentes liberadoras).
-- Referencia Brandt JD et al., Ophthalmology 2016;123:1685-1694 (anillo de bimatoprost): volumen y páginas de memoria.
-- Mención de que las guías EGS y AAO citan los implantes como opciones emergentes: no comprobado en la edición vigente (EGS 6.ª ed. 2025 sin confirmar).
+CORREGIDO / ACTUALIZADO
+- 11 optogenética (ES y EN): MCO-010 (sonpiretigén isteparvovec, Mogenry): la FDA aceptó a trámite la BLA en septiembre de 2026, con decisión prevista en el primer semestre de 2027; RESTORE incluyó 27 pacientes con control simulado y sigue en la extensión REMAIN; revisión prioritaria en Japón (PMDA). Sustituye a «ha iniciado el proceso regulatorio».
+- 13 Demodex (ES y EN): «curación completa» con lotilaner precisada a 14-20 % (Saturn-1 ≈14 %, Saturn-2 ≈20 %).
 
-11 · Optogenética para la retinosis pigmentaria
-- MCO-010 (Nanoscope): resultados del ensayo RESTORE, designaciones de la FDA (huérfano, vía rápida) y estado de la solicitud de autorización (BLA) a diciembre de 2026; podría estar ya aprobado o rechazado.
-- RST-001 (RetroSense/Allergan): estado actual del programa.
-- Prevalencia de retinosis pigmentaria 1/4.000 y «más de 80 genes» (Hartong 2006; hoy pueden ser más).
-- Situación de las prótesis subretinianas fotovoltaicas (PRIMA) y de los fotointerruptores químicos: se citan de forma genérica.
+CONFIRMADO
+- 13: Saturn-1 (Cornea 2023;42:435-43; 44 % frente a 7 %; erradicación 68 % frente a 18 %) y Saturn-2 (Ophthalmology 2023;130:1015-23; 56 % frente a 13 %; 52 % frente a 15 %): bibliografía conocida.
+- 12: Poplin Nat Biomed Eng 2018;2:158-64 (AUC sexo 0,97, tabaco 0,71, MACE 0,70; error de edad ≈3 años); Zhu Br J Ophthalmol 2023;107:547-54 (+2 % de mortalidad por año de «edad retiniana»): bibliografía conocida.
+- 11: Bi Neuron 2006;50:23-33; Busskamp Science 2010;329:413-7; Luxturna FDA diciembre de 2017 y CE noviembre de 2018.
 
-12 · Oculómica
-- Cifras de rendimiento citadas de memoria: Poplin 2018 (error de edad ~3 años, PAS ~11 mmHg, AUC 0,97/0,71/0,70), Sabanayagam 2020 (AUC ~0,9), Mitani 2020 (AUC 0,88), Zhu 2023 (+2 % de mortalidad por año, ~11 años de seguimiento).
-- Volumen y páginas de varias referencias se omitieron por no poder comprobarlos (Rim 2021, Sabanayagam 2020, Mitani 2020, Cheung 2022, Ko 2018, AlzEye 2022); coautores de Zhu 2023 abreviados.
-- Marcado CE u otras certificaciones de herramientas de riesgo cardiovascular por retinografía: se menciona de forma genérica, sin nombrar productos.
-- Ausencia de programas en el SNS/NHS que usen la retina para riesgo sistémico: no comprobado.
-- NICE NG238 (riesgo cardiovascular) como guía vigente: no comprobado.
-
-13 · Tratamientos del Demodex en blefaritis
-- Lotilaner: autorización EMA/MHRA y comercialización en España/Reino Unido («no consta»); posible aprobación en otros países (China) no mencionada.
-- Cifras de Saturn-1 y Saturn-2 (curación de collaretes, erradicación, «curación completa» 15-20 %, escozor ~10 %) citadas de memoria.
-- Revisión Cochrane Savla 2020 (CD013333): existencia de actualización posterior no comprobada.
-- AAO Blepharitis PPP: edición vigente (2023?) no comprobada; College of Optometrists CMG de blefaritis anterior y TFOS DEWS III Management and Therapy Report (Am J Ophthalmol 2025) citados sin volumen ni páginas.
-- Prevalencia del ácaro por edad («casi universal a partir de los 70 años», estudios clásicos) sin referencia concreta.
+SIN CONFIRMAR
+- 10: situación de Durysta e iDose TR en la EMA/MHRA; nº de participantes y porcentaje sin colirios de iDose TR; readministración autorizada por la FDA; Brandt Ophthalmology 2016;123:1685-94; fase de los sistemas en desarrollo.
+- 11: estado de RST-001; prevalencia 1/4.000 y nº de genes; PRIMA (citado de forma genérica).
+- 12: volumen y páginas de Rim 2021, Sabanayagam 2020, Mitani 2020, Cheung 2022, Ko 2018 y AlzEye; NICE NG238.
+- 13: autorización del lotilaner en la EMA/MHRA (no consta); actualización de la revisión Cochrane CD013333; edición vigente del PPP de blefaritis.

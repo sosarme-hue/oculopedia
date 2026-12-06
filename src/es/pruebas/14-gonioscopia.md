@@ -162,7 +162,7 @@ El **óptico-optometrista** valora la cámara anterior (Van Herick) y la presió
 2. He M, Jiang Y, Huang S, et al. Laser peripheral iridotomy for the prevention of angle closure: a single-centre, randomised controlled trial. *Lancet*. 2019;393(10181):1609-1618.
 3. Azuara-Blanco A, Burr J, Ramsay C, et al. Effectiveness of early lens extraction for the treatment of primary angle-closure glaucoma (EAGLE): a randomised controlled trial. *Lancet*. 2016;388(10052):1389-1397.
 4. Tham YC, Li X, Wong TY, et al. Global prevalence of glaucoma and projections of glaucoma burden through 2040: a systematic review and meta-analysis. *Ophthalmology*. 2014;121(11):2081-2090.
-5. European Glaucoma Society. [Terminology and Guidelines for Glaucoma, 5.ª ed.](https://www.eugs.org/eng/guidelines.asp) *Br J Ophthalmol*. 2021;105(Suppl 1):1-169.
+5. European Glaucoma Society. [Terminology and Guidelines for Glaucoma, 6.ª ed.](https://www.eugs.org/guidelines) (sustituye a la 5.ª ed., *Br J Ophthalmol*. 2021;105(Suppl 1):1-169).
 6. American Academy of Ophthalmology. [Primary Angle Closure Disease Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). 2020.
 7. NICE. [Glaucoma: diagnosis and management (NG81)](https://www.nice.org.uk/guidance/ng81). 2017, actualizada en 2022.
 8. Van Herick W, Shaffer RN, Schwartz A. Estimation of width of angle of anterior chamber. Incidence and significance of the narrow angle. *Am J Ophthalmol*. 1969;68(4):626-629.

@@ -12,7 +12,7 @@ rel: enfermedades/queratocono, optometria/lentes-rigidas-permeables-al-gas, enfe
 
 - **What it is:** Large-diameter rigid gas-permeable contact lenses (above about 15 mm, often 16 to 20 mm) that **do not touch the cornea**: they rest on the conjunctiva and sclera and form a vault filled with preservative-free saline. This fluid chamber neutralises corneal irregularities and bathes the ocular surface continuously.
 - **Why it matters:** They give good vision to people with very irregular corneas (advanced [keratoconus](../../enfermedades/queratocono/), grafts, scars) who cannot tolerate other lenses, and in some cases **delay or avoid a corneal transplant**. They are also a supportive treatment for severe ocular surface disease (severe dry eye, graft-versus-host disease, Stevens-Johnson syndrome, neurotrophic keratitis, corneal exposure).
-- **What the guidelines recommend:** Fitting in experienced centres with ophthalmologist and optometrist working together; daytime wear only (no sleeping in them); preservative-free saline to fill them; monitoring of corneal health, especially the endothelium (TFOS CLEAR 2021; Scleral Lens Education Society).
+- **What the guidelines recommend:** Fitting in experienced centres with ophthalmologist and optometrist working together; daytime wear only (no sleeping in them); preservative-free saline to fill them; monitoring of corneal health, especially the endothelium (BCLA CLEAR 2021; Scleral Lens Education Society).
 - **When to get help:** The same day for pain, marked redness, light sensitivity or a sudden drop in vision; by appointment if vision fogs in the middle of the day, the lens is uncomfortable or leaves marks on the eye.
 
 ## What they are
@@ -145,7 +145,7 @@ GPs rarely fit or remove these lenses but may see the person with an acute probl
 
 ## Sources
 
-1. Tear Film & Ocular Surface Society. Contact Lens Evidence-based Academic Reports (TFOS CLEAR). *Cont Lens Anterior Eye*. 2021;44(2). Includes Jacobs DS, et al. CLEAR – Medical use of contact lenses.
+1. British Contact Lens Association. Contact Lens Evidence-based Academic Reports (BCLA CLEAR). *Cont Lens Anterior Eye*. 2021;44(2). Includes Jacobs DS, et al. CLEAR – Medical use of contact lenses.
 2. Koppen C, et al. Scleral lenses reduce the need for corneal transplants in severe keratoconus. *Am J Ophthalmol*. 2018;185:43-7.
 3. Michaud L, et al. Predicting estimates of oxygen transmissibility for scleral lenses. *Cont Lens Anterior Eye*. 2012;35:266-71.
 4. Van der Worp E, et al. Modern scleral contact lenses: a review. *Cont Lens Anterior Eye*. 2014;37:240-50.

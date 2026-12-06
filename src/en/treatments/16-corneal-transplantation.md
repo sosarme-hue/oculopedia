@@ -27,7 +27,7 @@ The first successful human corneal transplant was performed by [Eduard Zirm](../
 
 According to the global survey by **Gain and colleagues** (*JAMA Ophthalmol*, 2016), using 2012 data from 148 countries, about **185,000 corneal transplants** were performed in 116 countries, while some **12.7 million** people were waiting for one: there was roughly **one cornea available for every 70 needed**, and more than half of the world's population lived in countries without access to transplantation. The commonest indications worldwide were [Fuchs endothelial dystrophy](../../enfermedades/distrofia-endotelial-de-fuchs/) (about 39%), [keratoconus](../../enfermedades/queratocono/) (27%) and the after-effects of infectious keratitis (20%).
 
-**Spain** performs several thousand corneal transplants a year, coordinated by the **National Transplant Organisation (ONT)** and regional tissue banks, and is one of the countries with the highest donation rates per head. In the UK, corneal tissue is supplied through **NHS Blood and Transplant** eye banks, which publish annual activity reports.
+**Spain** performs several thousand corneal transplants a year (the ONT recorded 6,291 ocular tissue implants in 2023), coordinated by the **National Transplant Organisation (ONT)** and regional tissue banks, and is one of the countries with the highest donation rates per head. In the UK, corneal tissue is supplied through **NHS Blood and Transplant** eye banks, which publish annual activity reports.
 
 ## Types of transplant
 

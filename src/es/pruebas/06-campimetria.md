@@ -144,7 +144,7 @@ En la Unión Europea, la Directiva 2009/113/CE establece para los permisos de tu
 
 ## Fuentes
 
-1. European Glaucoma Society. *Terminology and Guidelines for Glaucoma*. 5.ª ed. *Br J Ophthalmol*. 2021;105(Suppl 1):1-169.
+1. European Glaucoma Society. *Terminology and Guidelines for Glaucoma*. 6.ª ed. Disponible en [eugs.org](https://www.eugs.org/guidelines) (sustituye a la 5.ª ed., *Br J Ophthalmol*. 2021;105(Suppl 1):1-169).
 2. Heijl A, Patella VM, Bengtsson B. *The Field Analyzer Primer: Effective Perimetry*. 4.ª ed. Dublin (California): Carl Zeiss Meditec; 2012.
 3. Hodapp E, Parrish RK II, Anderson DR. *Clinical Decisions in Glaucoma*. St. Louis: Mosby; 1993.
 4. Chauhan BC, Garway-Heath DF, Goñi FJ, et al. Practical recommendations for measuring rates of visual field change in glaucoma. *Br J Ophthalmol*. 2008;92(4):569-573.

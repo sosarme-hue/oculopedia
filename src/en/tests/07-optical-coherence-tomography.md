@@ -116,6 +116,6 @@ GP surgeries do not usually have OCT: the GP checks visual acuity, examines the 
 4. Virgili G, Menchini F, Casazza G, et al. Optical coherence tomography (OCT) for detection of macular oedema in patients with diabetic retinopathy. *Cochrane Database Syst Rev*. 2015;(1):CD008081.
 5. Michelessi M, Lucenteforte E, Oddone F, et al. Optic nerve head and fibre layer imaging for diagnosing glaucoma. *Cochrane Database Syst Rev*. 2015;(11):CD008803.
 6. Sadda SR, Guymer R, Holz FG, et al. Consensus definition for atrophy associated with age-related macular degeneration on OCT: Classification of Atrophy Report 3. *Ophthalmology*. 2018;125(4):537-548.
-7. European Glaucoma Society. [Terminology and Guidelines for Glaucoma](https://www.eugs.org/), current edition.
+7. European Glaucoma Society. [Terminology and Guidelines for Glaucoma](https://www.eugs.org/guidelines). 6th ed.
 8. American Academy of Ophthalmology. [EyeWiki](https://eyewiki.org/): Optical Coherence Tomography.
 9. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.

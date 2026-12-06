@@ -40,7 +40,7 @@ Recommended intervals vary between guidelines; in general:
 | **Pregnancy with pre-existing diabetes** | Before conception or in the first trimester | Each trimester and after the birth, as pregnancy can speed up retinopathy |
 | **Gestational diabetes** | No retinopathy screening needed during pregnancy | — |
 
-If retinopathy is present, the interval is shortened or referral is made according to grade (see the results table). The ADA (*Standards of Care*, updated yearly) and the International Council of Ophthalmology (ICO) give similar advice. In Spain, the National Health System Diabetes Strategy and regional programmes organise screening with cameras in health centres; see [diabetic eye screening in Spain](../../guias/cribado-de-retinopatia-diabetica-en-espana/). In England, the NHS Diabetic Eye Screening Programme invites everyone with diabetes aged 12 and over, traditionally every year; people at low risk (no retinopathy on their two previous screens) are being moved to two-yearly screening.
+If retinopathy is present, the interval is shortened or referral is made according to grade (see the results table). The ADA (*Standards of Care*, updated yearly) and the International Council of Ophthalmology (ICO) give similar advice. In Spain, the National Health System Diabetes Strategy and regional programmes organise screening with cameras in health centres; see [diabetic eye screening in Spain](../../guias/cribado-de-retinopatia-diabetica-en-espana/). In England, the NHS Diabetic Eye Screening Programme invites everyone with diabetes aged 12 and over, traditionally every year; since October 2023, people at low risk (no retinopathy on their two previous consecutive screens) have been invited every two years, as in Scotland, Wales and Northern Ireland.
 
 ## How to prepare and how it is done
 
@@ -112,4 +112,4 @@ Practically none: it is a photograph with visible light and a flash, without con
 7. American Diabetes Association Professional Practice Committee. Retinopathy, Neuropathy, and Foot Care: Standards of Care in Diabetes, current edition. *Diabetes Care*.
 8. Ministerio de Sanidad. [Estrategia en Diabetes del Sistema Nacional de Salud](https://www.sanidad.gob.es/), current update.
 9. International Diabetes Federation. [IDF Diabetes Atlas, 11th edition](https://diabetesatlas.org/), 2025.
-10. NHS England. [Diabetic eye screening programme](https://www.gov.uk/topic/population-screening-programmes/diabetic-eye).
+10. UK Health Security Agency / NHS England. [Diabetic eye screening: intervals extended for people at lowest risk](https://www.gov.uk/government/publications/diabetic-eye-screening-longer-intervals-for-people-at-lowest-risk/diabetic-eye-screening-intervals-extended-for-people-at-lowest-risk). GOV.UK; 2023, updated 2024.

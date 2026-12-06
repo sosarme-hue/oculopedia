@@ -11,7 +11,7 @@ rel: sintomas/cefalea-y-ojos, sintomas/moscas-volantes-y-destellos, enfermedades
 **En resumen**
 
 - **Qué es:** Un tipo de migraña en el que, antes o durante el dolor de cabeza, aparecen **síntomas visuales reversibles**: luces en zigzag, centelleo o una mancha ciega que **se extiende poco a poco** y desaparece en **5 a 60 minutos**. Nace en la corteza visual del cerebro, no en el ojo.
-- **Cuánto afecta:** La migraña afecta a más de **1.000 millones de personas** en el mundo y, en España, al **12,6 %** de la población (estudio PALM, *Neurología*, 2011). Alrededor de **una de cada tres** personas con migraña tiene aura, y en más del 90 % de los casos el aura es visual.
+- **Cuánto afecta:** La migraña afecta a más de **1.000 millones de personas** en el mundo y, en España, al **12,6 %** de la población (estudio PALM, *Cephalalgia*, 2011). Alrededor de **una de cada tres** personas con migraña tiene aura, y en más del 90 % de los casos el aura es visual.
 - **Síntomas o cómo se detecta:** Diagnóstico clínico, según los criterios de la Clasificación Internacional de las Cefaleas (ICHD-3, 2018). Ante un aura atípica se hacen exploración ocular, fondo de ojo y pruebas de imagen.
 - **Tratamiento y seguimiento:** Tratamiento de la crisis (antiinflamatorios, triptanes y otros), tratamiento preventivo si las crisis son frecuentes y control de los factores de riesgo vascular. La migraña con aura **contraindica los anticonceptivos con estrógenos**.
 - **Cuándo consultar o ir a urgencias:** Llama al **112** si los síntomas visuales son **bruscos** (no avanzan poco a poco), duran **más de una hora**, se acompañan de **debilidad, dificultad para hablar o cara torcida**, o si es la **primera vez** a partir de los 50 años.
@@ -51,7 +51,7 @@ Existen variantes: **aura típica sin dolor de cabeza** (más frecuente en mayor
 ## Cuánto afecta
 
 - La migraña afecta a más de **1.000 millones de personas** en el mundo y está entre las primeras causas de **años vividos con discapacidad**, sobre todo en mujeres jóvenes, según el estudio Global Burden of Disease.
-- En **España**, el estudio **PALM** (Matías-Guiu y colaboradores, *Neurología*, 2011) estimó una prevalencia del **12,6 %**, unas tres veces más frecuente en mujeres que en hombres.
+- En **España**, el estudio **PALM** (Matías-Guiu y colaboradores, *Cephalalgia*, 2011) estimó una prevalencia del **12,6 %**, alrededor del doble de frecuente en mujeres que en hombres.
 - Entre un **25 y un 30 %** de las personas con migraña tiene aura en alguna crisis, y el aura es **visual en más del 90 %** de los casos.
 - Suele comenzar en la adolescencia o en adultos jóvenes. Con la edad, las crisis de dolor tienden a disminuir, pero pueden persistir **auras sin dolor**.
 
@@ -177,7 +177,7 @@ Llevar un **diario de cefaleas** permite identificar desencadenantes y medir la 
 ## Fuentes
 
 1. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38:1-211. [ICHD-3](https://ichd-3.org/).
-2. Matías-Guiu J, et al. Estudio epidemiológico de la migraña en España (estudio PALM). *Neurología*. 2011;26:195-204.
+2. Matías-Guiu J, Porta-Etessam J, Mateos V, Díaz-Insa S, López-Gil A, Fernández C; Comité Científico del Programa PALM. One-year prevalence of migraine in Spain: a nationwide population-based survey. *Cephalalgia*. 2011;31(4):463-70.
 3. Schürks M, et al. Migraine and cardiovascular disease: systematic review and meta-analysis. *BMJ*. 2009;339:b3914.
 4. GBD 2016 Headache Collaborators. Global, regional, and national burden of migraine and tension-type headache, 1990-2016. *Lancet Neurol*. 2018;17:954-76.
 5. Sacco S, et al. European Headache Federation guideline on the use of monoclonal antibodies targeting the calcitonin gene related peptide pathway for migraine prevention – 2022 update. *J Headache Pain*. 2022;23:67.

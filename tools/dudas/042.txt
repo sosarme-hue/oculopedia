@@ -1,5 +1,16 @@
-Encargo 042 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
-No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado. Lo marcado como «verificado» procede de búsquedas documentadas en dudas de encargos anteriores (001-030) o de fichas ya escritas del proyecto; todo lo demás está citado de memoria.
+Verificado con búsqueda el 6-12-2026
+(Lote 042: síntomas 01-04. Cupo de búsquedas compartido y escaso: tres búsquedas útiles.)
+
+CORREGIDO
+- 01: el PPP de conjuntivitis de 2024 estaba citado con los autores de la edición de 2019 (Varu DM, Rhee MK, Akpek EK); corregido a Cheung AY, Choi DS, Ahmad S, et al. Ophthalmology 2024;131(4):P134-P204 (ES y EN). Ver dudas/046.txt.
+- 01: estudio de hiposfagma de Taiwán citado sin autores ni volumen: completado como Hu et al., PLoS One 2015;10:e0132762, doi:10.1371/journal.pone.0132762 (ES y EN). Cifras confirmadas: 1 de cada 167 personas/año (≈60-65/10.000), más en mujeres (razón H/M 0,80), pico a los 60-69 años (136,2/10.000). Iniciales del primer autor no confirmadas, por eso «Hu et al.».
+- 01: añadida la magnitud del beneficio del antibiótico en la conjuntivitis bacteriana según la Cochrane de Chen 2023 (curación a los 4-9 días ≈68 % con antibiótico frente a 55,5 % con placebo; RR 1,26) en ES y EN.
+
+CONFIRMADO
+- 01: Chen YY et al., Cochrane 2023;CD001211.pub4 (número 3, editada en el 4 sin cambiar conclusiones).
+- 03: la última recomendación EULAR publicada sobre vasculitis de grandes vasos sigue siendo la actualización de 2018 (Hellmich B et al., Ann Rheum Dis 2020;79:19-30); en 2025 había una actualización en preparación (resumen ACR 2025), no publicada en lo encontrado.
+
+SIN CONFIRMAR (no buscado por cupo)
 
 GENERAL (las cuatro fichas)
 - Kanski's Clinical Ophthalmology, 10.ª ed. (Salmon, Elsevier 2024): confirmada en dudas previas.
@@ -8,9 +19,7 @@ GENERAL (las cuatro fichas)
 
 01 OJO ROJO / RED EYE
 - Conjunctivitis PPP (Varu DM et al., Ophthalmology 2024;131(4):P134-P204, doi 10.1016/j.ophtha.2023.12.037): referencia tomada de la ficha 16; en dudas previas el año de la edición vigente figuraba como no comprobado.
-- Cochrane Chen YY et al. 2023 (CD001211.pub4): tomada de la ficha 16; no comprobé su conclusión exacta (se resume como «acelera algo la curación»).
 - Azari y Barney (JAMA 2013): 6 millones/año en EE. UU. y hasta 80 % víricas: de memoria (ya marcado así en dudas previas).
-- Hiposfagma en Taiwán (PLoS One 2015, ~1/170 personas/año, mujeres, 60-69 años): del resumen de búsqueda de un encargo anterior; autores, volumen y páginas sin confirmar (cito sin autores).
 - Stapleton 2008: cifras verificadas en encargo 001; lista de autores (Keay, Edwards…) de memoria.
 - Glaucoma agudo 2-4/100.000/año en series europeas: tomado de la ficha 36, no comprobado por mí.
 - Everitt 2006 (BMJ 333:321) y Jefferis 2011 (BJGP 61:e542-8): de memoria. Jefferis figura en Fuentes sin cita explícita en el texto.
@@ -33,7 +42,7 @@ GENERAL (las cuatro fichas)
 - Incidencia de OACR 1-2/100.000/año: de la ficha 59, no verificada.
 - Mitry 2010 (6-18/100.000): de memoria (ya marcado en dudas previas); autores de memoria.
 - ONTT (Beck RW et al., NEJM 1992;326:581-8): de memoria; «visión final buena en la mayoría» sin cifra.
-- Guía BSR de ACG (Mackie SL et al., Rheumatology 2020;59(3):e1-e23) y EULAR 2018 (Hellmich B et al., Ann Rheum Dis 2020;79:19-30): de memoria. No pude comprobar si EULAR ha publicado una actualización posterior (2024-2026). «Fast-track clinics» en el Reino Unido: conocimiento general.
+- Guía BSR de ACG (Mackie SL et al., Rheumatology 2020;59(3):e1-e23) y EULAR 2018 (Hellmich B et al., Ann Rheum Dis 2020;79:19-30): de memoria. «Fast-track clinics» en el Reino Unido: conocimiento general.
 - Biousse V, Newman NJ, Lancet Neurol 2016;15:1355-67: de memoria; figura en Fuentes sin cita explícita en el texto.
 - Edad típica de la neuritis óptica (20-45 años), aura de migraña de 5-60 minutos (criterio ICHD-3), factores de la NOIA-NA: conocimiento general.
 
@@ -45,4 +54,3 @@ GENERAL (las cuatro fichas)
 - Servicios comunitarios de optometría urgentes en el Reino Unido (versión inglesa): conocimiento general.
 - URL concreta de la CMG de PVD del College of Optometrists: se enlaza a la página general.
 
-NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado ni corregido.

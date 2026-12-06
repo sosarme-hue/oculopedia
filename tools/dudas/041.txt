@@ -1,6 +1,15 @@
-Encargo 041: datos no verificados o verificados solo en parte
-Solo pude hacer 2 búsquedas web: el cupo compartido de búsquedas de la sesión se agotó en la tercera. Muchas referencias son de memoria. Las que ya figuraban en fichas anteriores del proyecto (59 OACR, 65 DR regmatógeno, 70 endoftalmitis) se han reutilizado tal cual, con el grado de verificación que tuvieran allí.
+Verificado con búsqueda el 6-12-2026
+(Lote 041: urgencias 13-16. Cupo de búsquedas compartido y escaso: una búsqueda útil, más lo verificado en el lote 035.)
 
+CORREGIDO
+- 13: la referencia de la EMA se citaba sin título ni URL; sustituida por la nota oficial «PRAC concludes eye condition NAION is a very rare side effect of semaglutide medicines Ozempic, Rybelsus and Wegovy» (junio de 2025) con enlace a ema.europa.eu. Añadida la magnitud del riesgo que da la EMA (en torno al doble, aproximadamente un caso adicional por 10.000 personas-año) en ES y EN.
+- Kanski actualizado a la 10.ª ed. (Salmon, Elsevier 2024) (cambio previo).
+
+CONFIRMADO
+- 13: PRAC (EMA) clasifica la NAION como efecto adverso «muy raro» de la semaglutida y recomienda suspenderla si se confirma.
+- 14: Tamhankar MA et al., Ophthalmology 2013;120:2264-9 (16,5 % causa no microvascular, «1 de cada 6») y Fang C et al., JAMA Ophthalmol 2017;135(1):23-8 (4,0/100.000; aneurisma 6 %), verificados en el lote 035.
+
+SIN CONFIRMAR (no buscado por cupo)
 GENERAL (las cuatro fichas)
 - Kanski's Clinical Ophthalmology: se cita la 9.ª ed. (Salmon, Elsevier, 2020). No he comprobado si hay una 10.ª edición.
 - No hay datos poblacionales españoles ni británicos de ninguno de los cuatro cuadros. Lo digo así en el texto, sin inventar cifras.
@@ -9,13 +18,10 @@ GENERAL (las cuatro fichas)
 - TenCRAOS (NEJM 2026, PubMed 41604638), AAO PPP Retinal and Ophthalmic Artery Occlusions 2025 (PubMed 39918522), Mac Grory/AHA 2021, EAGLE 2010, Hayreh 2005, Mitry 2010: tomados de la ficha 59 y de la 65 ya publicadas. No los he vuelto a comprobar.
 - Incidencia de la OACR de 1-2/100.000/año: cifra clásica de revisiones, de memoria. La atribuyo a la declaración de la AHA sin haber comprobado esa cifra exacta en el texto.
 - La afirmación de que la arteritis de células gigantes es la vasculitis sistémica más frecuente después de los 50 años en Europa es conocimiento general. Se atribuye a EULAR/BSR sin haber comprobado la frase literal.
-- EMA/PRAC, junio de 2025: la semaglutida y la NAION como efecto adverso «muy raro». Es de memoria y la cito sin URL; conviene confirmarlo en la web de la EMA.
 - Referencias de memoria (volumen y páginas sin verificar): Hellmich, Ann Rheum Dis 2020;79:19-30 (EULAR 2018); Mackie, Rheumatology 2020;59:e1-e23 (BSR); Stone, NEJM 2017;377:317-28 (GiACTA); Biousse y Newman, Lancet Neurol 2016;15:1355-67; Beck/ONTT, NEJM 1992;326:581-8.
 - Resultado del ONTT (los corticoides intravenosos aceleran la recuperación pero no cambian la visión final): conocimiento general.
 
 14 VISIÓN DOBLE DE COMIENZO SÚBITO
-- Tamhankar et al., Ophthalmology 2013;120:2264-9. Cito «alrededor de 1 de cada 6» con causa no microvascular; mi recuerdo es 16,5 %, sin verificar.
-- Fang et al., JAMA Ophthalmol 2017;135:23-8: incidencia de unos 4/100.000/año y aneurismas como «minoría pequeña» (mi recuerdo es en torno al 6 %, que no cito). De memoria.
 - De Lott et al., JAMA Ophthalmol 2017;135:1339-44: lo cito solo de forma cualitativa, sin cifras. Título, volumen y páginas de memoria.
 - Referencias de memoria: Kattah (HINTS), Stroke 2009;40:3504-10; Powers (guía de ictus AHA/ASA 2019), Stroke 2019;50:e344-e418; Gilhus, NEJM 2016;375:2570-81; Bartalena (EUGOGO 2021), Eur J Endocrinol 2021;185:G43-G67.
 - Recuperación de las parálisis microvasculares en 3-6 meses y cirugía del estrabismo tras 6-12 meses de estabilidad: conocimiento general.
@@ -38,4 +44,3 @@ GENERAL (las cuatro fichas)
 - URL de EyeWiki «Solar_Retinopathy»: supuesta por el patrón del sitio, no comprobada.
 - AV típica de 0,3-0,8 (6/9-6/18 en la versión inglesa), recuperación parcial en 3-6 meses, vidrio de soldador de grado 14, mecanismo fotoquímico: conocimiento general sin fuente concreta verificada.
 
-NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado. Único cambio aplicado: Kanski actualizado a la 10.ª ed. (Salmon, Elsevier 2024), edición ya confirmada en dudas/007.txt.

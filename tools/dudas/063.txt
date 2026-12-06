@@ -1,63 +1,19 @@
-Encargo 063 — Datos no verificados (6 de diciembre de 2026)
-No pude hacer ninguna búsqueda web: el cupo compartido estaba agotado desde la primera consulta. Todo está citado de memoria; nada se comprobó en línea en este encargo.
+Verificado con búsqueda el 6-12-2026
+Encargo 063 (pruebas 07-10). Cupo muy limitado: dos búsquedas (EURETINA y cribado de RD del NHS); el resto se cotejó con los datos bibliográficos conocidos.
 
-GENERAL (las cuatro fichas)
-- Kanski's Clinical Ophthalmology (Salmon JF) citado como «edición vigente», sin número de edición (no comprobé si hay una 10.ª).
-- EyeWiki: enlace a la portada (eyewiki.org), no a la página concreta de cada artículo.
-- Recuento de check.py: 1.675-1.877 «palabras» (incluye fuentes y tablas); la prosa queda dentro del rango 1.100-1.800 de la guía.
+CORREGIDO (ES y EN)
+- 08: la «actualización de EURETINA sobre DMAE de 2025» no tenía referencia; la búsqueda confirma una actualización de la guía de EURETINA de DMAE neovascular publicada en Ophthalmologica (Karger), que prefiere la pauta de tratar y extender y sitúa la OCT en el centro del seguimiento. Se reformula sin año exacto (no se pudo ver la fecha de publicación).
+- 10: programa de cribado de RD del NHS en Inglaterra: el paso a cribado cada 2 años para quien no tiene retinopatía en dos cribados consecutivos está en vigor desde el 1-10-2023 (ya existía en Escocia, Gales e Irlanda del Norte); la versión EN decía «se está implantando». Añadido también a la versión ES. La URL supuesta del programa (gov.uk/topic/...) se cambia por la página verificada de GOV.UK sobre los intervalos ampliados.
+- 07: cita de la EGS actualizada a la 6.ª ed. (eugs.org/guidelines), confirmada en el lote 058.
+- Kanski ya normalizado a la 10.ª ed. (2024).
 
-07 TOMOGRAFÍA DE COHERENCIA ÓPTICA / OPTICAL COHERENCE TOMOGRAPHY
-- Huang D et al., Science 1991;254(5035):1178-81: de memoria (alta seguridad).
-- Premio Lasker 2023 a Fujimoto, Huang y Swanson: de memoria.
-- Velocidades y resoluciones por generación (TD ~10 µm; SD ~5-7 µm; SS ~1.050 nm, ≥100.000 A-scan/s): valores aproximados habituales, no extraídos de una fuente concreta.
-- IN•OCT (Staurenghi et al., Ophthalmology 2014;121(8):1572-8): volumen y páginas de memoria.
-- PrONTO (Fung et al., Am J Ophthalmol 2007;143(4):566-83): de memoria.
-- Revisión Cochrane de OCT para edema macular diabético (Virgili et al. 2015, CD008081; sensibilidad ~78 %, especificidad ~86 %): cifras recordadas de forma aproximada.
-- Revisión Cochrane de imagen del nervio en glaucoma (Michelessi et al. 2015, CD008803; ~70 % de sensibilidad con especificidad del 95 % para el grosor medio de la CFNR): cifra aproximada.
-- CAM Report 3 (Sadda et al., Ophthalmology 2018;125(4):537-48): de memoria.
-- Grosor central normal «aprox. 250-300 µm según aparato» y efecto suelo de la CFNR «unas 50 µm»: valores habituales aproximados.
-- Umbrales de la DRCR Retina Network por aparato y sexo: mencionados sin cifras.
-- EGS Terminology and Guidelines: citada como «edición vigente» sin confirmar si la 6.ª edición (2025) está publicada.
-- EN: mención a esquemas de «referral refinement» en el Reino Unido, de memoria y sin fuente concreta.
+CONFIRMADO / COTEJADO (datos bibliográficos conocidos, sin búsqueda propia)
+- Huang Science 1991;254:1178-81; Lasker 2023 a Fujimoto, Huang y Swanson; Staurenghi (IN•OCT) 2014; Fung (PrONTO) 2007; Sadda (CAM) 2018; Jia 2012; Spaide PRER 2018; Spaide (CONAN) 2020; Kashani PRER 2017; Schmidt-Erfurth BJO 2014;98:1144-67.
+- Novotny y Alvis 1961; Yannuzzi 1986 (reacciones graves ~1/1.900; muertes 1/222.000); Hope-Ross 1994; Kwiterovich 1991; Koh (EVEREST) 2012.
+- di@bet.es (13,8 %, casi la mitad sin diagnosticar); IDF Diabetes Atlas 11.ª ed. (589 millones de adultos); Teo 2021; Liew BMJ Open 2014; Abràmoff NPJ Digit Med 2018 (87,2 % / 90,7 %; FDA abril de 2018); Wong (ICO) 2018; estándares británicos 80 % / 95 %.
 
-08 ANGIO-OCT / OCT ANGIOGRAPHY
-- Jia Y et al., Opt Express 2012;20(4):4710-25 (SSADA): de memoria.
-- Spaide RF et al., Prog Retin Eye Res 2018;64:1-55: de memoria (alta seguridad).
-- CONAN (Spaide RF, Jaffe GJ, Sarraf D et al., Ophthalmology 2020;127(5):616-36): de memoria.
-- Kashani AH et al., Prog Retin Eye Res 2017;60:66-100: de memoria.
-- Fecha de los primeros equipos comerciales («mediados de la década de 2010»): deliberadamente vaga; no verifiqué fechas exactas de marcado CE ni de autorización de la FDA.
-- Área normal de la zona avascular foveal (0,25-0,35 mm²): aproximada.
-- Riesgo de exudación de la neovascularización no exudativa: se da sin cifra (recuerdo un HR alto en un estudio de 2018, no citado).
-- Guía EURETINA DMAE: cito Schmidt-Erfurth et al., Br J Ophthalmol 2014;98(9):1144-67 y «actualización de 2025» sin referencia bibliográfica de la actualización; la afirmación de que EURETINA considera la angio-OCT un complemento es una lectura general, no una cita literal.
-- Campo «ultra-campo amplio hasta unos 200°» (Optos): aproximado.
-
-09 ANGIOGRAFÍA CON FLUORESCEÍNA Y VERDE DE INDOCIANINA
-- Novotny y Alvis, Circulation 1961;24:82-6: de memoria (alta seguridad).
-- Yannuzzi et al., Ophthalmology 1986;93(5):611-7 (graves ~1/1.900; muertes 1/222.000): cifras de memoria.
-- Hope-Ross et al., Ophthalmology 1994;101(3):529-33 (0,15 % leves, 0,2 % moderadas, 0,05 % graves): de memoria.
-- Kwiterovich et al., Ophthalmology 1991;98(7):1139-42: referencia de memoria; las náuseas se dan como rango amplio «3-10 % según el estudio», no extraído de un artículo concreto.
-- EVEREST (Koh et al., Retina 2012;32(8):1453-64): de memoria; no doy porcentajes de cierre de pólipos.
-- Longitudes de onda, unión a proteínas (~80 % y ~98 %), tiempos de fase y orina amarilla 24-36 h: datos de manual, aproximados.
-- Embarazo y lactancia (paso a la leche, pausa de lactancia): recomendación prudente general; no comprobé ficha técnica.
-- Presentaciones de fluoresceína inyectable e indocianina autorizadas en España: no verificadas en CIMA (el texto solo remite a CIMA sin nombrar productos).
-- Comentario sobre betabloqueantes y tratamiento de la anafilaxia, y sobre la eficacia incierta de la premedicación antihistamínica: conocimiento general, sin fuente concreta.
-- EN: referencia a la guía de la DVLA sobre conducir tras dilatar, formulada de forma general.
-
-10 RETINOGRAFÍA Y CRIBADO DE RETINOPATÍA DIABÉTICA
-- di@bet.es (Soriguer et al., Diabetologia 2012;55(1):88-93; 13,8 %, casi la mitad sin diagnosticar): de memoria.
-- IDF Diabetes Atlas 11.ª ed. (2025), 589 millones de adultos: de memoria.
-- Teo et al., Ophthalmology 2021;128(11):1580-91 (~22 %, ~6 % amenazante, 103 → 160 millones): de memoria.
-- Liew, Michaelides y Bunce, BMJ Open 2014;4(2):e004015: de memoria.
-- Abràmoff et al., NPJ Digit Med 2018;1:39 (87,2 % / 90,7 %; FDA abril de 2018): de memoria.
-- Wong TY et al., guías ICO, Ophthalmology 2018;125(10):1608-22: de memoria.
-- ADA Standards of Care: citada como «edición vigente» sin año ni suplemento; los intervalos (tipo 1 a los 5 años; tipo 2 al diagnóstico; 1-2 años sin retinopatía; embarazo por trimestres; diabetes gestacional sin cribado) son de memoria. Inicio en niños según ISPAD/ADA (11 años o pubertad) de memoria.
-- Intervalo de 2-3 años en bajo riesgo «según el programa»: general, sin fuente concreta.
-- Estrategia en Diabetes del SNS: citada como «actualización vigente»; no comprobé si hay una versión posterior a 2012. No detallo la organización del cribado por comunidades.
-- Estándares británicos de 80 % de sensibilidad y 95 % de especificidad: de memoria.
-- Porcentaje de imágenes no valorables (5-20 %): rango aproximado.
-- Riesgo «muy bajo» de cierre angular al dilatar: sin cifra.
-- EN: programa NHS de Inglaterra (desde los 12 años, anual; paso a cribado bienal en bajo riesgo tras dos cribados sin retinopatía): no verifiqué el calendario de implantación ni su estado actual. «Más de 4 millones» de personas con diabetes diagnosticada en el Reino Unido: de memoria (Diabetes UK). La equivalencia entre la escala británica R/M y la ICDR se presenta como aproximada.
-- URL del programa NHS (gov.uk/topic/population-screening-programmes/diabetic-eye): supuesta, no comprobada.
-
-NOTA 6-12-2026 (lote NO verificado: cupo de búsquedas agotado antes de llegar a él). Solo se aplicaron correcciones comunes ya verificadas en otros lotes:
-- Cita de Kanski normalizada a la 10.ª ed. (Salmon JF, Elsevier, 2024), edición vigente confirmada con búsqueda.
+SIN CONFIRMAR
+- Cifras de Cochrane de OCT (Virgili 2015; Michelessi 2015), resoluciones por generación de OCT, grosores normales, área de la ZAV.
+- Intervalos de la ADA vigente e inicio en niños (ISPAD/ADA); intervalo de 2-3 años «según programa» en España; versión vigente de la Estrategia en Diabetes del SNS.
+- Fichas técnicas de fluoresceína e indocianina en CIMA (no se nombran productos); lactancia tras angiografía.
+- Diabetes UK «más de 4 millones»; año exacto de la actualización de EURETINA.

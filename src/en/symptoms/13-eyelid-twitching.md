@@ -119,7 +119,7 @@ To find out more, see the pages on blepharospasm and botulinum toxin linked abov
 4. Simpson DM, Hallett M, Ashman EJ, et al. Practice guideline update summary: botulinum neurotoxin for the treatment of blepharospasm, cervical dystonia, adult spasticity, and headache. *Neurology*. 2016;86(19):1818-26.
 5. American Academy of Ophthalmology. [EyeWiki: Benign Essential Blepharospasm](https://eyewiki.aao.org/Benign_Essential_Blepharospasm).
 6. American Academy of Ophthalmology. [EyeWiki: Hemifacial Spasm](https://eyewiki.aao.org/Hemifacial_Spasm).
-7. Akpek EK, Amescua G, Farid M, et al. Dry Eye Syndrome Preferred Practice Pattern. *Ophthalmology*. 2019;126(1):P286-P334.
+7. Amescua G, Ahmad S, Cheung AY, et al. Dry Eye Syndrome Preferred Practice Pattern. *Ophthalmology*. 2024;131(4):P1-P49.
 8. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024. Chapters "Eyelids" and "Neuro-ophthalmology".
 
 *Sources reviewed in December 2026.*

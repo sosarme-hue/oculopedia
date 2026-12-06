@@ -1,9 +1,19 @@
-Encargo 048 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
-No pude hacer búsquedas web: el cupo compartido estaba agotado desde la primera consulta. Todo lo que sigue está citado de memoria o con datos de libros de texto; conviene comprobarlo.
+Verificado con búsqueda el 6-12-2026
+(Lote 048: optometría 03-06. Cupo de búsquedas compartido y escaso: tres búsquedas útiles.)
+
+CORREGIDO
+- 03, 04, 05 y 06: los PPP de la AAO de 2022 se citaban sin volumen ni páginas; completados: Refractive Errors, Ophthalmology 2023;130(3):P1-P60 (Jacobs y colaboradores); Pediatric Eye Evaluations, 2023;130(3):P222-P270 (Hutchinson AK et al.); Amblyopia, 2023;130(3):P136-P178 (Cruz OA et al.). ES y EN.
+- 05: la aceclidina se mencionaba sin fecha; añadido: aceclidina al 1,44 % (Vizz), aprobada por la FDA el 31-7-2025 (ES y EN).
+
+CONFIRMADO
+- Hashemi H et al., J Curr Ophthalmol 2018 (PMID 29564404): niños, hipermetropía 4,6 % y astigmatismo 14,9 %; adultos, hipermetropía 30,9 % y astigmatismo 40,4 %. Coincide con las fichas.
+- 06: Cotter 2006 (PEDIG) citada sin cifras; lo que dice la ficha es compatible.
+
+SIN CONFIRMAR (no buscado por cupo)
 
 GENERAL (las cuatro fichas)
-- AAO Preferred Practice Patterns «Refractive Errors», «Pediatric Eye Evaluations» y «Amblyopia»: cito la edición de 2022 publicada en Ophthalmology en 2023, sin volumen ni páginas; año de publicación y que sean las ediciones vigentes, no comprobados. Se enlaza a la página general de los PPP (aao.org/education/preferred-practice-pattern), no a la URL concreta de cada uno.
-- Hashemi H et al. J Curr Ophthalmol 2018;30(1):3-22: cifras recordadas (hipermetropía 4,6 % niños / 30,9 % adultos; astigmatismo 14,9 % / 40,4 %; definición de astigmatismo ≥0,5 D). Volumen, páginas y cifras exactas no verificados.
+- AAO PPP: se enlaza a la página general de los PPP (aao.org/education/preferred-practice-pattern), no a la URL concreta de cada uno.
+- Hashemi 2018: volumen y páginas (30(1):3-22) y definición de astigmatismo (≥0,5 D) no comprobados.
 - Williams KM et al. (E3), Eur J Epidemiol 2015;30(4):305-15: hipermetropía en torno al 25 % y astigmatismo en torno al 24 % (recuerdo 25,2 % y 23,9 %), «15 estudios y más de 60.000 personas de 25-90 años»; punto de corte del astigmatismo (≥1 D) no verificado.
 - Kanski 10.ª ed. (Salmon, Elsevier 2024): confirmada en dudas previas. Borish's Clinical Refraction 2.ª ed. 2006: de memoria.
 - College of Optometrists, Guidance for Professional Practice (guidance.college-optometrists.org): URL de memoria.
@@ -46,4 +56,3 @@ GENERAL (las cuatro fichas)
 - PrevInfad (previnfad.aepap.org): se enlaza a la página principal; no comprobé la fecha de la recomendación vigente de cribado visual.
 - Versión inglesa: cribado ortóptico a los 4-5 años recomendado por el UK National Screening Committee: conocimiento general, no verificado.
 
-NOTA 6-12-2026 (verificación pendiente): el cupo compartido de búsquedas se agotó antes de llegar a este lote; NINGÚN dato de esta lista se ha verificado ni corregido.

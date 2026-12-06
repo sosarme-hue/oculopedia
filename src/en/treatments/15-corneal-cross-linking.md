@@ -62,7 +62,7 @@ The whole procedure takes about an hour.
 
 ### Variants
 
-- **Transepithelial ("epi-on")**: the epithelium is left in place; more comfortable and faster recovery, but riboflavin penetrates less. New formulations and iontophoresis aim to improve efficacy; in several studies it has been less effective than epi-off, although newer techniques are narrowing the gap.
+- **Transepithelial ("epi-on")**: the epithelium is left in place; more comfortable and faster recovery, but riboflavin penetrates less. New formulations and iontophoresis aim to improve efficacy; in several studies it has been less effective than epi-off, although newer techniques are narrowing the gap. In October 2025 the FDA approved the first epi-on system in the United States (riboflavin formulated to cross the epithelium, with supplemental oxygen), based on two phase 3 trials with more than 400 patients aged 13 or over.
 - **Accelerated**: the same dose in less time. Some studies suggest a slightly shallower effect, offset by pulsed light or higher total energy.
 - **Customised or topography-guided**: concentrates energy on the cone; aims for some corneal regularisation as well as stabilisation.
 

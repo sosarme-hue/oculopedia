@@ -27,7 +27,7 @@ El primer trasplante de córnea con éxito en una persona lo realizó [Eduard Zi
 
 Según la encuesta mundial de **Gain y colaboradores** (*JAMA Ophthalmol*, 2016), con datos de 2012 de 148 países, se hicieron unos **185.000 trasplantes de córnea** en 116 países, mientras unos **12,7 millones** de personas esperaban uno: había aproximadamente **una córnea disponible por cada 70 necesarias**, y más de la mitad de la población mundial vivía en países sin acceso al trasplante. Las indicaciones más frecuentes en el mundo eran la [distrofia endotelial de Fuchs](../../enfermedades/distrofia-endotelial-de-fuchs/) (alrededor del 39 %), el [queratocono](../../enfermedades/queratocono/) (27 %) y las secuelas de queratitis infecciosas (20 %).
 
-**España** realiza varios miles de trasplantes de córnea al año, coordinados por la **Organización Nacional de Trasplantes (ONT)** y los bancos de tejidos autonómicos, y es uno de los países con más donación por habitante. Las cifras anuales exactas se publican en las memorias de actividad de tejidos de la ONT.
+**España** realiza varios miles de trasplantes de córnea al año (la ONT registró 6.291 implantes de tejido ocular en 2023), coordinados por la **Organización Nacional de Trasplantes (ONT)** y los bancos de tejidos autonómicos, y es uno de los países con más donación por habitante. Las cifras anuales exactas se publican en las memorias de actividad de tejidos de la ONT.
 
 ## Tipos de trasplante
 

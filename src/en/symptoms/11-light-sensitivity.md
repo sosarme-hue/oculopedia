@@ -32,7 +32,7 @@ When describing the symptom it helps to say whether it affects **one or both eye
 
 ## How common it is
 
-- Photophobia is one of the features that define **migraine** in the International Classification of Headache Disorders (ICHD-3, 2018), where it forms part of the diagnostic criteria together with phonophobia. In **Spain**, migraine affects **12.6%** of the population (PALM study, Matías-Guiu and colleagues, *Neurología*, 2011); in the UK it is likewise one of the most common neurological conditions seen in general practice.
+- Photophobia is one of the features that define **migraine** in the International Classification of Headache Disorders (ICHD-3, 2018), where it forms part of the diagnostic criteria together with phonophobia. In **Spain**, migraine affects **12.6%** of the population (PALM study, Matías-Guiu and colleagues, *Cephalalgia*, 2011); in the UK it is likewise one of the most common neurological conditions seen in general practice.
 - **Dry eye**, which affects between **5% and 50%** of adults depending on the definition (TFOS DEWS II, 2017), is one of the commonest ocular causes of light sensitivity.
 - Photophobia is also common after **concussion** and in **benign essential blepharospasm**, according to the review by Katz and Digre (2016).
 
@@ -117,7 +117,7 @@ If you also have eye pain, see [eye pain](../dolor-ocular/); if your head is the
 2. Katz BJ, Digre KB. Diagnosis, pathophysiology, and treatment of photophobia. *Surv Ophthalmol*. 2016;61(4):466-77.
 3. Noseda R, Kainz V, Jakubowski M, et al. A neural mechanism for exacerbation of headache by light. *Nat Neurosci*. 2010;13(2):239-45.
 4. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38:1-211.
-5. Matías-Guiu J, et al. Estudio epidemiológico de la migraña en España (estudio PALM). *Neurología*. 2011;26:195-204.
+5. Matías-Guiu J, Porta-Etessam J, Mateos V, Díaz-Insa S, López-Gil A, Fernández C. One-year prevalence of migraine in Spain: a nationwide population-based survey. *Cephalalgia*. 2011;31(4):463-70.
 6. Craig JP, Nelson JD, Azar DT, et al. TFOS DEWS II Report Executive Summary. *Ocul Surf*. 2017;15:802-12.
 7. Jabs DA, Nussenblatt RB, Rosenbaum JT; Standardization of Uveitis Nomenclature (SUN) Working Group. Standardization of uveitis nomenclature for reporting clinical data. *Am J Ophthalmol*. 2005;140:509-16.
 8. National Institute for Health and Care Excellence. [Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management (NG240)](https://www.nice.org.uk/guidance/ng240). 2024.

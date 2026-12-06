@@ -147,6 +147,6 @@ Un cribado normal **no excluye** una hipermetropía moderada o un problema de co
 7. Scheiman M, Mitchell GL, Cotter SA, et al.; CITT-ART Investigator Group. Effect of vision therapy on reading performance in children with convergence insufficiency (CITT-ART). *JAMA Ophthalmol*. 2019 (ensayo aleatorizado).
 8. Griffiths PG, Taylor RH, Henderson LM, Barrett BT. The effect of coloured overlays and lenses on reading: a systematic review of the literature. *Ophthalmic Physiol Opt*. 2016;36(5):519-44.
 9. PrevInfad (AEPap). Cribado de alteraciones visuales en la infancia. Recomendaciones vigentes.
-10. American Academy of Ophthalmology. [Pediatric Eye Evaluations Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern). Edición vigente.
+10. American Academy of Ophthalmology. [Pediatric Eye Evaluations Preferred Practice Pattern](https://www.aao.org/education/preferred-practice-pattern) (2022). *Ophthalmology*. 2023;130(3):P222-P270.
 
 *Fuentes revisadas en diciembre de 2026.*

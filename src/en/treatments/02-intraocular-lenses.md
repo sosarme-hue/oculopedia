@@ -151,7 +151,7 @@ The alternative to an intraocular lens after removing the natural lens would be 
 - So-called **"premium" lenses** (multifocal, EDOF and, in general, toric) **are not usually covered** by Spanish public healthcare; some departments implant toric lenses for high astigmatism according to their own protocols. In private practice prices vary widely by lens and clinic.
 - Intraocular lenses are **medical devices** with CE marking, regulated by the European Medical Device Regulation and overseen in Spain by the AEMPS.
 - **SECOIR** (Spanish Society of Implant-Refractive Ocular Surgery) is the reference scientific society in Spain; in Europe, the **ESCRS**.
-- In the **UK**, NICE guideline NG77 on cataracts recommends not offering multifocal lenses on the NHS and allows for toric lenses in moderate to high corneal astigmatism. The Royal College of Ophthalmologists sets standards for cataract services.
+- In the **UK**, NICE guideline NG77 on cataracts recommends not offering multifocal lenses on the NHS; access to toric lenses varies between services and local commissioning areas. The Royal College of Ophthalmologists sets standards for cataract services.
 
 ## Questions to ask
 

@@ -32,7 +32,7 @@ Al describir el síntoma ayuda decir: si afecta a **uno o a los dos ojos**, desd
 
 ## Cuánto afecta
 
-- La fotofobia es uno de los síntomas que definen la **migraña** en la Clasificación Internacional de las Cefaleas (ICHD-3, 2018): forma parte de sus criterios diagnósticos junto con la fonofobia. En **España**, la migraña afecta al **12,6 %** de la población (estudio PALM, Matías-Guiu y colaboradores, *Neurología*, 2011).
+- La fotofobia es uno de los síntomas que definen la **migraña** en la Clasificación Internacional de las Cefaleas (ICHD-3, 2018): forma parte de sus criterios diagnósticos junto con la fonofobia. En **España**, la migraña afecta al **12,6 %** de la población (estudio PALM, Matías-Guiu y colaboradores, *Cephalalgia*, 2011).
 - El **ojo seco**, que afecta a entre el **5 % y el 50 %** de los adultos según su definición (TFOS DEWS II, 2017), es una de las causas oculares más frecuentes de sensibilidad a la luz.
 - La fotofobia es también frecuente tras una **conmoción cerebral** y en el **blefaroespasmo esencial**, según la revisión de Katz y Digre (2016).
 
@@ -117,7 +117,7 @@ Si además tienes dolor en el ojo, mira [dolor ocular](../dolor-ocular/); si el 
 2. Katz BJ, Digre KB. Diagnosis, pathophysiology, and treatment of photophobia. *Surv Ophthalmol*. 2016;61(4):466-77.
 3. Noseda R, Kainz V, Jakubowski M, et al. A neural mechanism for exacerbation of headache by light. *Nat Neurosci*. 2010;13(2):239-45.
 4. Headache Classification Committee of the International Headache Society. The International Classification of Headache Disorders, 3rd edition (ICHD-3). *Cephalalgia*. 2018;38:1-211.
-5. Matías-Guiu J, et al. Estudio epidemiológico de la migraña en España (estudio PALM). *Neurología*. 2011;26:195-204.
+5. Matías-Guiu J, Porta-Etessam J, Mateos V, Díaz-Insa S, López-Gil A, Fernández C. One-year prevalence of migraine in Spain: a nationwide population-based survey. *Cephalalgia*. 2011;31(4):463-70.
 6. Craig JP, Nelson JD, Azar DT, et al. TFOS DEWS II Report Executive Summary. *Ocul Surf*. 2017;15:802-12.
 7. Jabs DA, Nussenblatt RB, Rosenbaum JT; Standardization of Uveitis Nomenclature (SUN) Working Group. Standardization of uveitis nomenclature for reporting clinical data. *Am J Ophthalmol*. 2005;140:509-16.
 8. National Institute for Health and Care Excellence. [Meningitis (bacterial) and meningococcal disease: recognition, diagnosis and management (NG240)](https://www.nice.org.uk/guidance/ng240). 2024.

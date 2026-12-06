@@ -113,7 +113,7 @@ It is not all about looks. **Prosthetic lenses** help people with corneal scars 
 
 ## Sources
 
-1. Sauer A, Bourcier T; French Study Group for Contact Lenses Related Microbial Keratitis. Microbial keratitis as a foreseeable complication of cosmetic contact lenses: a prospective study. *Acta Ophthalmol*. 2011.
+1. Sauer A, Bourcier T; French Study Group for Contact Lenses Related Microbial Keratitis. Microbial keratitis as a foreseeable complication of cosmetic contact lenses: a prospective study. *Acta Ophthalmol*. 2011;89(5):e439-42.
 2. Stapleton F, Bakkar M, Carnt N, et al. BCLA CLEAR – Contact lens complications. *Cont Lens Anterior Eye*. 2021;44(2):330-67.
 3. Regulation (EU) 2017/745 of the European Parliament and of the Council on medical devices (Annex XVI). [EUR-Lex](https://eur-lex.europa.eu/eli/reg/2017/745/oj).
 4. Commission Implementing Regulation (EU) 2022/2346 laying down common specifications for the groups of products without an intended medical purpose listed in Annex XVI. [EUR-Lex](https://eur-lex.europa.eu/eli/reg_impl/2022/2346/oj).

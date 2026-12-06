@@ -70,7 +70,7 @@ Ideas prácticas:
 
 ## Situación en España
 
-- La **atropina en baja dosis** se ha prescrito durante años como **fórmula magistral** en farmacias; en la Unión Europea se ha autorizado posteriormente un medicamento de atropina al 0,01 % para frenar la miopía en niños. Comprueba las presentaciones y su ficha técnica en **CIMA (AEMPS)**. La prescribe el **médico** (oftalmólogo).
+- La **atropina en baja dosis** se ha prescrito durante años como **fórmula magistral** en farmacias; en junio de 2025 la Comisión Europea autorizó el primer medicamento de atropina al 0,01 % (0,1 mg/ml; Ryjunea) para frenar la miopía en niños de 3 a 14 años que progresan al menos 0,5 D al año; en el ensayo STAR la miopía avanzó −0,34 D frente a −0,54 D con placebo en 24 meses. Comprueba las presentaciones y su ficha técnica en **CIMA (AEMPS)**. La prescribe el **médico** (oftalmólogo).
 - Las gafas de desenfoque, las lentillas de control y la ortoqueratología las adapta el **óptico-optometrista** u oftalmólogo, y en general **no están financiadas** por el Sistema Nacional de Salud.
 - La refracción con **cicloplejía** es la base del diagnóstico en niños ([cicloplejía y refracción en niños](../cicloplejia-y-refraccion-en-ninos/)).
 

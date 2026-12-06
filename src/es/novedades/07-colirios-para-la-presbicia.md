@@ -49,11 +49,11 @@ Formulación sin conservantes, aprobada por la FDA en **octubre de 2023** tras l
 
 ### Aceclidina
 
-La **aceclidina** es un agonista colinérgico que actúa sobre todo en el **esfínter del iris** y poco en el músculo ciliar: logra una pupila muy pequeña (alrededor de 2 mm) con **menos miopización** y, en teoría, menos tracción sobre la retina. Tras los ensayos CLARITY, la FDA la aprobó en **2025** para la presbicia en adultos.
+La **aceclidina** es un agonista colinérgico que actúa sobre todo en el **esfínter del iris** y poco en el músculo ciliar: logra una pupila muy pequeña (alrededor de 2 mm) con **menos miopización** y, en teoría, menos tracción sobre la retina. Tras los ensayos CLARITY (CLARITY 1 y 2, con 466 participantes tratados una vez al día durante 42 días, y CLARITY 3, de seguridad a 6 meses), la FDA aprobó la aceclidina al 1,44 % (Vizz) a **finales de julio de 2025** para la presbicia en adultos.
 
 ### Otros en desarrollo
 
-- **Carbacol con brimonidina** (Brimochol): combina miosis potente con un fármaco que alarga el efecto.
+- **Carbacol con brimonidina** (Brimochol): combina miosis potente con un fármaco que alarga el efecto; su fabricante presentó la solicitud a la FDA en abril de 2025.
 - **Fentolamina** sola o combinada con pilocarpina en dosis baja.
 - **UNR844** (éster de colina del ácido lipoico), que pretendía devolver elasticidad al cristalino: no mostró beneficio suficiente en fase 2.
 

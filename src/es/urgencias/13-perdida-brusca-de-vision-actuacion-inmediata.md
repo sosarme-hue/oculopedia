@@ -66,7 +66,7 @@ En **España** no existe un registro nacional publicado de pérdida visual aguda
 | **Cerebro** | Ictus occipital, hemorragia, crisis epiléptica; aura migrañosa (reversible) | Pérdida del mismo lado del campo en ambos ojos; síntomas neurológicos |
 | **Fármacos y tóxicos** | Metanol; algunos fármacos en casos raros | Ambos ojos, contexto tóxico |
 
-Factores de riesgo de las causas vasculares: **edad**, **hipertensión**, **diabetes**, **colesterol**, **tabaco**, **fibrilación auricular**, estenosis carotídea y apnea del sueño; en la neuropatía óptica isquémica, además, un **disco óptico pequeño y «abarrotado»**. En junio de 2025 el comité de seguridad de la Agencia Europea de Medicamentos (PRAC) concluyó que la neuropatía óptica isquémica anterior no arterítica es un **efecto adverso muy raro** de la **semaglutida**; quien la tome y pierda visión debe decirlo en urgencias, y nunca suspender o cambiar un tratamiento por su cuenta.
+Factores de riesgo de las causas vasculares: **edad**, **hipertensión**, **diabetes**, **colesterol**, **tabaco**, **fibrilación auricular**, estenosis carotídea y apnea del sueño; en la neuropatía óptica isquémica, además, un **disco óptico pequeño y «abarrotado»**. En junio de 2025 el comité de seguridad de la Agencia Europea de Medicamentos (PRAC) concluyó que la neuropatía óptica isquémica anterior no arterítica es un **efecto adverso muy raro** de la **semaglutida** (riesgo en torno al doble que en quienes no la toman, aproximadamente un caso adicional por cada 10.000 personas-año de tratamiento); quien la tome y pierda visión debe decirlo en urgencias, y nunca suspender o cambiar un tratamiento por su cuenta.
 
 ## Síntomas
 
@@ -175,7 +175,7 @@ Después, el seguimiento incluye revisiones oftalmológicas (en las oclusiones, 
 9. Biousse V, Newman NJ. Diagnosis and clinical features of common optic neuropathies. *Lancet Neurol*. 2016;15:1355-67.
 10. Mitry D, Charteris DG, Fleck BW, Campbell H, Singh J. The epidemiology of rhegmatogenous retinal detachment: geographical variation and clinical associations. *Br J Ophthalmol*. 2010;94:678-84.
 11. Optic Neuritis Study Group. Beck RW, et al. A randomized, controlled trial of corticosteroids in the treatment of acute optic neuritis. *N Engl J Med*. 1992;326:581-8.
-12. Agencia Europea de Medicamentos (EMA). Reunión del PRAC de junio de 2025: semaglutida y neuropatía óptica isquémica anterior no arterítica (efecto adverso muy raro).
+12. Agencia Europea de Medicamentos (EMA). PRAC concludes eye condition NAION is a very rare side effect of semaglutide medicines Ozempic, Rybelsus and Wegovy. Junio de 2025. [ema.europa.eu](https://www.ema.europa.eu/en/news/prac-concludes-eye-condition-naion-very-rare-side-effect-semaglutide-medicines-ozempic-rybelsus-wegovy).
 13. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10.ª ed. Elsevier; 2024.
 
 *Fuentes revisadas en diciembre de 2026.*

@@ -110,18 +110,18 @@ A red eye **without pain, with normal vision and no photophobia**, in someone wh
 
 | Myth | Fact |
 |---|---|
-| "All conjunctivitis needs antibiotics" | Most cases are viral or allergic. In mild bacterial conjunctivitis the Cochrane review (Chen and colleagues, 2023) shows antibiotics speed recovery somewhat, but many cases clear on their own within a week; a "wait and see" or delayed prescription is reasonable (a strategy tested in general practice by Everitt and colleagues, *BMJ*, 2006) |
+| "All conjunctivitis needs antibiotics" | Most cases are viral or allergic. In mild bacterial conjunctivitis the Cochrane review (Chen and colleagues, 2023) shows antibiotics speed recovery somewhat (by days 4-9, about 68% cured with antibiotics versus 55% with placebo), but many cases clear on their own within a week; a "wait and see" or delayed prescription is reasonable (a strategy tested in general practice by Everitt and colleagues, *BMJ*, 2006) |
 | "A bleed in the eye means dangerously high blood pressure" | Subconjunctival haemorrhage often appears for no reason or after straining; blood pressure is checked, but it rarely signals anything serious |
 
 ## Sources
 
-1. Varu DM, Rhee MK, Akpek EK, et al. Conjunctivitis Preferred Practice Pattern. *Ophthalmology*. 2024;131(4):P134-P204. doi:10.1016/j.ophtha.2023.12.037.
+1. Cheung AY, Choi DS, Ahmad S, et al. Conjunctivitis Preferred Practice Pattern. *Ophthalmology*. 2024;131(4):P134-P204. doi:10.1016/j.ophtha.2023.12.037.
 2. Azari AA, Barney NP. Conjunctivitis: a systematic review of diagnosis and treatment. *JAMA*. 2013;310(16):1721-9.
 3. Chen YY, Liu SH, Nurmatov U, van Schayck OCP, Kuo IC. Antibiotics versus placebo for acute bacterial conjunctivitis. *Cochrane Database Syst Rev*. 2023;3:CD001211. doi:10.1002/14651858.CD001211.pub4.
 4. Everitt HA, Little PS, Smith PWF. A randomised controlled trial of management strategies for acute infective conjunctivitis in general practice. *BMJ*. 2006;333:321.
 5. Jefferis J, Perera R, Everitt H, et al. Acute infective conjunctivitis in primary care: who needs antibiotics? An individual patient data meta-analysis. *Br J Gen Pract*. 2011;61:e542-8.
 6. Stapleton F, Keay L, Edwards K, et al. The incidence of contact lens-related microbial keratitis in Australia. *Ophthalmology*. 2008;115:1655-62.
-7. Incidence of non-traumatic subconjunctival hemorrhage in a nationwide study in Taiwan from 2000 to 2011. *PLoS One*. 2015.
+7. Hu et al. Incidence of non-traumatic subconjunctival hemorrhage in a nationwide study in Taiwan from 2000 to 2011. *PLoS One*. 2015;10:e0132762. doi:10.1371/journal.pone.0132762.
 8. National Institute for Health and Care Excellence. [Clinical Knowledge Summaries: Red eye](https://cks.nice.org.uk/topics/red-eye/).
 9. College of Optometrists. [Clinical Management Guidelines](https://www.college-optometrists.org/clinical-guidance/clinical-management-guidelines).
 10. Salmon JF. *Kanski's Clinical Ophthalmology: A Systematic Approach*. 10th ed. Elsevier; 2024.
