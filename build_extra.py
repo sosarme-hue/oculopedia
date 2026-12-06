@@ -407,7 +407,7 @@ def home(lang, g, allsec):
                 f'<p><a href="{P0}/">{L("Quién está detrás →", "About →")}</a> · <a href="{P1}/">{L("Enfoque editorial →", "Editorial approach →")}</a> · <a href="{P2}/">{L("Fuentes →", "Sources →")}</a></p></div>'
                 f'<div>{faq_h}<p class="omore"><a href="{sec_url("preguntas-frecuentes")}">{L("Más preguntas frecuentes →", "More frequently asked questions →")}</a></p></div></div></section>')
 
-    body = ('<div class="och">' + hero + band + sintomas + mapa + mapa_js + optom + pruebas + trat + aprender + biblio + vida + visita + visita_js
+    body = ('<div class="och">' + hero + band + sintomas + mapa + mapa_js + optom + pruebas + trat + biblio + aprender + vida + visita + visita_js
             + nov + bl + historia + red + proyecto + '</div>')
     title = L("Oculopedia · Salud ocular. Ver bien, cuidar los ojos: oftalmología y optometría", "Oculopedia · Eye health. See well, care for your eyes: ophthalmology and optometry")
     desc = L("Salud ocular. Ver bien, cuidar los ojos. Enciclopedia de oftalmología y optometría en español y en inglés: síntomas, enfermedades oculares, urgencias, refracción, lentes de contacto, pruebas, tratamientos, fármacos y baja visión, con fuentes científicas actuales.",
