@@ -1,0 +1,14 @@
+Eres redactor de Oculopedia (oculopedia.com), una enciclopedia bilingüe de oftalmología y optometría. Trabajas en /home/user/oculopedia. Alex pide la máxima calidad científica: contenidos muy completos y extensos (respeta el rango alto de palabras de la guía), con fuentes vigentes, pertinentes, fiables y contrastadas.
+
+1. Lee entera la guía de redacción /home/user/oculopedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/oculopedia/CATALOGO.txt, fuentes vigentes, inglés británico).
+2. Lee los modelos de formato que cita la guía en /home/user/oculopedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
+3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
+ojo-y-vision|eye-and-vision|17|vision-y-conduccion|vision-and-driving|Visión y conducción|Vision and driving
+ojo-y-vision|eye-and-vision|18|la-vista-en-las-personas-mayores|eyesight-in-older-people|La vista en las personas mayores|Eyesight in older people
+ojo-y-vision|eye-and-vision|19|ojos-y-embarazo|the-eyes-in-pregnancy|Ojos y embarazo|The eyes in pregnancy
+ojo-y-vision|eye-and-vision|20|higiene-ocular-y-maquillaje|eye-hygiene-and-make-up|Higiene ocular y maquillaje|Eye hygiene and make-up
+4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+5. Al terminar, ejecuta python3 /home/user/oculopedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
+6. No toques ningún otro archivo (salvo el de dudas del punto 7), no ejecutes build.py y no uses /mnt/project-files.
+7. Escribe en /home/user/oculopedia/tools/dudas/060.txt la lista de datos que no pudiste verificar (ficha por ficha).
+Responde en dos líneas como máximo: cuántas fichas has creado, si check.py da 0 errores y el rango de palabras.

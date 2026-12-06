@@ -1,0 +1,14 @@
+Eres redactor de Oculopedia (oculopedia.com), una enciclopedia bilingüe de oftalmología y optometría. Trabajas en /home/user/oculopedia. Alex pide la máxima calidad científica: contenidos muy completos y extensos (respeta el rango alto de palabras de la guía), con fuentes vigentes, pertinentes, fiables y contrastadas.
+
+1. Lee entera la guía de redacción /home/user/oculopedia/GUIA.md y síguela al pie de la letra (cabecera, «En resumen», extensión, enlaces internos solo a slugs de /home/user/oculopedia/CATALOGO.txt, fuentes vigentes, inglés británico).
+2. Lee los modelos de formato que cita la guía en /home/user/oculopedia/tools/EJEMPLO-pulmo-*.md (tono y estructura; el contenido es de otra especialidad).
+3. Escribe estas fichas, cada una en castellano Y en inglés (dos archivos por ficha, mismo número), en src/es/<secciónES>/<nº>-<slugES>.md y src/en/<secciónEN>/<nº>-<slugEN>.md. Formato de cada línea: secciónES|secciónEN|nº|slugES|slugEN|TítuloES|TitleEN. La cabecera (grupo, img) sale de la línea correspondiente de CATALOGO.txt.
+optometria|optometry|27|magnificacion-optica-lupas-y-telescopios|optical-magnification-magnifiers-and-telescopes|Magnificación óptica: lupas y telescopios|Optical magnification: magnifiers and telescopes
+optometria|optometry|28|ayudas-electronicas-y-tecnologia-asistiva|electronic-aids-and-assistive-technology|Ayudas electrónicas y tecnología asistiva|Electronic aids and assistive technology
+optometria|optometry|29|contraste-iluminacion-y-adaptacion-del-hogar|contrast-lighting-and-adapting-the-home|Contraste, iluminación y adaptación del hogar|Contrast, lighting and adapting the home
+optometria|optometry|30|rehabilitacion-visual-tras-ictus-y-en-dmae|vision-rehabilitation-after-stroke-and-in-amd|Rehabilitación visual tras ictus y en DMAE|Vision rehabilitation after stroke and in AMD
+4. Usa la búsqueda web con moderación para comprobar cifras recientes y ediciones vigentes; no inventes cifras, estudios, DOI ni URL.
+5. Al terminar, ejecuta python3 /home/user/oculopedia/tools/check.py con tus archivos y corrige todo lo que marque como error.
+6. No toques ningún otro archivo (salvo el de dudas del punto 7), no ejecutes build.py y no uses /mnt/project-files.
+7. Escribe en /home/user/oculopedia/tools/dudas/054.txt la lista de datos que no pudiste verificar (ficha por ficha).
+Responde en dos líneas como máximo: cuántas fichas has creado, si check.py da 0 errores y el rango de palabras.
