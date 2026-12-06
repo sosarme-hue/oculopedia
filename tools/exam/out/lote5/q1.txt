@@ -1,0 +1,699 @@
+@ojo-vision-optometria|opt|ojo-y-vision/vision-y-conduccion/|agudeza visual binocular de al menos
+Q: Según el Reglamento General de Conductores, ¿qué agudeza visual mínima se exige para el permiso de turismo (grupo 1)?
+= Binocular de al menos 0,5, con gafas o lentillas si hacen falta
+- Binocular de al menos 0,8, siempre sin corrección óptica
+- De al menos 0,5 en cada ojo medido por separado
+- De al menos 0,3 en el mejor ojo, con corrección
+X: El anexo IV del Real Decreto 818/2009 exige para el grupo 1 una agudeza binocular de al menos 0,5, con corrección si hace falta. La cifra de 0,8 en el mejor ojo corresponde a los requisitos más estrictos del grupo 2 en la norma europea.
+q: According to the Spanish General Drivers' Regulations, what minimum visual acuity is required for a car licence (group 1)?
+= Binocular acuity of at least 0.5, with glasses or contact lenses if needed
+- Binocular acuity of at least 0.8, always without optical correction
+- At least 0.5 in each eye measured separately
+- At least 0.3 in the better eye, with correction
+x: Annex IV of Royal Decree 818/2009 requires group 1 drivers to have binocular acuity of at least 0.5, corrected if necessary. A figure of 0.8 in the better eye belongs to the stricter group 2 requirements of the European standard.
+
+@ojo-vision-optometria|opt|ojo-y-vision/vision-y-conduccion/|no mejoran la visión nocturna
+Q: Un hombre de 58 años pregunta en la óptica si le conviene comprar unas gafas amarillas «para conducir de noche». ¿Qué se le debe explicar?
+= No mejoran la visión nocturna porque reducen la luz que llega al ojo
+- Mejoran el contraste nocturno y están recomendadas a partir de los 50 años
+- Solo son útiles si se combinan con un filtro solar de categoría 4
+- Sustituyen a la revisión de la graduación en quien conduce de noche
+X: Las gafas amarillas no mejoran la visión nocturna ni la detección de obstáculos: reducen la luz que llega al ojo. Lo útil es revisar la graduación, descartar una catarata y usar un antirreflejante limpio; las lentes de categoría 4 no son aptas para conducir.
+q: A 58-year-old man asks at the optician's whether he should buy yellow "night-driving" glasses. What should he be told?
+= They do not improve night vision because they reduce the light reaching the eye
+- They improve night-time contrast and are recommended from the age of 50
+- They are only useful when combined with a category 4 sun filter
+- They replace a refraction check in people who drive at night
+x: Yellow glasses do not improve night vision or obstacle detection: they reduce the light reaching the eye. What helps is updating the prescription, ruling out cataract and using a clean anti-reflective coating; category 4 lenses are not suitable for driving.
+
+@ojo-vision-optometria|est|ojo-y-vision/vision-y-conduccion/|la mitad de accidentes
+Q: Mujer de 74 años con catarata bilateral que conduce a diario y se queja de mucho deslumbramiento con los faros. ¿Qué actitud respalda la evidencia?
+= Valorar la cirugía sin esperar a que la catarata «madure»
+- Esperar a que la agudeza baje de 0,5 antes de plantear la cirugía
+- Recomendar gafas amarillas y posponer la valoración un año
+- Retirar el permiso de forma definitiva por la catarata
+X: En la cohorte de Owsley (JAMA, 2002) los operados de catarata tuvieron aproximadamente la mitad de accidentes que los no operados; la catarata se opera cuando afecta a la vida diaria, y conducir es un buen motivo. Esperar a que «madure» es un mito.
+q: A 74-year-old woman with bilateral cataract who drives every day complains of marked glare from headlights. Which approach is supported by the evidence?
+= Assess her for surgery without waiting for the cataract to "ripen"
+- Wait until her acuity falls below 0.5 before considering surgery
+- Recommend yellow glasses and postpone assessment for a year
+- Permanently withdraw her licence because of the cataract
+x: In Owsley's cohort (JAMA, 2002) people who had cataract surgery had roughly half as many crashes as those who did not; cataract is operated on when it affects daily life, and driving is a good reason. Waiting for it to "ripen" is a myth.
+
+@ojo-vision-optometria|opt|optometria/lentes-de-contacto-para-el-control-de-la-miopia/|desenfoque miópico
+Q: ¿Cómo frena la lente blanda de doble foco MiSight el alargamiento del ojo miope?
+= Sus anillos concéntricos con potencia positiva crean desenfoque miópico en la retina periférica
+- Aplana la córnea central durante la noche y se retira al despertar
+- Produce desenfoque hipermetrópico periférico que estimula al ojo a frenar
+- Filtra la luz azul y reduce la acomodación durante el trabajo de cerca
+X: MiSight corrige la miopía en la zona central y la rodea de anillos de +2,00 D que colocan parte de la imagen por delante de la retina (desenfoque miópico), señal que frena el crecimiento axial. El desenfoque hipermetrópico periférico es justo lo que dejan las lentes monofocales y estimula el alargamiento.
+q: How does the MiSight dual-focus soft lens slow axial elongation in a myopic eye?
+= Its concentric rings of positive power create myopic defocus on the peripheral retina
+- It flattens the central cornea overnight and is removed on waking
+- It produces peripheral hyperopic defocus that signals the eye to slow down
+- It filters blue light and reduces accommodation during near work
+x: MiSight corrects myopia centrally and surrounds this with +2.00 D rings that place part of the image in front of the retina (myopic defocus), a signal that slows axial growth. Peripheral hyperopic defocus is exactly what single-vision lenses leave and it stimulates elongation.
+
+@ojo-vision-optometria|opt|optometria/lentes-de-contacto-para-el-control-de-la-miopia/|obtuvo un beneficio claro
+Q: En el ensayo BLINK con lentes blandas multifocales de centro para lejos, ¿qué grupo obtuvo un beneficio claro frente a las monofocales?
+= El de adición alta (+2,50 D)
+- El de adición media (+1,50 D)
+- Ambos grupos de adición por igual
+- Ninguno, porque el ensayo fue negativo
+X: En BLINK (JAMA, 2020) la progresión a tres años fue de −0,60 D con adición alta, −0,89 D con adición media y −1,05 D con monofocales; solo la adición alta obtuvo un beneficio claro. La adición media quedó cerca de las monofocales.
+q: In the BLINK trial of centre-distance multifocal soft lenses, which group showed a clear benefit over single-vision lenses?
+= The high-add group (+2.50 D)
+- The medium-add group (+1.50 D)
+- Both add groups equally
+- Neither, because the trial was negative
+x: In BLINK (JAMA, 2020) three-year progression was −0.60 D with high add, −0.89 D with medium add and −1.05 D with single-vision lenses; only the high add showed a clear benefit. The medium add was close to single vision.
+
+@ojo-vision-optometria|opt|optometria/lentes-de-contacto-para-el-control-de-la-miopia/|pueden ser útiles para el cultivo
+Q: Niña de 10 años que lleva lentes de control de miopía acude a la óptica con ojo rojo doloroso, fotofobia y una mancha blanca en la córnea. ¿Cuál es la actuación correcta?
+= Retirar las lentes, guardar lentes y estuche y derivar al oftalmólogo el mismo día
+- Cambiar a una lente nueva y revisar en una semana
+- Pautar lágrimas artificiales y suspender las lentes durante tres días
+- Recomendar un colirio anestésico hasta que pueda ver al pediatra
+X: Ojo rojo doloroso con fotofobia y mancha corneal en un portador de lentes sugiere queratitis microbiana: se retiran las lentes y la valoración oftalmológica es urgente, el mismo día. Lentes y estuche pueden ser útiles para el cultivo; los anestésicos y la espera son errores.
+q: A 10-year-old girl wearing myopia-control contact lenses attends the optician's with a painful red eye, photophobia and a white spot on the cornea. What is the correct action?
+= Remove the lenses, keep the lenses and case, and refer to an ophthalmologist the same day
+- Switch to a new lens and review in a week
+- Advise artificial tears and stop lens wear for three days
+- Recommend an anaesthetic drop until she can see the paediatrician
+x: A painful red eye with photophobia and a corneal spot in a lens wearer suggests microbial keratitis: the lenses are removed and same-day ophthalmological assessment is required. The lenses and case may be useful for culture; anaesthetic drops and waiting are mistakes.
+
+@urgencias|est|sintomas/ojo-rojo/|Anillo rojo-violáceo alrededor de la córnea
+Q: En un ojo rojo, ¿qué patrón de enrojecimiento debe considerarse un signo de alarma?
+= Un anillo rojo-violáceo alrededor de la córnea (inyección ciliar)
+- Hiperemia difusa más intensa en los fondos de saco
+- Mancha roja homogénea de bordes nítidos sin vasos visibles
+- Enrojecimiento que se blanquea al empujar con el párpado
+X: La inyección ciliar o periquerática sugiere queratitis, uveítis anterior o glaucoma agudo y es un signo de alarma. La hiperemia difusa que predomina en los fondos de saco es la típica de la conjuntivitis, el ojo seco o la blefaritis.
+q: In a red eye, which pattern of redness should be considered a warning sign?
+= A red-violet ring around the cornea (ciliary injection)
+- Diffuse hyperaemia most intense in the fornices
+- A uniform red patch with sharp edges and no visible vessels
+- Redness that blanches when pushed with the eyelid
+x: Ciliary (circumcorneal) injection suggests keratitis, anterior uveitis or acute glaucoma and is a warning sign. Diffuse hyperaemia predominating in the fornices is typical of conjunctivitis, dry eye or blepharitis.
+
+@urgencias|est|sintomas/ojo-rojo/|se reabsorbe en 1-3 semanas
+Q: Mujer de 66 años anticoagulada que nota al despertar una mancha roja plana y homogénea en el blanco del ojo, sin dolor ni cambios de visión. ¿Qué manejo es adecuado en atención primaria?
+= Tomar la tensión arterial y explicar que se reabsorbe sola en 1-3 semanas
+- Derivar a urgencias de oftalmología por sospecha de glaucoma agudo
+- Pautar un colirio antibiótico durante una semana
+- Suspender el anticoagulante de inmediato
+X: Es un hiposfagma: no necesita tratamiento y se reabsorbe en 1-3 semanas; en atención primaria se toma la tensión. El glaucoma agudo cursa con dolor intenso, halos, visión borrosa y pupila media fija, nada de lo cual aparece aquí.
+q: A 66-year-old woman on anticoagulants wakes up with a flat, uniform red patch on the white of the eye, with no pain or change in vision. What is the appropriate primary care management?
+= Check her blood pressure and explain that it resolves on its own in 1-3 weeks
+- Refer to eye casualty for suspected acute glaucoma
+- Prescribe antibiotic eye drops for a week
+- Stop the anticoagulant immediately
+x: This is a subconjunctival haemorrhage: it needs no treatment and resolves in 1-3 weeks; primary care checks the blood pressure. Acute glaucoma presents with severe pain, haloes, blurred vision and a fixed mid-dilated pupil, none of which are present here.
+
+@urgencias|opt|sintomas/ojo-rojo/|No prescribe antibióticos ni corticoides
+Q: Un usuario de lentillas acude a la óptica con dolor ocular, visión reducida y una mancha en la córnea con fluoresceína. ¿Qué corresponde hacer al óptico-optometrista?
+= Aconsejar retirar la lente y derivar al oftalmólogo el mismo día
+- Prescribir un colirio antibiótico y revisar a las 48 horas
+- Recomendar un colirio con corticoide para reducir la inflamación
+- Cambiar a lentes de reemplazo mensual y revisar en un mes
+X: El óptico-optometrista valora la superficie con biomicroscopio y fluoresceína, aconseja retirar la lente y deriva ante dolor, mancha corneal o visión reducida; no prescribe antibióticos ni corticoides. Un corticoide sin diagnóstico puede empeorar una queratitis por herpes u hongos.
+q: A contact lens wearer attends the optician's with eye pain, reduced vision and a corneal spot on fluorescein. What should the optometrist do?
+= Advise removing the lens and refer to an ophthalmologist the same day
+- Prescribe antibiotic drops and review in 48 hours
+- Recommend steroid drops to reduce the inflammation
+- Switch to monthly replacement lenses and review in a month
+x: The optometrist assesses the surface with a slit lamp and fluorescein, advises lens removal and refers when there is pain, a corneal spot or reduced vision; they do not prescribe antibiotics or steroids. A steroid without a diagnosis can worsen herpetic or fungal keratitis.
+
+@urgencias|est|sintomas/pupila-blanca/|en días, no en meses
+Q: Los padres de un niño de 2 años traen varias fotos con flash en las que el mismo ojo sale blanco y el otro rojo. El niño ve aparentemente bien. ¿Qué debe hacer el pediatra?
+= Derivar de forma preferente, en días, a oftalmología pediátrica
+- Esperar a la próxima revisión del niño sano para repetir el reflejo rojo
+- Tranquilizar porque se trata de un efecto del flash
+- Pedir solo una nueva foto dentro de seis meses
+X: Un reflejo blanco repetido en el mismo ojo es anormal mientras no se demuestre lo contrario y obliga a derivar de forma preferente (en días, no en meses) para explorar el fondo de ojo dilatado. Que el niño vea bien no descarta un retinoblastoma unilateral.
+q: The parents of a 2-year-old bring several flash photographs in which the same eye appears white and the other red. The child seems to see well. What should the paediatrician do?
+= Refer to paediatric ophthalmology as a priority, within days
+- Wait for the next routine check to repeat the red reflex
+- Reassure them that it is a flash artefact
+- Simply ask for a new photograph in six months
+x: A white reflex repeated in the same eye is abnormal until proven otherwise and requires priority referral (within days, not months) for a dilated fundus examination. Good vision does not rule out unilateral retinoblastoma.
+
+@urgencias|est|sintomas/pupila-blanca/|no se hace biopsia
+Q: Ante la sospecha de retinoblastoma en un niño con leucocoria, ¿qué procedimiento se evita por el riesgo de diseminar el tumor?
+= La biopsia de la lesión
+- La ecografía ocular
+- La resonancia magnética de órbitas y cerebro
+- La exploración del fondo de ojo bajo anestesia
+X: En el retinoblastoma no se hace biopsia porque podría diseminar el tumor; se diagnostica con el fondo de ojo dilatado, la ecografía (calcificaciones) y la resonancia. Lo que se evita en la imagen es la TC por la radiación, no la resonancia.
+q: When retinoblastoma is suspected in a child with leukocoria, which procedure is avoided because of the risk of spreading the tumour?
+= Biopsy of the lesion
+- Ocular ultrasound
+- MRI of the orbits and brain
+- Fundus examination under anaesthesia
+x: In retinoblastoma no biopsy is taken because it could spread the tumour; diagnosis relies on dilated fundoscopy, ultrasound (calcification) and MRI. What is avoided in imaging is CT, because of radiation, not MRI.
+
+@urgencias|opt|sintomas/pupila-blanca/|se refleja en el disco óptico
+Q: En una revisión, unos padres enseñan al óptico-optometrista una única foto en la que su hijo, mirando de lado, tiene un ojo blanco. ¿Qué explica la llamada pseudoleucocoria fotográfica y qué se debe hacer?
+= El flash se refleja en el disco óptico; aun así hay que derivar para explorar el fondo de ojo
+- El flash se refleja en la córnea; basta con repetir la foto sin flash
+- Es una catarata incipiente; basta con revisar la graduación
+- Es una alteración del iris; no requiere ninguna valoración médica
+X: Cuando el niño no mira directamente a la cámara, el flash se refleja en el disco óptico, que es blanco, y da un falso reflejo blanco. Es benigna, pero solo se acepta tras la exploración: el óptico-optometrista debe derivar sin demora y no trata la causa.
+q: At a routine check, parents show the optometrist a single photograph in which their son, looking to the side, has a white eye. What explains photographic pseudoleukocoria and what should be done?
+= The flash reflects off the optic disc; referral for fundus examination is still needed
+- The flash reflects off the cornea; repeating the photo without flash is enough
+- It is an early cataract; checking the prescription is enough
+- It is an iris anomaly that needs no medical assessment
+x: When the child is not looking straight at the camera, the flash reflects off the optic disc, which is white, giving a false white reflex. It is benign, but this is accepted only after examination: the optometrist must refer without delay and does not treat the cause.
+
+@cornea-superficie|est|enfermedades/conjuntivitis-neonatal/|Secreción hiperaguda
+Q: Recién nacido de 3 días con secreción purulenta muy abundante que reaparece en cuanto se limpia y edema palpebral intenso. ¿Cuál es la sospecha y el manejo?
+= Oftalmía gonocócica: ingreso y ceftriaxona sistémica urgente
+- Conjuntivitis química: vigilar porque se resuelve en 24-48 horas
+- Obstrucción del conducto lagrimal: masaje y revisión al año
+- Conjuntivitis por clamidia: pomada antibiótica tópica sola
+X: La secreción hiperaguda con edema palpebral intenso a los 2-5 días orienta a gonococo, que puede perforar la córnea y causar sepsis: requiere ingreso, ceftriaxona sistémica y lavados. La química aparece en las primeras 24 horas y es leve.
+q: A 3-day-old newborn has very profuse purulent discharge that reappears as soon as it is cleaned, with marked eyelid oedema. What is the suspected diagnosis and management?
+= Gonococcal ophthalmia: admission and urgent systemic ceftriaxone
+- Chemical conjunctivitis: observe, as it resolves in 24-48 hours
+- Nasolacrimal duct obstruction: massage and review at one year
+- Chlamydial conjunctivitis: topical antibiotic ointment alone
+x: Hyperacute discharge with marked eyelid oedema at 2-5 days points to gonococcus, which can perforate the cornea and cause sepsis: it requires admission, systemic ceftriaxone and irrigation. Chemical conjunctivitis appears in the first 24 hours and is mild.
+
+@cornea-superficie|est|enfermedades/conjuntivitis-neonatal/|el tópico solo
+Q: En un lactante de 10 días con conjuntivitis por Chlamydia trachomatis confirmada por PCR, ¿qué tratamiento es el adecuado?
+= Un macrólido oral, vigilando la aparición de neumonía
+- Una pomada antibiótica tópica como único tratamiento
+- Aciclovir intravenoso con ingreso
+- Ningún tratamiento, porque se resuelve sola
+X: La conjuntivitis por clamidia necesita antibiótico oral (eritromicina o azitromicina); el tópico solo no basta, y puede asociarse a neumonía semanas después. El aciclovir intravenoso es para la forma herpética.
+q: In a 10-day-old infant with Chlamydia trachomatis conjunctivitis confirmed by PCR, what is the appropriate treatment?
+= An oral macrolide, while watching for pneumonia
+- Topical antibiotic ointment as the sole treatment
+- Intravenous aciclovir with admission
+- No treatment, as it resolves on its own
+x: Chlamydial conjunctivitis needs an oral antibiotic (erythromycin or azithromycin); topical treatment alone is not enough, and pneumonia may follow weeks later. Intravenous aciclovir is for the herpetic form.
+
+@cristalino-glaucoma|est|enfermedades/glaucoma-pseudoexfoliativo/|imagen en diana
+Q: ¿Qué hallazgo característico del síndrome pseudoexfoliativo ve el oftalmólogo con la lámpara de hendidura tras dilatar la pupila?
+= Material blanquecino en la cápsula anterior del cristalino con imagen en diana
+- Pigmento vertical en el endotelio corneal en forma de huso de Krukenberg
+- Defectos radiales de transiluminación del iris en un joven miope
+- Precipitados queráticos en grasa de carnero
+X: El roce del iris sobre el material depositado en la cápsula anterior dibuja una imagen en diana, a veces invisible sin dilatar. El huso de Krukenberg y los defectos radiales del iris son propios del glaucoma pigmentario.
+q: What characteristic finding of pseudoexfoliation syndrome does the ophthalmologist see at the slit lamp after dilating the pupil?
+= Whitish material on the anterior lens capsule in a target pattern
+- Vertical pigment on the corneal endothelium as a Krukenberg spindle
+- Radial iris transillumination defects in a young myope
+- Mutton-fat keratic precipitates
+x: Iris movement over the material on the anterior capsule creates a target pattern, sometimes invisible without dilation. The Krukenberg spindle and radial iris defects belong to pigmentary glaucoma.
+
+@cristalino-glaucoma|est|enfermedades/glaucoma-pseudoexfoliativo/|fragilidad de las zónulas
+Q: ¿Por qué la cirugía de catarata en un ojo con pseudoexfoliación se considera de mayor riesgo?
+= Por la mala dilatación de la pupila y la fragilidad de las zónulas
+- Porque la córnea es más gruesa y se edematiza siempre
+- Porque el ángulo está siempre cerrado y la presión sube tras operar
+- Porque el material pseudoexfoliativo es infeccioso
+X: La pupila dilata mal y las zónulas son frágiles, con más riesgo de rotura zonular, pérdida de vítreo y lente mal colocada; años después puede luxarse la lente intraocular dentro del saco. El pseudoexfoliativo es un glaucoma secundario de ángulo abierto.
+q: Why is cataract surgery in an eye with pseudoexfoliation considered higher risk?
+= Because of poor pupil dilation and fragile zonules
+- Because the cornea is thicker and always becomes oedematous
+- Because the angle is always closed and pressure rises after surgery
+- Because pseudoexfoliative material is infectious
+x: The pupil dilates poorly and the zonules are fragile, with a higher risk of zonular rupture, vitreous loss and malpositioned lens; years later the intraocular lens may dislocate within the bag. Pseudoexfoliative glaucoma is a secondary open-angle glaucoma.
+
+@cristalino-glaucoma|est|enfermedades/glaucoma-pseudoexfoliativo/|posible luxación de la lente
+Q: Hombre de 81 años con pseudoexfoliación, operado de catarata hace 9 años, consulta por pérdida brusca de visión en ese ojo. ¿Qué prioridad de derivación corresponde?
+= Urgente, el mismo día, por posible luxación de la lente intraocular
+- Preferente, para reprogramar su control de glaucoma
+- Normal, para revisar la graduación de las gafas
+- No precisa derivación si la presión fue normal en el último control
+X: En la pseudoexfoliación puede producirse la luxación tardía de la lente intraocular años después de la cirugía; una pérdida brusca de visión o una visión doble súbita en un operado requiere derivación urgente el mismo día. Una presión normal previa no excluye nada.
+q: An 81-year-old man with pseudoexfoliation who had cataract surgery 9 years ago reports sudden loss of vision in that eye. What referral priority applies?
+= Urgent, same day, for possible intraocular lens dislocation
+- Soon, to reschedule his glaucoma review
+- Routine, to check his glasses prescription
+- No referral needed if pressure was normal at the last visit
+x: In pseudoexfoliation, late dislocation of the intraocular lens can occur years after surgery; sudden loss of vision or sudden double vision in an operated eye requires urgent same-day referral. A previously normal pressure rules nothing out.
+
+@retina-macula|est|enfermedades/oclusion-de-la-arteria-central-de-la-retina/|mancha rojo cereza
+Q: Hombre de 72 años, hipertenso y fumador, pierde de golpe y sin dolor la visión del ojo derecho hace una hora. En el fondo de ojo la retina está pálida con una mancha rojo cereza en la mácula. ¿Qué hacer?
+= Enviarlo de inmediato a urgencias hospitalarias, idealmente con unidad de ictus
+- Citarlo en consulta de oftalmología en la próxima semana
+- Hacer masaje ocular enérgico y esperar a ver si mejora
+- Pautar un vasodilatador oral y revisar en 48 horas
+X: Es una oclusión de la arteria central de la retina, un «ictus del ojo» tiempo-dependiente que se estudia como un ictus y conlleva riesgo alto de ictus cerebral. El masaje y los vasodilatadores no han demostrado beneficio.
+q: A 72-year-old hypertensive smoker suddenly and painlessly lost vision in his right eye an hour ago. The fundus shows a pale retina with a cherry-red spot at the macula. What should be done?
+= Send him immediately to hospital emergency services, ideally with a stroke unit
+- Book him into the eye clinic next week
+- Perform vigorous ocular massage and wait to see if it improves
+- Prescribe an oral vasodilator and review in 48 hours
+x: This is central retinal artery occlusion, a time-critical "eye stroke" that is investigated like a stroke and carries a high risk of cerebral stroke. Massage and vasodilators have shown no benefit.
+
+@retina-macula|est|enfermedades/oclusion-de-la-arteria-central-de-la-retina/|sin esperar a la biopsia
+Q: En una persona de 75 años con oclusión de la arteria central de la retina, cefalea nueva y dolor al masticar, ¿qué se debe hacer?
+= Pedir VSG, PCR y plaquetas e iniciar corticoides sin esperar a la biopsia
+- Esperar el resultado de la biopsia de la arteria temporal antes de tratar
+- Hacer fibrinólisis intraarterial local como primera medida
+- Tratar solo con antiagregantes y control de factores de riesgo
+X: Los síntomas sugieren arteritis de células gigantes, que amenaza también al otro ojo; si la sospecha es alta se empiezan corticoides sin esperar a la biopsia o a la ecografía. La fibrinólisis intraarterial (EAGLE) no mostró ventaja.
+q: In a 75-year-old with central retinal artery occlusion, new headache and pain on chewing, what should be done?
+= Request ESR, CRP and platelets and start corticosteroids without waiting for the biopsy
+- Wait for the temporal artery biopsy result before treating
+- Perform local intra-arterial fibrinolysis first
+- Treat only with antiplatelets and risk factor control
+x: The symptoms suggest giant cell arteritis, which also threatens the other eye; if suspicion is high, corticosteroids are started without waiting for the biopsy or ultrasound. Intra-arterial fibrinolysis (EAGLE) showed no advantage.
+
+@retina-macula|est|enfermedades/oclusion-de-la-arteria-central-de-la-retina/|no es un tratamiento establecido
+Q: Tras el ensayo TenCRAOS (2026), ¿cuál es la situación de la fibrinólisis intravenosa en la oclusión de la arteria central de la retina?
+= No es un tratamiento establecido; no mejoró la visión y tuvo más efectos adversos
+- Es el tratamiento de elección en las primeras 4,5 horas
+- Está indicada solo en la forma arterítica
+- Ha sustituido a la prevención secundaria del ictus
+X: El ensayo TenCRAOS, con tenecteplasa frente a aspirina, no demostró mejor recuperación visual y registró más efectos adversos, por lo que la fibrinólisis no es un tratamiento establecido. Lo que sí cambia el pronóstico es la prevención secundaria del ictus.
+q: After the TenCRAOS trial (2026), what is the status of intravenous thrombolysis in central retinal artery occlusion?
+= It is not an established treatment; it did not improve vision and caused more adverse events
+- It is the treatment of choice within the first 4.5 hours
+- It is indicated only in the arteritic form
+- It has replaced secondary stroke prevention
+x: The TenCRAOS trial, tenecteplase versus aspirin, showed no better visual recovery and more adverse events, so thrombolysis is not an established treatment. What does change the prognosis is secondary stroke prevention.
+
+@uveitis-neuro|est|enfermedades/sarcoidosis-ocular/|en grasa de carnero
+Q: Mujer de 34 años con tos y adenopatías hiliares bilaterales consulta por ojo rojo y fotofobia. Con la lámpara de hendidura se ven precipitados grandes en la cara posterior de la córnea y nódulos en el borde pupilar. ¿Qué diagnóstico es más probable?
+= Uveítis anterior granulomatosa por sarcoidosis
+- Uveítis anterior aguda asociada a HLA-B27
+- Conjuntivitis vírica por adenovirus
+- Glaucoma agudo de ángulo cerrado
+X: Los precipitados «en grasa de carnero» y los nódulos de Koeppe son signos de uveítis granulomatosa, y con adenopatías hiliares bilaterales orientan a sarcoidosis. La uveítis HLA-B27 es típicamente no granulomatosa.
+q: A 34-year-old woman with cough and bilateral hilar lymphadenopathy presents with a red eye and photophobia. The slit lamp shows large deposits on the back of the cornea and nodules at the pupil margin. What is the most likely diagnosis?
+= Granulomatous anterior uveitis due to sarcoidosis
+- HLA-B27-associated acute anterior uveitis
+- Adenoviral conjunctivitis
+- Acute angle-closure glaucoma
+x: Mutton-fat keratic precipitates and Koeppe nodules are signs of granulomatous uveitis, and with bilateral hilar lymphadenopathy they point to sarcoidosis. HLA-B27 uveitis is typically non-granulomatous.
+
+@uveitis-neuro|est|enfermedades/sarcoidosis-ocular/|Imprescindibles antes de tratar
+Q: Antes de iniciar corticoides o inmunosupresores en una sospecha de sarcoidosis ocular, ¿qué pruebas se consideran imprescindibles?
+= IGRA o tuberculina y serología de sífilis para descartar imitadores
+- Únicamente la enzima convertidora de la angiotensina
+- Una angiografía con verde de indocianina
+- La biopsia de la arteria temporal
+X: La tuberculosis y la sífilis pueden imitar la sarcoidosis y empeorar con la inmunosupresión, por lo que IGRA o tuberculina y serología luética son imprescindibles antes de tratar. La ECA tiene sensibilidad limitada y no excluye otras causas.
+q: Before starting steroids or immunosuppressants for suspected ocular sarcoidosis, which tests are considered essential?
+= IGRA or tuberculin test and syphilis serology to rule out mimics
+- Angiotensin-converting enzyme alone
+- Indocyanine green angiography
+- Temporal artery biopsy
+x: Tuberculosis and syphilis can mimic sarcoidosis and worsen with immunosuppression, so IGRA or tuberculin testing and syphilis serology are essential before treatment. ACE has limited sensitivity and does not exclude other causes.
+
+@pediatrica-estrabismo|est|enfermedades/coloboma-ocular/|fisura óptica
+Q: ¿Por qué los colobomas típicos se sitúan en la parte inferior e interna (inferonasal) del ojo?
+= Porque se deben al cierre incompleto de la fisura óptica, situada en la parte inferior de la cúpula óptica
+- Porque se deben a un traumatismo obstétrico en el parto
+- Porque la retina inferior recibe más luz durante el desarrollo
+- Porque se producen por una infección congénita que afecta al sector inferior
+X: Hacia la 5.ª-7.ª semana el ojo es una copa con una hendidura inferior, la fisura óptica, que debe soldarse; si falla, queda un coloboma en el sector inferonasal. Un defecto fuera de ese sector orienta a coloboma atípico, traumatismo o cirugía.
+q: Why are typical colobomas located in the inferior and inner (inferonasal) part of the eye?
+= Because they result from incomplete closure of the optic fissure, in the lower part of the optic cup
+- Because they result from birth trauma during delivery
+- Because the inferior retina receives more light during development
+- Because they are caused by a congenital infection affecting the lower sector
+x: Around weeks 5-7 the eye is a cup with an inferior cleft, the optic fissure, which must fuse; if it fails, a coloboma remains in the inferonasal sector. A defect outside that sector suggests an atypical coloboma, trauma or surgery.
+
+@pediatrica-estrabismo|est|enfermedades/coloboma-ocular/|complicación más temida
+Q: Hombre de 25 años con coloboma coriorretiniano conocido nota desde ayer destellos y muchas moscas volantes nuevas. ¿Qué debe hacerse?
+= Derivación urgente el mismo día por sospecha de desprendimiento de retina
+- Revisión normal del fondo de ojo en los próximos meses
+- Láser profiláctico programado sin más estudio
+- Tranquilizar, porque el coloboma no se modifica con el tiempo
+X: El desprendimiento de retina es la complicación más temida del coloboma coriorretiniano, porque la retina del borde es fina y puede romperse; los destellos o moscas nuevas obligan a derivación urgente el mismo día. El láser profiláctico no tiene beneficio demostrado.
+q: A 25-year-old man with a known chorioretinal coloboma has had flashes and many new floaters since yesterday. What should be done?
+= Urgent same-day referral for suspected retinal detachment
+- Routine fundus review in the coming months
+- Scheduled prophylactic laser without further assessment
+- Reassurance, because a coloboma does not change over time
+x: Retinal detachment is the most feared complication of chorioretinal coloboma, because the retina at its edge is thin and can tear; new flashes or floaters require urgent same-day referral. Prophylactic laser has no proven benefit.
+
+@cornea-superficie|est|enfermedades/ptosis-palpebral/|aneurisma cerebral
+Q: Hombre de 52 años con ptosis derecha de comienzo brusco, visión doble, pupila derecha dilatada y cefalea intensa. ¿Qué se debe sospechar y cómo actuar?
+= Parálisis del III par por aneurisma cerebral: urgencias el mismo día
+- Ptosis aponeurótica por la edad: derivación normal a oculoplástica
+- Miastenia ocular: prueba del hielo y revisión en un mes
+- Síndrome de Horner: colirio de apraclonidina en consulta
+X: Ptosis brusca con diplopía, pupila dilatada y cefalea intensa sugiere una parálisis del III par por aneurisma cerebral y exige urgencias el mismo día con angio-TC o angio-RM. En el Horner la pupila es pequeña, no dilatada.
+q: A 52-year-old man has sudden-onset right ptosis, double vision, a dilated right pupil and severe headache. What should be suspected and how should one act?
+= Third nerve palsy from a cerebral aneurysm: same-day emergency assessment
+- Age-related aponeurotic ptosis: routine referral to oculoplastics
+- Ocular myasthenia: ice test and review in a month
+- Horner syndrome: apraclonidine drops in clinic
+x: Sudden ptosis with diplopia, a dilated pupil and severe headache suggests third nerve palsy from a cerebral aneurysm and requires same-day emergency care with CT or MR angiography. In Horner syndrome the pupil is small, not dilated.
+
+@cornea-superficie|est|enfermedades/ptosis-palpebral/|Prueba del hielo
+Q: ¿Qué prueba sencilla de consulta apoya el diagnóstico de miastenia en una ptosis variable que empeora a lo largo del día?
+= La prueba del hielo: una bolsa de hielo sobre el párpado 2 minutos mejora la ptosis
+- El colirio de cocaína, que dilata la pupila del lado afectado
+- La campimetría con el párpado levantado con esparadrapo
+- La medida de la función del elevador con la ceja fija
+X: El frío mejora la transmisión neuromuscular y la ptosis miasténica mejora tras 2 minutos de hielo. El colirio de cocaína o apraclonidina sirve para confirmar un síndrome de Horner, y la campimetría documenta la pérdida de campo superior.
+q: Which simple clinic test supports a diagnosis of myasthenia in variable ptosis that worsens through the day?
+= The ice test: an ice pack on the eyelid for 2 minutes improves the ptosis
+- Cocaine drops, which dilate the pupil on the affected side
+- Visual field testing with the eyelid taped up
+- Measuring levator function with the brow fixed
+x: Cold improves neuromuscular transmission, and myasthenic ptosis improves after 2 minutes of ice. Cocaine or apraclonidine drops are used to confirm Horner syndrome, and field testing documents superior field loss.
+
+@cornea-superficie|opt|enfermedades/ptosis-palpebral/|refracción con cicloplejía
+Q: En un niño de 3 años con ptosis congénita unilateral, ¿qué exploración optométrica es clave y por qué?
+= La refracción con cicloplejía, porque la ptosis puede inducir astigmatismo y ambliopía
+- La tonometría, porque la ptosis eleva la presión intraocular
+- La biometría, porque la ptosis alarga el globo ocular
+- La topografía, porque la ptosis causa queratocono
+X: En niños es clave la refracción con cicloplejía: la ptosis puede inducir astigmatismo y ambliopía, que se tratan con gafas y oclusión, y la cirugía se adelanta si el párpado tapa el eje visual. La ptosis no eleva la presión ni alarga el ojo.
+q: In a 3-year-old child with unilateral congenital ptosis, which optometric examination is key and why?
+= Cycloplegic refraction, because ptosis can induce astigmatism and amblyopia
+- Tonometry, because ptosis raises intraocular pressure
+- Biometry, because ptosis lengthens the globe
+- Topography, because ptosis causes keratoconus
+x: In children, cycloplegic refraction is key: ptosis can induce astigmatism and amblyopia, treated with glasses and patching, and surgery is brought forward if the lid covers the visual axis. Ptosis does not raise pressure or lengthen the eye.
+
+@uveitis-neuro|est|enfermedades/tumores-de-la-orbita/|la masa benigna más frecuente del adulto
+Q: Mujer de 48 años con proptosis axial lentamente progresiva; la resonancia muestra una masa bien delimitada dentro del cono muscular. ¿Cuál es la lesión benigna más probable?
+= Malformación venosa cavernosa («hemangioma cavernoso»)
+- Quiste dermoide
+- Rabdomiosarcoma
+- Hemangioma infantil
+X: La malformación venosa cavernosa es la masa benigna más frecuente del adulto: bien delimitada, de crecimiento muy lento y típica de mujeres de mediana edad. El quiste dermoide y el hemangioma infantil son propios de la infancia, y el rabdomiosarcoma es maligno y rápido.
+q: A 48-year-old woman has slowly progressive axial proptosis; MRI shows a well-defined mass within the muscle cone. What is the most likely benign lesion?
+= Cavernous venous malformation ("cavernous haemangioma")
+- Dermoid cyst
+- Rhabdomyosarcoma
+- Infantile haemangioma
+x: Cavernous venous malformation is the commonest benign orbital mass in adults: well defined, very slow-growing and typical of middle-aged women. Dermoid cysts and infantile haemangiomas occur in childhood, and rhabdomyosarcoma is malignant and fast-growing.
+
+@uveitis-neuro|est|enfermedades/tumores-de-la-orbita/|urgencia diagnóstica
+Q: Niño de 7 años con un ojo que sobresale cada vez más en pocos días y párpado hinchado, sin fiebre ni antecedente claro de golpe. ¿Qué diagnóstico no debe pasarse por alto?
+= Rabdomiosarcoma orbitario, una urgencia diagnóstica con biopsia sin demora
+- Quiste dermoide de la cola de la ceja, que se vigila
+- Malformación venosa cavernosa, que se controla con imagen anual
+- Orbitopatía tiroidea, que se estudia con función tiroidea
+X: El rabdomiosarcoma crece en días o semanas, se confunde con una celulitis o un golpe y es una urgencia diagnóstica: la biopsia debe hacerse sin demora. Tratado con quimioterapia y radioterapia tiene buen pronóstico.
+q: A 7-year-old boy has an eye that has become increasingly prominent over a few days and a swollen eyelid, with no fever or clear history of trauma. Which diagnosis must not be missed?
+= Orbital rhabdomyosarcoma, a diagnostic emergency requiring prompt biopsy
+- Dermoid cyst of the tail of the brow, to be observed
+- Cavernous venous malformation, monitored with yearly imaging
+- Thyroid eye disease, investigated with thyroid function tests
+x: Rhabdomyosarcoma grows over days or weeks, is mistaken for cellulitis or trauma and is a diagnostic emergency: biopsy must be done without delay. Treated with chemotherapy and radiotherapy it has a good prognosis.
+
+@uveitis-neuro|opt|enfermedades/tumores-de-la-orbita/|nuevos en un solo ojo
+Q: Mujer de 45 años, emétrope hasta ahora, acude a la óptica porque ve peor con un ojo; la refracción muestra una hipermetropía nueva solo en ese ojo. ¿Qué debe considerar el óptico-optometrista?
+= Una masa orbitaria que comprime el globo por detrás, y derivar al oftalmólogo
+- Un cambio fisiológico de la presbicia, y adaptar unas progresivas
+- Un ojo seco, y recomendar lágrimas artificiales
+- Una fatiga visual por pantallas, y revisar en un año
+X: Una hipermetropía o un astigmatismo nuevos en un solo ojo pueden deberse a pliegues coroideos por una masa que aprieta el globo por detrás; el óptico-optometrista debe derivar. La presbicia es bilateral y no explica una asimetría de la graduación.
+q: A 45-year-old woman, previously emmetropic, attends the optician's because one eye sees worse; refraction shows new hyperopia in that eye only. What should the optometrist consider?
+= An orbital mass pressing on the globe from behind, and refer to an ophthalmologist
+- A physiological presbyopic change, and dispense varifocals
+- Dry eye, and recommend artificial tears
+- Screen-related eye strain, and review in a year
+x: New hyperopia or astigmatism in one eye only may be due to choroidal folds from a mass pressing on the back of the globe; the optometrist must refer. Presbyopia is bilateral and does not explain an asymmetric change in prescription.
+
+@urgencias|est|urgencias/lesiones-oculares-por-pirotecnia/|protector rígido
+Q: Chico de 15 años alcanzado en la cara por un petardo; el ojo derecho parece hundido y la pupila está deformada. ¿Cuál es la primera actuación correcta?
+= No lavar ni apretar, cubrir con un protector rígido sin presionar y llamar al 112
+- Lavar el ojo con abundante agua durante 15 minutos antes del traslado
+- Vendar el ojo con presión para frenar la salida de contenido
+- Aplicar una pomada antibiótica y darle de beber para calmarlo
+X: Pupila deformada y ojo hundido sugieren globo abierto: no se lava ni se aprieta, se cubre con un protector rígido apoyado en el hueso y se llama al 112, en ayunas por si necesita cirugía. El lavado abundante es para restos sin herida visible.
+q: A 15-year-old boy is hit in the face by a firecracker; his right eye looks sunken and the pupil is misshapen. What is the correct first action?
+= Do not irrigate or press, cover with a rigid shield without pressure and call 112
+- Irrigate the eye with plenty of water for 15 minutes before transfer
+- Apply a pressure bandage to stop ocular contents escaping
+- Apply antibiotic ointment and give him a drink to calm him
+x: A misshapen pupil and sunken eye suggest an open globe: do not irrigate or press, cover with a rigid shield resting on the bone and call 112, keeping him nil by mouth in case surgery is needed. Copious irrigation is for debris without a visible wound.
+
+@urgencias|est|urgencias/lesiones-oculares-por-pirotecnia/|resonancia está contraindicada
+Q: En una lesión ocular por pirotecnia con sospecha de cuerpo extraño intraocular, ¿qué prueba de imagen está contraindicada mientras no se descarte un fragmento metálico?
+= La resonancia magnética
+- La TC de órbita
+- La radiografía simple
+- La retinografía
+X: La resonancia está contraindicada mientras no se descarte un cuerpo extraño metálico, que podría moverse; la prueba indicada es la TC de órbita. La ecografía solo se hace cuando se ha descartado el globo abierto.
+q: In a fireworks eye injury with a suspected intraocular foreign body, which imaging test is contraindicated until a metallic fragment has been ruled out?
+= Magnetic resonance imaging
+- Orbital CT
+- Plain radiograph
+- Fundus photography
+x: MRI is contraindicated until a metallic foreign body has been ruled out, as it could move; the indicated test is orbital CT. Ultrasound is only performed once an open globe has been excluded.
+
+@pruebas-tratamientos-farmacos|est|pruebas/ecografia-ocular/|sigue unida a la papila
+Q: En la ecografía en modo B de un ojo con hemorragia vítrea, ¿qué imagen orienta a desprendimiento de retina y no a desprendimiento de vítreo posterior?
+= Una membrana gruesa, muy reflectiva y poco móvil que sigue unida a la papila
+- Una membrana fina, poco reflectiva, que se mueve ampliamente con los movimientos oculares
+- Ecos finos y difusos que desaparecen al bajar la ganancia
+- Elevaciones gruesas en cúpula que no llegan a la papila
+X: El desprendimiento de retina da una membrana gruesa, reflectiva, unida a la papila y a la ora serrata (imagen en V o embudo). La membrana fina y muy móvil es más propia del desprendimiento de vítreo posterior, y las cúpulas que no llegan a la papila, del desprendimiento coroideo.
+q: On B-scan ultrasound of an eye with vitreous haemorrhage, which image suggests retinal detachment rather than posterior vitreous detachment?
+= A thick, highly reflective, poorly mobile membrane that remains attached to the optic disc
+- A thin, low-reflectivity membrane that moves widely with eye movements
+- Fine diffuse echoes that disappear when the gain is lowered
+- Thick dome-shaped elevations that do not reach the optic disc
+x: Retinal detachment produces a thick, reflective membrane attached to the disc and ora serrata (V or funnel shape). A thin, very mobile membrane is more typical of posterior vitreous detachment, and domes not reaching the disc of choroidal detachment.
+
+@pruebas-tratamientos-farmacos|est|pruebas/ecografia-ocular/|la prueba de imagen de elección es la
+Q: Hombre de 40 años con un traumatismo ocular y sospecha de herida perforante. ¿Qué papel tiene la ecografía ocular?
+= Ninguno inicial: la prueba de elección es la TC, y la ecografía solo la hace el oftalmólogo sin presionar
+- Es la primera prueba y debe hacerla cualquier médico con presión firme
+- Sustituye a la exploración oftalmológica en urgencias
+- Se hace siempre con técnica de inmersión para mayor precisión
+X: Ante la sospecha de herida perforante, la prueba de imagen de elección es la TC; apretar un ojo abierto puede expulsar contenido intraocular, por lo que la ecografía solo la hace un oftalmólogo sin presionar o se pospone. La inmersión requiere ojo abierto y contacto.
+q: A 40-year-old man has ocular trauma with a suspected penetrating wound. What is the role of ocular ultrasound?
+= None initially: CT is the test of choice, and ultrasound is done only by an ophthalmologist without pressure
+- It is the first test and any doctor should perform it with firm pressure
+- It replaces the ophthalmological examination in the emergency department
+- It is always done with the immersion technique for greater precision
+x: When a penetrating wound is suspected, CT is the imaging test of choice; pressing on an open globe can expel intraocular contents, so ultrasound is done only by an ophthalmologist without pressure, or deferred. Immersion requires an open eye and contact.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/cirugia-del-desprendimiento-de-retina/|no se puede viajar en avión
+Q: Hombre de 55 años operado hace 5 días de vitrectomía con gas SF₆ por desprendimiento de retina quiere coger un avión para volver a casa. ¿Qué se le debe indicar?
+= No puede volar mientras haya gas, porque se expande y la presión ocular puede subir
+- Puede volar si mantiene la postura boca abajo durante el vuelo
+- Puede volar sin restricciones porque el SF₆ es inerte
+- Solo debe evitar volar si además lleva aceite de silicona
+X: Mientras haya gas en el ojo no se puede viajar en avión ni recibir óxido nitroso: el gas se expande y la presión puede subir hasta cerrar la arteria de la retina. El SF₆ dura en torno a 2 semanas; el aceite de silicona no tiene esa restricción.
+q: A 55-year-old man who had vitrectomy with SF6 gas for retinal detachment 5 days ago wants to fly home. What should he be told?
+= He cannot fly while gas remains, because it expands and eye pressure can rise
+- He may fly if he keeps a face-down posture during the flight
+- He may fly without restriction because SF6 is inert
+- He need only avoid flying if he also has silicone oil
+x: While gas remains in the eye, air travel and nitrous oxide must be avoided: the gas expands and pressure can rise enough to occlude the retinal artery. SF6 lasts about 2 weeks; silicone oil does not carry this restriction.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/cirugia-del-desprendimiento-de-retina/|mácula aún pegada
+Q: ¿En qué desprendimiento de retina regmatógeno está indicada la cirugía urgente, en horas o en uno o dos días?
+= En el que aún tiene la mácula pegada («mácula on»)
+- En el desprendimiento exudativo por inflamación
+- En el desgarro sin desprendimiento
+- En el desprendimiento periférico crónico con línea de demarcación
+X: Con la mácula aún pegada la cirugía es urgente para no perder la visión central. El exudativo no se opera (se trata la causa), el desgarro sin desprendimiento se trata con láser o crioterapia y el periférico crónico delimitado puede vigilarse.
+q: In which rhegmatogenous retinal detachment is urgent surgery, within hours or one or two days, indicated?
+= When the macula is still attached ("macula on")
+- In exudative detachment due to inflammation
+- In a retinal tear without detachment
+- In chronic peripheral detachment with a demarcation line
+x: With the macula still attached, surgery is urgent to preserve central vision. Exudative detachment is not operated on (the cause is treated), a tear without detachment is treated with laser or cryotherapy, and a chronic demarcated peripheral detachment may be observed.
+
+@pruebas-tratamientos-farmacos|opt|tratamientos/cirugia-del-desprendimiento-de-retina/|suele aumentar la
+Q: Una joven operada con cerclaje escleral por desprendimiento de retina acude a la óptica meses después por ver peor de lejos con ese ojo. ¿Qué cambio refractivo es esperable?
+= Aumento de la miopía, porque el cerclaje alarga el ojo
+- Aparición de hipermetropía, porque el cerclaje acorta el ojo
+- Presbicia precoz por daño del músculo ciliar
+- Ningún cambio, porque el cerclaje no modifica la refracción
+X: El implante indenta la pared y el ojo queda algo más largo, por lo que suele aumentar la miopía; también puede aparecer visión doble. Es una consecuencia propia del cerclaje, que en cambio no provoca catarata como la vitrectomía.
+q: A young woman who had a scleral buckle for retinal detachment attends the optician's months later because her distance vision in that eye is worse. What refractive change is expected?
+= Increased myopia, because the buckle lengthens the eye
+- New hyperopia, because the buckle shortens the eye
+- Early presbyopia from ciliary muscle damage
+- No change, because a buckle does not alter refraction
+x: The implant indents the wall and the eye becomes slightly longer, so myopia usually increases; double vision may also occur. This is specific to buckling, which, unlike vitrectomy, does not cause cataract.
+
+@pruebas-tratamientos-farmacos|est|farmacos/antivirales-oculares/|desaparece al suspenderlo
+Q: ¿Qué demostró el estudio de prevención del Herpetic Eye Disease Study (HEDS) con aciclovir oral diario durante un año?
+= Redujo las recaídas de herpes ocular, pero el beneficio desaparece al suspenderlo
+- Eliminó el virus latente del ganglio del trigémino
+- No redujo las recaídas frente a placebo
+- Solo fue útil en la conjuntivitis por adenovirus
+X: En HEDS el aciclovir oral redujo las recaídas de herpes ocular del 32 % al 19 % y a la mitad las de queratitis estromal, pero el beneficio desaparece al suspenderlo, porque los antivirales no eliminan el virus latente. No tienen papel en el adenovirus.
+q: What did the Herpetic Eye Disease Study (HEDS) prevention trial of daily oral aciclovir for one year show?
+= It reduced ocular herpes recurrences, but the benefit disappears when it is stopped
+- It eradicated latent virus from the trigeminal ganglion
+- It did not reduce recurrences compared with placebo
+- It was only useful in adenoviral conjunctivitis
+x: In HEDS oral aciclovir reduced ocular herpes recurrences from 32% to 19% and halved stromal keratitis recurrences, but the benefit disappears when it is stopped, because antivirals do not eliminate latent virus. They have no role in adenovirus.
+
+@pruebas-tratamientos-farmacos|est|farmacos/antivirales-oculares/|debe tratarse solo con un colirio de corticoide
+Q: Hombre de 41 años con ojo rojo doloroso y una úlcera en forma de rama visible con fluoresceína. ¿Qué tratamiento es un error grave?
+= Un colirio de corticoide solo, sin cobertura antiviral
+- Un gel oftálmico de ganciclovir
+- Aciclovir o valaciclovir por vía oral
+- El desbridamiento del epitelio infectado junto al antiviral
+X: La úlcera dendrítica es herpética y nunca debe tratarse solo con un colirio de corticoide: puede extenderse en forma geográfica y perforar la córnea. El ganciclovir tópico o el antiviral oral son eficaces y comparables, y el desbridamiento puede añadirse.
+q: A 41-year-old man has a painful red eye and a branching ulcer visible with fluorescein. Which treatment is a serious error?
+= A steroid drop alone, without antiviral cover
+- Ganciclovir eye gel
+- Oral aciclovir or valaciclovir
+- Debridement of the infected epithelium alongside an antiviral
+x: A dendritic ulcer is herpetic and must never be treated with a steroid drop alone: it may spread into a geographic ulcer and perforate the cornea. Topical ganciclovir or an oral antiviral are effective and comparable, and debridement may be added.
+
+@pruebas-tratamientos-farmacos|est|farmacos/antivirales-oculares/|no tiene un antiviral aprobado
+Q: En la conjuntivitis vírica más frecuente, causada por adenovirus, ¿qué papel tienen los antivirales?
+= Ninguno de rutina: no tiene un antiviral aprobado y el tratamiento es de alivio
+- El gel de ganciclovir es el tratamiento de primera línea
+- El valaciclovir oral acorta el contagio a la mitad
+- El aciclovir intravenoso está indicado en los adultos
+X: La conjuntivitis por adenovirus no tiene un antiviral aprobado; la Cochrane de 2023 halló evidencia de muy baja certeza para ganciclovir o trifluridina, que no se recomiendan de rutina. Los antivirales actúan sobre herpesvirus.
+q: In the commonest viral conjunctivitis, caused by adenovirus, what role do antivirals play?
+= None routinely: there is no approved antiviral and treatment is symptomatic
+- Ganciclovir gel is first-line treatment
+- Oral valaciclovir halves the period of contagion
+- Intravenous aciclovir is indicated in adults
+x: Adenoviral conjunctivitis has no approved antiviral; the 2023 Cochrane review found very low-certainty evidence for ganciclovir or trifluridine, which are not recommended routinely. Antivirals act against herpesviruses.
+
+@guias-historia|est|guias/sociedades-oftalmologicas-espanolas-especializadas/|colección más extensa de guías
+Q: ¿Qué sociedad española de subespecialidad tiene la colección más amplia de guías de práctica clínica de acceso libre?
+= La Sociedad Española de Retina y Vítreo (SERV)
+- La Sociedad Española de Glaucoma (SEG)
+- La Sociedad Española de Cirugía Ocular Implanto-Refractiva (SECOIR)
+- La Sociedad Española de Estrabología y Oftalmología Pediátrica (SEEOP)
+X: La SERV tiene la colección más extensa de guías de libre acceso (DMAE, edema macular diabético, oclusiones venosas, desprendimiento de retina). En glaucoma, la referencia práctica en España es la guía de la European Glaucoma Society.
+q: Which Spanish subspecialty society has the largest freely available collection of clinical practice guidelines?
+= The Spanish Retina and Vitreous Society (SERV)
+- The Spanish Glaucoma Society (SEG)
+- The Spanish Society of Implant-Refractive Ocular Surgery (SECOIR)
+- The Spanish Society of Strabismus and Paediatric Ophthalmology (SEEOP)
+x: SERV has the most extensive collection of open-access guidelines (AMD, diabetic macular oedema, vein occlusions, retinal detachment). In glaucoma, the practical reference in Spain is the European Glaucoma Society guideline.
+
+@guias-historia|est|guias/sociedades-oftalmologicas-espanolas-especializadas/|Párpados, vías lagrimales, órbita
+Q: Un residente busca protocolos españoles sobre cirugía de la vía lagrimal y de la órbita. ¿A qué sociedad debe acudir?
+= A la SECPOO (Sociedad Española de Cirugía Plástica Ocular y Orbitaria)
+- A la SEIOC (Sociedad Española de Inflamación Ocular)
+- Al GEMU (Grupo Español Multicéntrico de Uveítis)
+- A la SECOIR (Sociedad Española de Cirugía Ocular Implanto-Refractiva)
+X: El campo de la SECPOO son los párpados, las vías lagrimales y la órbita, con protocolos y formación en esa cirugía. La SEIOC y el GEMU se dedican a la uveítis y la SECOIR a la catarata y la cirugía refractiva.
+q: A trainee is looking for Spanish protocols on lacrimal and orbital surgery. Which society should they consult?
+= SECPOO (Spanish Society of Oculoplastic and Orbital Surgery)
+- SEIOC (Spanish Society of Ocular Inflammation)
+- GEMU (Spanish Multicentre Uveitis Group)
+- SECOIR (Spanish Society of Implant-Refractive Ocular Surgery)
+x: SECPOO covers the eyelids, lacrimal system and orbit, with protocols and training in that surgery. SEIOC and GEMU focus on uveitis, and SECOIR on cataract and refractive surgery.
+
+@guias-historia|est|novedades/implantes-de-liberacion-sostenida-para-el-glaucoma/|Polímero biodegradable
+Q: ¿En qué se diferencia el implante de bimatoprost (Durysta) del implante de travoprost (iDose TR)?
+= Durysta es un polímero biodegradable; iDose TR es de titanio y puede retirarse o sustituirse
+- Durysta es de titanio y se ancla en la malla trabecular; iDose TR se disuelve solo
+- Ambos se colocan en el espacio supracoroideo y liberan timolol
+- Durysta se aplica como colirio semanal; iDose TR como inyección intravítrea
+X: Durysta es un polímero biodegradable con bimatoprost inyectado en la cámara anterior y no hace falta retirarlo; iDose TR es de titanio, se ancla en la malla trabecular y puede retirarse o sustituirse. Ambos liberan análogos de prostaglandinas.
+q: How does the bimatoprost implant (Durysta) differ from the travoprost implant (iDose TR)?
+= Durysta is a biodegradable polymer; iDose TR is made of titanium and can be removed or replaced
+- Durysta is titanium and anchored in the trabecular meshwork; iDose TR dissolves on its own
+- Both are placed in the suprachoroidal space and release timolol
+- Durysta is a weekly drop; iDose TR is an intravitreal injection
+x: Durysta is a biodegradable polymer containing bimatoprost injected into the anterior chamber and needs no removal; iDose TR is titanium, anchored in the trabecular meshwork and can be removed or replaced. Both release prostaglandin analogues.
+
+@guias-historia|est|novedades/implantes-de-liberacion-sostenida-para-el-glaucoma/|una única administración por ojo
+Q: ¿Qué hallazgo de seguridad de los ensayos ARTEMIS llevó a la FDA a aprobar solo la dosis de 10 µg de bimatoprost y una única administración por ojo?
+= La pérdida de células del endotelio corneal y el edema corneal
+- El desprendimiento de retina en los ojos tratados
+- La hipotensión arterial sistémica
+- La aparición de catarata a los tres meses
+X: La pérdida de células endoteliales y el edema corneal fueron más frecuentes con 15 µg y con administraciones repetidas, por lo que la ficha inicial limitó el uso a una única administración por ojo con 10 µg. Por eso se exige una córnea sana y recuento endotelial antes de implantarlo.
+q: Which safety finding in the ARTEMIS trials led the FDA to approve only the 10 µg bimatoprost dose and a single administration per eye?
+= Corneal endothelial cell loss and corneal oedema
+- Retinal detachment in treated eyes
+- Systemic arterial hypotension
+- Cataract developing at three months
+x: Endothelial cell loss and corneal oedema were more frequent with 15 µg and repeated dosing, so the initial label limited use to a single administration per eye at 10 µg. This is why a healthy cornea and endothelial cell count are required before implantation.
+
+@guias-historia|est|personajes/alhacen/|la luz entra en el ojo
+Q: ¿Cuál fue la aportación central del Libro de la óptica de Alhacén (Ibn al-Haytham)?
+= Demostrar con experimentos que vemos porque la luz entra en el ojo
+- Describir que del ojo salen rayos visuales que tocan los objetos
+- Demostrar que la imagen se forma invertida en la retina
+- Formular la ley de los senos de la refracción
+X: Alhacén defendió la intromisión con un método experimental (cámaras oscuras, rendijas, espejos). La extramisión era la teoría de Euclides, Ptolomeo y Galeno; la imagen retiniana la demostró Kepler y la ley de los senos llegó con Snell y Descartes.
+q: What was the central contribution of Alhazen's (Ibn al-Haytham's) Book of Optics?
+= Showing through experiments that we see because light enters the eye
+- Describing visual rays that leave the eye and touch objects
+- Showing that the image is formed inverted on the retina
+- Formulating the sine law of refraction
+x: Alhazen argued for intromission using an experimental method (camera obscura, slits, mirrors). Extramission was the theory of Euclid, Ptolemy and Galen; the retinal image was shown by Kepler and the sine law came with Snell and Descartes.
+
+@guias-historia|est|personajes/alhacen/|lo demostraría Kepler en 1604
+Q: Según Alhacén, ¿cuál era el órgano sensible de la visión, y quién corrigió después esa idea?
+= El humor cristalino, como enseñaba Galeno; Kepler demostró en 1604 que era la retina
+- La retina; Kepler lo confirmó en 1604
+- La córnea; Helmholtz demostró que era el nervio óptico
+- El nervio óptico; Roger Bacon demostró que era la retina
+X: Alhacén siguió a Galeno al considerar el cristalino como órgano de la visión y no aceptaba una imagen invertida; fue Kepler quien en 1604 situó la imagen en la retina. Helmholtz es citado como heredero de su idea de inferencia perceptiva.
+q: According to Alhazen, what was the sensitive organ of vision, and who later corrected this idea?
+= The crystalline humour, as Galen taught; Kepler showed in 1604 that it was the retina
+- The retina; Kepler confirmed this in 1604
+- The cornea; Helmholtz showed it was the optic nerve
+- The optic nerve; Roger Bacon showed it was the retina
+x: Alhazen followed Galen in regarding the lens as the organ of vision and did not accept an inverted image; it was Kepler who in 1604 placed the image on the retina. Helmholtz is cited as an heir to his idea of perceptual inference.
+
+@guias-historia|est|personajes/govindappa-venkataswamy/|Subsidio cruzado
+Q: ¿Qué mecanismo permitió al hospital Aravind, fundado por Govindappa Venkataswamy en Madurai, operar gratis a quien no puede pagar sin depender de donaciones constantes?
+= El subsidio cruzado: los pacientes que pagan financian a los que se operan gratis
+- La financiación íntegra por el gobierno indio
+- Las donaciones de fundaciones internacionales cada año
+- El cobro de una tarifa única igual para todos los pacientes
+X: En el subsidio cruzado, los pacientes que pagan (con habitaciones y lentes de su elección) financian a los que se operan gratis o a precio simbólico; por eso Aravind es una institución autofinanciada y no una simple caridad.
+q: What mechanism allowed Aravind hospital, founded by Govindappa Venkataswamy in Madurai, to operate free of charge on those who cannot pay without relying on constant donations?
+= Cross-subsidy: paying patients fund those who are operated on for free
+- Full funding by the Indian government
+- Annual donations from international foundations
+- A single flat fee charged equally to all patients
+x: Under cross-subsidy, paying patients (with rooms and lenses of their choice) fund those operated on free or at a token price; this is why Aravind is self-financing rather than simple charity.
+
+@guias-historia|est|personajes/govindappa-venkataswamy/|cirugía manual de catarata por pequeña incisión
+Q: ¿Con qué técnica se realiza gran parte de las operaciones de catarata en Aravind, por ser rápida y barata?
+= La cirugía manual de catarata por pequeña incisión (MSICS)
+- La facoemulsificación asistida por láser de femtosegundo
+- La extracción intracapsular con crioextractor
+- La vitrectomía pars plana con lensectomía
+X: Gran parte de la cirugía se hace con MSICS, sin facoemulsificador, rápida y barata; los ensayos frente a facoemulsificación en la India y Nepal mostraron resultados visuales similares a medio plazo. También se practica la facoemulsificación.
+q: Which technique is used for much of the cataract surgery at Aravind, because it is quick and inexpensive?
+= Manual small-incision cataract surgery (MSICS)
+- Femtosecond laser-assisted phacoemulsification
+- Intracapsular extraction with a cryoprobe
+- Pars plana vitrectomy with lensectomy
+x: Much of the surgery uses MSICS, without a phaco machine, quick and inexpensive; trials against phacoemulsification in India and Nepal showed similar medium-term visual results. Phacoemulsification is also performed.
+
+@guias-historia|est|preguntas-frecuentes/se-puede-donar-la-cornea/|no tiene vasos sanguíneos
+Q: ¿Por qué pueden donar córneas muchas más personas que órganos?
+= Porque la córnea no tiene vasos y puede extraerse horas después de la muerte, aunque el corazón se haya parado
+- Porque la córnea solo se extrae en muerte encefálica en la UCI
+- Porque la córnea se puede donar en vida sin riesgo
+- Porque no se hace ningún análisis de sangre al donante
+X: Como la córnea no tiene vasos sanguíneos, se puede extraer en las primeras horas tras el fallecimiento, incluso en parada cardiaca, sin exigir muerte encefálica. Sí se analiza la sangre del donante, y en vida solo se dona en casos excepcionales.
+q: Why can far more people donate corneas than organs?
+= Because the cornea has no blood vessels and can be retrieved hours after death, even after the heart has stopped
+- Because corneas are retrieved only after brain death in intensive care
+- Because the cornea can be donated during life without risk
+- Because no blood tests are done on the donor
+x: Because the cornea has no blood vessels, it can be retrieved within the first hours after death, even after cardiac arrest, without requiring brain death. The donor's blood is tested, and living donation occurs only in exceptional cases.
+
+@guias-historia|est|preguntas-frecuentes/se-puede-donar-la-cornea/|si la córnea está sana
+Q: Un hombre de 79 años, que lleva gafas progresivas y está operado de cataratas, pregunta a su médica de familia si podrá donar sus córneas. ¿Qué responder?
+= Sí, en general puede, si la córnea está sana; conviene que lo diga a su familia
+- No, porque la cirugía de cataratas excluye siempre la donación
+- No, porque las personas mayores de 70 años no pueden donar
+- Solo si no ha llevado nunca gafas ni lentillas
+X: La edad avanzada, las gafas y la cirugía de cataratas no impiden donar si la córnea está sana; en el Cornea Donor Study las córneas de donantes de hasta 75 años funcionaron casi igual que las de jóvenes. Comunicarlo a la familia es lo que más pesa.
+q: A 79-year-old man who wears varifocals and has had cataract surgery asks his GP whether he can donate his corneas. What should she answer?
+= Yes, in general he can if the cornea is healthy; he should tell his family
+- No, because cataract surgery always excludes donation
+- No, because people over 70 cannot donate
+- Only if he has never worn glasses or contact lenses
+x: Older age, glasses and cataract surgery do not prevent donation if the cornea is healthy; in the Cornea Donor Study, corneas from donors up to 75 performed almost as well as those from younger donors. Telling the family is what matters most.

@@ -1,0 +1,699 @@
+@ojo-vision-optometria|est|ojo-y-vision/proteccion-ocular-en-el-trabajo-y-el-deporte/|Primero se lava
+Q: Albañil de 35 años al que le salta cemento a un ojo en la obra. ¿Qué es lo primero que debe hacer?
+= Lavar el ojo allí mismo con agua abundante durante muchos minutos y después ir a urgencias
+- Taparse el ojo con una gasa y acudir cuanto antes al centro de salud
+- Buscar el envase del cemento para llevarlo a urgencias antes de lavar
+- Aplicar un colirio ácido para neutralizar el álcali antes de lavar
+X: En las quemaduras químicas cada segundo cuenta: primero se lava, en el sitio, con agua abundante 15-30 minutos, y después se va a urgencias. Tapar el ojo, buscar el envase o intentar neutralizar con otros productos retrasa el lavado y empeora la lesión.
+q: A 35-year-old bricklayer gets cement splashed into one eye on a building site. What should he do first?
+= Rinse the eye on the spot with plenty of water for many minutes, then go to A&E
+- Cover the eye with a gauze pad and go straight to the health centre
+- Find the cement packaging to take to A&E before rinsing
+- Apply an acidic eye drop to neutralise the alkali before rinsing
+x: In chemical burns every second counts: the eye is rinsed first, on the spot, with plenty of water for 15-30 minutes, and only then does the patient go to A&E. Covering the eye, looking for the packaging or trying to neutralise with other products delays irrigation and worsens the injury.
+
+@ojo-vision-optometria|opt|ojo-y-vision/proteccion-ocular-en-el-trabajo-y-el-deporte/|gafas de seguridad graduadas homologadas
+Q: Un tornero miope pregunta al óptico-optometrista si sus gafas graduadas de uso diario le protegen al amolar metal. ¿Qué debe responderle?
+= No; necesita gafas de seguridad graduadas homologadas o gafas integrales que admitan gafas debajo
+- Sí, siempre que sus lentes sean orgánicas y no de vidrio mineral
+- Sí, si añade un tratamiento antirreflejante endurecido a sus lentes
+- No; debe trabajar sin gafas para que no se rompan dentro del ojo
+X: Unas gafas graduadas normales no son gafas de seguridad: no están probadas frente a impactos y pueden romperse y clavar fragmentos en el ojo. Quien necesita corrección puede usar gafas de seguridad graduadas homologadas o integrales que admitan gafas debajo; trabajar sin protección no es una alternativa.
+q: A myopic lathe operator asks the optometrist whether his everyday prescription glasses protect him when grinding metal. What should he be told?
+= No; he needs certified prescription safety glasses or goggles that fit over his glasses
+- Yes, provided his lenses are plastic rather than mineral glass
+- Yes, if he adds a hardened anti-reflective coating to his lenses
+- No; he should work without glasses so that they cannot shatter into the eye
+x: Ordinary prescription glasses are not safety glasses: they are not impact-tested and can shatter and drive fragments into the eye. Anyone who needs correction can use certified prescription safety glasses or goggles that fit over spectacles; working without protection is not an alternative.
+
+@ojo-vision-optometria|est|ojo-y-vision/proteccion-ocular-en-el-trabajo-y-el-deporte/|funcionalmente monoculares
+Q: Niño de 12 años con ambliopía del ojo izquierdo (agudeza corregida de 0,3) quiere empezar a jugar al squash. ¿Qué se le debe recomendar?
+= Protectores deportivos de policarbonato homologados, imprescindibles por ser funcionalmente monocular
+- Gafas de sol envolventes, suficientes en deportes de raqueta en pista cubierta
+- Ninguna protección especial, porque el ojo amblíope ya tiene poca visión
+- Prohibirle cualquier deporte de raqueta hasta que termine el crecimiento
+X: La AAP y la AAO consideran imprescindibles los protectores de policarbonato en los funcionalmente monoculares (agudeza corregida inferior a 0,5 en el ojo peor), que perderían gran parte de su visión si se dañara el ojo sano. Las gafas de sol no son resistentes al impacto.
+q: A 12-year-old boy with amblyopia in his left eye (corrected acuity 0.3) wants to take up squash. What should he be advised?
+= Certified polycarbonate sports eye protectors, essential because he is functionally monocular
+- Wraparound sunglasses, which are enough for indoor racket sports
+- No special protection, because the amblyopic eye already sees poorly
+- A ban on all racket sports until he has finished growing
+x: The AAP and AAO consider polycarbonate protectors essential for functionally monocular people (corrected acuity below 0.5 in the worse eye), who would lose much of their sight if the good eye were injured. Sunglasses are not impact-resistant.
+
+@ojo-vision-optometria|opt|optometria/ortoqueratologia/|desenfoque miópico periférico
+Q: ¿Cuál se considera el principal mecanismo por el que la ortoqueratología frena el alargamiento del ojo en niños miopes?
+= El desenfoque miópico periférico creado por el anillo medio periférico más curvo
+- El adelgazamiento permanente del estroma corneal central durante la noche
+- La relajación de la acomodación por la presión de los párpados cerrados
+- La hipoxia corneal nocturna, que inhibe el crecimiento de la esclera
+X: La zona central más plana corrige la miopía de día, y el anillo medio periférico más curvo crea un desenfoque miópico periférico en la retina, que se considera el principal mecanismo de control. Los cambios son epiteliales y reversibles; el estroma apenas cambia.
+q: What is considered the main mechanism by which orthokeratology slows eye elongation in myopic children?
+= Peripheral myopic defocus created by the steeper mid-peripheral ring
+- Permanent thinning of the central corneal stroma overnight
+- Relaxation of accommodation by the pressure of the closed eyelids
+- Overnight corneal hypoxia, which inhibits scleral growth
+x: The flatter central zone corrects myopia during the day, and the steeper mid-peripheral ring creates peripheral myopic defocus on the retina, considered the main control mechanism. The changes are epithelial and reversible; the stroma barely changes.
+
+@ojo-vision-optometria|opt|optometria/ortoqueratologia/|longitud axial
+Q: En un niño tratado con ortoqueratología para controlar la miopía, ¿qué parámetro se usa sobre todo para valorar si el tratamiento funciona?
+= La longitud axial medida por biometría
+- La graduación obtenida en la refracción subjetiva diurna
+- La agudeza visual sin corrección al final de la tarde
+- El diámetro pupilar en condiciones mesópicas
+X: La ortoqueratología «borra» la graduación durante el día, por lo que no permite medir bien la progresión refractiva; el beneficio se mide sobre todo en longitud axial, al menos una vez al año. La refracción subjetiva diurna está artificialmente reducida.
+q: In a child treated with orthokeratology for myopia control, which parameter is mainly used to judge whether the treatment is working?
+= Axial length measured by biometry
+- The prescription found on daytime subjective refraction
+- Unaided visual acuity late in the afternoon
+- Pupil diameter under mesopic conditions
+x: Orthokeratology "erases" the prescription during the day, so refractive progression cannot be measured reliably; the benefit is mainly measured as axial length, at least once a year. Daytime subjective refraction is artificially reduced.
+
+@ojo-vision-optometria|est|optometria/ortoqueratologia/|Urgente, el mismo día
+Q: Niña de 10 años que usa lentes de ortoqueratología consulta al pediatra por ojo rojo doloroso, fotofobia y visión borrosa al levantarse. ¿Cuál es la actitud correcta?
+= Suspender las lentes y derivar a oftalmología de forma urgente el mismo día, con lentes y estuche
+- Pautar un colirio de corticoide y antibiótico y revisar en una semana
+- Tapar el ojo con un apósito oclusivo y retirar las lentes durante 48 horas
+- Mantener las lentes para no perder el efecto y añadir lágrimas artificiales
+X: Ojo rojo con dolor, fotofobia o baja de visión en un usuario de orto-K sugiere queratitis infecciosa (Pseudomonas, Acanthamoeba) y exige valoración oftalmológica el mismo día. No deben usarse corticoides sin valoración oftalmológica ni tapar el ojo.
+q: A 10-year-old girl who wears orthokeratology lenses sees her paediatrician with a painful red eye, photophobia and blurred vision on waking. What is the correct approach?
+= Stop the lenses and refer urgently to ophthalmology the same day, with the lenses and case
+- Prescribe a steroid-antibiotic eye drop and review in one week
+- Apply an occlusive eye pad and leave the lenses out for 48 hours
+- Keep wearing the lenses to preserve the effect and add artificial tears
+x: A painful red eye with photophobia or reduced vision in an ortho-K wearer suggests infectious keratitis (Pseudomonas, Acanthamoeba) and needs same-day ophthalmic assessment. Steroids must not be used without ophthalmic assessment, and the eye must not be patched.
+
+@ojo-vision-optometria|opt|optometria/vision-deportiva-y-ocupacional/|lentes ocupacionales
+Q: Administrativa de 52 años, présbita, que usa progresivas generales y refiere que tiene que levantar la barbilla para ver la pantalla del ordenador. ¿Qué opción suele ser más cómoda para su puesto?
+= Unas lentes ocupacionales, progresivas de interior o de distancia intermedia
+- Unas lentes monofocales de lejos con filtro de luz azul
+- Unas progresivas generales con un pasillo más corto y más ancho
+- Unas lentes monofocales de cerca para usar también en la pantalla
+X: Para la presbicia en el trabajo con pantalla, las lentes ocupacionales (progresivas de interior o de distancia intermedia) suelen ser más cómodas que las progresivas generales, que obligan a levantar la barbilla. No hay pruebas de que los filtros azules reduzcan la fatiga.
+q: A 52-year-old presbyopic office worker wears general-purpose progressives and says she has to lift her chin to see the computer screen. Which option is usually more comfortable for her job?
+= Occupational lenses: indoor or intermediate-distance progressives
+- Single-vision distance lenses with a blue-light filter
+- General-purpose progressives with a shorter, wider corridor
+- Single-vision reading lenses to be used for the screen as well
+x: For presbyopia at a screen workstation, occupational lenses (indoor or intermediate-distance progressives) are usually more comfortable than general-purpose progressives, which force the wearer to lift the chin. There is no evidence that blue filters reduce eye strain.
+
+@ojo-vision-optometria|opt|optometria/vision-deportiva-y-ocupacional/|desechables diarias
+Q: ¿Qué tipo de lentes de contacto se prefiere para corregir la graduación durante la práctica deportiva?
+= Lentes blandas desechables diarias, sin usarlas para nadar sin gafas estancas
+- Lentes rígidas permeables al gas de uso diurno prolongado
+- Lentes blandas mensuales, que pueden usarse también en la piscina
+- Lentes de uso continuo nocturno, para no tener que manipularlas
+X: En deporte se prefieren las lentes de contacto desechables diarias, que dan campo visual completo y no se empañan. No deben usarse para nadar ni en jacuzzis sin gafas estancas, porque el agua aumenta el riesgo de queratitis por Acanthamoeba.
+q: Which type of contact lens is preferred to correct a refractive error during sport?
+= Daily disposable soft lenses, not worn for swimming without watertight goggles
+- Rigid gas-permeable lenses for extended daytime wear
+- Monthly soft lenses, which can also be worn in the pool
+- Continuous overnight-wear lenses, to avoid handling them
+x: For sport, daily disposable contact lenses are preferred: they give a full visual field and do not fog. They must not be worn for swimming or in hot tubs without watertight goggles, because water increases the risk of Acanthamoeba keratitis.
+
+@ojo-vision-optometria|est|optometria/vision-deportiva-y-ocupacional/|retirarse del juego
+Q: Jugador de rugby de 19 años que, tras un choque de cabezas, refiere visión doble intermitente y molestia con la luz; en el banquillo sus movimientos oculares parecen normales. ¿Qué se debe hacer?
+= Retirarle del juego y que lo valore un médico, porque ninguna prueba visual aislada descarta una conmoción
+- Dejarle volver al partido, porque la exploración de los movimientos oculares es normal
+- Indicarle ejercicios de convergencia y permitirle jugar el siguiente partido
+- Remitirle al óptico-optometrista para graduarse antes de seguir jugando
+X: Tras una conmoción deportiva son frecuentes la visión doble y la fotofobia, pero ninguna prueba visual aislada basta para descartarla: el deportista con sospecha debe retirarse del juego y ser valorado por un médico. Una exploración ocular normal en el banquillo no autoriza a volver a jugar.
+q: A 19-year-old rugby player reports intermittent double vision and light sensitivity after a head clash; on the sideline his eye movements appear normal. What should be done?
+= Remove him from play and have him assessed by a doctor, as no single visual test rules out concussion
+- Let him return to the match, because the eye movement examination is normal
+- Give him convergence exercises and let him play the next match
+- Refer him to an optometrist for a sight test before playing on
+x: Double vision and photophobia are common after sports concussion, but no single visual test is enough to rule it out: a player with suspected concussion must be removed from play and assessed by a doctor. A normal sideline eye examination does not clear him to return.
+
+@urgencias|est|sintomas/derrame-en-el-ojo/|No suspendas
+Q: Mujer de 72 años en tratamiento con acenocumarol que se ha despertado con una mancha roja plana y bien delimitada en el blanco de un ojo, sin dolor y con visión normal. ¿Qué es lo adecuado?
+= Tomar la presión arterial, revisar el INR y no suspender el anticoagulante por su cuenta
+- Suspender el acenocumarol hasta que la mancha desaparezca del todo
+- Pautar un colirio antibiótico para evitar la sobreinfección de la sangre
+- Derivarla a urgencias de oftalmología para drenar la hemorragia
+X: Es un hiposfagma: hay que tomar la tensión y, si toma acenocumarol o warfarina, controlar el INR, pero no suspender el anticoagulante, porque el riesgo de dejarlo suele ser mucho mayor. No necesita colirios y se reabsorbe solo en una a tres semanas.
+q: A 72-year-old woman on acenocoumarol wakes up with a flat, well-defined red patch on the white of one eye, with no pain and normal vision. What is appropriate?
+= Check her blood pressure, review her INR and not stop the anticoagulant on her own
+- Stop acenocoumarol until the patch has completely cleared
+- Prescribe antibiotic eye drops to prevent infection of the blood
+- Refer her to eye casualty to have the haemorrhage drained
+x: This is a subconjunctival haemorrhage: blood pressure should be checked and, on acenocoumarol or warfarin, the INR reviewed, but the anticoagulant must not be stopped, as the risk of stopping it is usually far greater. No drops are needed and it resolves by itself in one to three weeks.
+
+@urgencias|opt|sintomas/derrame-en-el-ojo/|sangre dentro del ojo
+Q: En la consulta de optometría, un cliente presenta una mancha roja en el ojo. ¿Cuál de estos datos obliga a derivarlo a urgencias el mismo día?
+= Sangre dentro del ojo formando un nivel delante del iris tras un golpe fuerte
+- Mancha roja homogénea y plana sin vasos visibles y con visión normal
+- Borde de la mancha que se vuelve amarillento o verdoso a los pocos días
+- Pequeña mancha que apareció al despertar tras un ataque de tos
+X: El óptico-optometrista detecta y orienta el hiposfagma, pero deriva ante signos de alarma: sangre dentro del ojo delante del iris (hifema), golpe fuerte, dolor, visión borrosa o fotofobia. Los cambios de color hacia amarillo o verde son la evolución normal de la reabsorción.
+q: In an optometry practice, a client presents with a red patch on the eye. Which of these findings requires same-day referral to A&E?
+= Blood inside the eye forming a level in front of the iris after a hard blow
+- A flat, uniform red patch with no visible vessels and normal vision
+- The edge of the patch turning yellowish or greenish after a few days
+- A small patch that appeared on waking after a coughing fit
+x: The optometrist detects subconjunctival haemorrhage and reassures, but refers when there are red flags: blood inside the eye in front of the iris (hyphaema), a hard blow, pain, blurred vision or photophobia. The yellow or green colour change is the normal course of reabsorption.
+
+@urgencias|est|sintomas/derrame-en-el-ojo/|lesión no accidental
+Q: Lactante de 7 meses llevado al centro de salud por una mancha roja en el blanco de ambos ojos, sin parto reciente ni tos ferina diagnosticada. ¿Qué actitud es la correcta?
+= Valoración pediátrica el mismo día, porque puede ser un signo de lesión no accidental
+- Tranquilizar a la familia, porque es habitual tras el parto vaginal
+- Lágrimas artificiales y revisión en un mes si no ha desaparecido
+- Derivación ordinaria a oftalmología infantil para fondo de ojo
+X: Los hiposfagmas del recién nacido tras un parto vaginal desaparecen en pocas semanas, pero un hiposfagma en un bebé sin motivo claro debe valorarlo el pediatra el mismo día, porque puede indicar lesión no accidental (maltrato) o asfixia.
+q: A 7-month-old infant is brought to the health centre with a red patch on the white of both eyes, with no recent birth and no diagnosed whooping cough. What is the correct approach?
+= Same-day paediatric assessment, because it may be a sign of non-accidental injury
+- Reassure the family, because it is common after vaginal delivery
+- Artificial tears and review in a month if it has not cleared
+- Routine referral to paediatric ophthalmology for fundoscopy
+x: Subconjunctival haemorrhages in newborns after vaginal delivery clear within a few weeks, but one in a baby with no clear cause must be seen by a paediatrician the same day, as it may indicate non-accidental injury (abuse) or asphyxia.
+
+@cornea-superficie|est|enfermedades/queratoconjuntivitis-vernal-y-atopica/|papilas gigantes (más de 1 mm)
+Q: Niño de 8 años con picor ocular intenso, fotofobia y moco blanco en hilos que empeoran en primavera; al evertir el párpado superior se ven papilas de más de 1 mm con aspecto de empedrado. ¿Cuál es el diagnóstico más probable?
+= Queratoconjuntivitis vernal
+- Queratoconjuntivitis atópica
+- Conjuntivitis papilar gigante
+- Conjuntivitis de inclusión por clamidia
+X: La vernal empieza antes de los 10 años, predomina en varones y produce papilas gigantes en el párpado superior en empedrado, con picor, fotofobia y moco en hilos. La atópica afecta a adultos con dermatitis atópica y sus papilas predominan en el párpado inferior.
+q: An 8-year-old boy has intense ocular itching, photophobia and stringy white mucus that worsen in spring; eversion of the upper lid shows papillae over 1 mm with a cobblestone appearance. What is the most likely diagnosis?
+= Vernal keratoconjunctivitis
+- Atopic keratoconjunctivitis
+- Giant papillary conjunctivitis
+- Chlamydial inclusion conjunctivitis
+x: Vernal disease begins before the age of 10, predominates in boys and causes giant cobblestone papillae on the upper lid, with itching, photophobia and stringy mucus. Atopic disease affects adults with atopic dermatitis, and its papillae predominate on the lower lid.
+
+@cornea-superficie|est|enfermedades/queratoconjuntivitis-vernal-y-atopica/|no deben usarse ni repetirse
+Q: En un niño con queratoconjuntivitis vernal, ¿cuál es la principal causa de pérdida visual evitable, junto con la úlcera corneal?
+= El uso prolongado de corticoides en colirio sin control oftalmológico
+- La ciclosporina tópica en emulsión catiónica al 0,1 %
+- Los antihistamínicos de doble acción usados durante todo el año
+- Las lágrimas artificiales frías sin conservantes
+X: Los corticoides oculares son muy eficaces en los brotes, pero su uso prolongado sin control causa glaucoma y catarata y, junto con la úlcera corneal, son la principal causa de pérdida visual evitable. La ciclosporina se usa precisamente para ahorrar corticoides; su efecto adverso más frecuente es el escozor.
+q: In a child with vernal keratoconjunctivitis, what is the main cause of avoidable visual loss, together with corneal ulcer?
+= Prolonged use of steroid eye drops without ophthalmic supervision
+- Topical ciclosporin in a 0.1% cationic emulsion
+- Dual-action antihistamines used all year round
+- Chilled preservative-free artificial tears
+x: Ocular steroids are very effective in flares, but prolonged unsupervised use causes glaucoma and cataract and, together with corneal ulcer, is the main cause of avoidable visual loss. Ciclosporin is used precisely to spare steroids; its commonest side effect is stinging.
+
+@cornea-superficie|opt|enfermedades/queratoconjuntivitis-vernal-y-atopica/|queratocono incipiente
+Q: En el seguimiento optométrico de un adolescente con queratoconjuntivitis vernal que se frota mucho los ojos, ¿qué complicación refractiva conviene vigilar especialmente?
+= Astigmatismo irregular por queratocono incipiente, con topografía corneal
+- Hipermetropía latente por espasmo de la acomodación
+- Miopía de índice por catarata nuclear precoz
+- Anisometropía axial por alargamiento de un solo ojo
+X: El frotamiento ocular favorece el queratocono, más frecuente en estos pacientes; el óptico-optometrista detecta el astigmatismo irregular y el queratocono incipiente con la topografía y controla la refracción. La catarata se asocia a los corticoides y a la forma atópica, no es la complicación refractiva típica del niño.
+q: In the optometric follow-up of a teenager with vernal keratoconjunctivitis who rubs his eyes a lot, which refractive complication should be watched for especially?
+= Irregular astigmatism from early keratoconus, using corneal topography
+- Latent hyperopia from accommodative spasm
+- Index myopia from early nuclear cataract
+- Axial anisometropia from elongation of one eye only
+x: Eye rubbing promotes keratoconus, which is more common in these patients; the optometrist detects irregular astigmatism and early keratoconus with topography and monitors the refraction. Cataract is linked to steroids and to the atopic form and is not the typical refractive complication in a child.
+
+@cristalino-glaucoma|est|enfermedades/glaucoma-de-tension-normal/|hemorragias en astilla
+Q: Mujer de 64 años con migraña y fenómeno de Raynaud. En una revisión tiene presiones intraoculares de 15-17 mmHg con ángulo abierto, excavación papilar aumentada con una hemorragia en astilla en el borde del disco y un defecto arciforme en el campo visual. ¿Cuál es el diagnóstico más probable?
+= Glaucoma de tensión normal
+- Hipertensión ocular sin daño glaucomatoso
+- Neuropatía óptica isquémica anterior arterítica
+- Glaucoma agudo por cierre angular
+X: El daño glaucomatoso con presión siempre de 21 mmHg o menos, en una mujer con migraña y Raynaud y con hemorragias en astilla del borde del disco, es típico del glaucoma de tensión normal. La hipertensión ocular implica presión alta sin daño, justo lo contrario.
+q: A 64-year-old woman with migraine and Raynaud's phenomenon has intraocular pressures of 15-17 mmHg with open angles at a check-up, an enlarged optic disc cup with a splinter haemorrhage at the disc margin and an arcuate visual field defect. What is the most likely diagnosis?
+= Normal-tension glaucoma
+- Ocular hypertension without glaucomatous damage
+- Arteritic anterior ischaemic optic neuropathy
+- Acute angle-closure glaucoma
+x: Glaucomatous damage with pressure always at or below 21 mmHg, in a woman with migraine and Raynaud's and splinter haemorrhages at the disc margin, is typical of normal-tension glaucoma. Ocular hypertension means raised pressure without damage, the exact opposite.
+
+@cristalino-glaucoma|est|enfermedades/glaucoma-de-tension-normal/|bajar la presión intraocular
+Q: ¿Qué tratamiento ha demostrado frenar la progresión del glaucoma de tensión normal?
+= Reducir la presión intraocular, aunque ya esté en cifras normales
+- Administrar Ginkgo biloba o nicotinamida como neuroprotectores
+- Subir la tensión arterial con fludrocortisona de forma mantenida
+- Anticoagular para mejorar el riego de la cabeza del nervio óptico
+X: En el CNTGS, bajar la presión un 30 % redujo la progresión del campo visual del 35 % al 12 %; los análogos de prostaglandinas son de primera línea. El ginkgo, la nicotinamida y otros suplementos no tienen eficacia demostrada en ensayos clínicos.
+q: Which treatment has been shown to slow the progression of normal-tension glaucoma?
+= Lowering intraocular pressure, even though it is already in the normal range
+- Giving Ginkgo biloba or nicotinamide as neuroprotective agents
+- Raising blood pressure with long-term fludrocortisone
+- Anticoagulation to improve blood flow to the optic nerve head
+x: In the CNTGS, lowering pressure by 30% reduced visual field progression from 35% to 12%; prostaglandin analogues are first line. Ginkgo, nicotinamide and other supplements have no proven efficacy in clinical trials.
+
+@cristalino-glaucoma|est|enfermedades/glaucoma-de-tension-normal/|Precisa resonancia
+Q: Hombre de 45 años con presión ocular normal, pérdida de visión de colores y un nervio óptico cuya palidez es mayor que la excavación, con un defecto campimétrico que respeta la línea media vertical. ¿Qué se debe hacer?
+= Solicitar una resonancia magnética para descartar una lesión compresiva
+- Diagnosticar glaucoma de tensión normal e iniciar un análogo de prostaglandinas
+- Repetir la tonometría en un año antes de cualquier otra prueba
+- Hacer una curva de presión de 24 horas como única prueba adicional
+X: La edad inferior a 50 años, la discromatopsia, una palidez mayor que la excavación y un defecto que respeta la línea media vertical sugieren compresión (tumor de hipófisis, meningioma, aneurisma) y precisan resonancia. El glaucoma de tensión normal es un diagnóstico de exclusión.
+q: A 45-year-old man with normal eye pressure has reduced colour vision and an optic nerve whose pallor exceeds the cupping, with a field defect respecting the vertical midline. What should be done?
+= Request an MRI scan to rule out a compressive lesion
+- Diagnose normal-tension glaucoma and start a prostaglandin analogue
+- Repeat tonometry in a year before any other test
+- Perform a 24-hour pressure curve as the only additional test
+x: Age under 50, colour vision loss, pallor greater than cupping and a defect respecting the vertical midline suggest compression (pituitary tumour, meningioma, aneurysm) and require an MRI. Normal-tension glaucoma is a diagnosis of exclusion.
+
+@retina-macula|est|enfermedades/oclusion-de-rama-venosa-retiniana/|cruce arteriovenoso
+Q: Hombre de 66 años, hipertenso mal controlado, con visión borrosa indolora en el ojo derecho desde hace tres días. En el fondo de ojo hay hemorragias en llama en forma de cuña en el cuadrante temporal superior, con el vértice en un cruce arteriovenoso. ¿Cuál es el diagnóstico?
+= Oclusión de rama venosa retiniana
+- Oclusión de la vena central de la retina
+- Retinopatía diabética no proliferativa
+- Macroaneurisma arterial retiniano
+X: Las hemorragias en abanico o cuña con el vértice en un cruce arteriovenoso, en un sector (sobre todo temporal superior), definen la oclusión de rama; la hipertensión es su principal factor. En la oclusión central hay hemorragias en los cuatro cuadrantes.
+q: A 66-year-old man with poorly controlled hypertension has had painless blurred vision in his right eye for three days. Fundoscopy shows wedge-shaped flame haemorrhages in the superotemporal quadrant, with the apex at an arteriovenous crossing. What is the diagnosis?
+= Branch retinal vein occlusion
+- Central retinal vein occlusion
+- Non-proliferative diabetic retinopathy
+- Retinal arterial macroaneurysm
+x: Fan- or wedge-shaped haemorrhages with their apex at an arteriovenous crossing, confined to one sector (especially superotemporal), define branch occlusion; hypertension is its main risk factor. In central vein occlusion there are haemorrhages in all four quadrants.
+
+@retina-macula|est|enfermedades/oclusion-de-rama-venosa-retiniana/|tratamiento de primera línea
+Q: ¿Cuál es hoy el tratamiento de primera línea del edema macular que reduce la visión en la oclusión de rama venosa retiniana?
+= Inyecciones intravítreas de fármacos anti-VEGF
+- Triamcinolona intravítrea, superior al láser según el estudio SCORE
+- Láser sectorial preventivo antes de que aparezcan neovasos
+- Anticoagulación oral para disolver el trombo venoso
+X: Las inyecciones anti-VEGF (ranibizumab en BRAVO, aflibercept en VIBRANT, faricimab en BALATON) son la primera línea del edema macular. En el SCORE la triamcinolona no fue mejor que el láser en rejilla, el láser sectorial no se aplica de forma preventiva y la anticoagulación no está indicada solo por la oclusión.
+q: What is currently the first-line treatment for macular oedema reducing vision in branch retinal vein occlusion?
+= Intravitreal injections of anti-VEGF drugs
+- Intravitreal triamcinolone, superior to laser in the SCORE study
+- Preventive sectoral laser before new vessels appear
+- Oral anticoagulation to dissolve the venous thrombus
+x: Anti-VEGF injections (ranibizumab in BRAVO, aflibercept in VIBRANT, faricimab in BALATON) are first line for macular oedema. In SCORE triamcinolone was no better than grid laser, sectoral laser is not given preventively, and anticoagulation is not indicated for the occlusion alone.
+
+@retina-macula|est|enfermedades/oclusion-de-rama-venosa-retiniana/|buscar y tratar la hipertensión
+Q: Tras el diagnóstico de una oclusión de rama venosa retiniana, ¿cuál es el papel principal del médico de familia?
+= Buscar y tratar la hipertensión, la diabetes y la dislipemia y calcular el riesgo cardiovascular
+- Iniciar antiagregación con aspirina para evitar una nueva oclusión
+- Pautar un colirio de corticoide hasta que se reabsorban las hemorragias
+- Esperar a que las hemorragias se reabsorban antes de derivar
+X: La oclusión venosa es un aviso cardiovascular: el médico de familia busca y trata la hipertensión (muchos la desconocían), la diabetes y la dislipemia. Ni la anticoagulación ni la antiagregación se indican solo por la oclusión, y no se debe esperar sin valoración oftalmológica.
+q: After a diagnosis of branch retinal vein occlusion, what is the GP's main role?
+= Look for and treat hypertension, diabetes and dyslipidaemia and assess cardiovascular risk
+- Start aspirin to prevent a further occlusion
+- Prescribe a steroid eye drop until the haemorrhages clear
+- Wait for the haemorrhages to clear before referring
+x: Vein occlusion is a cardiovascular warning: the GP looks for and treats hypertension (many patients were unaware of it), diabetes and dyslipidaemia. Neither anticoagulation nor antiplatelet therapy is indicated for the occlusion alone, and waiting without ophthalmic assessment is wrong.
+
+@uveitis-neuro|est|enfermedades/enfermedad-de-vogt-koyanagi-harada/|desprendimientos serosos múltiples
+Q: Mujer de 32 años, de origen latinoamericano, que tras unos días de dolor de cabeza, rigidez de nuca y zumbidos nota visión borrosa brusca en ambos ojos. La OCT muestra desprendimientos serosos múltiples de la retina y una coroides muy engrosada. No tiene antecedentes de cirugía ni traumatismo ocular. ¿Cuál es el diagnóstico más probable?
+= Enfermedad de Vogt-Koyanagi-Harada
+- Coriorretinopatía serosa central bilateral
+- Oftalmía simpática
+- Escleritis posterior
+X: Pródromos meníngeos y auditivos seguidos de panuveítis bilateral con desprendimientos serosos y coroides engrosada son típicos de la VKH. La oftalmía simpática exige una herida perforante o cirugía previa, y la coriorretinopatía serosa central no tiene inflamación ni engrosamiento inflamatorio.
+q: A 32-year-old woman of Latin American origin develops sudden blurred vision in both eyes after a few days of headache, neck stiffness and tinnitus. OCT shows multiple serous retinal detachments and a markedly thickened choroid. She has no history of eye surgery or trauma. What is the most likely diagnosis?
+= Vogt-Koyanagi-Harada disease
+- Bilateral central serous chorioretinopathy
+- Sympathetic ophthalmia
+- Posterior scleritis
+x: Meningeal and auditory prodromes followed by bilateral panuveitis with serous detachments and a thickened choroid are typical of VKH. Sympathetic ophthalmia requires a previous penetrating injury or surgery, and central serous chorioretinopathy shows no inflammation or inflammatory thickening.
+
+@uveitis-neuro|est|enfermedades/enfermedad-de-vogt-koyanagi-harada/|menos de seis meses
+Q: En la fase aguda de la enfermedad de Vogt-Koyanagi-Harada, ¿qué pauta de tratamiento es la adecuada?
+= Corticoides sistémicos a dosis altas cuanto antes, retirados muy despacio durante al menos seis meses
+- Corticoides tópicos en colirio como único tratamiento hasta que mejore la visión
+- Observación durante unas semanas, porque los desprendimientos serosos se reabsorben solos
+- Una tanda corta de corticoide oral de dos semanas, suspendida en cuanto mejore la visión
+X: La VKH es una urgencia oftalmológica relativa: se trata con corticoides sistémicos a dosis altas, a menudo en pulsos intravenosos, y cada vez más con inmunosupresores desde el inicio. Las pautas de menos de seis meses se asocian a más recidivas y a evolución crónica.
+q: In the acute phase of Vogt-Koyanagi-Harada disease, which treatment regimen is appropriate?
+= High-dose systemic steroids as early as possible, tapered very slowly over at least six months
+- Topical steroid eye drops alone until vision improves
+- Observation for a few weeks, because the serous detachments resolve by themselves
+- A short two-week course of oral steroid, stopped as soon as vision improves
+x: VKH is a relative ophthalmic emergency: it is treated with high-dose systemic steroids, often as intravenous pulses, and increasingly with immunosuppressants from the outset. Regimens shorter than six months are associated with more relapses and chronic disease.
+
+@uveitis-neuro|opt|enfermedades/enfermedad-de-vogt-koyanagi-harada/|derivar el mismo día
+Q: Un hombre de 35 años acude al óptico-optometrista porque en pocos días ve mal en los dos ojos y la refracción muestra un aumento brusco de la miopía bilateral, sin alcanzar buena agudeza con la nueva graduación. Refiere dolor de cabeza y zumbidos. ¿Qué debe hacer el óptico-optometrista?
+= Derivarlo a oftalmología el mismo día, porque el cambio no se corrige con gafas
+- Prescribirle la nueva graduación y revisarlo en un mes
+- Indicarle lentes de contacto, que corrigen mejor las miopías altas
+- Recomendarle descanso visual y repetir la refracción en una semana
+X: En la VKH es frecuente un cambio de graduación hacia la miopía por el desplazamiento del cristalino y del cuerpo ciliar inflamados; un cambio brusco y bilateral con mala visión no se corrige con gafas y obliga a derivar el mismo día. Graduarlo y esperar retrasa el tratamiento, principal factor del pronóstico.
+q: A 35-year-old man sees an optometrist because his vision has worsened in both eyes over a few days; refraction shows a sudden bilateral myopic shift, and the new prescription does not give good acuity. He reports headache and tinnitus. What should the optometrist do?
+= Refer him to ophthalmology the same day, because the change cannot be corrected with glasses
+- Prescribe the new spectacles and review him in a month
+- Fit contact lenses, which correct high myopia better
+- Advise visual rest and repeat the refraction in a week
+x: In VKH a myopic shift is common because the inflamed lens and ciliary body move forward; a sudden bilateral change with poor vision cannot be corrected with glasses and requires same-day referral. Prescribing and waiting delays treatment, the main prognostic factor.
+
+@pediatrica-estrabismo|est|enfermedades/aniridia/|tumor de Wilms
+Q: Lactante de 3 meses sin antecedentes familiares con pupilas muy grandes y negras, fotofobia y nistagmo; el oftalmólogo confirma aniridia. Además del seguimiento ocular, ¿qué es prioritario?
+= Estudio genético urgente con microarray y ecografía renal, por el riesgo de tumor de Wilms
+- Cirugía precoz de implante de iris artificial para evitar la ambliopía
+- Resonancia magnética cerebral urgente para descartar un tumor de hipófisis
+- Esperar a que el niño crezca para hacer el estudio genético con su consentimiento
+X: En la aniridia esporádica puede haber una deleción de 11p13 que incluya WT1 (síndrome WAGR), con riesgo de tumor de Wilms en torno a la mitad de los casos; por eso se pide estudio genético urgente y ecografía renal periódica. Los iris artificiales se reservan a adultos seleccionados.
+q: A 3-month-old infant with no family history has very large black pupils, photophobia and nystagmus; the ophthalmologist confirms aniridia. Apart from eye follow-up, what is the priority?
+= Urgent genetic testing with a microarray and renal ultrasound, because of the risk of Wilms tumour
+- Early artificial iris implantation to prevent amblyopia
+- Urgent brain MRI to rule out a pituitary tumour
+- Waiting until the child is older to perform genetic testing with consent
+x: In sporadic aniridia there may be an 11p13 deletion including WT1 (WAGR syndrome), with a Wilms tumour risk of around half; hence urgent genetic testing and periodic renal ultrasound. Artificial irises are reserved for selected adults.
+
+@pediatrica-estrabismo|est|enfermedades/aniridia/|hipoplasia foveal
+Q: En la aniridia congénita, ¿qué es lo que más limita habitualmente la visión desde la infancia?
+= La hipoplasia foveal, responsable también del nistagmo
+- La falta de iris, por el exceso de luz que entra en el ojo
+- La catarata congénita total presente desde el nacimiento
+- La atrofia óptica por compresión del quiasma
+X: Por la alteración de PAX6, la aniridia es una panoftalmopatía; lo que más limita la visión no suele ser la falta de iris sino la hipoplasia foveal, que causa nistagmo desde los 2-3 meses. La catarata, el glaucoma y la queratopatía empeoran la visión con los años.
+q: In congenital aniridia, what usually limits vision most from childhood?
+= Foveal hypoplasia, which also causes the nystagmus
+- The missing iris, because of the excess light entering the eye
+- Total congenital cataract present from birth
+- Optic atrophy due to chiasmal compression
+x: Because of the PAX6 defect, aniridia is a panophthalmopathy; what limits vision most is usually not the missing iris but foveal hypoplasia, which causes nystagmus from 2-3 months of age. Cataract, glaucoma and keratopathy worsen vision over the years.
+
+@pediatrica-estrabismo|opt|enfermedades/aniridia/|iris pintado
+Q: Adolescente con aniridia, agudeza visual de 0,2 y fotofobia intensa. ¿Qué puede ofrecerle el óptico-optometrista para reducir la luz que entra en el ojo?
+= Lentes de contacto con iris pintado u opacas, además de filtros y gafas de sol
+- Lentes de contacto blandas transparentes de alto contenido en agua
+- Lentes de ortoqueratología para reducir el diámetro pupilar
+- Gafas con prismas de base interna para estabilizar el nistagmo
+X: Para la fotofobia de la aniridia se usan filtros, gafas de sol, gorras con visera y lentes de contacto con iris pintado u opacas; el óptico-optometrista también gradúa y participa en la rehabilitación de baja visión. Una lente transparente no reduce la luz que entra.
+q: A teenager with aniridia has a visual acuity of 0.2 and severe photophobia. What can the optometrist offer to reduce the light entering the eye?
+= Painted-iris or opaque contact lenses, as well as filters and sunglasses
+- Clear high-water-content soft contact lenses
+- Orthokeratology lenses to reduce the pupil diameter
+- Base-in prism spectacles to stabilise the nystagmus
+x: Photophobia in aniridia is managed with filters, sunglasses, peaked caps and painted-iris or opaque contact lenses; the optometrist also prescribes the refraction and takes part in low-vision rehabilitation. A clear lens does not reduce the light entering the eye.
+
+@cornea-superficie|est|enfermedades/ectropion/|Tira tarsal lateral
+Q: Hombre de 81 años con lagrimeo constante y ojo rojo en el ojo izquierdo. El párpado inferior está separado del globo y girado hacia fuera, la prueba del retorno muestra gran laxitud horizontal y el lavado de la vía lagrimal pasa a la nariz. ¿Cuál es el tratamiento definitivo más adecuado?
+= Cirugía con tira tarsal lateral para acortar y tensar el párpado
+- Dacriocistorrinostomía por obstrucción de la vía lagrimal
+- Injerto de piel para alargar la lámina anterior del párpado
+- Colirio de corticoide de forma prolongada para la conjuntiva inflamada
+X: Es un ectropión involutivo por laxitud horizontal: el punto lagrimal no toca el lago lagrimal y la lágrima rebosa aunque la vía esté abierta. Se corrige con tira tarsal lateral; el injerto de piel es para el ectropión cicatricial y la vía lagrimal es permeable.
+q: An 81-year-old man has constant watering and a red left eye. The lower lid is separated from the globe and turned outwards, the snap-back test shows marked horizontal laxity, and lacrimal syringing passes into the nose. What is the most appropriate definitive treatment?
+= Lateral tarsal strip surgery to shorten and tighten the lid
+- Dacryocystorhinostomy for nasolacrimal duct obstruction
+- A skin graft to lengthen the anterior lamella of the lid
+- Long-term steroid eye drops for the inflamed conjunctiva
+x: This is involutional ectropion from horizontal laxity: the punctum no longer sits in the tear lake and tears overflow even though the drainage system is patent. It is corrected with a lateral tarsal strip; a skin graft is for cicatricial ectropion, and the drainage system is patent.
+
+@cornea-superficie|est|enfermedades/ectropion/|cierre del ojo
+Q: Mujer de 50 años con una parálisis facial periférica de dos días de evolución atendida por su médico de familia. En cuanto al ojo, ¿qué es lo más importante en ese momento?
+= Comprobar el cierre del ojo y protegerlo desde el primer día con lubricación y oclusión nocturna
+- Derivarla para una cirugía de tira tarsal en la misma semana
+- Esperar a ver si se recupera la parálisis antes de tomar medidas oculares
+- Pautar un colirio de corticoide para evitar la inflamación de la conjuntiva
+X: En la parálisis facial con ectropión paralítico, la córnea expuesta puede ulcerarse; el médico de familia debe comprobar siempre el cierre del ojo y pautar su protección desde el primer día. La parálisis de Bell suele recuperarse, por lo que la cirugía definitiva espera salvo riesgo corneal.
+q: A 50-year-old woman with a two-day-old peripheral facial palsy is seen by her GP. Regarding the eye, what matters most at this point?
+= Check eye closure and protect the eye from day one with lubrication and night-time occlusion
+- Refer her for lateral tarsal strip surgery within the week
+- Wait to see whether the palsy recovers before taking any eye measures
+- Prescribe a steroid eye drop to prevent conjunctival inflammation
+x: In facial palsy with paralytic ectropion the exposed cornea can ulcerate; the GP must always check eye closure and start eye protection from day one. Bell's palsy usually recovers, so definitive surgery is deferred unless the cornea is at risk.
+
+@uveitis-neuro|est|enfermedades/tumores-de-la-conjuntiva/|vasos nutricios
+Q: Agricultor de 70 años con una lesión gelatinosa y blanquecina en el limbo del ojo derecho, con vasos gruesos que llegan a ella, que ha crecido en los últimos meses. ¿Cuál es la sospecha principal?
+= Neoplasia escamosa de la superficie ocular
+- Pinguécula
+- Nevus conjuntival
+- Hiposfagma en reabsorción
+X: Una lesión gelatinosa o leucoplásica junto al limbo con vasos nutricios, en una persona mayor con exposición solar, sugiere neoplasia escamosa de la superficie ocular y requiere derivación preferente. La pinguécula es amarillenta, bilateral, estable y sin vasos nutricios.
+q: A 70-year-old farmer has a gelatinous whitish lesion at the limbus of his right eye, with thick vessels feeding it, which has grown over recent months. What is the main suspicion?
+= Ocular surface squamous neoplasia
+- Pinguecula
+- Conjunctival naevus
+- Resolving subconjunctival haemorrhage
+x: A gelatinous or leukoplakic lesion at the limbus with feeder vessels, in an older person with sun exposure, suggests ocular surface squamous neoplasia and needs soon referral. A pinguecula is yellowish, bilateral, stable and has no feeder vessels.
+
+@uveitis-neuro|est|enfermedades/tumores-de-la-conjuntiva/|color salmón
+Q: Mujer de 74 años con síndrome de Sjögren en la que, al bajar el párpado inferior, se ve una masa rosada y carnosa en el fondo de saco. ¿Qué tumor conjuntival sugiere este aspecto?
+= Linfoma conjuntival
+- Melanoma conjuntival
+- Papiloma por virus del papiloma humano
+- Dermoide límbico
+X: Una masa rosada y carnosa «color salmón» en el fondo de saco es típica del linfoma, tumor maligno más frecuente de los anejos oculares, relacionado con el síndrome de Sjögren. Se confirma con biopsia incisional y estudio de extensión y suele tratarse con radioterapia de dosis bajas.
+q: A 74-year-old woman with Sjögren's syndrome has a pink, fleshy mass in the fornix visible when the lower lid is pulled down. Which conjunctival tumour does this appearance suggest?
+= Conjunctival lymphoma
+- Conjunctival melanoma
+- Human papillomavirus papilloma
+- Limbal dermoid
+x: A pink, fleshy, "salmon-patch" mass in the fornix is typical of lymphoma, the commonest malignant tumour of the ocular adnexa, linked to Sjögren's syndrome. It is confirmed by incisional biopsy and staging and is usually treated with low-dose radiotherapy.
+
+@urgencias|est|urgencias/lesiones-oculares-por-laser-y-punteros/|no tiene receptores de dolor
+Q: Niño de 12 años que esta tarde se ha mirado varias veces el haz de un puntero láser verde comprado por internet. Desde entonces ve una mancha gris fija en el centro de la visión del ojo derecho, sin dolor ni ojo rojo. ¿Qué se debe hacer?
+= Enviarlo a urgencias de oftalmología el mismo día, con el puntero, para fondo de ojo y OCT
+- Tranquilizar a la familia, porque sin dolor ni ojo rojo no hay lesión ocular
+- Pautar lágrimas artificiales y revisar en un mes si persiste la mancha
+- Esperar 48 horas, ya que el deslumbramiento por láser dura unos días
+X: La retina no tiene receptores de dolor, así que una quemadura macular grave puede ser indolora; una mancha central que dura más de unos minutos tras una exposición láser exige valoración urgente el mismo día, con OCT como prueba clave. El deslumbramiento sin lesión se recupera en minutos.
+q: A 12-year-old boy repeatedly looked into the beam of a green laser pointer bought online this afternoon. Since then he has seen a fixed grey spot in the centre of his right eye's vision, with no pain or redness. What should be done?
+= Send him to eye casualty the same day, with the pointer, for fundoscopy and OCT
+- Reassure the family, because without pain or redness there is no eye injury
+- Prescribe artificial tears and review in a month if the spot persists
+- Wait 48 hours, as laser dazzle lasts a few days
+x: The retina has no pain receptors, so a severe macular burn can be painless; a central spot lasting more than a few minutes after laser exposure needs same-day urgent assessment, with OCT as the key test. Dazzle without injury recovers within minutes.
+
+@urgencias|est|urgencias/lesiones-oculares-por-laser-y-punteros/|Decisión 2014/59/UE
+Q: Según la normativa europea, ¿de qué clases deben ser los productos láser destinados a consumidores, como los punteros?
+= Clase 1, 1M, 2 o 2M
+- Clase 3R como máximo, hasta 5 mW
+- Clase 3B, siempre que lleven etiqueta de advertencia
+- Cualquier clase si se venden con gafas de protección
+X: La Decisión 2014/59/UE establece que los láseres para consumidores deben ser de clase 1, 1M, 2 o 2M (menos de 1 mW en luz visible). La clase 3R hasta 5 mW es el límite de la FDA en EE. UU.; muchos punteros vendidos por internet superan con mucho la potencia declarada.
+q: Under European rules, which classes must laser products intended for consumers, such as pointers, belong to?
+= Class 1, 1M, 2 or 2M
+- Class 3R at most, up to 5 mW
+- Class 3B, provided they carry a warning label
+- Any class if they are sold with protective goggles
+x: Commission Decision 2014/59/EU states that consumer lasers must be class 1, 1M, 2 or 2M (under 1 mW of visible light). The 5 mW limit is the FDA's in the USA; many pointers sold online far exceed their declared power.
+
+@pruebas-tratamientos-farmacos|est|pruebas/gonioscopia/|reflexión total interna
+Q: ¿Por qué no puede verse el ángulo iridocorneal directamente con la lámpara de hendidura y hace falta una lente de gonioscopia?
+= Porque la luz que sale del ángulo sufre una reflexión total interna en la superficie de la córnea
+- Porque el iris periférico tapa siempre el ángulo en condiciones de poca luz
+- Porque la esclera opaca cubre por completo la malla trabecular
+- Porque el ángulo solo se ve con la pupila dilatada farmacológicamente
+X: La luz procedente del ángulo sufre reflexión total interna en la córnea y vuelve hacia dentro; la lente de gonioscopia anula esa reflexión y, con espejos o prismas, permite verlo. La prueba se hace antes de dilatar, porque la pupila influye en la amplitud del ángulo.
+q: Why can the iridocorneal angle not be seen directly with the slit lamp, so that a gonioscopy lens is needed?
+= Because light coming from the angle undergoes total internal reflection at the corneal surface
+- Because the peripheral iris always covers the angle in dim light
+- Because the opaque sclera completely covers the trabecular meshwork
+- Because the angle can only be seen with a pharmacologically dilated pupil
+x: Light from the angle undergoes total internal reflection at the cornea and is sent back inwards; the gonioscopy lens cancels this reflection and, with mirrors or prisms, allows it to be seen. The test is done before dilation, because the pupil affects the width of the angle.
+
+@pruebas-tratamientos-farmacos|est|pruebas/gonioscopia/|extraer el cristalino transparente
+Q: Mujer de 62 años, hipermétrope, con presión intraocular elevada y cierre angular primario confirmado por gonioscopia, sin catarata. Según el ensayo EAGLE, ¿qué opción inicial dio mejor calidad de vida y control de la presión?
+= La extracción del cristalino transparente
+- La iridotomía láser periférica
+- La trabeculoplastia láser selectiva
+- La observación sin tratamiento
+X: En el ensayo EAGLE, en personas con cierre angular primario con presión alta o glaucoma por cierre angular, extraer el cristalino transparente como primera opción dio mejor calidad de vida y mejor control de la presión que la iridotomía láser. La trabeculoplastia es una opción en el ángulo abierto.
+q: A 62-year-old hyperopic woman has raised intraocular pressure and primary angle closure confirmed on gonioscopy, with no cataract. According to the EAGLE trial, which initial option gave better quality of life and pressure control?
+= Clear lens extraction
+- Peripheral laser iridotomy
+- Selective laser trabeculoplasty
+- Observation without treatment
+x: In the EAGLE trial, in people with primary angle closure with high pressure or angle-closure glaucoma, clear lens extraction as first option gave better quality of life and better pressure control than laser iridotomy. Trabeculoplasty is an option for open angles.
+
+@pruebas-tratamientos-farmacos|opt|pruebas/gonioscopia/|no sustituye a la gonioscopia
+Q: En una revisión, el óptico-optometrista observa con la prueba de Van Herick una cámara anterior periférica muy estrecha en un hipermétrope de 68 años sin síntomas. ¿Cuál es la actitud correcta?
+= Derivarlo a oftalmología para gonioscopia, porque Van Herick es un cribado que no la sustituye
+- Tranquilizarlo, porque sin síntomas ni ojo rojo el ángulo está abierto
+- Dilatarle la pupila para confirmar el cierre angular en la propia consulta
+- Graduarle de nuevo para reducir la hipermetropía y abrir el ángulo
+X: La prueba de Van Herick compara la profundidad de la cámara anterior periférica con el grosor corneal y sirve como filtro, pero no sustituye a la gonioscopia, que clasifica el ángulo; el óptico-optometrista deriva de forma preferente si sospecha un ángulo estrecho. Una graduación no modifica el ángulo.
+q: At a routine examination, the optometrist finds a very shallow peripheral anterior chamber with the Van Herick test in an asymptomatic 68-year-old hyperope. What is the correct approach?
+= Refer him to ophthalmology for gonioscopy, because Van Herick is a screening test that does not replace it
+- Reassure him, because without symptoms or a red eye the angle is open
+- Dilate his pupil to confirm angle closure in the practice
+- Update his prescription to reduce the hyperopia and open the angle
+x: The Van Herick test compares peripheral anterior chamber depth with corneal thickness and acts as a filter, but it does not replace gonioscopy, which classifies the angle; the optometrist refers soon if a narrow angle is suspected. A new prescription does not change the angle.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/vitrectomia/|No viajes en avión
+Q: Hombre de 63 años operado hace una semana de un agujero macular mediante vitrectomía con gas C3F8. Consulta porque quiere volar a Canarias la semana que viene. ¿Qué se le debe indicar?
+= Que no vuele mientras quede gas en el ojo, porque la burbuja se expande y puede cerrar la arteria de la retina
+- Que puede volar si mantiene la postura boca abajo durante el vuelo
+- Que puede volar sin problema, porque el gas se reabsorbe en pocos días
+- Que puede volar si usa un colirio hipotensor antes de embarcar
+X: El C3F8 permanece unas 6-8 semanas; mientras quede gas no se puede volar ni subir a gran altitud, ni recibir óxido nitroso, porque la burbuja se expande y puede subir la presión hasta cerrar la arteria de la retina. El aceite de silicona, en cambio, sí permite volar.
+q: A 63-year-old man had vitrectomy with C3F8 gas for a macular hole a week ago. He wants to fly to the Canary Islands next week. What should he be told?
+= Not to fly while gas remains in the eye, because the bubble expands and can occlude the retinal artery
+- That he may fly if he keeps a face-down posture during the flight
+- That he may fly safely, because the gas is absorbed within a few days
+- That he may fly if he uses a pressure-lowering drop before boarding
+x: C3F8 lasts about 6-8 weeks; while gas remains he must not fly, travel to high altitude or receive nitrous oxide, because the bubble expands and can raise the pressure until the retinal artery closes. Silicone oil, by contrast, allows flying.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/vitrectomia/|Muy frecuente en ojos con cristalino propio
+Q: ¿Cuál es la complicación más frecuente a medio plazo de la vitrectomía en un ojo que conserva su cristalino?
+= La catarata
+- La endoftalmitis
+- El redesprendimiento de retina
+- La pérdida grave de visión
+X: La catarata aparece en la mayoría de los ojos con cristalino propio en 1-2 años, sobre todo tras gas o silicona y en mayores de 50 años, y se opera como una catarata habitual. La endoftalmitis es muy rara (en torno a 1 de cada 2.000-3.000 o menos).
+q: What is the commonest medium-term complication of vitrectomy in an eye that still has its natural lens?
+= Cataract
+- Endophthalmitis
+- Retinal redetachment
+- Severe visual loss
+x: Cataract develops in most phakic eyes within 1-2 years, especially after gas or silicone oil and in people over 50, and is operated on like an ordinary cataract. Endophthalmitis is very rare (around 1 in 2,000-3,000 or fewer).
+
+@pruebas-tratamientos-farmacos|est|farmacos/antibioticos-oculares/|receta diferida
+Q: Niño de 5 años con ojo rojo y legañas amarillas desde hace dos días, sin dolor, sin fotofobia y con buena visión; no usa lentillas. Según las guías de atención primaria, ¿qué es lo más adecuado?
+= Lavados e higiene y esperar unos días, o una receta diferida de antibiótico tópico
+- Colirio de antibiótico con corticoide para acelerar la curación
+- Derivación urgente a oftalmología para cultivo de la secreción
+- Antibiótico oral para cubrir Haemophilus influenzae
+X: La conjuntivitis bacteriana es autolimitada: los antibióticos aumentan solo modestamente la curación temprana, por lo que en los casos leves se proponen medidas generales y esperar o una receta diferida. Las combinaciones con corticoide sin diagnóstico son peligrosas (herpes, hongos).
+q: A 5-year-old boy has had a red eye with yellow discharge for two days, with no pain, no photophobia and good vision; he does not wear contact lenses. According to primary care guidelines, what is most appropriate?
+= Bathing and hygiene and waiting a few days, or a delayed prescription for a topical antibiotic
+- An antibiotic-steroid eye drop to speed recovery
+- Urgent referral to ophthalmology for culture of the discharge
+- An oral antibiotic to cover Haemophilus influenzae
+x: Bacterial conjunctivitis is self-limiting: antibiotics only modestly increase early cure, so in mild cases general measures and waiting, or a delayed prescription, are recommended. Antibiotic-steroid combinations without a diagnosis are dangerous (herpes, fungi).
+
+@pruebas-tratamientos-farmacos|est|farmacos/antibioticos-oculares/|cefuroxima intracameral
+Q: ¿Qué medida tiene mejor evidencia para prevenir la endoftalmitis tras la cirugía de catarata?
+= La cefuroxima intracameral al final de la operación
+- Los colirios de fluoroquinolona durante un mes después de la cirugía
+- La pomada de eritromicina en el fondo de saco la noche anterior
+- La azitromicina oral en dosis única antes de la intervención
+X: El estudio de la ESCRS (2007) mostró que la cefuroxima intracameral al final de la operación reducía unas cinco veces el riesgo de endoftalmitis. Los antibióticos tópicos penetran poco en el interior del ojo y su uso prolongado favorece resistencias.
+q: Which measure has the best evidence for preventing endophthalmitis after cataract surgery?
+= Intracameral cefuroxime at the end of the operation
+- Fluoroquinolone eye drops for a month after surgery
+- Erythromycin ointment in the fornix the night before
+- A single dose of oral azithromycin before the operation
+x: The ESCRS study (2007) showed that intracameral cefuroxime at the end of surgery reduced the risk of endophthalmitis about fivefold. Topical antibiotics penetrate poorly into the eye, and prolonged use promotes resistance.
+
+@guias-historia|est|guias/sociedad-espanola-de-oftalmologia/|Archivos de la Sociedad Española de Oftalmología
+Q: ¿Cuál es la revista científica que edita la Sociedad Española de Oftalmología?
+= Archivos de la Sociedad Española de Oftalmología
+- Studium Ophthalmologicum
+- Revista Española de Retina y Vítreo
+- Anales del Instituto Barraquer
+X: La SEO edita los Archivos de la Sociedad Española de Oftalmología, revista mensual con revisión por pares, en castellano y en inglés e indexada en PubMed. Además publica una ponencia oficial cada año y modelos de consentimiento informado.
+q: Which scientific journal is published by the Spanish Society of Ophthalmology?
+= Archivos de la Sociedad Española de Oftalmología
+- Studium Ophthalmologicum
+- Revista Española de Retina y Vítreo
+- Anales del Instituto Barraquer
+x: The SEO publishes the Archivos de la Sociedad Española de Oftalmología, a monthly peer-reviewed journal in Spanish and English indexed in PubMed. It also publishes an official monograph each year and model informed consent forms.
+
+@guias-historia|est|guias/sociedad-espanola-de-oftalmologia/|no publica una guía clínica para cada enfermedad
+Q: Una médica de familia busca «la guía de la SEO» sobre el manejo del glaucoma. ¿Dónde es más probable que encuentre las recomendaciones clínicas detalladas?
+= En la sociedad de subespecialidad (SEG) y en las guías europeas que adopta, como las de la European Glaucoma Society
+- En la ponencia oficial anual de la SEO, que sigue la metodología GRADE
+- En los modelos de consentimiento informado de la SEO sobre cirugía de glaucoma
+- En una guía clínica propia que la SEO publica para cada enfermedad
+X: La SEO ofrece el marco general (congreso, revista, ponencias, consentimientos), pero no publica una guía clínica para cada enfermedad: las guías detalladas vienen de las sociedades de subespecialidad o de las europeas que estas adoptan. Una ponencia es una revisión de expertos, no una guía con metodología GRADE.
+q: A GP looks for "the SEO guideline" on glaucoma management. Where is she most likely to find detailed clinical recommendations?
+= In the subspecialty society (SEG) and the European guidelines it adopts, such as those of the European Glaucoma Society
+- In the SEO's annual official monograph, which follows GRADE methodology
+- In the SEO's model consent forms for glaucoma surgery
+- In a dedicated clinical guideline that the SEO publishes for every disease
+x: The SEO provides the general framework (congress, journal, monographs, consent forms), but it does not publish a clinical guideline for every disease: detailed guidelines come from subspecialty societies or the European societies they adopt. A monograph is an expert review, not a GRADE-based guideline.
+
+@guias-historia|est|novedades/terapia-celular-en-cornea-y-retina/|deficiencia limbar por quemaduras
+Q: Hombre de 40 años con una quemadura química antigua de un solo ojo, con la córnea cubierta de vasos y tejido opaco por pérdida de las células madre del limbo. ¿Qué terapia celular está autorizada en la Unión Europea para su caso?
+= Epitelio limbar autólogo cultivado a partir de una biopsia del otro ojo (Holoclar)
+- Inyección de células endoteliales cultivadas en la cámara anterior
+- Parche de epitelio pigmentario derivado de células madre embrionarias
+- Inyección intravítrea de células madre de su propia grasa
+X: Holoclar, autorizado por la EMA en 2015, cultiva una biopsia de 1-2 mm² del limbo sano del otro ojo y la injerta; restauró una córnea estable en el 77 %. Las células endoteliales inyectadas se aprobaron en Japón para la queratopatía bullosa, no para la deficiencia limbar.
+q: A 40-year-old man has an old chemical burn of one eye, with the cornea covered in vessels and opaque tissue due to loss of limbal stem cells. Which cell therapy is authorised in the European Union for his case?
+= Autologous cultivated limbal epithelium from a biopsy of the other eye (Holoclar)
+- Injection of cultured endothelial cells into the anterior chamber
+- A retinal pigment epithelium patch derived from embryonic stem cells
+- Intravitreal injection of stem cells from his own fat
+x: Holoclar, authorised by the EMA in 2015, cultures a 1-2 mm² biopsy of healthy limbus from the other eye and grafts it; it restored a stable cornea in 77%. Injected endothelial cells were approved in Japan for bullous keratopathy, not for limbal deficiency.
+
+@guias-historia|est|novedades/terapia-celular-en-cornea-y-retina/|Un ensayo serio no cobra al paciente
+Q: Mujer de 76 años con DMAE seca avanzada a la que una clínica privada ofrece, previo pago, inyectarle en ambos ojos «células madre» obtenidas de su propia grasa. ¿Qué se le debe aconsejar?
+= Desconfiar: no hay terapia celular de retina aprobada y un ensayo serio está registrado y no cobra al paciente
+- Aceptar, porque las células autólogas no tienen riesgo de rechazo ni de complicaciones
+- Aceptar, siempre que la clínica tenga autorización de la AEMPS para Holoclar
+- Tratar primero un ojo y, si mejora, inyectar el otro meses después
+X: Ninguna terapia celular de retina está aprobada; todo está en ensayos. En 2017 se describieron tres mujeres que quedaron ciegas o casi ciegas tras inyectarse en ambos ojos células de su grasa en una clínica privada. Un ensayo serio no cobra, está registrado y tiene aprobación de un comité de ética.
+q: A 76-year-old woman with advanced dry AMD is offered, for a fee, injections of "stem cells" from her own fat into both eyes at a private clinic. What should she be advised?
+= To be wary: no retinal cell therapy is approved, and a genuine trial is registered and does not charge patients
+- To accept, because autologous cells carry no risk of rejection or complications
+- To accept, provided the clinic holds AEMPS authorisation for Holoclar
+- To treat one eye first and, if it improves, inject the other months later
+x: No retinal cell therapy is approved; everything is still in trials. In 2017 three women were reported to have gone blind or nearly blind after having cells from their own fat injected into both eyes at a private clinic. A genuine trial does not charge, is registered and has ethics committee approval.
+
+@guias-historia|est|historia/el-anti-vegf-y-la-revolucion-de-la-dmae/|por primera vez, ganar visión
+Q: ¿Qué tratamiento de la DMAE neovascular demostró por primera vez, en los ensayos MARINA y ANCHOR de 2006, que la mayoría de los pacientes no perdía visión y muchos la mejoraban?
+= El ranibizumab intravítreo
+- El pegaptanib intravítreo
+- La terapia fotodinámica con verteporfino
+- La fotocoagulación con láser térmico
+X: En MARINA, alrededor del 95 % de los tratados con ranibizumab perdió menos de 15 letras y en torno a un tercio ganó 15 letras o más. El pegaptanib (ensayo VISION) solo frenaba la pérdida, y con la terapia fotodinámica casi nadie mejoraba.
+q: Which treatment for neovascular AMD first showed, in the 2006 MARINA and ANCHOR trials, that most patients did not lose vision and many improved?
+= Intravitreal ranibizumab
+- Intravitreal pegaptanib
+- Photodynamic therapy with verteporfin
+- Thermal laser photocoagulation
+x: In MARINA, about 95% of ranibizumab-treated patients lost fewer than 15 letters and around a third gained 15 letters or more. Pegaptanib (VISION trial) only slowed the loss, and with photodynamic therapy almost nobody improved.
+
+@guias-historia|est|historia/el-anti-vegf-y-la-revolucion-de-la-dmae/|resultados visuales similares
+Q: ¿Qué mostraron los ensayos CATT e IVAN sobre el bevacizumab en la DMAE neovascular?
+= Que conseguía resultados visuales similares al ranibizumab a un coste mucho menor
+- Que era claramente inferior al ranibizumab y debía abandonarse
+- Que solo era eficaz combinado con terapia fotodinámica
+- Que causaba vasculitis retiniana oclusiva con frecuencia
+X: El CATT (NEJM, 2011) y el IVAN (Lancet, 2013) mostraron que el bevacizumab, un fármaco oncológico usado fuera de indicación, daba resultados visuales similares al ranibizumab. La vasculitis oclusiva fue el problema del brolucizumab, no del bevacizumab.
+q: What did the CATT and IVAN trials show about bevacizumab in neovascular AMD?
+= That it achieved visual outcomes similar to ranibizumab at a much lower cost
+- That it was clearly inferior to ranibizumab and should be abandoned
+- That it was only effective combined with photodynamic therapy
+- That it frequently caused occlusive retinal vasculitis
+x: CATT (NEJM, 2011) and IVAN (Lancet, 2013) showed that bevacizumab, a cancer drug used off-label, gave visual outcomes similar to ranibizumab. Occlusive vasculitis was the problem with brolucizumab, not bevacizumab.
+
+@guias-historia|est|personajes/fred-hollows/|gafas de afaquia
+Q: ¿Qué defendió Fred Hollows para la cirugía de la catarata en países pobres como Nepal o Eritrea?
+= Operar con lente intraocular, fabricando las lentes a bajo coste en los propios países
+- Extraer el cristalino entero y entregar gafas de afaquia gruesas
+- Sustituir la cirugía por colirios que disolvieran la catarata
+- Trasladar a los pacientes a hospitales de Australia para operarlos
+X: Hollows defendió que los pobres merecían la misma cirugía que los ricos: extracción extracapsular con lente intraocular en lugar de gafas de afaquia, que se perdían o rompían. Propuso fabricar las lentes en Asmara y Katmandú, lo que redujo su coste a pocos dólares.
+q: What did Fred Hollows advocate for cataract surgery in poor countries such as Nepal or Eritrea?
+= Surgery with an intraocular lens, with the lenses manufactured cheaply in those countries
+- Removing the whole lens and providing thick aphakic spectacles
+- Replacing surgery with eye drops that would dissolve the cataract
+- Flying patients to Australian hospitals for their operations
+x: Hollows argued that the poor deserved the same surgery as the rich: extracapsular extraction with an intraocular lens instead of aphakic glasses, which got lost or broken. He proposed making the lenses in Asmara and Kathmandu, which cut their cost to a few dollars.
+
+@guias-historia|est|personajes/fred-hollows/|tracoma endémico
+Q: ¿Contra qué enfermedad dirigió Fred Hollows un programa nacional en las comunidades aborígenes de Australia entre 1976 y 1979?
+= El tracoma, que según la OMS sigue siendo endémico en Australia
+- La oncocercosis, transmitida por la mosca negra de los ríos
+- La retinopatía diabética, que había erradicado del país en 1990
+- El glaucoma congénito, frecuente en los niños aborígenes
+X: Hollows dirigió el National Trachoma and Eye Health Program, que examinó a más de 100.000 personas. No erradicó el tracoma: Australia sigue siendo el único país de altos ingresos con tracoma endémico según la OMS, y los programas actuales siguen la estrategia SAFE.
+q: Against which disease did Fred Hollows lead a national programme in Australian Aboriginal communities between 1976 and 1979?
+= Trachoma, which according to the WHO is still endemic in Australia
+- Onchocerciasis, transmitted by river blackflies
+- Diabetic retinopathy, which he eradicated from the country by 1990
+- Congenital glaucoma, common in Aboriginal children
+x: Hollows led the National Trachoma and Eye Health Program, which examined over 100,000 people. He did not eradicate trachoma: Australia remains the only high-income country with endemic trachoma according to the WHO, and current programmes follow the SAFE strategy.
+
+@guias-historia|est|preguntas-frecuentes/las-moscas-volantes-son-peligrosas/|fondo de ojo con dilatación de la pupila
+Q: Mujer de 58 años, miope, que desde ayer ve una mosca grande en forma de anillo y destellos en la parte lateral del campo visual del ojo derecho, sin sombra ni pérdida de visión. ¿Cuál es la actitud correcta?
+= Fondo de ojo con dilatación que explore toda la periferia, el mismo día o en 24 horas
+- Tranquilizarla, porque el desprendimiento de vítreo posterior es un proceso normal
+- Oftalmoscopia directa sin dilatar en atención primaria y alta si es normal
+- Revisión ordinaria con el oftalmólogo en unos meses si persisten las moscas
+X: Las moscas nuevas con destellos se asocian a un desgarro de retina en alrededor del 14 % de los casos, por lo que exigen un fondo de ojo con dilatación que vea toda la periferia. La oftalmoscopia directa de atención primaria no basta para descartar un desgarro.
+q: A 58-year-old myopic woman has, since yesterday, seen a large ring-shaped floater and flashes in the side of the visual field of her right eye, with no shadow or loss of vision. What is the correct approach?
+= Dilated fundus examination of the whole periphery, the same day or within 24 hours
+- Reassure her, because posterior vitreous detachment is a normal process
+- Undilated direct ophthalmoscopy in primary care, discharging her if normal
+- A routine ophthalmology review in a few months if the floaters persist
+x: New floaters with flashes are associated with a retinal tear in about 14% of cases, so they require dilated fundoscopy of the whole periphery. Direct ophthalmoscopy in primary care is not enough to rule out a tear.
+
+@guias-historia|est|preguntas-frecuentes/las-moscas-volantes-son-peligrosas/|si se ve sangre en el vítreo
+Q: En una persona con moscas volantes y destellos de comienzo reciente, ¿qué hallazgo multiplica unas 10 veces la probabilidad de que exista un desgarro de retina?
+= La presencia de sangre en el vítreo
+- Que la persona sea miope
+- Que las moscas tengan forma de anillo
+- Que los destellos se noten más a oscuras
+X: Según la revisión de Hollands (JAMA, 2009), ver sangre en el vítreo aumenta unas 10 veces la probabilidad de desgarro; clínicamente se nota como una «lluvia» de puntos nuevos y exige urgencias el mismo día. La mosca en anillo suele corresponder a un desprendimiento de vítreo posterior.
+q: In a person with recent-onset floaters and flashes, which finding increases the likelihood of a retinal tear about tenfold?
+= Blood in the vitreous
+- The person being myopic
+- Ring-shaped floaters
+- Flashes that are more noticeable in the dark
+x: According to Hollands' review (JAMA, 2009), blood in the vitreous increases the likelihood of a tear about tenfold; clinically it is felt as a "shower" of new spots and needs same-day emergency care. A ring-shaped floater usually reflects posterior vitreous detachment.

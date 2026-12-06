@@ -1,0 +1,699 @@
+@ojo-vision-optometria|est|ojo-y-vision/alimentacion-y-salud-ocular/|mala visión nocturna
+Q: Mujer de 38 años operada hace tres años de una derivación bariátrica malabsortiva, que dejó los suplementos, consulta por ver cada vez peor al anochecer y ojos muy secos. ¿Qué carencia hay que sospechar en primer lugar?
+= Carencia de vitamina A, cuyo primer síntoma suele ser la mala visión nocturna
+- Carencia de luteína y zeaxantina, que causa ceguera nocturna en semanas
+- Carencia de omega-3, que destruye la rodopsina de los bastones
+- Carencia de vitamina C, que produce manchas de Bitot y úlceras corneales
+X: La vitamina A forma parte de la rodopsina de los bastones; su carencia aparece tras cirugía bariátrica sin suplementos y empieza con mala visión nocturna, seguida de sequedad intensa y manchas de Bitot. La luteína es un pigmento macular, pero su falta no produce ceguera nocturna.
+q: A 38-year-old woman who had a malabsorptive bariatric bypass three years ago, and stopped her supplements, reports increasingly poor vision at dusk and very dry eyes. Which deficiency should be suspected first?
+= Vitamin A deficiency, whose first symptom is usually poor night vision
+- Lutein and zeaxanthin deficiency, which causes night blindness within weeks
+- Omega-3 deficiency, which destroys rhodopsin in the rods
+- Vitamin C deficiency, which produces Bitot's spots and corneal ulcers
+x: Vitamin A is part of rhodopsin in the rods; deficiency occurs after bariatric surgery without supplements and begins with poor night vision, followed by severe dryness and Bitot's spots. Lutein is a macular pigment, but its lack does not cause night blindness.
+
+@ojo-vision-optometria|est|ojo-y-vision/alimentacion-y-salud-ocular/|placebo de aceite de oliva
+Q: ¿Qué concluyó el ensayo DREAM (2018) sobre los suplementos de omega-3 en el ojo seco moderado o grave?
+= Que no fueron mejores que un placebo de aceite de oliva a los 12 meses
+- Que redujeron los síntomas a la mitad frente a placebo a los 12 meses
+- Que solo fueron eficaces en mujeres posmenopáusicas con ojo seco grave
+- Que fueron eficaces combinados con luteína, pero no administrados solos
+X: En el ensayo DREAM, con 535 personas, los omega-3 no superaron al placebo de aceite de oliva al año; el informe TFOS Lifestyle considera la evidencia inconsistente. La idea de que el omega-3 «quita» el ojo seco es uno de los mitos recogidos en la ficha.
+q: What did the DREAM trial (2018) conclude about omega-3 supplements in moderate or severe dry eye?
+= That they were no better than an olive oil placebo at 12 months
+- That they halved symptoms compared with placebo at 12 months
+- That they were effective only in postmenopausal women with severe dry eye
+- That they were effective combined with lutein, but not on their own
+x: In the DREAM trial, with 535 people, omega-3 did not outperform the olive oil placebo at one year; the TFOS Lifestyle report considers the evidence inconsistent. The idea that omega-3 "cures" dry eye is one of the myths listed in the article.
+
+@ojo-vision-optometria|opt|optometria/lentes-rigidas-permeables-al-gas/|neutraliza las irregularidades
+Q: ¿Por qué una lente rígida permeable al gas da mejor visión que una blanda en una córnea con astigmatismo irregular?
+= Porque la lágrima bajo la lente forma una lente líquida y la cara anterior regular de la lente pasa a ser la superficie óptica
+- Porque su material tiene un índice de refracción muy superior al de la córnea y compensa el cono
+- Porque se adapta a la forma de la córnea y reproduce exactamente su irregularidad con potencia inversa
+- Porque su diámetro mayor que la córnea la estabiliza sobre la esclera y evita su rotación
+X: La lente rígida no se deforma; la lágrima rellena el espacio y, con un índice casi igual al corneal, neutraliza las irregularidades, de modo que la luz «ve» la cara anterior de la lente, regular y esférica. Las RPG son corneales (8,5-10,5 mm), más pequeñas que la córnea, no se apoyan en la esclera.
+q: Why does a rigid gas-permeable lens give better vision than a soft lens on a cornea with irregular astigmatism?
+= Because the tears under the lens form a liquid lens and the regular front surface of the lens becomes the optical surface
+- Because its material has a much higher refractive index than the cornea and compensates for the cone
+- Because it moulds to the cornea and reproduces its irregularity exactly with opposite power
+- Because its diameter, larger than the cornea, stabilises it on the sclera and prevents rotation
+x: The rigid lens keeps its shape; the tears fill the gap and, with an index almost equal to the cornea's, neutralise the irregularities, so the light "sees" the regular, spherical front of the lens. RGP lenses are corneal (8.5-10.5 mm), smaller than the cornea, and do not rest on the sclera.
+
+@ojo-vision-optometria|opt|optometria/lentes-rigidas-permeables-al-gas/|con la lente y su estuche
+Q: Hombre de 29 años con queratocono, usuario de lentes rígidas permeables al gas, acude a la óptica con ojo rojo, dolor intenso, fotofobia y una mancha blanca en la córnea. ¿Cuál es la actuación correcta del óptico-optometrista?
+= Retirar la lente, no volver a ponerla y remitirle a urgencias oftalmológicas el mismo día con la lente y su estuche
+- Retirar la lente, ocluir el ojo con un parche y citarle en 48 horas para revisar la adaptación
+- Mantener la lente para proteger la córnea y derivarle de forma preferente en unas semanas
+- Cambiar a una lente blanda de mayor diámetro y revisarle a la semana si persiste el dolor
+X: Dolor intenso, fotofobia, baja de visión o mancha blanca sugieren queratitis infecciosa: la lente se retira y se acude el mismo día a urgencias oftalmológicas con la lente y el estuche. No se debe tapar el ojo de un usuario de lentillas con ojo rojo.
+q: A 29-year-old man with keratoconus who wears rigid gas-permeable lenses comes to the optometrist with a red eye, severe pain, photophobia and a white spot on the cornea. What is the correct action for the optometrist?
+= Remove the lens, not reinsert it and refer him to emergency ophthalmology the same day with the lens and its case
+- Remove the lens, patch the eye and book a review of the fitting in 48 hours
+- Leave the lens in to protect the cornea and refer him soon, within a few weeks
+- Switch to a larger-diameter soft lens and review him in a week if the pain persists
+x: Severe pain, photophobia, reduced vision or a white spot suggest infectious keratitis: the lens is removed and the patient goes the same day to emergency ophthalmology with the lens and case. The eye of a contact lens wearer with a red eye should not be patched.
+
+@ojo-vision-optometria|opt|optometria/lentes-rigidas-permeables-al-gas/|no detienen la enfermedad
+Q: Una paciente con queratocono pregunta si sus lentes rígidas permeables al gas aplanan la córnea y frenan la enfermedad. ¿Qué es correcto según la ficha?
+= Mejoran la visión, pero no detienen la enfermedad; si hay progresión debe valorarse el cross-linking
+- Aplanan el cono de forma permanente y evitan la necesidad de cross-linking en la mayoría
+- Frenan la progresión solo si se usan también por la noche, como en la ortoqueratología
+- Hacen progresar el queratocono por el roce, por lo que deben limitarse a pocas horas al día
+X: Las lentes rígidas no hacen progresar el queratocono ni lo curan; mejoran la visión, y el tratamiento que frena la progresión es el cross-linking, lo que exige un seguimiento coordinado con el oftalmólogo. Lo que empeora el queratocono es frotarse los ojos, no la lente bien adaptada.
+q: A patient with keratoconus asks whether her rigid gas-permeable lenses flatten the cornea and slow the disease. What is correct according to the article?
+= They improve vision but do not halt the disease; if it progresses, cross-linking should be considered
+- They flatten the cone permanently and avoid the need for cross-linking in most patients
+- They slow progression only if also worn overnight, as in orthokeratology
+- They make keratoconus progress through rubbing, so they should be limited to a few hours a day
+x: Rigid lenses neither make keratoconus progress nor cure it; they improve vision, and the treatment that slows progression is cross-linking, which requires follow-up coordinated with the ophthalmologist. What worsens keratoconus is eye rubbing, not a well-fitted lens.
+
+@ojo-vision-optometria|opt|optometria/la-optometria-profesion-y-competencias/|No prescribe medicamentos
+Q: Una mujer con ojo rojo y legañas pide en la óptica que el óptico-optometrista le recete un colirio antibiótico. En España, ¿qué debe hacer este profesional?
+= Explicar que no puede prescribir medicamentos y orientarla al médico, derivando si hay signos de alarma
+- Prescribirle un colirio antibiótico, porque la conjuntivitis está dentro de sus competencias
+- Recetarle un colirio antibiótico con corticoide si la agudeza visual es normal
+- Dispensarle un antibiótico sin receta, ya que los colirios oftálmicos no la requieren
+X: En España el óptico-optometrista no diagnostica ni trata enfermedades oculares y no prescribe medicamentos, ni siquiera colirios antibióticos o antialérgicos. En el Reino Unido algunos optometristas sí pueden prescribir como prescriptores independientes, lo que hace tentador el distractor.
+q: A woman with a red eye and discharge asks the optometrist at an optician's to prescribe her antibiotic eye drops. In Spain, what should this professional do?
+= Explain that they cannot prescribe medicines and direct her to a doctor, referring if there are warning signs
+- Prescribe antibiotic eye drops, because conjunctivitis is within their competences
+- Prescribe a combined antibiotic and steroid drop if visual acuity is normal
+- Supply an antibiotic without prescription, since ophthalmic drops do not require one
+x: In Spain the optometrist does not diagnose or treat eye diseases and does not prescribe medicines, not even antibiotic or anti-allergy drops. In the UK some optometrists can prescribe as independent prescribers, which makes the distractor tempting.
+
+@ojo-vision-optometria|opt|optometria/la-optometria-profesion-y-competencias/|requiere refracción subjetiva
+Q: ¿Qué papel tiene el autorrefractómetro en una revisión optométrica completa?
+= Orienta la graduación, pero la graduación final requiere refracción subjetiva
+- Da una graduación exacta que puede prescribirse directamente sin más pruebas
+- Sustituye a la medida de la agudeza visual de lejos y de cerca
+- Solo se usa en niños, porque en adultos se gradúa siempre por retinoscopia
+X: El autorrefractómetro es una refracción objetiva que orienta; la graduación final se ajusta con refracción subjetiva, equilibrio binocular y ojo dominante. Que «las graduaciones de ordenador son exactas» es un mito recogido en la ficha.
+q: What role does the autorefractor play in a full optometric eye examination?
+= It guides the prescription, but the final prescription requires subjective refraction
+- It gives an exact prescription that can be issued directly without further tests
+- It replaces measurement of distance and near visual acuity
+- It is used only in children, because adults are always refracted by retinoscopy
+x: The autorefractor is an objective refraction that provides guidance; the final prescription is refined with subjective refraction, binocular balance and the dominant eye. That "computer prescriptions are exact" is a myth listed in the article.
+
+@ojo-vision-optometria|est|optometria/la-optometria-profesion-y-competencias/|prescriptores independientes
+Q: En el modelo del World Council of Optometry, ¿qué caracteriza al nivel 4 (terapéutica ocular) y dónde se aplica?
+= El tratamiento farmacológico de algunas enfermedades; en el Reino Unido, por optometristas registrados como prescriptores independientes
+- La fabricación y dispensación de lentes; es el nivel habitual de los establecimientos de óptica españoles
+- La detección de enfermedad con instrumentos; es el nivel máximo permitido en el Reino Unido
+- La cirugía refractiva con láser; está autorizada a los optometristas en toda la Unión Europea
+X: El nivel 4 incluye el tratamiento farmacológico; en el Reino Unido, desde 2008, los optometristas con formación adicional pueden ser prescriptores independientes. En España la práctica habitual corresponde al nivel 3 (diagnóstico ocular, con detección y derivación).
+q: In the World Council of Optometry model, what characterises level 4 (ocular therapeutics) and where does it apply?
+= Drug treatment of some diseases; in the UK, by optometrists registered as independent prescribers
+- Manufacturing and dispensing lenses; it is the usual level in Spanish optician practices
+- Detection of disease with instruments; it is the highest level allowed in the UK
+- Laser refractive surgery; it is authorised for optometrists throughout the European Union
+x: Level 4 includes drug treatment; in the UK, since 2008, optometrists with additional training can register as independent prescribers. In Spain usual practice corresponds to level 3 (ocular diagnosis, with detection and referral).
+
+@urgencias|est|sintomas/pupilas-de-distinto-tamano/|angio-TC o angio-RM urgente
+Q: Mujer de 52 años con cefalea intensa de inicio brusco, pupila derecha dilatada, párpado derecho muy caído y visión doble. ¿Cuál es la actitud adecuada?
+= Urgencias hospitalarias o 112 de inmediato, con angio-TC o angio-RM urgente por posible aneurisma
+- Valoración preferente por oftalmología en unos días con pruebas farmacológicas pupilares
+- Observación domiciliaria, ya que la causa más frecuente es microvascular y respeta la pupila
+- Instilar pilocarpina diluida en atención primaria y derivar solo si no se contrae
+X: La combinación de pupila dilatada, ptosis y diplopía sugiere una parálisis del III par con afectación pupilar por un aneurisma que lo comprime, y exige angio-TC o angio-RM urgente. Es cierto que la causa microvascular es la más frecuente, pero suele respetar la pupila.
+q: A 52-year-old woman has a sudden severe headache, a dilated right pupil, a markedly drooping right eyelid and double vision. What is the appropriate action?
+= Hospital emergency department or 112 immediately, with urgent CT or MR angiography for a possible aneurysm
+- Ophthalmology review within a few days with pharmacological pupil tests
+- Observation at home, as the most common cause is microvascular and spares the pupil
+- Instil dilute pilocarpine in primary care and refer only if the pupil does not constrict
+x: The combination of a dilated pupil, ptosis and diplopia suggests a pupil-involving third nerve palsy from a compressing aneurysm, and requires urgent CT or MR angiography. It is true that the microvascular cause is the most common, but it usually spares the pupil.
+
+@urgencias|est|sintomas/pupilas-de-distinto-tamano/|aumenta en penumbra
+Q: Si la diferencia de tamaño entre las pupilas aumenta en penumbra, ¿qué pupila es la anormal y qué causa es típica?
+= La pequeña, que no se dilata; por ejemplo, un síndrome de Horner
+- La grande, que no se contrae; por ejemplo, una parálisis del III par
+- La grande, que no se contrae; por ejemplo, una pupila tónica de Adie
+- Ninguna, porque es el patrón típico de la anisocoria fisiológica
+X: El dilatador del iris depende del simpático; si la anisocoria aumenta en penumbra, la pupila pequeña no se dilata (Horner, colirios mióticos, uveítis). Cuando la diferencia aumenta con luz falla la grande, y en la fisiológica la diferencia es igual con luz y en penumbra.
+q: If the difference in size between the pupils increases in dim light, which pupil is abnormal and what is a typical cause?
+= The smaller one, which fails to dilate; for example, Horner syndrome
+- The larger one, which fails to constrict; for example, a third nerve palsy
+- The larger one, which fails to constrict; for example, an Adie tonic pupil
+- Neither, because this is the typical pattern of physiological anisocoria
+x: The iris dilator depends on the sympathetic system; if anisocoria increases in dim light, the small pupil is failing to dilate (Horner, miotic drops, uveitis). When the difference increases in bright light the large pupil is at fault, and in physiological anisocoria the difference is the same in light and dim conditions.
+
+@urgencias|opt|sintomas/pupilas-de-distinto-tamano/|No requiere estudio
+Q: En una revisión rutinaria, un óptico-optometrista observa en un joven sin síntomas una diferencia pupilar de 0,5 mm, igual con luz y en penumbra, que ya se ve en fotos antiguas, con párpados y motilidad normales. ¿Qué procede?
+= Explicar que es una anisocoria fisiológica que no requiere estudio
+- Derivar a urgencias el mismo día para descartar una disección carotídea
+- Derivar de forma preferente a neuroftalmología para pruebas con apraclonidina
+- Derivar a urgencias oftalmológicas por sospecha de glaucoma agudo
+X: Una diferencia menor de 1 mm, igual con luz y en penumbra, presente en fotos antiguas y sin otros signos corresponde a una anisocoria fisiológica, presente en una de cada cinco personas, y no requiere estudio. La disección carotídea se sospecha ante una pupila pequeña nueva con ptosis y dolor de cuello o cara.
+q: At a routine examination, an optometrist notices in an asymptomatic young man a pupil difference of 0.5 mm, the same in light and dim conditions, already visible in old photographs, with normal eyelids and eye movements. What is appropriate?
+= Explain that it is physiological anisocoria that needs no investigation
+- Refer to the emergency department the same day to rule out carotid dissection
+- Refer soon to neuro-ophthalmology for apraclonidine testing
+- Refer to emergency ophthalmology for suspected acute glaucoma
+x: A difference under 1 mm, the same in light and dim conditions, present in old photographs and without other signs, is physiological anisocoria, found in one in five people, and needs no investigation. Carotid dissection is suspected with a new small pupil plus ptosis and neck or face pain.
+
+@cornea-superficie|est|enfermedades/conjuntivitis-bacteriana/|síndrome conjuntivitis-otitis
+Q: Niño de 3 años con ojo rojo y secreción purulenta que le pega los párpados al despertar y, a la vez, otitis media del mismo lado. ¿Qué germen y qué manejo son más probables?
+= Haemophilus influenzae no tipable; suele necesitar antibiótico oral
+- Neisseria gonorrhoeae; requiere ceftriaxona sistémica y estudio de ITS
+- Adenovirus; basta con lavados y no precisa antibiótico
+- Pseudomonas; precisa una quinolona tópica y valoración el mismo día
+X: Con H. influenzae es típico el síndrome conjuntivitis-otitis, que suele necesitar antibiótico oral. El gonococo produce una forma hiperaguda con secreción que reaparece al limpiarla, y Pseudomonas se asocia a lentillas.
+q: A 3-year-old boy has a red eye with purulent discharge that glues the eyelids shut on waking and, at the same time, otitis media on the same side. Which organism and management are most likely?
+= Non-typeable Haemophilus influenzae; it usually needs an oral antibiotic
+- Neisseria gonorrhoeae; it requires systemic ceftriaxone and STI testing
+- Adenovirus; cleaning alone is enough and no antibiotic is needed
+- Pseudomonas; it requires a topical quinolone and same-day assessment
+x: Conjunctivitis-otitis syndrome is typical of H. influenzae and usually needs an oral antibiotic. Gonococcus causes a hyperacute form with discharge that reappears after cleaning, and Pseudomonas is associated with contact lenses.
+
+@cornea-superficie|est|enfermedades/conjuntivitis-bacteriana/|Ceftriaxona sistémica
+Q: Varón de 24 años con secreción muy abundante que reaparece nada más limpiarla, párpados tensos, quemosis y ganglio preauricular, de pocas horas de evolución. ¿Qué tratamiento corresponde?
+= Ceftriaxona sistémica, lavados, valoración oftalmológica urgente y estudio de ITS y de la pareja
+- Colirio de amplio espectro y revisión si no mejora en 5-7 días
+- Prescripción diferida de antibiótico tópico y lavado de manos
+- Colirio combinado de antibiótico y corticoide para reducir la inflamación
+X: Es una conjuntivitis hiperaguda, típicamente gonocócica, que puede perforar la córnea en uno o dos días; se trata con ceftriaxona sistémica y oftalmólogo urgente. El colirio tópico solo es adecuado en la forma aguda común, no en la hiperaguda.
+q: A 24-year-old man has, over a few hours, very profuse discharge that reappears as soon as it is wiped away, tense eyelids, chemosis and a preauricular node. Which treatment is appropriate?
+= Systemic ceftriaxone, irrigation, urgent ophthalmology assessment and STI and partner testing
+- Broad-spectrum eye drops and review if not better in 5-7 days
+- Delayed prescription of a topical antibiotic and hand washing
+- Combined antibiotic and steroid drops to reduce inflammation
+x: This is hyperacute conjunctivitis, typically gonococcal, which can perforate the cornea within one or two days; it is treated with systemic ceftriaxone and urgent ophthalmology. Topical drops are suitable only for the common acute form, not the hyperacute one.
+
+@cornea-superficie|est|enfermedades/conjuntivitis-bacteriana/|Prescripción diferida
+Q: En un adulto con conjuntivitis bacteriana aguda leve, ¿qué mostró el ensayo británico de atención primaria de Everitt (BMJ, 2006) sobre la prescripción diferida?
+= Que redujo mucho el uso de antibióticos con una duración de síntomas parecida
+- Que alargó de forma clara la duración de los síntomas frente al antibiótico inmediato
+- Que aumentó las complicaciones corneales frente al antibiótico inmediato
+- Que solo fue útil en niños menores de cinco años en guarderías
+X: Dar la receta para usarla solo si no hay mejoría redujo mucho el uso de antibióticos con una duración de síntomas parecida; por eso AAO y NICE aceptan la actitud expectante en casos leves. El beneficio del antibiótico tópico existe, pero es modesto.
+q: In an adult with mild acute bacterial conjunctivitis, what did the British primary care trial by Everitt (BMJ, 2006) show about delayed prescribing?
+= That it greatly reduced antibiotic use with a similar duration of symptoms
+- That it clearly prolonged symptoms compared with an immediate antibiotic
+- That it increased corneal complications compared with an immediate antibiotic
+- That it was useful only in children under five attending nursery
+x: Giving a prescription to use only if there is no improvement greatly reduced antibiotic use with a similar duration of symptoms; that is why the AAO and NICE accept watchful waiting in mild cases. Topical antibiotics do help, but the benefit is modest.
+
+@cristalino-glaucoma|est|enfermedades/glaucoma-agudo-de-angulo-cerrado/|halos de colores alrededor de las luces
+Q: Mujer hipermétrope de 68 años que, al anochecer, presenta dolor intenso en el ojo izquierdo, cefalea del mismo lado, vómitos, visión borrosa con halos de colores y pupila mediana poco reactiva. ¿Cuál es la actuación correcta en atención primaria?
+= Sospechar un glaucoma agudo de ángulo cerrado y derivar el mismo día a urgencias de oftalmología
+- Tratar los vómitos y la cefalea como una migraña y revisar en 48 horas
+- Instilar un colirio dilatador para explorar el fondo de ojo antes de derivar
+- Pautar un colirio de corticoide y derivar de forma preferente en unos días
+X: Ojo rojo con dolor intenso, halos, pupila mediana y vómitos en una hipermétrope mayor es un cierre angular agudo, urgencia del mismo día; no hace falta tonómetro para sospecharlo. Confundirlo con migraña o gastroenteritis es un error clásico, y dilatar ese ojo está contraindicado.
+q: A 68-year-old long-sighted woman develops, at dusk, severe pain in her left eye, headache on the same side, vomiting, blurred vision with coloured haloes and a mid-dilated, poorly reactive pupil. What is the correct action in primary care?
+= Suspect acute angle-closure glaucoma and refer the same day to emergency ophthalmology
+- Treat the vomiting and headache as migraine and review in 48 hours
+- Instil a dilating drop to examine the fundus before referring
+- Prescribe steroid drops and refer soon, within a few days
+x: A red eye with severe pain, haloes, a mid-dilated pupil and vomiting in an older hyperopic woman is acute angle closure, a same-day emergency; a tonometer is not needed to suspect it. Mistaking it for migraine or gastroenteritis is a classic error, and dilating that eye is contraindicated.
+
+@cristalino-glaucoma|est|enfermedades/glaucoma-agudo-de-angulo-cerrado/|también en el otro ojo
+Q: Tras controlar la presión en una crisis de cierre angular agudo por bloqueo pupilar, ¿por qué se hace iridotomía láser también en el ojo contralateral?
+= Porque sin tratamiento entre el 40 y el 80 % de los ojos adelfos sufrían una crisis en los años siguientes
+- Porque la iridotomía del ojo afectado aumenta la presión del otro ojo por vía refleja
+- Porque la acetazolamida usada en la crisis cierra el ángulo del otro ojo
+- Porque el ojo contralateral tiene siempre ya sinequias que solo el láser deshace
+X: El otro ojo es casi siempre también estrecho; en las series clásicas, sin tratamiento, entre el 40 y el 80 % de los ojos adelfos sufrían una crisis. La iridotomía deshace el bloqueo pupilar; no se trata de un efecto reflejo ni farmacológico.
+q: After pressure control in an acute angle-closure attack due to pupil block, why is laser iridotomy also performed in the fellow eye?
+= Because without treatment 40 to 80% of fellow eyes had an attack in the following years
+- Because iridotomy of the affected eye raises the pressure in the other eye by reflex
+- Because the acetazolamide used in the attack closes the angle of the other eye
+- Because the fellow eye always already has synechiae that only the laser can break
+x: The other eye is almost always narrow too; in classic series, without treatment, 40 to 80% of fellow eyes had an attack. Iridotomy relieves pupil block; it is not about a reflex or drug effect.
+
+@cristalino-glaucoma|est|enfermedades/glaucoma-agudo-de-angulo-cerrado/|a la vez y miopía brusca
+Q: Mujer de 34 años que empezó hace diez días un tratamiento con topiramato consulta por visión borrosa de lejos de inicio brusco y dolor en ambos ojos con presión muy alta. ¿Qué mecanismo es el más probable?
+= Cierre angular secundario bilateral por desplazamiento anterior del cuerpo ciliar inducido por el fármaco
+- Cierre angular primario por bloqueo pupilar en un ojo hipermétrope
+- Glaucoma de ángulo abierto agudizado por un efecto corticoideo del fármaco
+- Uveítis anterior bilateral con miosis y presión baja
+X: El topiramato es el ejemplo clásico de cierre angular secundario, con cierre en los dos ojos a la vez y miopía brusca, por desplazamiento anterior del cuerpo ciliar; su tratamiento es distinto del bloqueo pupilar. Si el cierre es bilateral o hay miopía brusca, debe buscarse una causa farmacológica.
+q: A 34-year-old woman who started topiramate ten days ago presents with sudden blurred distance vision and pain in both eyes with very high pressure. What is the most likely mechanism?
+= Bilateral secondary angle closure from drug-induced anterior displacement of the ciliary body
+- Primary angle closure from pupil block in a hyperopic eye
+- Open-angle glaucoma worsened by a steroid-like effect of the drug
+- Bilateral anterior uveitis with miosis and low pressure
+x: Topiramate is the classic example of secondary angle closure, with closure in both eyes at once and sudden myopia, from anterior displacement of the ciliary body; its treatment differs from pupil block. If closure is bilateral or there is sudden myopia, a drug cause should be sought.
+
+@retina-macula|est|enfermedades/edema-macular-diabetico/|afectación central
+Q: En el edema macular diabético, ¿qué hallazgo de la OCT decide, junto con la agudeza visual, si se empieza a inyectar?
+= Que el edema tenga o no afectación central
+- Que existan o no exudados duros en la retinografía
+- Que haya o no microaneurismas en la angiografía
+- Que la presión intraocular supere o no los 21 mmHg
+X: La clasificación actual por OCT distingue el edema con afectación central del que no la tiene, y esa es la palabra clave para iniciar inyecciones. Los exudados duros cerca de la mácula hacen sospechar edema en el cribado, pero no deciden el tratamiento.
+q: In diabetic macular oedema, which OCT finding decides, together with visual acuity, whether to start injections?
+= Whether or not the oedema involves the centre
+- Whether or not there are hard exudates on the fundus photograph
+- Whether or not there are microaneurysms on angiography
+- Whether or not intraocular pressure exceeds 21 mmHg
+x: The current OCT classification separates centre-involving oedema from non-centre-involving oedema, and that is the key factor in starting injections. Hard exudates near the macula raise suspicion of oedema at screening, but do not decide treatment.
+
+@retina-macula|est|enfermedades/edema-macular-diabetico/|vigilar de cerca
+Q: Hombre de 61 años con diabetes tipo 2 y edema macular con afectación central en la OCT, pero con agudeza visual de 20/25. Según el Protocolo V de la red DRCR, ¿qué opción es razonable?
+= Vigilar de cerca y tratar con anti-VEGF si baja la visión
+- Fotocoagulación en rejilla inmediata para evitar la pérdida visual
+- Vitrectomía precoz para eliminar el líquido macular
+- Implante de dexametasona como primera opción por su larga duración
+X: En el Protocolo V, en ojos con edema central y buena visión, aflibercept, láser u observación con rescate no difirieron en pérdida de visión a 2 años, por lo que se puede vigilar de cerca. La vitrectomía se reserva para casos con tracción.
+q: A 61-year-old man with type 2 diabetes has centre-involving macular oedema on OCT but visual acuity of 20/25. According to DRCR Protocol V, what option is reasonable?
+= Monitor closely and treat with anti-VEGF if vision drops
+- Immediate grid photocoagulation to prevent visual loss
+- Early vitrectomy to remove the macular fluid
+- A dexamethasone implant as first choice because of its long duration
+x: In Protocol V, in eyes with centre-involving oedema and good vision, aflibercept, laser or observation with rescue did not differ in visual loss at 2 years, so close monitoring is acceptable. Vitrectomy is reserved for cases with traction.
+
+@retina-macula|est|enfermedades/edema-macular-diabetico/|subida de la presión intraocular
+Q: ¿Cuáles son los principales inconvenientes de los implantes intravítreos de corticoide en el edema macular diabético?
+= La catarata y la subida de la presión intraocular, que obliga a controlarla
+- La hipotensión ocular persistente y el desprendimiento coroideo
+- La hemorragia vítrea y la neovascularización del iris
+- La atrofia geográfica y la pérdida de campo visual periférico
+X: Los implantes de dexametasona o fluocinolona son útiles si el anti-VEGF no basta o en pseudofáquicos, pero producen catarata y subida de la presión intraocular. Por eso son especialmente adecuados en personas ya operadas de catarata.
+q: What are the main drawbacks of intravitreal steroid implants in diabetic macular oedema?
+= Cataract and raised intraocular pressure, which must be monitored
+- Persistent ocular hypotony and choroidal detachment
+- Vitreous haemorrhage and iris neovascularisation
+- Geographic atrophy and loss of peripheral visual field
+x: Dexamethasone or fluocinolone implants are useful when anti-VEGF is insufficient or in pseudophakic eyes, but they cause cataract and raised intraocular pressure. That is why they suit people who have already had cataract surgery.
+
+@uveitis-neuro|est|enfermedades/toxoplasmosis-ocular/|faro en la niebla
+Q: Mujer de 31 años con moscas volantes y visión borrosa en un ojo desde hace una semana. En el fondo de ojo se ve un foco blanco-amarillento con vitritis intensa junto a una cicatriz pigmentada. ¿Cuál es el diagnóstico más probable?
+= Retinocoroiditis por Toxoplasma gondii reactivada junto a una cicatriz antigua
+- Retinitis por citomegalovirus en una paciente inmunodeprimida
+- Linfoma intraocular con vitritis en láminas
+- Toxocariasis con granuloma periférico sin cicatriz satélite
+X: La lesión activa con vitritis intensa («faro en la niebla») junto a una cicatriz pigmentada es casi patognomónica de toxoplasmosis ocular reactivada. El linfoma afecta a personas mayores, y la toxocariasis no presenta cicatriz satélite.
+q: A 31-year-old woman has had floaters and blurred vision in one eye for a week. Fundoscopy shows a yellow-white focus with intense vitritis next to a pigmented scar. What is the most likely diagnosis?
+= Reactivated Toxoplasma gondii retinochoroiditis next to an old scar
+- Cytomegalovirus retinitis in an immunosuppressed patient
+- Intraocular lymphoma with sheet-like vitritis
+- Toxocariasis with a peripheral granuloma and no satellite scar
+x: An active lesion with intense vitritis ("headlight in the fog") next to a pigmented scar is almost pathognomonic of reactivated ocular toxoplasmosis. Lymphoma affects older people, and toxocariasis has no satellite scar.
+
+@uveitis-neuro|est|enfermedades/toxoplasmosis-ocular/|siempre con cobertura antiparasitaria
+Q: En la retinocoroiditis toxoplásmica, ¿cuál es la regla sobre el uso de corticoides sistémicos?
+= Se añaden si la inflamación es intensa o el foco amenaza la visión, siempre con cobertura antiparasitaria
+- Son el tratamiento de primera línea en monoterapia en inmunocompetentes
+- Están contraindicados en todos los casos, incluso con antiparasitarios
+- Se usan solos durante la primera semana y luego se añade el antiparasitario
+X: Los corticoides sistémicos se añaden cuando procede, siempre con cobertura antiparasitaria y normalmente desde el primer o segundo día; nunca solos, porque pueden provocar una retinitis fulminante. Por eso en atención primaria no deben pautarse ante una sospecha de retinitis.
+q: In toxoplasmic retinochoroiditis, what is the rule on the use of systemic steroids?
+= They are added if inflammation is intense or the focus threatens vision, always with antiparasitic cover
+- They are first-line monotherapy in immunocompetent patients
+- They are contraindicated in all cases, even with antiparasitic drugs
+- They are used alone for the first week and then the antiparasitic drug is added
+x: Systemic steroids are added when appropriate, always with antiparasitic cover and usually from the first or second day; never alone, as they can trigger fulminant retinitis. That is why they should not be prescribed in primary care when retinitis is suspected.
+
+@uveitis-neuro|est|enfermedades/toxoplasmosis-ocular/|proceden de infecciones adquiridas
+Q: ¿Qué se sabe hoy sobre el origen de la mayoría de las toxoplasmosis oculares?
+= La mayoría proceden de infecciones adquiridas después del nacimiento
+- Casi todas son congénitas por infección materna en el embarazo
+- La mayoría se deben a trasplantes de órganos y transfusiones
+- Casi todas se adquieren por contacto directo con gatos domésticos
+X: Durante décadas se pensó que casi todos los casos eran congénitos, pero hoy se sabe que la mayoría se deben a infecciones adquiridas en la infancia o la edad adulta. La carne poco cocinada y las verduras mal lavadas son vías tan o más importantes que el gato.
+q: What is known today about the origin of most cases of ocular toxoplasmosis?
+= Most come from infections acquired after birth
+- Almost all are congenital, from maternal infection during pregnancy
+- Most are due to organ transplants and blood transfusions
+- Almost all are acquired through direct contact with pet cats
+x: For decades almost all cases were thought to be congenital, but it is now known that most result from infections acquired in childhood or adulthood. Undercooked meat and poorly washed vegetables are routes as important as the cat, or more.
+
+@pediatrica-estrabismo|est|enfermedades/retinopatia-del-prematuro/|Sociedad Española de Neonatología
+Q: Según las recomendaciones españolas de la Sociedad Española de Neonatología, ¿qué recién nacidos deben cribarse para retinopatía del prematuro?
+= Los de 1.500 g o menos o de 32 semanas o menos, y mayores con curso clínico inestable
+- Solo los nacidos antes de las 28 semanas con menos de 1.000 g
+- Todos los prematuros que hayan recibido oxígeno, sea cual sea su peso
+- Los de menos de 2.500 g, con independencia de la edad gestacional
+X: En España se criban los de 1.500 g o menos o de 32 semanas o menos, además de bebés mayores con curso inestable según el neonatólogo. La ROP afecta sobre todo a los nacidos antes de las 28 semanas, pero el cribado es más amplio para no perder casos.
+q: According to the Spanish Society of Neonatology recommendations, which newborns should be screened for retinopathy of prematurity?
+= Those of 1,500 g or less or 32 weeks or less, plus older babies with an unstable clinical course
+- Only those born before 28 weeks weighing under 1,000 g
+- All preterm babies who received oxygen, whatever their weight
+- Those under 2,500 g, regardless of gestational age
+x: In Spain babies of 1,500 g or less or 32 weeks or less are screened, plus older babies with an unstable course at the neonatologist's discretion. ROP mainly affects babies born before 28 weeks, but screening is broader so that cases are not missed.
+
+@pediatrica-estrabismo|est|enfermedades/retinopatia-del-prematuro/|o a las 4 semanas de vida
+Q: ¿Cuándo se realiza la primera exploración del fondo de ojo en el cribado de la retinopatía del prematuro?
+= Hacia las 31 semanas de edad posmenstrual o a las 4 semanas de vida, lo que ocurra más tarde
+- En las primeras 48 horas de vida, antes de iniciar la oxigenoterapia
+- Al alta hospitalaria, sea cual sea la edad posmenstrual
+- A los 6 meses de edad corregida, coincidiendo con la revisión pediátrica
+X: La primera exploración se hace hacia las 31 semanas posmenstruales o a las 4 semanas de vida (lo más tardío) y se repite cada 1-2 semanas hasta la vascularización completa o la regresión. La revisión a los 6-12 meses corresponde al seguimiento posterior, no al cribado.
+q: When is the first fundus examination performed in screening for retinopathy of prematurity?
+= At around 31 weeks' postmenstrual age or at 4 weeks of life, whichever is later
+- Within the first 48 hours of life, before starting oxygen therapy
+- At hospital discharge, whatever the postmenstrual age
+- At 6 months' corrected age, at the paediatric check-up
+x: The first examination is done at around 31 weeks' postmenstrual age or 4 weeks of life (whichever is later) and repeated every 1-2 weeks until full vascularisation or regression. The review at 6-12 months is later follow-up, not screening.
+
+@pediatrica-estrabismo|est|enfermedades/retinopatia-del-prematuro/|Reactivación tardía
+Q: Un exprematuro de 26 semanas recibió una inyección intravítrea de anti-VEGF por ROP tipo 1 y ya está en casa con buena evolución. ¿Qué riesgo específico obliga a prolongar las revisiones?
+= La reactivación tardía de la enfermedad, a veces meses después
+- La aparición de catarata congénita por el fármaco
+- El glaucoma neovascular inmediato tras la inyección
+- La miopía alta, más frecuente que tras el láser
+X: Tras el anti-VEGF los vasos siguen creciendo, pero la enfermedad puede reactivarse tarde, por lo que las revisiones continúan a veces hasta las 60-70 semanas posmenstruales o más. La miopía alta es más frecuente tras el láser, no tras el anti-VEGF.
+q: A baby born at 26 weeks received an intravitreal anti-VEGF injection for type 1 ROP and is now at home doing well. Which specific risk makes longer follow-up necessary?
+= Late reactivation of the disease, sometimes months later
+- Congenital cataract caused by the drug
+- Immediate neovascular glaucoma after the injection
+- High myopia, more common than after laser
+x: After anti-VEGF the vessels keep growing, but the disease can reactivate late, so reviews continue, sometimes up to 60-70 weeks' postmenstrual age or beyond. High myopia is more common after laser, not after anti-VEGF.
+
+@cornea-superficie|est|enfermedades/chalazion/|carcinoma de glándulas sebáceas
+Q: Mujer de 74 años con un «chalazión» del párpado superior que reaparece en el mismo sitio por tercera vez, con pérdida de pestañas. ¿Qué debe hacerse?
+= Derivación preferente para biopsia, para descartar un carcinoma de glándulas sebáceas
+- Nuevo ciclo de compresas calientes y masaje durante dos meses
+- Colirio antibiótico durante dos semanas, ya que se trata de una infección
+- Infiltración de triamcinolona sin estudio histológico
+X: La recidiva en el mismo lugar, la pérdida de pestañas o la aparición en una persona mayor sin antecedentes obligan a biopsia para descartar un carcinoma sebáceo, que puede imitar un chalazión. Los antibióticos tópicos no curan el chalazión porque no es una infección.
+q: A 74-year-old woman has an upper eyelid "chalazion" recurring in the same place for the third time, with loss of lashes. What should be done?
+= Soon referral for biopsy to rule out sebaceous gland carcinoma
+- Another two-month course of warm compresses and massage
+- Antibiotic drops for two weeks, as it is an infection
+- Triamcinolone injection without histological examination
+x: Recurrence at the same site, lash loss or onset in an older person with no history require biopsy to rule out sebaceous carcinoma, which can mimic a chalazion. Topical antibiotics do not cure a chalazion because it is not an infection.
+
+@cornea-superficie|est|enfermedades/chalazion/|riesgo de ambliopía
+Q: Niña de 4 años con un chalazión grande del párpado superior que hace caer el párpado e induce astigmatismo. ¿Qué prioridad de derivación corresponde?
+= Preferente a oftalmología, por riesgo de ambliopía
+- Normal, tras seis meses de calor local y masaje
+- Ninguna, porque los chalaziones infantiles siempre desaparecen solos
+- Urgente el mismo día, por sospecha de celulitis orbitaria
+X: En un niño menor de 7-8 años, un chalazión que tapa la pupila, deforma la córnea o hace caer el párpado puede causar ojo vago y se deriva de forma preferente. La urgencia el mismo día se reserva para párpado rojo y caliente, fiebre, dolor al mover el ojo o baja visión.
+q: A 4-year-old girl has a large upper eyelid chalazion that makes the lid droop and induces astigmatism. What referral priority applies?
+= Soon referral to ophthalmology, because of the risk of amblyopia
+- Routine, after six months of warm compresses and massage
+- None, because childhood chalazia always resolve on their own
+- Same-day urgent, for suspected orbital cellulitis
+x: In a child under 7-8 years, a chalazion that covers the pupil, distorts the cornea or makes the lid droop can cause a lazy eye and is referred soon. Same-day urgency is reserved for a red, hot eyelid, fever, pain on eye movement or reduced vision.
+
+@uveitis-neuro|est|enfermedades/metastasis-oculares/|En las mujeres predomina la mama
+Q: ¿Cuál es el origen más frecuente de las metástasis oculares en la mayor serie publicada (Shields, 2018)?
+= El cáncer de mama, seguido del de pulmón
+- El cáncer de pulmón, seguido del de próstata
+- El melanoma cutáneo, seguido del de riñón
+- El cáncer colorrectal, seguido del de tiroides
+X: En la serie de Wills Eye el primario fue la mama en el 37 % y el pulmón en el 26 %; en las mujeres predomina la mama y en los hombres, el pulmón. Riñón, tubo digestivo, melanoma y próstata quedan a distancia.
+q: What is the most frequent origin of ocular metastases in the largest published series (Shields, 2018)?
+= Breast cancer, followed by lung cancer
+- Lung cancer, followed by prostate cancer
+- Cutaneous melanoma, followed by kidney cancer
+- Colorectal cancer, followed by thyroid cancer
+x: In the Wills Eye series the primary was the breast in 37% and the lung in 26%; breast predominates in women and lung in men. Kidney, gut, melanoma and prostate are well behind.
+
+@uveitis-neuro|est|enfermedades/metastasis-oculares/|el origen más frecuente es el
+Q: Hombre de 63 años, fumador, sin cáncer conocido, consulta por visión borrosa. El oftalmólogo ve en ambos ojos varias masas coroideas amarillentas, poco elevadas, con abundante líquido subretiniano. ¿Qué conducta y qué primario son más probables?
+= Estudio de extensión buscando el primario, que en estos casos suele ser el pulmón
+- Enucleación diagnóstica del ojo con peor visión
+- Braquiterapia inmediata por sospecha de melanoma de úvea bilateral
+- Observación con retinografías anuales por tratarse de nevus coroideos
+X: Masas coroideas amarillentas, múltiples y bilaterales con mucho líquido sugieren metástasis; si no se conoce el cáncer, el origen más frecuente es el pulmón y se pide un estudio de extensión. El melanoma de úvea suele ser único, y la enucleación es excepcional.
+q: A 63-year-old man who smokes, with no known cancer, presents with blurred vision. The ophthalmologist sees several yellowish, slightly elevated choroidal masses in both eyes with abundant subretinal fluid. Which approach and which primary are most likely?
+= Staging investigations looking for the primary, which in these cases is usually the lung
+- Diagnostic enucleation of the eye with worse vision
+- Immediate plaque brachytherapy for suspected bilateral uveal melanoma
+- Observation with yearly fundus photographs as they are choroidal naevi
+x: Multiple, bilateral yellowish choroidal masses with abundant fluid suggest metastases; when cancer is not known, the commonest origin is the lung and staging is requested. Uveal melanoma is usually single, and enucleation is exceptional.
+
+@urgencias|est|urgencias/abrasion-corneal/|probablemente no acelera la cicatrización
+Q: ¿Qué concluye la revisión Cochrane (actualizada en 2016) sobre el parche ocular en la abrasión corneal?
+= Que tapar el ojo probablemente no acelera la cicatrización y puede no reducir el dolor
+- Que el parche durante 24 horas reduce a la mitad el tiempo de curación
+- Que el parche es imprescindible en los usuarios de lentes de contacto
+- Que el parche solo es útil si se combina con colirio anestésico
+X: La revisión de Lim, Turner y Lim concluye que el parche probablemente no acelera la curación ni reduce claramente el dolor, impide la visión binocular y, en usuarios de lentillas, aumenta el riesgo de infección. Precisamente en ellos nunca debe ponerse.
+q: What does the Cochrane review (updated in 2016) conclude about eye patching for corneal abrasion?
+= That patching the eye probably does not speed healing and may not reduce pain
+- That a patch for 24 hours halves healing time
+- That a patch is essential in contact lens wearers
+- That a patch is useful only when combined with anaesthetic drops
+x: The review by Lim, Turner and Lim concludes that patching probably does not speed healing or clearly reduce pain, prevents binocular vision and, in contact lens wearers, increases the risk of infection. In those patients it should never be used.
+
+@urgencias|est|urgencias/abrasion-corneal/|nunca parche
+Q: Joven de 22 años, usuaria de lentes de contacto blandas, con dolor y un defecto epitelial que tiñe con fluoresceína, sin infiltrado. ¿Qué manejo es el adecuado?
+= Antibiótico tópico con cobertura frente a Pseudomonas, sin lentillas, nunca parche y revisión al día siguiente
+- Parche oclusivo 24 horas y reanudar las lentillas cuando ceda el dolor
+- Colirio anestésico para casa y antibiótico solo si aparece secreción
+- Colirio de corticoide y antibiótico para acelerar la reepitelización
+X: En usuarios de lentillas se usa un antibiótico con cobertura frente a Pseudomonas (por ejemplo, una fluoroquinolona tópica), nunca parche, sin lentillas hasta la curación y revisión al día siguiente. Los anestésicos para casa y los corticoides retrasan la curación y favorecen la infección.
+q: A 22-year-old soft contact lens wearer has pain and an epithelial defect that stains with fluorescein, with no infiltrate. What is the appropriate management?
+= A topical antibiotic covering Pseudomonas, no contact lenses, never a patch, and review the next day
+- An occlusive patch for 24 hours and resume lenses once the pain settles
+- Anaesthetic drops to use at home and an antibiotic only if discharge appears
+- Steroid and antibiotic drops to speed up re-epithelialisation
+x: In contact lens wearers an antibiotic covering Pseudomonas (for example, a topical fluoroquinolone) is used, never a patch, no lenses until healed and review the next day. Home anaesthetics and steroids delay healing and promote infection.
+
+@urgencias|est|urgencias/abrasion-corneal/|alta velocidad
+Q: Hombre de 45 años que notó algo en el ojo mientras martilleaba metal sin gafas; la fluoresceína muestra solo una pequeña lesión corneal. ¿Qué es lo prioritario?
+= Derivación urgente inmediata para descartar un globo abierto y un cuerpo extraño intraocular, con TAC
+- Tratar como una abrasión simple en atención primaria y revisar en 48 horas
+- Parche compresivo y revisión en 24 horas si persiste el dolor
+- Lavado con suero y alta si la agudeza visual es normal
+X: Un mecanismo de alta velocidad (martillear metal, radial) puede introducir una esquirla aunque parezca un arañazo; se deriva de inmediato y se pide TAC para descartar un cuerpo extraño intraocular. Una agudeza normal no excluye la perforación.
+q: A 45-year-old man felt something enter his eye while hammering metal without goggles; fluorescein shows only a small corneal lesion. What is the priority?
+= Immediate urgent referral to rule out an open globe and an intraocular foreign body, with a CT scan
+- Treat as a simple abrasion in primary care and review in 48 hours
+- A pressure patch and review in 24 hours if the pain persists
+- Irrigation with saline and discharge if visual acuity is normal
+x: A high-velocity mechanism (hammering metal, angle grinder) can drive in a fragment even when it looks like a scratch; referral is immediate and a CT scan is requested to rule out an intraocular foreign body. Normal acuity does not exclude perforation.
+
+@pruebas-tratamientos-farmacos|opt|pruebas/paquimetria/|infravalore la presión
+Q: Un óptico-optometrista mide una presión de 19 mmHg con tonometría de aplanación en un paciente con una córnea central fina. ¿Cómo debe interpretarlo?
+= La presión real puede ser mayor que la medida, y la córnea fina es además un factor de riesgo de glaucoma
+- La presión real será menor que la medida, por lo que el riesgo de glaucoma es bajo
+- El grosor corneal no influye en la tonometría de aplanación
+- Debe aplicar una fórmula de corrección y no derivar si el valor corregido es normal
+X: Una córnea fina hace que el tonómetro infravalore la presión y, en la hipertensión ocular, se asocia a mayor riesgo de glaucoma. Las fórmulas de corrección no están validadas para uso individual; ante una presión elevada o un nervio sospechoso se deriva sin alarmar por una cifra aislada.
+q: An optometrist measures a pressure of 19 mmHg with applanation tonometry in a patient with a thin central cornea. How should this be interpreted?
+= The true pressure may be higher than measured, and a thin cornea is also a risk factor for glaucoma
+- The true pressure will be lower than measured, so the glaucoma risk is low
+- Corneal thickness does not affect applanation tonometry
+- A correction formula should be applied, and no referral made if the corrected value is normal
+x: A thin cornea makes the tonometer underestimate pressure and, in ocular hypertension, is associated with a higher risk of glaucoma. Correction formulas are not validated for individual use; with raised pressure or a suspicious nerve the patient is referred without alarm over a single reading.
+
+@pruebas-tratamientos-farmacos|est|pruebas/paquimetria/|desaconseja aplicar fórmulas de corrección
+Q: ¿Qué recomienda la European Glaucoma Society sobre corregir la presión intraocular según el grosor corneal?
+= Desaconseja las fórmulas de corrección y considera el grosor como un factor de riesgo más
+- Recomienda la fórmula de Ehlers en todos los pacientes con hipertensión ocular
+- Recomienda restar presión siempre que el grosor supere las 540 micras
+- Recomienda sustituir la tonometría por la paquimetría en el cribado poblacional
+X: Ninguna fórmula está validada para el uso individual, porque la relación entre grosor y presión medida no es lineal y también influyen la curvatura y la rigidez; la EGS desaconseja aplicarlas. Además, la paquimetría no es una prueba de cribado poblacional.
+q: What does the European Glaucoma Society recommend about correcting intraocular pressure for corneal thickness?
+= It advises against correction formulas and treats thickness as one more risk factor
+- It recommends the Ehlers formula in all patients with ocular hypertension
+- It recommends subtracting pressure whenever thickness exceeds 540 microns
+- It recommends replacing tonometry with pachymetry in population screening
+x: No formula is validated for individual use, because the relationship between thickness and measured pressure is not linear and curvature and rigidity also play a part; the EGS advises against using them. Moreover, pachymetry is not a population screening test.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/inyecciones-intravitreas/|aumenta el riesgo de trombosis
+Q: Hombre de 78 años en tratamiento anticoagulante por fibrilación auricular, citado para su primera inyección intravítrea de anti-VEGF, pregunta si debe suspender el anticoagulante. ¿Qué se le aconseja?
+= Mantenerlo, salvo indicación expresa: suspenderlo aumenta el riesgo de trombosis y no aporta seguridad al ojo
+- Suspenderlo cinco días antes para evitar el hiposfagma
+- Suspenderlo el día de la inyección y reanudarlo a las 48 horas
+- Sustituirlo por un antiagregante la semana de la inyección
+X: Los anticoagulantes y antiagregantes no se suspenden para la inyección salvo indicación expresa; el hiposfagma puede durar algo más, pero es inofensivo. Suspenderlos sin indicación aumenta el riesgo de trombosis y no aporta seguridad al ojo.
+q: A 78-year-old man on anticoagulants for atrial fibrillation, booked for his first intravitreal anti-VEGF injection, asks whether he should stop his anticoagulant. What is he advised?
+= Keep taking it unless specifically told otherwise: stopping it increases the risk of thrombosis and adds no safety for the eye
+- Stop it five days beforehand to avoid a subconjunctival haemorrhage
+- Stop it on the day of the injection and restart after 48 hours
+- Switch to an antiplatelet drug in the week of the injection
+x: Anticoagulants and antiplatelet drugs are not stopped for the injection unless specifically indicated; the subconjunctival haemorrhage may last a little longer, but it is harmless. Stopping them without indication increases the risk of thrombosis and adds no safety for the eye.
+
+@pruebas-tratamientos-farmacos|est|tratamientos/inyecciones-intravitreas/|Desinfección con povidona yodada
+Q: ¿Cuál es la medida más importante para prevenir la endoftalmitis en una inyección intravítrea?
+= La desinfección con povidona yodada de la superficie ocular, los párpados y las pestañas
+- El colirio antibiótico durante los días previos a la inyección
+- El colirio antibiótico durante la semana posterior a la inyección
+- La realización obligatoria en un quirófano en lugar de en una sala limpia
+X: La povidona yodada es el paso más importante para prevenir la infección (clorhexidina en alérgicos verdaderos al yodo). Los antibióticos en gotas antes o después no reducen la endoftalmitis y favorecen resistencias, y las salas limpias bien organizadas no tienen más infecciones que el quirófano.
+q: What is the most important measure to prevent endophthalmitis with an intravitreal injection?
+= Disinfection of the ocular surface, eyelids and lashes with povidone-iodine
+- Antibiotic drops for the days before the injection
+- Antibiotic drops for the week after the injection
+- Mandatory use of an operating theatre rather than a clean room
+x: Povidone-iodine is the most important step to prevent infection (chlorhexidine in those truly allergic to iodine). Antibiotic drops before or after do not reduce endophthalmitis and promote resistance, and well-organised clean rooms have no more infections than theatres.
+
+@pruebas-tratamientos-farmacos|est|farmacos/colirios-como-ponerlos-bien/|oclusión del punto lagrimal
+Q: Mujer de 76 años con glaucoma tratada con timolol en colirio presenta pulso lento y cansancio. Además de revisar la medicación, ¿qué gesto de la técnica de instilación reduce el paso del fármaco a la sangre?
+= Cerrar los ojos suavemente y presionar el ángulo interno del ojo durante 1-3 minutos tras la gota
+- Poner dos o tres gotas seguidas para asegurar que una entra en el ojo
+- Parpadear con fuerza varias veces justo después de la gota
+- Aplicar la gota directamente sobre el centro de la córnea
+X: La oclusión del punto lagrimal y el cierre suave de los párpados evitan que el colirio pase a la nariz, donde se absorbe sin pasar por el hígado; Zimmerman (1984) lo demostró con el timolol. Poner varias gotas aumenta los efectos generales sin mejorar la eficacia.
+q: A 76-year-old woman with glaucoma on timolol drops has a slow pulse and tiredness. Besides reviewing the medication, which step of the instillation technique reduces passage of the drug into the bloodstream?
+= Gently closing the eyes and pressing on the inner corner of the eye for 1-3 minutes after the drop
+- Instilling two or three drops in a row to be sure one goes in
+- Blinking hard several times immediately after the drop
+- Placing the drop directly on the centre of the cornea
+x: Punctal occlusion and gentle lid closure stop the drop draining to the nose, where it is absorbed without passing through the liver; Zimmerman (1984) showed this with timolol. Several drops increase systemic effects without improving efficacy.
+
+@pruebas-tratamientos-farmacos|est|farmacos/colirios-como-ponerlos-bien/|La pomada siempre al final
+Q: Un paciente operado de catarata debe aplicarse un colirio antibiótico, un colirio de corticoide y una pomada. ¿Cómo debe organizarlo?
+= Esperar al menos 5 minutos entre colirios y dejar la pomada siempre al final
+- Aplicar primero la pomada para que proteja la córnea de los colirios
+- Mezclar los colirios en el mismo momento para no olvidar ninguno
+- Aplicar los colirios con un minuto de diferencia y la pomada en medio
+X: Entre colirios hay que esperar al menos 5 minutos para que el segundo no arrastre al primero, y la pomada va al final, unos 10 minutos después, porque la grasa impide que lo siguiente penetre. Ponerla primero bloquearía la absorción de los colirios.
+q: A patient who has had cataract surgery must use an antibiotic drop, a steroid drop and an ointment. How should he organise them?
+= Wait at least 5 minutes between drops and always put the ointment last
+- Apply the ointment first so that it protects the cornea from the drops
+- Instil all the drops at the same moment so as not to forget any
+- Apply the drops one minute apart with the ointment in between
+x: At least 5 minutes are needed between drops so that the second does not wash out the first, and the ointment goes last, about 10 minutes later, because its grease prevents anything after it from penetrating. Putting it first would block absorption of the drops.
+
+@pruebas-tratamientos-farmacos|est|farmacos/suplementos-areds-para-la-dmae/|es el grupo en el que se demostró beneficio
+Q: Mujer de 73 años, no fumadora, con drusas grandes (≥125 µm) en ambos ojos y buena visión. ¿Está indicado un suplemento tipo AREDS2?
+= Sí: tiene DMAE intermedia, que es el grupo en el que se demostró beneficio
+- No: solo se recomienda cuando ya hay DMAE avanzada en los dos ojos
+- No: solo está indicado como prevención en familiares de personas con DMAE
+- Sí, pero solo si una prueba genética de CFH y ARMS2 lo justifica
+X: La categoría 3 de AREDS (drusas grandes, muchas medianas o alteraciones del pigmento) es el grupo en el que se demostró beneficio, junto con la DMAE avanzada en un ojo. En la avanzada bilateral el beneficio no está demostrado, y la AAO desaconseja pruebas genéticas rutinarias para decidir.
+q: A 73-year-old non-smoking woman has large drusen (≥125 µm) in both eyes and good vision. Is an AREDS2-type supplement indicated?
+= Yes: she has intermediate AMD, the group in which benefit was shown
+- No: it is recommended only when there is advanced AMD in both eyes
+- No: it is indicated only as prevention in relatives of people with AMD
+- Yes, but only if a CFH and ARMS2 genetic test justifies it
+x: AREDS category 3 (large drusen, many medium drusen or pigment changes) is the group in which benefit was shown, together with advanced AMD in one eye. In bilateral advanced disease benefit is not proven, and the AAO advises against routine genetic testing to decide.
+
+@pruebas-tratamientos-farmacos|est|farmacos/suplementos-areds-para-la-dmae/|evita cualquier fórmula con betacaroteno
+Q: Hombre de 70 años, exfumador, con DMAE avanzada en un ojo, quiere empezar un suplemento antioxidante. ¿Qué consejo es el correcto?
+= Usar la fórmula AREDS2 con luteína y zeaxantina y evitar cualquier fórmula con betacaroteno
+- Usar la fórmula AREDS original con betacaroteno, que fue la más estudiada
+- Añadir cápsulas de omega-3 a la fórmula, porque potencian su efecto
+- Tomar vitamina A en dosis altas para proteger la rodopsina
+X: El betacaroteno aumenta el riesgo de cáncer de pulmón en fumadores y exfumadores (casi el doble en exfumadores en el seguimiento de AREDS2), por lo que debe evitarse; la luteína/zeaxantina lo sustituye con igual o mejor eficacia. Añadir omega-3 no aportó beneficio en AREDS2.
+q: A 70-year-old ex-smoker with advanced AMD in one eye wants to start an antioxidant supplement. Which advice is correct?
+= Use the AREDS2 formula with lutein and zeaxanthin and avoid any formula containing beta-carotene
+- Use the original AREDS formula with beta-carotene, as it was the most studied
+- Add omega-3 capsules to the formula, because they boost its effect
+- Take high-dose vitamin A to protect rhodopsin
+x: Beta-carotene increases the risk of lung cancer in smokers and ex-smokers (almost double in ex-smokers in AREDS2 follow-up), so it should be avoided; lutein/zeaxanthin replaces it with equal or better efficacy. Adding omega-3 gave no benefit in AREDS2.
+
+@guias-historia|opt|novedades/colirios-para-la-presbicia/|Aumenta la profundidad de foco
+Q: ¿Cuál es el principal mecanismo óptico por el que los colirios mióticos como la pilocarpina en baja concentración mejoran la visión de cerca en la presbicia?
+= La pupila pequeña aumenta la profundidad de foco, como mirar por un agujero estenopeico
+- Ablandan el cristalino y le devuelven su elasticidad de forma duradera
+- Aumentan la curvatura corneal y añaden potencia positiva estable
+- Dilatan la pupila y permiten que entre más luz al leer
+X: La miosis aumenta la profundidad de foco (efecto estenopeico); la pilocarpina también contrae el músculo ciliar, lo que puede miopizar. El intento de ablandar el cristalino (UNR844) no mostró beneficio suficiente, y el efecto de estos colirios dura solo unas horas.
+q: What is the main optical mechanism by which miotic drops such as low-concentration pilocarpine improve near vision in presbyopia?
+= The small pupil increases depth of focus, like looking through a pinhole
+- They soften the lens and restore its elasticity long-term
+- They steepen the cornea and add stable positive power
+- They dilate the pupil and let more light in for reading
+x: Miosis increases depth of focus (pinhole effect); pilocarpine also contracts the ciliary muscle, which can induce myopia. The attempt to soften the lens (UNR844) did not show enough benefit, and the effect of these drops lasts only a few hours.
+
+@guias-historia|est|novedades/colirios-para-la-presbicia/|examen del fondo de ojo
+Q: Mujer de 46 años con miopía alta pregunta por un colirio de pilocarpina en baja dosis para leer el móvil sin gafas. ¿Qué riesgo debe explicarse y qué conviene antes de usarlo?
+= Riesgo de desprendimiento de retina; conviene un examen del fondo de ojo con la pupila dilatada
+- Riesgo de glaucoma agudo; conviene una gonioscopia cada mes
+- Riesgo de catarata precoz; conviene una biometría anual
+- Riesgo de ojo seco grave; conviene un test de Schirmer antes de empezar
+X: La contracción ciliar puede traccionar la retina periférica; se han comunicado desprendimientos, con más riesgo en miopía alta o degeneración en empalizada, y conviene explorar el fondo de ojo dilatado antes. Si aparecen moscas, destellos o una cortina, hay que acudir a urgencias el mismo día.
+q: A 46-year-old woman with high myopia asks about low-dose pilocarpine drops to read her phone without glasses. What risk should be explained and what is advisable before using them?
+= Risk of retinal detachment; a dilated fundus examination is advisable
+- Risk of acute glaucoma; monthly gonioscopy is advisable
+- Risk of early cataract; yearly biometry is advisable
+- Risk of severe dry eye; a Schirmer test before starting is advisable
+x: Ciliary contraction can pull on the peripheral retina; detachments have been reported, with greater risk in high myopia or lattice degeneration, so a dilated fundus examination beforehand is advisable. If floaters, flashes or a curtain appear, the patient should go to the emergency department the same day.
+
+@guias-historia|est|historia/del-braille-a-la-once-historia-de-la-ceguera/|escritura nocturna
+Q: ¿De qué sistema partió Louis Braille para crear su celda de seis puntos?
+= De la «escritura nocturna» de doce puntos del capitán Charles Barbier, pensada para soldados
+- De las letras grandes en relieve de los libros de Valentin Haüy
+- Del alfabeto de formas simplificadas de William Moon
+- De la notación musical en relieve de los organistas de París
+X: Braille simplificó la escritura nocturna de Barbier, que representaba sonidos con celdas de hasta doce puntos, demasiado grandes para el dedo, en una celda de seis puntos. Las letras en relieve de Haüy no permitían escribir, y el alfabeto de Moon es posterior (1845).
+q: Which system did Louis Braille start from to create his six-dot cell?
+= Captain Charles Barbier's twelve-dot "night writing", designed for soldiers
+- The large embossed letters of Valentin Haüy's books
+- William Moon's alphabet of simplified shapes
+- The embossed musical notation of Parisian organists
+x: Braille simplified Barbier's night writing, which represented sounds with cells of up to twelve dots, too large for a fingertip, into a six-dot cell. Haüy's embossed letters did not allow writing, and Moon's alphabet came later (1845).
+
+@guias-historia|est|historia/del-braille-a-la-once-historia-de-la-ceguera/|campo visual reducido a 10 grados o menos
+Q: Hombre de 66 años con glaucoma avanzado, agudeza de 0,5 en el mejor ojo y campo visual de 8 grados, pregunta si puede afiliarse a la ONCE. ¿Qué criterio se aplica con carácter general?
+= Agudeza igual o inferior a 0,1 en el mejor ojo con corrección, o campo visual reducido a 10 grados o menos
+- Agudeza igual o inferior a 0,3 en cualquiera de los dos ojos, sin tener en cuenta el campo
+- Ceguera total en ambos ojos, sin percepción de luz
+- Campo visual inferior a 30 grados con cualquier agudeza visual
+X: La ONCE exige con carácter general una agudeza igual o inferior a 0,1 en el mejor ojo con corrección o un campo de 10 grados o menos; este paciente podría cumplir el criterio de campo. Para valorarlo conviene pedir al oftalmólogo un informe de agudeza y campo visual.
+q: A 66-year-old man with advanced glaucoma, acuity of 0.5 in the better eye and a visual field of 8 degrees, asks whether he can join ONCE. Which general criterion applies?
+= Acuity of 0.1 or less in the better eye with correction, or a visual field reduced to 10 degrees or less
+- Acuity of 0.3 or less in either eye, regardless of the field
+- Total blindness in both eyes, with no light perception
+- A visual field under 30 degrees with any visual acuity
+x: ONCE generally requires acuity of 0.1 or less in the better eye with correction or a field of 10 degrees or less; this patient could meet the field criterion. To assess it, he should ask his ophthalmologist for a report of acuity and visual field.
+
+@guias-historia|est|personajes/gerd-meyer-schwickerath/|quemaduras en la mácula
+Q: ¿Qué observación clínica inspiró a Gerd Meyer-Schwickerath la idea de la fotocoagulación?
+= Las quemaduras en la mácula de personas que habían mirado un eclipse solar sin protección
+- Las cicatrices retinianas producidas por la diatermia de Gonin en el desprendimiento
+- Las lesiones retinianas de soldadores expuestos a la luz ultravioleta
+- Los efectos del primer láser de rubí sobre la retina de animales
+X: Comprendió que la óptica del ojo concentra la luz solar en la retina con energía suficiente para coagularla, y que eso podía hacerse a propósito para sellar desgarros desde dentro. El láser de rubí llegó en 1960, más de una década después de sus primeros tratamientos con luz solar.
+q: Which clinical observation gave Gerd Meyer-Schwickerath the idea of photocoagulation?
+= Macular burns in people who had looked at a solar eclipse without protection
+- Retinal scars produced by Gonin's diathermy for detachment
+- Retinal lesions in welders exposed to ultraviolet light
+- The effects of the first ruby laser on animal retinas
+x: He realised that the eye's optics focus sunlight on the retina with enough energy to coagulate it, and that this could be done deliberately to seal tears from inside. The ruby laser arrived in 1960, more than a decade after his first sunlight treatments.
+
+@guias-historia|est|personajes/gerd-meyer-schwickerath/|Arco de xenón
+Q: ¿Qué fuente de luz utilizaba el fotocoagulador comercial que Meyer-Schwickerath desarrolló con Carl Zeiss a mediados de los años cincuenta?
+= Una lámpara de arco de xenón de luz blanca intensa
+- Un láser de argón de luz verde-azul
+- Un láser de rubí de luz roja pulsada
+- Luz solar concentrada con un heliostato
+X: Tras empezar con luz solar y un heliostato (1946-1949), el fotocoagulador de xenón de Zeiss (1956-1957) permitió tratar sin depender del tiempo atmosférico. El argón sustituyó al xenón en los años setenta, con impactos más finos.
+q: What light source did the commercial photocoagulator that Meyer-Schwickerath developed with Carl Zeiss in the mid-1950s use?
+= A xenon arc lamp producing intense white light
+- A blue-green argon laser
+- A pulsed red ruby laser
+- Sunlight focused with a heliostat
+x: After starting with sunlight and a heliostat (1946-1949), the Zeiss xenon photocoagulator (1956-1957) allowed treatment without depending on the weather. Argon replaced xenon in the 1970s, with finer burns.
+
+@guias-historia|opt|preguntas-frecuentes/mi-hijo-necesita-gafas/|relajan ese músculo
+Q: Niño de 5 años con dolor de cabeza al leer y sospecha de hipermetropía. ¿Por qué se recomienda una refracción con cicloplejía para conocer su graduación real?
+= Porque su acomodación es tan potente que puede disimular la hipermetropía, y las gotas relajan ese músculo
+- Porque las gotas reducen temporalmente la hipermetropía y facilitan la lectura de optotipos
+- Porque sin dilatar la pupila no es posible medir la agudeza visual en niños que no saben leer
+- Porque la cicloplejía permite detectar la miopía, que la acomodación exagera
+X: En los niños la acomodación puede enmascarar una hipermetropía; los ciclopléjicos relajan el músculo ciliar y dilatan la pupila unas horas. La agudeza se puede medir sin cicloplejía con optotipos de dibujos o métodos objetivos como la retinoscopia.
+q: A 5-year-old boy has headaches when reading and suspected hyperopia. Why is cycloplegic refraction recommended to find his true prescription?
+= Because his accommodation is so strong it can mask hyperopia, and the drops relax that muscle
+- Because the drops temporarily reduce hyperopia and make reading the chart easier
+- Because without dilating the pupil acuity cannot be measured in children who cannot read
+- Because cycloplegia reveals myopia, which accommodation exaggerates
+x: In children, accommodation can mask hyperopia; cycloplegic drops relax the ciliary muscle and dilate the pupil for a few hours. Acuity can be measured without cycloplegia using picture charts or objective methods such as retinoscopy.
+
+@guias-historia|opt|preguntas-frecuentes/mi-hijo-necesita-gafas/|las gafas son el primer tratamiento
+Q: En la ambliopía por un defecto de graduación, ¿cuál es el primer tratamiento y qué mostró el grupo PEDIG?
+= Las gafas: por sí solas mejoraron al menos dos líneas la agudeza en unos tres de cada cuatro niños
+- El parche: las gafas solas apenas mejoraron la agudeza en uno de cada diez niños
+- La atropina: debe empezarse antes de prescribir gafas para que el niño las acepte
+- La terapia visual: sustituye a las gafas cuando el niño tiene menos de 7 años
+X: En la ambliopía por graduación las gafas son el primer tratamiento; en el estudio de Cotter (PEDIG, 2006) mejoraron la agudeza al menos dos líneas en unos tres de cada cuatro niños. Si no basta, se añaden parche o atropina.
+q: In amblyopia due to a refractive error, what is the first treatment and what did the PEDIG group show?
+= Glasses: on their own they improved acuity by at least two lines in about three in four children
+- Patching: glasses alone barely improved acuity in one in ten children
+- Atropine: it must be started before prescribing glasses so that the child accepts them
+- Vision therapy: it replaces glasses when the child is under 7 years old
+x: In refractive amblyopia glasses are the first treatment; in the Cotter study (PEDIG, 2006) they improved acuity by at least two lines in about three in four children. If that is not enough, patching or atropine is added.
+
+@guias-historia|est|preguntas-frecuentes/mi-hijo-necesita-gafas/|posible ojo vago
+Q: Una madre cuenta que su hija de 4 años protesta mucho cuando le tapa el ojo derecho, pero no cuando le tapa el izquierdo. ¿Qué sugiere este signo?
+= Que el ojo izquierdo, que queda destapado, ve peor: posible ojo vago
+- Que el ojo derecho, que se tapa, ve peor: posible miopía
+- Que tiene una insuficiencia de convergencia sin pérdida de agudeza
+- Que es una conducta normal a esa edad y no requiere exploración
+X: Si el niño protesta al tapar un ojo, es porque el que queda destapado ve peor, lo que sugiere ambliopía; el ojo vago no se cura solo y se trata mejor cuanto antes. Debe completarse con exploración de agudeza visual y refracción.
+q: A mother says her 4-year-old daughter protests strongly when her right eye is covered, but not when her left eye is covered. What does this sign suggest?
+= That the left eye, which is left uncovered, sees worse: a possible lazy eye
+- That the right eye, which is covered, sees worse: possible myopia
+- That she has convergence insufficiency with no loss of acuity
+- That it is normal behaviour at that age and needs no examination
+x: If a child protests when one eye is covered, it is because the uncovered eye sees worse, which suggests amblyopia; a lazy eye does not cure itself and is treated better the earlier it is caught. Visual acuity testing and refraction should follow.
