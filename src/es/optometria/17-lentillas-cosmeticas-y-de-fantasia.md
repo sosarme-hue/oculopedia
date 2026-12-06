@@ -1,9 +1,9 @@
 ---
 title: Lentillas cosméticas y de fantasía
 desc: Las lentes de contacto de color, de fantasía o de «ojos grandes» son productos sanitarios aunque no tengan graduación. Riesgos (queratitis, úlceras, pérdida de visión), qué dice la normativa europea y española, dónde adquirirlas y cómo usarlas con seguridad.
-img: optome-lentillas-cosmeticas-y-de-f
-img_alt: Ojo con una lente de contacto de color
-img_pie: Las lentillas de color o de fantasía requieren la misma adaptación y los mismos cuidados que cualquier lente de contacto.
+img: optome-lentillas-cosmeticas-2
+img_alt: Primer plano de un ojo de iris azul
+img_pie: Las lentillas de color modifican o imitan el color del iris y requieren la misma adaptación y los mismos cuidados que cualquier lente de contacto.
 health: si
 grupo: Gafas y lentes de contacto
 rel: optometria/higiene-y-complicaciones-de-las-lentillas, optometria/lentes-de-contacto-blandas, enfermedades/queratitis-bacteriana, enfermedades/queratitis-por-acanthamoeba, ojo-y-vision/higiene-ocular-y-maquillaje, sintomas/ojo-rojo

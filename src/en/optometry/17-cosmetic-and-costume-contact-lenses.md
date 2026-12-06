@@ -1,9 +1,9 @@
 ---
 title: Cosmetic and costume contact lenses
 desc: Coloured, costume and "big-eye" contact lenses are medical devices even when they have no prescription. Risks (keratitis, ulcers, loss of vision), what European, Spanish and UK law says, where to get them and how to wear them safely.
-img: optome-lentillas-cosmeticas-y-de-f
-img_alt: Eye wearing a coloured contact lens
-img_pie: Coloured and costume contact lenses need the same fitting and care as any other contact lens.
+img: optome-lentillas-cosmeticas-2
+img_alt: Close-up of an eye with a blue iris
+img_pie: Coloured lenses change or mimic the colour of the iris and need the same fitting and care as any other contact lens.
 health: si
 grupo: Glasses and contact lenses
 rel: optometria/higiene-y-complicaciones-de-las-lentillas, optometria/lentes-de-contacto-blandas, enfermedades/queratitis-bacteriana, enfermedades/queratitis-por-acanthamoeba, ojo-y-vision/higiene-ocular-y-maquillaje, sintomas/ojo-rojo
