@@ -161,42 +161,13 @@ def home(lang, g, allsec):
     chips_h = "".join(f'<a href="{href(ref)}">{E(L(a, b))}</a>' for a, b, ref in chips)
     helm = href("personajes/hermann-von-helmholtz")
     anat = href("ojo-y-vision/anatomia-del-ojo")
-    EYE_LBL = [  # (x_texto, y_texto, x_punto, y_punto, ES, EN, ancla)
-        (12, 40, 264, 106, "Esclerótica", "Sclera", "start"),
-        (12, 92, 200, 170, "Córnea", "Cornea", "start"),
-        (12, 144, 241, 204, "Pupila", "Pupil", "start"),
-        (12, 196, 241, 262, "Iris", "Iris", "start"),
-        (12, 248, 268, 232, "Cristalino", "Lens", "start"),
-        (12, 312, 254, 290, "Músculos ciliares", "Ciliary muscles", "start"),
-        (560, 40, 420, 110, "Vítreo", "Vitreous", "end"),
-        (628, 130, 500, 160, "Retina", "Retina", "end"),
-        (628, 372, 590, 262, "Nervio óptico", "Optic nerve", "end")]
-    lbl = "".join(f'<line x1="{xt + (4 if an == "start" else -4) + (len(L(es_, en_)) * 8.2 if an == "start" else -len(L(es_, en_)) * 8.2)}" y1="{yt - 5}" x2="{xp}" y2="{yp}" class="el"/><circle cx="{xp}" cy="{yp}" r="3.2" class="ed"/><text x="{xt}" y="{yt}" text-anchor="{an}">{E(L(es_, en_))}</text>'
-                  for xt, yt, xp, yp, es_, en_, an in EYE_LBL)
-    lbl += f'<text x="628" y="150" text-anchor="end" class="esub">{E(L("(conos y bastones)", "(cones and rods)"))}</text>'
-    VES_R = ["M502 222 C470 205 440 170 400 150 C380 140 360 120 345 100", "M502 222 C470 230 440 260 405 280 C385 292 365 310 350 330", "M440 170 C420 190 395 196 370 196",
-             "M502 222 C480 215 450 215 420 222 C400 226 380 240 360 250", "M405 280 C395 262 380 258 362 262"]
-    VES_B = ["M502 224 C472 210 446 180 408 160 C388 150 370 136 356 118", "M502 224 C472 236 446 270 410 292 C392 302 374 318 362 336", "M502 224 C478 226 452 230 428 240 C410 248 392 262 378 276"]
-    ves = "".join(f'<path d="{d}" class="evr"/>' for d in VES_R) + "".join(f'<path d="{d}" class="evb"/>' for d in VES_B)
-    eye_svg = ('<svg class="oeye-svg" viewBox="0 0 640 400" role="img" aria-labelledby="oeye-t oeye-d"><title id="oeye-t">' + E(L("Esquema del ojo humano", "Diagram of the human eye")) + '</title>'
-               '<desc id="oeye-d">' + E(L("Corte del ojo con esclerótica, córnea, pupila, iris, cristalino, músculos ciliares, vítreo, retina y nervio óptico. La luz entra por la córnea y la pupila, el cristalino la enfoca en la retina y el nervio óptico lleva la señal al cerebro.", "Cross-section of the eye showing sclera, cornea, pupil, iris, lens, ciliary muscles, vitreous, retina and optic nerve. Light enters through the cornea and pupil, the lens focuses it on the retina and the optic nerve carries the signal to the brain.")) + '</desc>'
-               '<defs><radialGradient id="oevit" cx="40%" cy="40%" r="70%"><stop offset="0" stop-color="#ffa64d"/><stop offset=".7" stop-color="#f47b20"/><stop offset="1" stop-color="#e2611a"/></radialGradient>'
-               '<linearGradient id="oeirs" x1="0" x2="1"><stop offset="0" stop-color="#1d6fa3"/><stop offset="1" stop-color="#3fa0d4"/></linearGradient></defs>'
-               '<path d="M496 200 L640 240 L640 290 L492 236 Z" class="enerve-sh"/><path d="M500 206 L640 248 L640 282 L496 230 Z" class="enerve"/><path d="M502 216 L640 262" class="esignal"/>'
-               '<circle cx="370" cy="212" r="150" class="esclera"/><circle cx="370" cy="212" r="143" class="ecoroid"/><circle cx="370" cy="212" r="137" class="eretina"/><circle cx="370" cy="212" r="131" fill="url(#oevit)"/>'
-               '<g class="eves">' + ves + '</g><circle cx="500" cy="222" r="9" class="edisc"/>'
-               '<path d="M238 140 Q180 212 238 284 Z" class="eant"/>'
-               '<path d="M238 140 Q180 212 238 284" class="ecornea"/>'
-               '<path d="M241 146 L241 194 M241 230 L241 278" class="eiris"/>'
-               '<path d="M246 136 q16 6 20 24 q-12 4 -20 -6 Z M246 288 q16 -6 20 -24 q-12 -4 -20 6 Z" class="ecil"/>'
-               '<ellipse cx="266" cy="212" rx="22" ry="50" class="elens"/>'
-               '<g class="erays"><path d="M0 194 L198 194 L266 200 L506 204"/><path d="M0 230 L198 230 L266 224 L506 204"/><path d="M0 212 L506 204"/></g>'
-               '<circle cx="506" cy="204" r="4" class="efocus"/>'
-               + lbl + '</svg>')
-    fig = (f'<figure class="ofig oeye"><div class="oeye-bg">{eye_svg}</div>'
+    eye_alt = L("Esquema anatómico del ojo humano en corte: córnea, cámaras anterior y posterior, pupila, iris, cristalino, cuerpo ciliar, ligamento suspensorio, humor vítreo, retina, mácula, fóvea, coroides, esclera, papila y nervio óptico. La animación muestra la luz enfocándose en la fóvea y la señal saliendo por el nervio óptico.",
+                "Anatomical cross-section of the human eye: cornea, anterior and posterior chambers, pupil, iris, lens, ciliary body, suspensory ligament, vitreous humour, retina, macula, fovea, choroid, sclera, optic disc and optic nerve. The animation shows light focusing on the fovea and the signal leaving through the optic nerve.")
+    fig = (f'<figure class="ofig oeye"><div class="oeye-bg"><img src="{r}assets/img/ojo-{lang}.svg" width="492" height="469" alt="{E(eye_alt)}" fetchpriority="high" decoding="async"></div>'
            f'<figcaption><span class="eyebrow">{L("Anatomía del ojo humano", "Anatomy of the human eye")}</span><strong>{L("Cómo enfoca el ojo la luz.", "How the eye focuses light.")}</strong>'
-           f'<p>{L("La córnea y el cristalino enfocan la luz sobre la retina, donde conos y bastones la convierten en señales que el nervio óptico lleva al cerebro. Los músculos ciliares cambian la forma del cristalino para enfocar de cerca.", "The cornea and lens focus light onto the retina, where cones and rods turn it into signals that the optic nerve carries to the brain. The ciliary muscles change the shape of the lens to focus up close.")}</p>'
-           f'<p><a href="{anat}">{L("Ver la anatomía del ojo →", "Explore the anatomy of the eye →")}</a></p></figcaption></figure>')
+           f'<p>{L("La córnea y el cristalino enfocan la luz en la fóvea, el centro de la mácula; allí conos y bastones la convierten en señales que el nervio óptico lleva al cerebro. El cuerpo ciliar cambia la forma del cristalino para enfocar de cerca.", "The cornea and lens focus light on the fovea, the centre of the macula; there cones and rods turn it into signals that the optic nerve carries to the brain. The ciliary body changes the shape of the lens to focus up close.")}</p>'
+           f'<p><a href="{anat}">{L("Ver la anatomía del ojo →", "Explore the anatomy of the eye →")}</a></p>'
+           f'<a href="https://commons.wikimedia.org/wiki/File:Schematic_diagram_of_the_human_eye_en.svg" target="_blank" rel="noopener">{L("Esquema: Rhcastilhos y Jmarchn, Wikimedia Commons · Dominio público · traducción y animación de Oculopedia", "Diagram: Rhcastilhos and Jmarchn, Wikimedia Commons · Public domain · animation by Oculopedia")}</a></figcaption></figure>')
     stats = [(str(n_enf), L("enfermedades y problemas oculares", "eye conditions")), (str(n_opt), L("temas propios de optometría", "dedicated optometry topics")),
              (f"{n_pru} + {n_tra}", L("pruebas y tratamientos", "tests and treatments")), (str(n_all), L("temas, en español y en inglés", "topics, in Spanish and English"))]
     stats_h = "".join(f'<div><b>{E(a)}</b><span>{E(b)}</span></div>' for a, b in stats)

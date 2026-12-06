@@ -931,3 +931,6 @@ details.box p{font-size:14.5px;color:var(--mute);margin:0;padding-bottom:16px}
 @keyframes oepup{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.1)}}
 @keyframes oelens{0%,100%{transform:scaleX(1)}50%{transform:scaleX(1.12)}}
 @media (prefers-reduced-motion:reduce){.oeye-svg *{animation:none!important}}
+.och .oeye-bg{background:#fff}
+.och .ofig.oeye .oeye-bg img{width:100%;height:auto;min-height:0;object-fit:contain;display:block}
+.och .ofig.oeye figcaption>a:last-child{font-size:11px;color:#9fb3c8;margin-top:6px}
