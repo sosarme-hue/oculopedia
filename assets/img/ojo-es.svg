@@ -957,7 +957,7 @@
 @keyframes oar{to{stroke-dashoffset:-36}}
 @keyframes oaf{0%,100%{r:3;opacity:.5}50%{r:8;opacity:1}}
 @media (prefers-reduced-motion:reduce){.oa-ray,.oa-foc,.oa-sig{animation:none}}
-</style>
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
 <g id="oculopedia-anim"><path class="oa-ray" d="M200 -10 L212 30 L232 132 L264 357"/><path class="oa-ray" d="M245 -10 L245 30 L245 132 L264 357"/><path class="oa-ray" d="M290 -10 L278 30 L258 132 L264 357"/>
 <circle class="oa-foc" cx="264" cy="357" r="4"/><path class="oa-sig" d="M180 345 L122 445"/></g>
 </svg>

@@ -73,6 +73,8 @@
       else if (has(e.n, a)) s = 2;
       else if (a.length >= 3 && e.n.indexOf(a) >= 0) s = 1;
       if (a !== w) s = s * 0.9;
+      if (e.t === a) s = 16; // título exacto
+      else if (a !== w && a.indexOf(" ") > 0 && e.t.indexOf(a) === 0) s = 15; // la sigla desarrollada abre el título: la ficha general va antes que sus subtipos
       if (s > best) best = s;
     });
     if (!best && w.length >= 5) { // erratas: una letra de más, de menos o cambiada en el título
