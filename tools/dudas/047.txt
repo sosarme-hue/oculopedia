@@ -1,0 +1,74 @@
+Encargo 047 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado (la primera consulta ya fue rechazada). Todo lo que sigue está citado de memoria o de conocimiento clínico general; nada se ha comprobado en línea.
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology, 10.ª ed. (Salmon, Elsevier 2024): confirmada en dudas de encargos anteriores.
+- URL generales (previnfad.aepap.org, eyewiki.aao.org, nice.org.uk/guidance/ng12 y cg150, chect.org.uk, myopiainstitute.org, guidance.college-optometrists.org, cima.aemps.es, sen.es, who.int/publications/i/item/9789241516570): de memoria; no abiertas.
+- Plazos de derivación (preferente «en días», urgente el mismo día, 24 horas): práctica clínica habitual, no extraídos de un protocolo español concreto.
+
+21 PUPILA BLANCA / WHITE PUPIL
+- Incidencia de retinoblastoma 1/15.000-20.000 nacidos vivos (Dimaras, Lancet 2012;379:1436-46): de memoria; volumen y páginas sin comprobar.
+- Global Retinoblastoma Study Group, JAMA Oncol 2020;6(5):685-95: «más de 4.000 niños de 153 países», leucocoria en «unas seis de cada diez», estrabismo segundo signo, supervivencia a 3 años cercana al 100 % en países de ingresos altos frente a algo más de la mitad en los de ingresos bajos: de memoria (recuerdo 4.351 niños, 62,8 % leucocoria, 99,5 % frente a 57,3 %); redactado de forma aproximada.
+- España: «unos 320.000 nacimientos al año (INE)» y «del orden de dos decenas de retinoblastomas anuales»: la segunda es un cálculo propio a partir de la incidencia, no una cifra publicada. Tratamiento en unidades CSUR: no comprobé qué hospitales están designados (por eso no se nombran).
+- Reino Unido: 40-50 casos/año y tratamiento centralizado en Londres (Royal London) y Birmingham: conocimiento general, no comprobado.
+- Catarata congénita «unos pocos casos por cada 10.000 nacimientos»: rango general de las series, sin fuente concreta citada.
+- Coats casi siempre en varones, persistencia de vasculatura fetal unilateral y microftálmica, calcificaciones ecográficas en retinoblastoma, no biopsiar, evitar TC, segundos tumores en el retinoblastoma hereditario: conocimiento de libro de texto.
+- AAP, Pediatrics 2008;122(6):1401-4 («reafirmada posteriormente»): de memoria; no comprobé la fecha de reafirmación. Donahue SP, Baker CN, Pediatrics 2016;137(1):e20153597: número de artículo de memoria (podría ser e20153596, que corresponde al documento compañero «Visual system assessment…»).
+- NICE NG12: recomendación de considerar derivación urgente (en 2 semanas) por reflejo rojo ausente: de memoria; no comprobé si la actualización vigente mantiene la redacción.
+- PrevInfad: que el reflejo rojo forme parte de las revisiones del recién nacido y del lactante: de memoria; no consulté la edición vigente del documento.
+- Programa NIPE (Inglaterra) con exploración a las 6-8 semanas: conocimiento general.
+- Aplicaciones de móvil para detectar leucocoria «en investigación»: se mencionan sin citar estudio (no pude confirmar referencia concreta).
+
+22 CEFALEA Y OJOS / HEADACHE AND THE EYES
+- Stovner LJ et al., J Headache Pain 2022;23:34 (≈52 % cefalea en un año, 14 % migraña, 26 % tensional): de memoria.
+- Migraña en España ≈12 % (SEN): cifra de divulgación de la SEN recordada; no comprobé la fuente ni el año. La «Guía oficial de práctica clínica en cefaleas» de la SEN se cita sin año (edición vigente no comprobada).
+- ICHD-3 (Cephalalgia 2018;38:1-211): la lista de cefaleas atribuidas al ojo (11.3.1-11.3.4: glaucoma agudo, error refractivo, inflamación ocular, troclear) es de memoria.
+- Afirmación de que los estudios encuentran «pocas veces» un error refractivo que explique la cefalea: conocimiento general, sin estudio concreto citado.
+- SNNOOP10 (Do TP et al., Neurology 2019;92:134-44): de memoria.
+- BSR GCA (Mackie SL et al., Rheumatology 2020;59:e1-e23): de memoria. EULAR: cito la actualización de 2018 (Hellmich, Ann Rheum Dis 2020;79:19-30) «y actualización posterior»; creo que existe una actualización de 2023 publicada en 2024, pero no la pude confirmar.
+- IIH: Mollan SP et al., JNNP 2018;89:1088-100: de memoria.
+- Cochrane sobre lentes de filtro azul (Singh S et al., 2023;8:CD013244): de memoria; conclusión resumida como «no han demostrado prevenir la fatiga visual».
+- NICE CG150 (versión inglesa): número de guía de memoria; no comprobé si sigue vigente o si se ha sustituido.
+- Cefalea en racimos 15-180 min, aura 5-60 min, abuso de analgésicos >10-15 días/mes: criterios ICHD-3 de memoria.
+- Fármacos asociados a hipertensión intracraneal (tetraciclinas, retinoides, hormona de crecimiento, anticonceptivos hormonales): conocimiento general; el papel de los anticonceptivos es discutido.
+- Versión inglesa: «los optometristas son una vía importante de detección del papiledema en el Reino Unido»: conocimiento general, sin fuente.
+
+01 MIOPÍA / MYOPIA
+- Holden BA et al., Ophthalmology 2016;123:1036-42 (1.406 millones/22,9 % en 2000; 4.758 millones/49,8 % en 2050; ~938 millones con miopía alta): de memoria.
+- Definiciones IMI (Flitcroft DI et al., IOVS 2019;60:M20-M30): de memoria; la miopía baja se expresa como «entre −0,50 y −5,75 D» (la IMI dice «−0,50 a > −6,00 D»).
+- IMI white papers: cito 2019, 2021 y 2023 «y actualizaciones posteriores»; la guía menciona un informe de 2025 que no pude confirmar, por eso no se cita como tal.
+- Morgan IG, Ohno-Matsui K, Saw SM, Lancet 2012;379:1739-48 (80-90 % en Asia oriental): de memoria.
+- E3 (Williams KM et al., Eur J Epidemiol 2015;30:305-15): ≈30 % en adultos y ≈47 % en 25-29 años, «el doble que en los nacidos antes de 1940»: de memoria; existe también un artículo E3 en Ophthalmology 2015 sobre tendencias por generación; puede que esa comparación proceda de él.
+- España: aumento de la miopía infantil en cribados escolares (Álvarez-Peregrina y colaboradores, 2019-2021): recordado, no citado con referencia por no poder verificarlo. «La miopía magna figura entre las causas principales de discapacidad visual grave en afiliados a la ONCE»: dato divulgativo recordado, sin cifra ni fuente.
+- Versión inglesa: estudios en Irlanda del Norte (NICER) que muestran más miopía que en los años sesenta: de memoria, sin referencia.
+- Mountjoy E et al., BMJ 2018;361:k2022 (−0,27 D por año de educación): de memoria.
+- Rose KA et al., Ophthalmology 2008;115:1279-85: de memoria.
+- Flitcroft DI, Prog Retin Eye Res 2012;31:622-60: el riesgo «aumenta con cada dioptría sin umbral seguro» se da sin las odds ratios concretas (no recordadas con seguridad).
+- Bullimore MA, Brennan NA, Optom Vis Sci 2019;96:463-5 («cada dioptría evitada reduce alrededor de un 40 % el riesgo de maculopatía»): de memoria.
+- META-PM (Ohno-Matsui K et al., Am J Ophthalmol 2015;159:877-83): de memoria.
+- 1 mm de longitud axial ≈ −2,5 a −3 D; topiramato y miopía aguda; «segunda vista»; hipocorrección que no frena (o acelera) la progresión: conocimiento general (Chung 2002 y Adler 2006 no citados).
+- Intervalos de revisión (niños 6-12 meses, adultos 1-2 años, miopía alta fondo de ojo periódico): práctica habitual, sin guía concreta citada.
+- Versión inglesa: revisiones gratuitas del NHS hasta 16 años (19 si estudian a tiempo completo) y vales ópticos; norma DVLA de la matrícula a 20 m: conocimiento general.
+
+02 MIOPÍA INFANTIL Y SU CONTROL / MYOPIA IN CHILDREN AND MYOPIA CONTROL
+- Donovan L et al., Optom Vis Sci 2012;89:27-32 (−0,82 D/año asiáticos, −0,55 D/año europeos): de memoria.
+- Zadnik K et al., JAMA Ophthalmol 2015;133:683-9 (≤ +0,75 D en primer curso predice miopía): de memoria.
+- He M et al., JAMA 2015;314:1142-8 (30,4 % frente a 39,5 % a 3 años): de memoria.
+- Programas escolares en Taiwán (recreo al aire libre, «Tian-Tian 120»): mencionados sin cifra ni referencia.
+- Aumento de miopía en escolares chinos durante el confinamiento por COVID-19: varios estudios recordados (p. ej., Wang J et al., JAMA Ophthalmol 2021), no citados.
+- LAMP (Yam JC et al., Ophthalmology 2019;126:113-24): cifras al año (−0,27/−0,46/−0,59/−0,81 D) de memoria, con bastante seguridad. LAMP2 (prevención con atropina 0,05 %) no citado por no poder confirmar la referencia exacta.
+- ATOM2 (Chia A et al., Ophthalmology 2012;119:347-54): de memoria.
+- CHAMP (Zadnik K et al., JAMA Ophthalmol 2023;141:990-9): de memoria; resultado no detallado con cifras.
+- DIMS (Lam CSY et al., Br J Ophthalmol 2020;104:363-8): −0,41 frente a −0,85 D y 0,21 frente a 0,55 mm, de memoria.
+- HAL (Bao J et al., JAMA Ophthalmol 2022;140:472-8): de memoria; eficacia resumida de forma general.
+- MiSight (Chamberlain P et al., Optom Vis Sci 2019;96:556-67; 59 % y 52 %): de memoria. Aprobación FDA de 2019 no mencionada en la ficha.
+- BLINK (Walline JJ et al., JAMA 2020;324:571-80): de memoria.
+- ROMIO (Cho P, Cheung SW, IOVS 2012;53:7077-85; ~43 % menos alargamiento): de memoria; en la ficha «40-45 %».
+- Bullimore MA et al., Optom Vis Sci 2013;90:937-44 (≈13,9/10.000 pacientes-año en niños): de memoria.
+- Luz roja (Jiang Y et al., Ophthalmology 2022;129:509-19) y casos de lesión retiniana: de memoria; la afirmación «no recomendado fuera de estudios en Europa» es una síntesis prudente, no una recomendación oficial comprobada.
+- Cochrane (Lawrenson JG et al., 2023;2:CD014758): de memoria; número de fascículo no comprobado.
+- BCLA CLEAR Myopia (Wolffsohn JS et al., Cont Lens Anterior Eye 2021;44:132-56) e IMI Clinical trials and instrumentation (IOVS 2019;60:M132-M160): de memoria.
+- Situación regulatoria: creo que la Comisión Europea autorizó en 2025 un colirio de atropina 0,1 mg/ml (0,01 %) para frenar la miopía infantil (Santen, «Ryjunea»), pero no lo pude verificar; en la ficha se dice de forma genérica («se ha autorizado posteriormente») y se remite a CIMA. No comprobé su comercialización ni financiación en España.
+- «Gafas de desenfoque, lentillas de control y ortoqueratología no financiadas por el SNS»: conocimiento general, sin fuente.
+- Versión inglesa: guía del College of Optometrists sobre manejo de la miopía (URL general), atropina como preparado sin licencia en el Reino Unido y optometristas prescriptores independientes: conocimiento general, no comprobado.
+- Recomendación de «al menos 2 horas diarias al aire libre», regla del codo y pausas cada 20-30 min: recomendaciones habituales sin ensayo concreto que fije esas cifras.

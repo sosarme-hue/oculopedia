@@ -289,15 +289,15 @@
 window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
 gtag('consent','default',{analytics_storage:'denied',ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});
 (function(){
-  var ID=''; /* Google Analytics de Microbiolopedia: pon aquí el ID cuando exista; solo se carga si el visitante acepta las cookies */
+  var ID=''; /* Google Analytics de Oculopedia: pon aquí el ID cuando exista; solo se carga si el visitante acepta las cookies */
   function cargar(){if(!ID||window.gaCargado)return;window.gaCargado=true;gtag('consent','update',{analytics_storage:'granted'});
     var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+ID;document.head.appendChild(s);gtag('js',new Date());gtag('config',ID);}
-  function borrar(){document.cookie.split(';').forEach(function(c){var n=c.split('=')[0].trim();if(/^_ga/.test(n))['','.microbiolopedia.com','microbiolopedia.com'].forEach(function(d){document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/'+(d?';domain='+d:'');});});}
+  function borrar(){document.cookie.split(';').forEach(function(c){var n=c.split('=')[0].trim();if(/^_ga/.test(n))['','.oculopedia.com','oculopedia.com'].forEach(function(d){document.cookie=n+'=;expires=Thu, 01 Jan 1970 00:00:00 GMT;path=/'+(d?';domain='+d:'');});});}
   try{var v=JSON.parse(localStorage.getItem('aviso-cookies'));if(v&&v.v===2&&v.estadisticas&&Date.now()-v.d<365*864e5)cargar();}catch(e){}
   document.addEventListener('avisocookies',function(e){if(e.detail&&e.detail.estadisticas)cargar();else{if(window.gaCargado)gtag('consent','update',{analytics_storage:'denied'});borrar();}});
 })();
 /* Aviso de cookies: configuración (versión 2, la misma que las otras webs con Google Analytics) */
-window.AVISO_COOKIES={politica:{es:"/cookies/",en:"/en/cookies/"},color:"#3f5a56",texto:"#ffffff",version:2,textos:{
+window.AVISO_COOKIES={politica:{es:"/cookies/",en:"/en/cookies/"},color:"#204d77",texto:"#ffffff",version:2,textos:{
   es:{p:'Por ahora solo usamos lo necesario para que la web funcione: las estadísticas (Google Analytics) todavía no están activas y, si algún día se activan, solo se cargarán con tu permiso. No usamos cookies de publicidad. Puedes cambiar de opinión cuando quieras en «Configurar cookies», al pie de la página.',estD:'Google Analytics: qué páginas se visitan y desde dónde llegan las visitas, de forma agregada. Solo si lo aceptas.'},
   en:{p:'For now we only use what is needed for the site to work: statistics (Google Analytics) are not active yet and, if they are ever switched on, they will only load with your permission. We do not use advertising cookies. You can change your mind at any time in “Cookie settings” at the bottom of the page.',estD:'Google Analytics: which pages are visited and where visits come from, in aggregate. Only if you accept.'}}};
 /* Aviso de cookies (RGPD / LSSI) · común a celebraciones.org, catdogpedia.com y worldwinepedia.com · 2026-11-08

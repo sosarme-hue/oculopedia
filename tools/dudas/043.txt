@@ -1,0 +1,46 @@
+Encargo 043 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado al primer intento. Lo marcado como «verificado» procede de búsquedas documentadas en dudas de encargos anteriores o de fichas ya escritas del proyecto; todo lo demás está citado de memoria. No he añadido DOI nuevos (solo los ya verificados en encargos previos).
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology, 10.ª ed. (Salmon, Elsevier 2024): confirmada en dudas previas.
+- College of Optometrists (Clinical Management Guidelines), AAO PPP y BCSC: se enlaza a páginas generales o se cita «edición vigente»; títulos concretos de las CMG (Dry eye, Epiphora) y URL específicas no comprobados.
+- Plazos de derivación (24 horas, 24-48 horas, preferente/normal) y reparto de papeles profesionales: práctica clínica habitual, no extraídos de un protocolo español concreto (no pude consultar semFYC/SEMERGEN).
+- Versiones inglesas: servicios de optometría comunitaria para afecciones oculares menores (MECS) y prescripción independiente de optometristas en el Reino Unido; 999 como número de emergencias: conocimiento general.
+
+05 VISIÓN DOBLE / DOUBLE VISION
+- De Lott LB et al., JAMA Ophthalmol 2017;135:1339-44: citado solo de forma cualitativa (mayoría ambulatoria; parte de las visitas en urgencias con causas graves como ictus). Sin cifras; resumen de memoria.
+- Comer RM et al., Eye 2007;21(3):413-8: referencia, autores y conclusión (mayoría binocular, predominio de parálisis oculomotoras microvasculares con buena recuperación) de memoria. No comprobado.
+- Tamhankar 2013 (16,5 % con otra causa en ≥50 años): cifra de memoria; referencia tomada de fichas previas.
+- Fang 2017 (≈4/100.000/año de parálisis adquirida del III par; microvascular la más frecuente, aneurisma minoritario): cifra de memoria.
+- Recuperación de parálisis microvasculares en 2-3 meses: conocimiento clínico general.
+- RD 818/2009, anexo IV: «diplopía incompatible con la conducción mientras persista» sin releer el texto (igual que en dudas previas). Obligación de notificar la diplopía a la DVLA y URL de la guía DVLA: de memoria.
+- EUGOGO 2021 y consenso de miastenia 2020: referencias tomadas de fichas previas; no se citan cifras de ellas.
+
+06 DOLOR OCULAR / EYE PAIN
+- ONTT, dolor ocular en >90 % (Optic Neuritis Study Group, Arch Ophthalmol 1991;109:1673-8): cifra exacta (recuerdo 92 %) y paginación de memoria.
+- Fischera M et al., Cephalalgia 2008;28:614-8: prevalencia de cefalea en racimos ≈1/1.000 (recuerdo 124/100.000): de memoria.
+- Honik 2013 (escleritis 3,4/100.000 personas-año): tomado de la ficha 81, no comprobado por mí.
+- Glaucoma agudo 2-4/100.000/año en series europeas: tomado de la ficha 36, no comprobado.
+- Stapleton 2008 (≈2/10.000 uso diario y ≈20/10.000 uso nocturno): verificado en encargo 001 según dudas previas.
+- Salnés 11,0 %: verificado en dudas previas.
+- Cochrane de parche en la abrasión (Lim 2016): referencia de la ficha de abrasión; conclusión (sin beneficio en dolor ni curación) de memoria.
+- «Cuerpos extraños y abrasiones entre las consultas urgentes oculares más frecuentes, sobre todo hombres jóvenes»: afirmación general sin cifra ni fuente concreta.
+- Queratitis actínica con dolor 6-12 horas tras la exposición: dato clínico de manual.
+- EGS 6.ª ed. 2025 (Br J Ophthalmol 2025;109 Suppl 1): referencia tomada de la ficha 36; no la comprobé en esta sesión.
+
+07 OJO SECO Y SENSACIÓN DE ARENILLA / DRY, GRITTY EYES
+- TFOS DEWS III Executive Summary (Am J Ophthalmol 2026;282:135-45, doi 10.1016/j.ajo.2025.09.035) y Diagnostic Methodology (PMID 40451408) y definición/criterios: confirmados en dudas previas (paráfrasis).
+- Salnés 2009 (11,0 %; 11,9 % mujeres, 9,0 % hombres): confirmado. Disfunción meibomiana 30,5 % en O Salnés: confirmado como dato, pero lo atribuyo a Viso, Gude, Rodríguez-Ares, Cornea 2011;30(1):1-6, cuyo título y páginas son de memoria (podría corresponder al artículo de IOVS 2012).
+- Viso et al. IOVS 2012;53(6):2601-6 (doi verificado en dudas previas): coautores Abelenda y Oubiña de memoria; «la forma asintomática fue mucho más frecuente» según dudas previas (sin cifras).
+- Stapleton 2017 (5-50 %), Lemp 2012 (≈86 % con DGM): de memoria / tomados de la ficha 13.
+- TFOS Lifestyle digital (Wolffsohn JS et al., Ocul Surf 2023;28:213-52): autores, volumen y páginas de memoria.
+- DREAM (NEJM 2018;378:1681-90), omega-3 no superior a placebo: de memoria (ya citado en la ficha 13).
+- Lista de fármacos que secan el ojo y recomendación de lágrimas sin conservantes a partir de 4-6 usos/día: conocimiento general.
+
+08 LAGRIMEO / WATERY EYES
+- MacEwen y Young, Eye 1991 (≈20 % de bebés con lagrimeo, >90 % resuelto antes de los 12 meses): tomado de la ficha 97; no lo verifiqué en el original.
+- Woog 2007 (30,47 y 20,24/100.000/año): verificado en dudas previas; páginas 649-66 de memoria. «Más frecuente en mujeres y con la edad»: conocimiento general.
+- Damasceno et al., OPRS 2011;27(5):317-20: entropión 2,1 % confirmado en resumen de búsqueda previa; coautores (Osaki, Dantas, Belfort) y título exacto de memoria. El ectropión se cita sin cifra («del mismo orden») porque las cifras por sexo eran contradictorias en búsquedas previas.
+- Jawaheer et al., Cochrane 2017 (DCR endonasal frente a externa): conclusión resumida («sin pruebas sólidas de superioridad clara») de memoria.
+- PEDIG 2012 y Petris 2017 (Cochrane sondaje): referencias tomadas de la ficha 97; en el texto solo se dice que el sondaje se reserva para los casos persistentes.
+- Estenosis canalicular por quimioterápicos, prueba de desaparición del colorante a los 5 minutos, dacriocele neonatal: conocimiento clínico general.

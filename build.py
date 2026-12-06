@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Pediatripedia · generador estático (misma base que Microbiolopedia, Cardiolopedia, Neurolopedia, Hormonapedia y Oncolopedia).
+"""Oculopedia · generador estático (base común de la red de enciclopedias médicas).
 
 Uso: python3 build.py  ->  escribe la web en dist/
 Contenido en src/es/<sección>/NN-slug.md (cabecera --- clave: valor ---).
+Blog en src/blog/<idioma>/AAAA-MM-DD-slug.md y páginas del proyecto en src/pages/<idioma>/<slug>.md.
 Imágenes: assets/img/<clave>.jpg con sus créditos en src/imagenes.json.
 """
 import sys, html, json, os, re, runpy, shutil
@@ -11,41 +12,54 @@ import markdown
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, "src")
 OUT = os.path.join(ROOT, "dist")
-SITE = "https://pediatripedia.com/"
-TODAY = "2026-12-05"
+SITE = "https://oculopedia.com/"
+TODAY = "2026-12-06"
 MAIL = "partenopides@gmail.com"
-V = "2"
-NAME = "Pediatripedia"
+V = "1"
+NAME = "Oculopedia"
+THEME = "#204d77"
+OG_DEFAULT = "assets/og-oculopedia.jpg"
+
+
+def blog_dir(lang):
+    return os.path.join(SRC, "blog", lang)
+
+
+def pages_dir(lang):
+    return os.path.join(SRC, "pages", lang)
+
 
 # ----- secciones: (slug, menú, título, descripción, imagen de la tarjeta) -----
 SECTIONS = {
     "es": [
-        ("neonatologia", "Recién nacido", "Neonatología: el recién nacido", "El recién nacido sano y sus primeros días, cribados neonatales, ictericia, infecciones, el bebé prematuro, la unidad neonatal y las malformaciones congénitas más frecuentes.", "g"),
-        ("nino-sano", "Niño sano", "Niño sano: crecer con salud", "Lactancia y alimentación, crecimiento y desarrollo, sueño, vacunas, revisiones del niño sano, prevención de accidentes y adolescencia.", "o"),
-        ("enfermedades", "Enfermedades", "Enfermedades de la infancia", "Infecciones, asma y alergias, aparato digestivo, corazón y riñón, neurología, desarrollo y salud mental, endocrino, sangre y cáncer, piel y huesos: las enfermedades de la infancia y la adolescencia.", "f"),
-        ("urgencias", "Urgencias", "Urgencias y accidentes", "Signos de alarma, reanimación, atragantamiento, crisis de asma, convulsiones, golpes en la cabeza, intoxicaciones, quemaduras, ahogamiento y sepsis: qué hacer y cuándo llamar al 112.", "a"),
-        ("pruebas", "Pruebas", "Pruebas y diagnóstico", "Exploración del niño, análisis, pruebas rápidas, radiografía y ecografía, punción lumbar, electroencefalograma, espirometría, pruebas de alergia, genéticas y escalas de desarrollo: para qué sirve cada una y qué limitaciones tiene.", "p"),
-        ("tratamientos", "Tratamientos", "Tratamientos", "Fiebre, antibióticos, rehidratación, inhaladores, oxígeno, fototerapia, hipotermia neonatal, diabetes, TDAH, atención temprana, cirugía pediátrica, terapias génicas y trasplante.", "t"),
-        ("farmacos", "Fármacos", "Fármacos en pediatría", "Paracetamol e ibuprofeno, antibióticos, broncodilatadores y corticoides inhalados, adrenalina, antihistamínicos, ondansetrón, laxantes, hierro, vitaminas D y K, fármacos del TDAH y antiepilépticos, y cómo se dosifican en la infancia.", "d"),
-        ("guias", "Guías", "Guías y sociedades científicas", "AEP, AEPap, Comité Asesor de Vacunas, AAP, RCPCH, NICE, OMS y UNICEF, ESPGHAN y ERC: qué publica cada una y los programas de salud infantil en España.", "l"),
-        ("novedades", "Novedades", "Novedades y avances", "Nirsevimab y vacuna materna frente al VRS, terapias génicas, moduladores de CFTR, teplizumab, páncreas artificial, cribado neonatal genómico, introducción precoz de alérgenos, CAR-T e inteligencia artificial.", "n"),
-        ("historia", "Historia", "Historia de la pediatría", "De la infancia en la medicina antigua a la caída de la mortalidad infantil: las inclusas, la viruela, las gotas de leche, la difteria, la polio, las incubadoras, la insulina, la rehidratación oral y los derechos del niño.", "y"),
-        ("personajes", "Personajes", "Las personas detrás de la pediatría", "De Soranos de Éfeso y Rhazes a Jenner, Budin, Behring, Martínez Vargas, Virginia Apgar, Helen Taussig, Salk y Sabin, Sidney Farber, Robert Guthrie y Dilip Mahalanabis.", "h"),
-        ("preguntas-frecuentes", "Preguntas", "Preguntas frecuentes", "Respuestas cortas y claras: fiebre, vacunas, sueño, alimentación, llanto, desarrollo, guardería, antibióticos, pantallas, golpes en la cabeza y cuándo ir a urgencias.", "q"),
+        ("ojo-y-vision", "Ojo y visión", "El ojo y la visión", "Cómo funciona el ojo, de la córnea y el cristalino a la retina, el nervio óptico y la vía visual; la película lagrimal, el color y el campo visual; el desarrollo de la visión en la infancia y la prevención: revisiones, protección solar, pantallas, conducción y la vista en las personas mayores.", "s-ojo"),
+        ("sintomas", "Síntomas", "Síntomas oculares", "Del síntoma al contexto: ojo rojo, visión borrosa, pérdida súbita de visión, moscas volantes y destellos, visión doble, dolor, ojo seco, lagrimeo, picor, párpado caído, halos o pupila blanca. Qué puede significar cada uno, signos de alarma y quién lo valora.", "s-sintomas"),
+        ("enfermedades", "Enfermedades", "Enfermedades de los ojos", "Córnea, superficie ocular y conjuntiva, catarata, glaucoma, mácula, retina vascular y diabetes, vítreo y desprendimiento de retina, uveítis, neuroftalmología, oftalmología infantil, estrabismo, párpados y vías lagrimales, órbita y tumores oculares.", "s-enfermedades"),
+        ("urgencias", "Urgencias", "Urgencias oculares", "Cuándo ir ya: pérdida brusca de visión, ojo rojo y doloroso, cuerpo extraño, quemadura química, traumatismos y heridas del ojo, fractura de la órbita, visión doble de comienzo súbito y problemas tras una cirugía ocular. Qué hacer y qué no hacer.", "s-urgencias"),
+        ("optometria", "Optometría", "Optometría y visión", "Miopía, hipermetropía, astigmatismo y presbicia; refracción; gafas y lentes de contacto, ortoqueratología y control de la miopía; visión binocular y acomodación; fatiga visual digital; baja visión y rehabilitación visual, y la profesión del óptico-optometrista.", "s-optometria"),
+        ("pruebas", "Pruebas", "Pruebas y exploración ocular", "Agudeza visual, refracción, lámpara de hendidura, fondo de ojo, tonometría, campimetría, OCT y angio-OCT, angiografía, retinografía, topografía corneal, biometría, ecografía, test de color, pruebas genéticas e inteligencia artificial: qué mide cada prueba y qué no permite concluir.", "s-pruebas"),
+        ("tratamientos", "Tratamientos", "Tratamientos, láser y cirugía", "Cirugía de catarata y lentes intraoculares, cirugía refractiva, inyecciones intravítreas, láser de retina y de glaucoma, vitrectomía, cross-linking, trasplante de córnea, estrabismo, párpados, vías lagrimales, órbita, ambliopía y terapia génica.", "s-tratamientos"),
+        ("farmacos", "Fármacos", "Fármacos oculares", "Cómo poner bien los colirios, lágrimas artificiales, antibióticos, antivirales, antialérgicos, corticoides, hipotensores para el glaucoma, midriáticos, anti-VEGF, inhibidores del complemento, atropina para la miopía y biológicos, sin pautas ni dosis individuales.", "s-farmacos"),
+        ("guias", "Guías", "Guías y sociedades científicas", "Sociedad Española de Oftalmología y sus sociedades, AAO y sus Preferred Practice Patterns, European Glaucoma Society, EURETINA, NICE y Royal College of Ophthalmologists, TFOS DEWS III, el Informe mundial sobre la visión de la OMS y los criterios de derivación desde atención primaria.", "s-guias"),
+        ("novedades", "Novedades", "Novedades y avances", "Faricimab y anti-VEGF de acción prolongada, tratamientos de la atrofia geográfica, biosimilares, terapia génica de retina, teprotumumab, control de la miopía, colirios para la presbicia, inteligencia artificial, implantes para el glaucoma y oculómica.", "s-novedades"),
+        ("historia", "Historia", "Historia de la oftalmología", "De la oftalmología antigua y árabe a la invención de las gafas, el oftalmoscopio, la anestesia con cocaína, las lentes de contacto, el trasplante de córnea, la lente intraocular de Ridley, la facoemulsificación, el láser y la revolución anti-VEGF.", "s-historia"),
+        ("personajes", "Personajes", "Las personas detrás de la oftalmología", "De Alhacén y Hunayn ibn Ishaq a Kepler, Daviel, Thomas Young, Helmholtz, Von Graefe, Donders, Snellen, Gullstrand, Gonin, Castroviejo, los Barraquer, Ridley, Kelman, Fred Hollows, Venkataswamy, Patricia Bath y Louis Braille.", "s-personajes"),
+        ("preguntas-frecuentes", "Preguntas", "Preguntas frecuentes", "Respuestas cortas y claras: cada cuánto revisarse la vista, a quién acudir, pantallas, operarse para dejar las gafas, catarata, glaucoma, conjuntivitis, lentillas, gafas de sol, niños con gafas, moscas volantes y donación de córnea.", "s-faq"),
     ],
     "en": [
-        ("neonatology", "Newborn", "Neonatology: the newborn baby", "The healthy newborn and the first days, newborn screening, jaundice, infections, preterm babies, the neonatal unit and the most common congenital anomalies.", "g"),
-        ("child-health", "Child health", "Child health: growing up healthy", "Breastfeeding and nutrition, growth and development, sleep, vaccines, well-child check-ups, accident prevention and adolescence.", "o"),
-        ("conditions", "Conditions", "Childhood conditions", "Infections, asthma and allergy, the digestive system, heart and kidney, neurology, development and mental health, endocrine, blood and cancer, skin and bones: the conditions of childhood and adolescence.", "f"),
-        ("emergencies", "Emergencies", "Emergencies and accidents", "Red flags, CPR, choking, asthma attacks, seizures, head injuries, poisoning, burns, drowning and sepsis: what to do and when to call 112.", "a"),
-        ("tests", "Tests", "Tests and diagnosis", "Examining a child, blood tests, rapid tests, X-rays and ultrasound, lumbar puncture, EEG, spirometry, allergy and genetic tests and developmental screening: what each test is for and its limits.", "p"),
-        ("treatments", "Treatments", "Treatments", "Fever, antibiotics, rehydration, inhalers, oxygen, phototherapy, neonatal cooling, diabetes, ADHD, early intervention, paediatric surgery, gene therapy and transplantation.", "t"),
-        ("drugs", "Drugs", "Medicines in children", "Paracetamol and ibuprofen, antibiotics, bronchodilators and inhaled steroids, adrenaline, antihistamines, ondansetron, laxatives, iron, vitamins D and K, ADHD and antiseizure medicines, and how doses are worked out for children.", "d"),
-        ("guidelines", "Guidelines", "Guidelines and scientific societies", "AEP, AEPap, the Vaccine Advisory Committee, AAP, RCPCH, NICE, WHO and UNICEF, ESPGHAN and ERC: what each publishes and Spain's child health programmes.", "l"),
-        ("advances", "Advances", "News and advances", "Nirsevimab and maternal RSV vaccination, gene therapies, CFTR modulators, teplizumab, closed-loop insulin, genomic newborn screening, early allergen introduction, CAR-T and artificial intelligence.", "n"),
-        ("history", "History", "History of paediatrics", "From childhood in ancient medicine to the fall in child mortality: foundling hospitals, smallpox, milk depots, diphtheria, polio, incubators, insulin, oral rehydration and children's rights.", "y"),
-        ("people", "People", "The people behind paediatrics", "From Soranus of Ephesus and Rhazes to Jenner, Budin, Behring, Martínez Vargas, Virginia Apgar, Helen Taussig, Salk and Sabin, Sidney Farber, Robert Guthrie and Dilip Mahalanabis.", "h"),
-        ("faq", "FAQ", "Frequently asked questions", "Short, clear answers: fever, vaccines, sleep, feeding, crying, development, nursery, antibiotics, screens, bumps on the head and when to go to A&E.", "q"),
+        ("eye-and-vision", "Eye and vision", "The eye and vision", "How the eye works, from the cornea and lens to the retina, optic nerve and visual pathway; the tear film, colour and the visual field; how vision develops in childhood, and prevention: eye checks, sun protection, screens, driving and eyesight in older people.", "s-ojo"),
+        ("symptoms", "Symptoms", "Eye symptoms", "From symptom to context: red eye, blurred vision, sudden loss of vision, floaters and flashes, double vision, pain, dry or watery eyes, itching, a drooping eyelid, haloes or a white pupil. What each may mean, warning signs and who should assess it.", "s-sintomas"),
+        ("conditions", "Conditions", "Eye conditions", "Cornea, ocular surface and conjunctiva, cataract, glaucoma, macula, retinal vascular disease and diabetes, vitreous and retinal detachment, uveitis, neuro-ophthalmology, paediatric eye care, strabismus, eyelids and tear ducts, orbit and eye tumours.", "s-enfermedades"),
+        ("emergencies", "Emergencies", "Eye emergencies", "When to go now: sudden loss of vision, a painful red eye, a foreign body, chemical injury, blunt and penetrating injuries, orbital fracture, sudden double vision and problems after eye surgery. What to do and what not to do.", "s-urgencias"),
+        ("optometry", "Optometry", "Optometry and vision", "Myopia, hyperopia, astigmatism and presbyopia; refraction; glasses and contact lenses, orthokeratology and myopia control; binocular vision and accommodation; digital eye strain; low vision and vision rehabilitation, and the optometry profession.", "s-optometria"),
+        ("tests", "Tests", "Eye tests and examination", "Visual acuity, refraction, slit lamp, fundus examination, tonometry, visual fields, OCT and OCT angiography, angiography, retinal photography, corneal topography, biometry, ultrasound, colour vision, genetic testing and artificial intelligence: what each test measures and what it cannot tell you.", "s-pruebas"),
+        ("treatments", "Treatments", "Treatments, laser and surgery", "Cataract surgery and intraocular lenses, refractive surgery, intravitreal injections, retinal and glaucoma laser, vitrectomy, cross-linking, corneal transplantation, strabismus, eyelid, tear duct and orbital surgery, amblyopia treatment and gene therapy.", "s-tratamientos"),
+        ("drugs", "Drugs", "Eye medicines", "How to use eye drops properly, artificial tears, antibiotics, antivirals, anti-allergy drops, steroids, glaucoma drops, mydriatics, anti-VEGF, complement inhibitors, atropine for myopia and biologics, without individual regimens or doses.", "s-farmacos"),
+        ("guidelines", "Guidelines", "Guidelines and scientific societies", "The Spanish Society of Ophthalmology and its subspecialty societies, the AAO and its Preferred Practice Patterns, the European Glaucoma Society, EURETINA, NICE and the Royal College of Ophthalmologists, TFOS DEWS III, the WHO World report on vision and referral criteria from primary care.", "s-guias"),
+        ("advances", "Advances", "News and advances", "Faricimab and longer-acting anti-VEGF, treatments for geographic atrophy, biosimilars, retinal gene therapy, teprotumumab, myopia control, presbyopia drops, artificial intelligence, glaucoma implants and oculomics.", "s-novedades"),
+        ("history", "History", "History of ophthalmology", "From ancient and Arabic ophthalmology to the invention of spectacles, the ophthalmoscope, cocaine anaesthesia, contact lenses, corneal transplantation, Ridley's intraocular lens, phacoemulsification, lasers and the anti-VEGF revolution.", "s-historia"),
+        ("people", "People", "The people behind ophthalmology", "From Alhazen and Hunayn ibn Ishaq to Kepler, Daviel, Thomas Young, Helmholtz, von Graefe, Donders, Snellen, Gullstrand, Gonin, Castroviejo, the Barraquers, Ridley, Kelman, Fred Hollows, Venkataswamy, Patricia Bath and Louis Braille.", "s-personajes"),
+        ("faq", "FAQ", "Frequently asked questions", "Short, clear answers: how often to have an eye test, who to see, screens, surgery to stop wearing glasses, cataract, glaucoma, conjunctivitis, contact lenses, sunglasses, children's glasses, floaters and cornea donation.", "s-faq"),
     ],
 }
 EXTRA = {"es": [("blog", "Blog"), ("examenes", "Exámenes"), ("congresos", "Congresos")], "en": [("blog", "Blog"), ("exams", "Exams"), ("congresses", "Congresses")]}
@@ -54,15 +68,15 @@ PROJECT = {
     "en": [("about", "About"), ("editorial-approach", "Editorial approach"), ("sources", "Sources"), ("legal-notice", "Legal notice"), ("privacy", "Privacy"), ("cookies", "Cookies")],
 }
 MEGA = {
-    "es": [("Las áreas", ["neonatologia", "nino-sano", "enfermedades", "urgencias"]),
+    "es": [("El ojo y sus problemas", ["ojo-y-vision", "sintomas", "enfermedades", "urgencias", "optometria"]),
            ("Diagnóstico y tratamiento", ["pruebas", "tratamientos", "farmacos", "guias", "novedades"]),
            ("Aprender", ["historia", "personajes", "preguntas-frecuentes", "blog", "examenes", "congresos"])],
-    "en": [("The areas", ["neonatology", "child-health", "conditions", "emergencies"]),
+    "en": [("The eye and its problems", ["eye-and-vision", "symptoms", "conditions", "emergencies", "optometry"]),
            ("Diagnosis and treatment", ["tests", "treatments", "drugs", "guidelines", "advances"]),
            ("Learn", ["history", "people", "faq", "blog", "exams", "congresses"])],
 }
-TOPNAV = {"es": ["neonatologia", "nino-sano", "enfermedades", "urgencias", "pruebas", "tratamientos"],
-          "en": ["neonatology", "child-health", "conditions", "emergencies", "tests", "treatments"]}
+TOPNAV = {"es": ["sintomas", "enfermedades", "urgencias", "optometria", "pruebas", "tratamientos"],
+          "en": ["symptoms", "conditions", "emergencies", "optometry", "tests", "treatments"]}
 NOINDEX_FOLLOW = {"buscar/", "en/search/"}  # páginas útiles para navegar pero fuera del índice y del sitemap
 PAIR = {"": "", "quien-esta-detras/": "about/", "enfoque-editorial/": "editorial-approach/", "aviso-legal/": "legal-notice/",
         "privacidad/": "privacy/", "cookies/": "cookies/", "fuentes/": "sources/", "examenes/": "exams/", "congresos/": "congresses/", "temas/": "topics/", "buscar/": "search/"}
@@ -70,32 +84,32 @@ for (a, *_), (b, *_) in zip(SECTIONS["es"], SECTIONS["en"]):
     PAIR[a + "/"] = b + "/"
 
 T = {
-    "es": dict(skip="Saltar al contenido", menu="Menú", other="EN", other_full="English", otherlang="en", tagline="Conocimiento para crecer con salud.",
-               desc="Enciclopedia de pediatría en castellano: el recién nacido, lactancia y alimentación, crecimiento y desarrollo, vacunas, enfermedades de la infancia y la adolescencia, urgencias, pruebas, tratamientos y guías. Con fuentes científicas actuales.",
-               foot="Pediatría y salud infantil, del recién nacido a la adolescencia. Información educativa que acompaña a las familias y a los profesionales; no realiza diagnósticos ni sustituye la valoración del pediatra. Las decisiones requieren valoración clínica y contexto individual.",
-               help="¿Tu hijo respira con mucha dificultad, está muy decaído o cuesta despertarlo, tiene manchas en la piel que no desaparecen al presionar, una convulsión o es un bebé de menos de 3 meses con fiebre? Acude a urgencias o llama al <b>112</b>. Para el resto de dudas, habla con tu <b>pediatra</b> o tu <b>enfermera de pediatría</b>.",
+    "es": dict(skip="Saltar al contenido", menu="Menú", other="EN", other_full="English", otherlang="en", tagline="Comprender el ojo. Cuidar la visión.",
+               desc="Enciclopedia de oftalmología y optometría en castellano y en inglés: cómo funciona el ojo, síntomas, enfermedades oculares, urgencias, refracción, gafas y lentes de contacto, pruebas, tratamientos, fármacos y guías. Con fuentes científicas actuales.",
+               foot="Oftalmología, optometría y salud visual. Información educativa para pacientes, estudiantes y profesionales: no diagnostica, no gradúa la vista ni sustituye una exploración ocular. Las decisiones requieren valoración profesional y contexto individual.",
+               help="¿Has perdido visión de forma brusca, ves una cortina o sombra, muchas moscas volantes nuevas con destellos, tienes un ojo rojo con dolor intenso y visión borrosa, te ha saltado un producto químico o has sufrido un golpe o una herida en el ojo? Acude a urgencias o llama al <b>112</b>; si es un producto químico, lava antes el ojo con abundante agua. Para el resto de dudas, consulta a tu <b>médico de familia</b>, a tu <b>óptico-optometrista</b> o a tu <b>oftalmólogo</b>.",
                sec="Secciones", proj="Proyecto", net="Red de webs", read="Leer →", upd="Actualización editorial", refs="Fuentes",
                rev="Revisión clínica", rev_pending="Revisión clínica independiente: pendiente",
                err="¿Has visto un error? Escríbenos a", by="Texto: Alejandro Rosàs, médico de familia",
                author="Creada por Alejandro Rosàs, médico de familia con más de 38 años de experiencia en atención primaria (col. 28574, Barcelona).",
                lic='© 2026 Alejandro Rosàs · Contenido bajo licencia <a href="https://creativecommons.org/licenses/by-nc/4.0/deed.es" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, salvo las imágenes, que conservan la licencia indicada en cada una',
                more="En esta sección", home="Inicio", explore="Explorar", alltopics="Todos los temas →", toc="En este artículo",
-               disclaimer="Información educativa con fuentes. No sustituye la valoración de tu pediatra o tu enfermera de pediatría. Ante dificultad para respirar, decaimiento intenso, manchas que no desaparecen al presionar, convulsiones o fiebre en un bebé de menos de 3 meses, acude a urgencias o llama al 112.",
+               disclaimer="Información educativa con fuentes. No diagnostica, no gradúa la vista ni sustituye una exploración ocular por tu oftalmólogo, tu óptico-optometrista o tu médico de familia. Ante una pérdida brusca de visión, una cortina o sombra, muchas moscas volantes nuevas con destellos, un ojo rojo con dolor intenso, una quemadura química o una herida en el ojo, acude a urgencias o llama al 112.",
                posts="Entradas recientes", allposts="Todas las entradas", locale="es_ES"),
-    "en": dict(skip="Skip to content", menu="Menu", other="ES", other_full="Español", otherlang="es", tagline="Knowledge for growing up healthy.",
-               desc="An encyclopedia of paediatrics: the newborn, breastfeeding and nutrition, growth and development, vaccines, childhood and adolescent conditions, emergencies, tests, treatments and guidelines. With up-to-date scientific sources.",
-               foot="Paediatrics and child health, from the newborn to adolescence. Educational information for families and professionals; it does not diagnose or replace assessment by a paediatrician. Decisions need clinical assessment and individual context.",
-               help="Is your child struggling to breathe, very drowsy or hard to wake, has a rash that doesn't fade when pressed, a seizure, or is a baby under 3 months with a fever? Go to A&amp;E or call <b>112 in Europe, or your local emergency number</b>. For anything else, talk to your <b>paediatrician</b>, <b>GP</b> or <b>health visitor</b>.",
+    "en": dict(skip="Skip to content", menu="Menu", other="ES", other_full="Español", otherlang="es", tagline="Understand the eye. Care for your sight.",
+               desc="An encyclopedia of ophthalmology and optometry in English and Spanish: how the eye works, symptoms, eye conditions, emergencies, refraction, glasses and contact lenses, tests, treatments, medicines and guidelines. With up-to-date scientific sources.",
+               foot="Ophthalmology, optometry and eye health. Educational information for patients, students and professionals: it does not diagnose, does not measure your prescription and does not replace an eye examination. Decisions need professional assessment and individual context.",
+               help="Have you suddenly lost vision, do you see a curtain or shadow, many new floaters with flashes, a red eye with severe pain and blurred vision, or have you had a chemical splash, a blow or a wound to the eye? Go to A&amp;E or eye casualty, or call <b>112 in Europe, or your local emergency number</b>; for chemicals, rinse the eye with plenty of water first. For anything else, see your <b>GP</b>, <b>optometrist</b> or <b>ophthalmologist</b>.",
                sec="Sections", proj="Project", net="Sister sites", read="Read →", upd="Editorial update", refs="Sources",
                rev="Clinical review", rev_pending="Independent clinical review: pending",
                err="Spotted a mistake? Write to", by="Text: Alejandro Rosàs, family physician",
                author="Created by Alejandro Rosàs, a family physician with over 38 years in primary care (licence 28574, Barcelona).",
                lic='© 2026 Alejandro Rosàs · Content licensed under <a href="https://creativecommons.org/licenses/by-nc/4.0/" rel="license noopener" style="display:inline">CC BY-NC 4.0</a>, except images, which keep the licence shown on each',
                more="In this section", home="Home", explore="Explore", alltopics="All topics →", toc="In this article",
-               disclaimer="Educational information with sources. It does not replace advice from your paediatrician, GP or nurse. For breathing difficulty, severe drowsiness, a rash that doesn't fade when pressed, seizures or fever in a baby under 3 months, go to A&E or call emergency services.",
+               disclaimer="Educational information with sources. It does not diagnose, does not measure your prescription and does not replace an eye examination by your ophthalmologist, optometrist or GP. For sudden loss of vision, a curtain or shadow, many new floaters with flashes, a red eye with severe pain, a chemical injury or a wound to the eye, go to A&E or eye casualty or call emergency services.",
                posts="Latest posts", allposts="All posts", locale="en_GB"),
 }
-NETWORK = [("Medpedia", "https://medpedia.net"), ("Gynecolopedia", "https://gynecolopedia.com"), ("Medicapedia", "https://medicapedia.org"), ("Farmacos.ai", "https://farmacos.ai"), ("Oncolopedia", "https://oncolopedia.com"), ("Hormonapedia", "https://hormonapedia.com"), ("Geneticapedia", "https://geneticapedia.com"), ("Uronephropedia", "https://uronephropedia.com"), ("Epidemiopedia", "https://epidemiopedia.com"), ("Microbiolopedia", "https://microbiolopedia.com"), ("Rheumatopedia", "https://rheumatopedia.com"), ("Gastroenteropedia", "https://gastroenteropedia.com"), ("Pulmonopedia", "https://pulmonopedia.com"), ("Cardiolopedia", "https://cardiolopedia.com"), ("Neurolopedia", "https://neurolopedia.com"),
+NETWORK = [("Medpedia", "https://medpedia.net"), ("Pediatripedia", "https://pediatripedia.com"), ("Gynecolopedia", "https://gynecolopedia.com"), ("Medicapedia", "https://medicapedia.org"), ("Farmacos.ai", "https://farmacos.ai"), ("Oncolopedia", "https://oncolopedia.com"), ("Hormonapedia", "https://hormonapedia.com"), ("Geneticapedia", "https://geneticapedia.com"), ("Uronephropedia", "https://uronephropedia.com"), ("Epidemiopedia", "https://epidemiopedia.com"), ("Microbiolopedia", "https://microbiolopedia.com"), ("Rheumatopedia", "https://rheumatopedia.com"), ("Gastroenteropedia", "https://gastroenteropedia.com"), ("Pulmonopedia", "https://pulmonopedia.com"), ("Cardiolopedia", "https://cardiolopedia.com"), ("Neurolopedia", "https://neurolopedia.com"),
            ("Psycholopedia", "https://psycholopedia.com"), ("Enfermeria.si", "https://enfermeria.si"), ("Enciclopedias.si", "https://enciclopedias.si")]
 MONTHS = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre']
 MONTHS_EN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
@@ -160,6 +174,14 @@ def prefix(path):
 
 
 AVAIL = {"es": None, "en": None}
+EXAM_CFG = os.path.join(ROOT, "tools", "examenes", "oculopedia-5.json")
+EXAM_Q = os.path.join(ROOT, "tools", "exam", "out", "lote1")
+
+
+def exams_ready():
+    """Las 5 preguntas gratuitas solo se publican si existen la marca src/examenes.ok, la configuración y el banco de preguntas."""
+    return (os.path.exists(os.path.join(SRC, "examenes.ok")) and os.path.exists(EXAM_CFG) and os.path.isdir(EXAM_Q)
+            and any(f.startswith("q") and f.endswith(".txt") for f in os.listdir(EXAM_Q)))
 
 
 def avail(lang):
@@ -171,12 +193,12 @@ def avail(lang):
                 a.add(s[0])
         if os.path.exists(os.path.join(SRC, lang, "datos.py")):
             a.update(u for u, _ in EXTRA[lang] if u != "blog")
-        bd = os.path.join(SRC, lang, "blog")
+        bd = blog_dir(lang)
         if os.path.isdir(bd) and any(f.endswith(".md") for f in os.listdir(bd)):
             a.add("blog")
         if os.path.exists(os.path.join(SRC, "eventos.json")):
             a.add("congresos" if lang == "es" else "congresses")
-        if os.path.exists(os.path.join(SRC, "examenes.ok")):
+        if exams_ready():
             a.add("examenes" if lang == "es" else "exams")
         AVAIL[lang] = a
     return AVAIL[lang]
@@ -261,7 +283,7 @@ def page(lang, path, title, desc, body, *, ldtype="WebPage", extra_ld=None, full
     if path in NOINDEX_FOLLOW:  # buscador: también con ?q=, es la misma página
         noindex = '<meta name="robots" content="noindex,follow">'
     canon = "" if (noindex and path not in NOINDEX_FOLLOW) else f'<link rel="canonical" href="{url}">'
-    ogi = SITE + "assets/img/" + og_img + ".jpg" if og_img else SITE + "assets/og-pediatripedia.jpg"
+    ogi = SITE + "assets/img/" + og_img + ".jpg" if og_img else SITE + OG_DEFAULT
     return f"""<!doctype html>
 <html lang="{lang}">
 <head>
@@ -272,7 +294,7 @@ def page(lang, path, title, desc, body, *, ldtype="WebPage", extra_ld=None, full
 {canon}
 {hreflang}
 <meta property="og:title" content="{esc(ft)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:type" content="{og_type}"><meta property="og:site_name" content="{NAME}"><meta property="og:url" content="{url}"><meta property="og:locale" content="{t['locale']}"><meta name="twitter:card" content="summary_large_image"><meta property="og:image" content="{ogi}">
-<meta name="theme-color" content="#283e3c">
+<meta name="theme-color" content="{THEME}">
 {rss}
 <link rel="icon" href="{r}assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{r}assets/fonts.css?v={V}">
@@ -719,11 +741,8 @@ def article_page(lang, sec, item, siblings, search, allitems):
     search.append({"t": item["title"], "d": item["desc"], "u": path[len(lp):], "k": sec[1] + (" · " + item["grupo"] if item.get("grupo") else ""), "h": " · ".join(strip_tags(x) for x in re.findall(r"<h[23][^>]*>(.*?)</h[23]>", body_html))[:400], "n": strip_tags(body_html.replace("@@R@@", ""))[:2000]})
 
 
-# Mientras llega la foto propia de una guía, su tarjeta usa una foto local del mismo órgano.
-CARD_FALLBACK = {"g-erge": "gastroscopia", "g-dispepsia": "aparato", "g-crohn": "delgado", "g-cu": "colon", "g-sii": "microbiota",
-                 "g-estrenimiento": "c-fibra", "g-pancreatitis": "pancreas", "g-cdiff": "biopsia", "g-cirrosis": "higado",
-                 "g-diarrea": "inmune", "g-diverticulitis": "capsula", "g-litiasis": "vesicula", "g-hepatitis": "higado",
-                 "g-hp": "gastroscopia", "g-hda": "gastroscopia", "g-celiaca": "delgado", "g-cribado": "colon", "g-masld": "higado"}
+# Mientras llega la foto propia de una tarjeta, puede usar otra foto local (clave -> clave de respaldo).
+CARD_FALLBACK = {}
 
 
 def card_img(key, r, w=640, h=360):
@@ -775,8 +794,8 @@ def topics_page(lang, allsec, search):
     path = f"{lp}{slug}/"
     r = prefix(path)
     title = "Todos los temas" if lang == "es" else "All topics"
-    desc = ("Todas las secciones de Pediatripedia: recién nacido, niño sano, enfermedades de la infancia, urgencias, pruebas, tratamientos, fármacos, guías, novedades, historia, personajes y preguntas frecuentes." if lang == "es"
-            else "Every section of Pediatripedia.")
+    desc = ("Todas las secciones de Oculopedia: el ojo y la visión, síntomas, enfermedades, urgencias, optometría, pruebas, tratamientos, fármacos, guías, novedades, historia, personajes y preguntas frecuentes." if lang == "es"
+            else "Every section of Oculopedia: the eye and vision, symptoms, conditions, emergencies, optometry, tests, treatments, medicines, guidelines, advances, history, people and FAQ.")
     word = "artículos" if lang == "es" else "articles"
     cards = "".join(f'<a class="card" href="../{s[0]}/">{card_img(s[4], r)}<span class="tag">{esc(s[1])}</span><h3>{esc(s[2])}</h3><p>{esc(s[3])}</p><span class="more">{len(allsec.get(s[0], []))} {word} →</span></a>'
                     for s in SECTIONS[lang] if allsec.get(s[0]))
@@ -788,7 +807,7 @@ def topics_page(lang, allsec, search):
 
 def simple_page(lang, slug, search):
     lp = "en/" if lang == "en" else ""
-    meta, body = read_md(os.path.join(SRC, lang, "pages", slug + ".md"))
+    meta, body = read_md(os.path.join(pages_dir(lang), slug + ".md"))
     path = f"{lp}{slug}/"
     h = md(body, lang).replace("@@R@@", prefix(path))
     out = f"""<header class="phead wrap"><span class="eyebrow">{esc(meta.get('eyebrow', ''))}</span><h1>{esc(meta['title'])}</h1><p class="lead">{esc(meta['desc'])}</p></header>
@@ -804,12 +823,12 @@ def sitemap_lastmod(urls):
     src_of = {}
     for lang in ("es", "en"):
         lp = "en/" if lang == "en" else ""
-        bd = os.path.join(SRC, lang, "blog")
+        bd = blog_dir(lang)
         if os.path.isdir(bd):
             for fn in os.listdir(bd):
                 if fn.endswith(".md"):
                     src_of[f"{lp}blog/{fn[11:-3]}/"] = os.path.join(bd, fn)
-        pd = os.path.join(SRC, lang, "pages")
+        pd = pages_dir(lang)
         if os.path.isdir(pd):
             for fn in os.listdir(pd):
                 if fn.endswith(".md"):
@@ -845,7 +864,7 @@ def main():
     for f in os.listdir(os.path.join(ROOT, "static")):
         shutil.copy(os.path.join(ROOT, "static", f), OUT)
     import build_extra
-    bd = os.path.join(SRC, "en", "blog")
+    bd = blog_dir("en")
     if os.path.isdir(bd):
         for fn in os.listdir(bd):
             if fn.endswith(".md"):
@@ -882,16 +901,10 @@ def main():
             search = search + SEARCH_ES  # la edición inglesa busca también en los artículos en español
         with open(os.path.join(OUT, "assets", f"search-{lang}.json"), "w", encoding="utf-8") as f:
             json.dump(search, f, ensure_ascii=False)
-    # Exámenes tipo test: 5 preguntas gratuitas (lote 1, nivel est) con el motor común de las pedias
-    cfg = os.path.join(ROOT, "tools", "examenes", "pediatripedia-5.json")
-    pre = os.path.join(ROOT, "tools", "examenes", "prebuilt")
-    if os.path.exists(os.path.join(SRC, "examenes.ok")) and not os.path.isdir(os.path.join(ROOT, "tools", "exam", "out")) and os.path.isdir(pre):
-        # copia pública del código: las preguntas completas no están en el repo; se usan las páginas ya generadas
-        shutil.copytree(os.path.join(pre, "examenes"), os.path.join(OUT, "examenes"))
-        shutil.copytree(os.path.join(pre, "en", "exams"), os.path.join(OUT, "en", "exams"))
-    elif os.path.exists(os.path.join(SRC, "examenes.ok")) and os.path.exists(cfg):
+    # Exámenes tipo test: 5 preguntas gratuitas (lote 1) con el motor común de las pedias; sin banco de preguntas no se generan
+    if exams_ready():
         import subprocess, tempfile
-        c = open(cfg, encoding="utf-8").read().replace("@@OUT@@", OUT).replace("@@Q@@", os.path.join(ROOT, "tools", "exam", "out", "lote1"))
+        c = open(EXAM_CFG, encoding="utf-8").read().replace("@@OUT@@", OUT).replace("@@Q@@", EXAM_Q)
         with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False, encoding="utf-8") as tf:
             tf.write(c)
         subprocess.run([sys.executable, os.path.join(ROOT, "tools", "examenes", "build_examen.py"), tf.name], check=True)

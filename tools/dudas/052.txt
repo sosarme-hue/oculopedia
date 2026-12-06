@@ -1,0 +1,51 @@
+Encargo 052 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Todo lo que sigue está citado de memoria; nada de esta lista se ha comprobado en la fuente original.
+
+GENERAL (las cuatro fichas)
+- Scheiman M, Wick B. Clinical Management of Binocular Vision: 5.ª ed., Wolters Kluwer, 2019: edición y año de memoria.
+- Evans BJW. Pickwell's Binocular Vision Anomalies: se cita como «edición vigente» porque no sé si la última es la 5.ª (2007) o una 6.ª posterior.
+- Von Noorden y Campos, Binocular Vision and Ocular Motility, 6.ª ed. (Mosby, 2002): de memoria.
+- AAO Esotropia and Exotropia PPP (Sprunger et al., Ophthalmology 2023;130(3):P179-P221): tomada de la ficha 108 del proyecto, no comprobada por mí.
+- Kanski's Clinical Ophthalmology 10.ª ed. (Salmon, 2024): confirmada en dudas de encargos anteriores.
+- URL de College of Optometrists (guidance.college-optometrists.org) y EyeWiki «Convergence_Insufficiency»: supuestas por el patrón del sitio.
+- Prioridades de derivación (urgente/preferente/normal): práctica clínica habitual, no extraídas de un protocolo español concreto.
+- Papel de los ortoptistas en el NHS (versiones inglesas): conocimiento general.
+
+19 CONVERGENCIA Y VERGENCIAS / CONVERGENCE AND VERGENCE
+- Tabla de demanda de convergencia (ángulos métricos y Δ con DIP de 64 mm): cálculo propio.
+- Cuatro componentes de Maddox; AC/A 4 ± 2 Δ/D; PPC normal (ruptura < 5-6 cm, recuperación < 7-9 cm); facilidad de vergencias con prismas 12 Δ BE/3 Δ BI: valores de libros de texto, de memoria.
+- Normas de Morgan (1944), referencia Am J Optom 1944;21:477-491: páginas de memoria.
+- Ensayo de prismas de base interna del grupo CITT: Br J Ophthalmol 2005;89(10):1318-1323, de memoria (podría confundirse con otro artículo del grupo de 2005 en Arch Ophthalmol).
+- Clasificación de Scheiman y Wick de las disfunciones de vergencia: de memoria.
+
+20 INSUFICIENCIA DE CONVERGENCIA / CONVERGENCE INSUFFICIENCY
+- Prevalencia 2-8 % en escolares atribuida a la revisión Cochrane 2020 (CD006768.pub3): intervalo de memoria; autores y número de la revisión de memoria.
+- CITT 2008 (Arch Ophthalmol 2008;126(10):1336-1349): 221 niños de 9-17 años, 12 semanas, cuatro brazos; ≈73 % de éxito o mejoría con terapia en consulta frente a ≈1/3 con placebo; terapias domiciliarias no superiores al placebo: cifras de memoria.
+- Pauta de la terapia en consulta (1 hora semanal + ejercicios en casa): de memoria.
+- Mantenimiento de la mejoría al año (seguimiento CITT, 2009): de memoria, citado sin cifra.
+- Criterios CITT (exoforia cerca ≥ 4 Δ mayor que lejos, PPC ≥ 6 cm, fallo de Sheard o ruptura BE ≤ 15 Δ) y umbrales del CISS (≥ 16 niños, ≥ 21 adultos): de memoria.
+- Borsting 2003 (Optom Vis Sci 80:832-838) y Rouse 2004 (Ophthalmic Physiol Opt 24:384-390): referencias de memoria.
+- CITT-ART (Optom Vis Sci 2019;96(11):836-849): edades 9-14, 16 semanas, sin diferencia en comprensión lectora: de memoria.
+- «Algunos estudios pequeños sugieren beneficio del prisma de base interna en adultos con presbicia»: recuerdo de un ensayo pequeño (Teitelbaum, 2009), no citado por no poder confirmarlo.
+- Insuficiencia de convergencia ≈16 % de los estrabismos del adulto (Martinez-Thompson, Ophthalmology 2014): cifra tomada de la ficha 109 (15,7 %).
+- Frecuencia tras conmoción cerebral: descrita sin cifra porque no pude comprobar los estudios.
+- Distancia de Harmon (codo-nudillos): de memoria.
+
+21 FORIAS Y RESERVAS FUSIONALES / PHORIAS AND FUSIONAL RESERVES
+- Tabla de normas de Morgan (foria, borrosidad/ruptura/recuperación BE y BI de lejos y de cerca): valores de memoria; conviene cotejarlos con el libro de Scheiman y Wick.
+- Reserva vertical ≈ 3-4 Δ: valor orientativo de memoria.
+- Sheard C. Zones of ocular comfort. Am J Optom 1930;7:9-25: páginas de memoria. Criterio de Percival (1928): sin cita completa.
+- Regla de Prentice: dato establecido.
+- Afirmación sobre «microprismas» para mareo/ansiedad con evidencia escasa: valoración general, sin revisión concreta citada.
+- Uso de la toxina botulínica en desviaciones pequeñas del adulto: práctica conocida, sin fuente concreta.
+
+22 ESTEREOPSIS Y VISIÓN 3D / STEREOPSIS AND 3D VISION
+- Rangos de los tests (Lang, Titmus, Randot, TNO, Frisby) en segundos de arco: aproximados, de memoria; varían según la edición del test.
+- Valores normales (≤ 40" en adultos jóvenes; 60-100" puede ser normal): orientativos, de memoria.
+- Chopin, Bavelier y Levi, Ophthalmic Physiol Opt 2019;39(2):66-85: referencia de memoria; NO cito cifra concreta de prevalencia de ceguera estereoscópica («unos pocos puntos porcentuales») porque no pude comprobarla.
+- Barlow, Blakemore y Pettigrew, J Physiol 1967;193(2):327-342; Wheatstone 1838, Philos Trans 128:371-394; Julesz 1971 (libro) y estereogramas de 1960; Birch, Gwiazda y Held, Vision Res 1982;22:507-513; Levi, Knill y Bavelier, Vision Res 2015;114:17-30; Hoffman et al., J Vis 2008;8(3):33; Shibata et al., J Vis 2011;11(8):11: todas de memoria.
+- Aparición de la estereopsis entre los 3 y 5 meses: de memoria (Birch/Held).
+- Edad mínima de los visores de realidad virtual «en torno a 10-13 años según la marca»: de memoria; las políticas de los fabricantes cambian.
+- Conducción con visión monocular en España (requisitos específicos y período de adaptación, RD 818/2009) y en el Reino Unido (DVLA): de memoria, descrito sin cifras.
+- Cribado preescolar en el Reino Unido hecho por ortoptistas y uso del test de Lang en algunos programas españoles: conocimiento general.
+- AAO Pediatric Eye Evaluations PPP: citado sin año ni autores (edición vigente no comprobada).

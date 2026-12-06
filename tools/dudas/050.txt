@@ -1,0 +1,49 @@
+Encargo 050 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Todo está citado de memoria salvo lo marcado como verificado en dudas de encargos anteriores.
+
+GENERAL (las cuatro fichas)
+- TFOS CLEAR (Cont Lens Anterior Eye 2021;44(2)): existencia y volumen de memoria. Títulos y primeros autores de los informes citados (Stapleton «Contact lens complications», Morgan «Effect of contact lens materials and designs…», Jacobs «Medical use of contact lenses», Vincent «Orthokeratology») de memoria; páginas solo en Vincent (240-69), sin comprobar.
+- Stapleton F et al. Ophthalmology 2008;115:1655-62 (1,2 / 1,9 / 11,9 / 19,5 / 25,4 por 10.000): cifras verificadas en un encargo anterior (dudas 001 y siguientes); la cifra de RPG 1,2 y la de hidrogel diario 1,9 de memoria más esa verificación.
+- URL del College of Optometrists (Clinical Management Guidelines), EyeWiki (se enlaza a la portada) y FDA (página de lentes de contacto): supuestas por el patrón de los sitios.
+- Criterios de derivación (mismo día, 24-48 h): práctica clínica habitual, sin protocolo español concreto.
+- Encuestas de Morgan PB (Contact Lens Spectrum): «~90 % de adaptaciones son blandas», «silicona-hidrogel el material más prescrito», «diarias al alza» y «rígidas ~1 de cada 10»: de memoria, sin año concreto.
+
+11 LENTES DE CONTACTO BLANDAS
+- «Más de 140 millones de usuarios en el mundo»: cifra muy repetida, sin fuente primaria comprobada.
+- Cope JR et al. MMWR 2015;64:865-70 (40,9 ≈ 41 millones de adultos en EE. UU., 99 % con al menos una conducta de riesgo): de memoria.
+- Dart JKG et al. Ophthalmology 2008;115:1647-54 (factores de riesgo: uso nocturno, estuche, tabaco, compra por internet): de memoria; la asociación concreta con la compra por internet sin revisión no comprobada.
+- Holden y Mertz 1984 (IOVS 25:1161-7; 24,1 y 87 de Dk/t): de memoria.
+- Wichterle y Lím, Nature 1960;185:117-8: de memoria.
+- Nichols KK et al. TFOS Contact Lens Discomfort, IOVS 2013;54:TFOS7-13: páginas de memoria.
+- Clasificación FDA grupos I-IV e ISO 18369 con grupo propio para silicona-hidrogel: de memoria.
+- Diámetros de 13,5-14,5 mm; reposición del estuche «como mínimo cada tres meses» (recomendación FDA/CDC): de memoria.
+- Silicona-hidrogel lanzadas en 1998-1999: de memoria.
+- Versión inglesa: Opticians Act 1989 y GOC (suministro solo con especificación válida) y servicios comunitarios de optometría para ojo rojo (MECS): conocimiento general.
+
+12 LENTES RÍGIDAS PERMEABLES AL GAS
+- Zadnik K et al. CLEK baseline, IOVS 1998;39:2537-46: referencia de memoria; «la mayoría corregía con lentes rígidas» sin cifra exacta comprobada.
+- Walline JJ et al. CLAMP, Arch Ophthalmol 2004;122:1760-6: de memoria.
+- Rango de Dk de los materiales (30 a >150) y diámetros 8,5-10,5 mm: de libro de texto, sin fuente concreta.
+- Relación entre apoyo apical excesivo y cicatriz en el queratocono: mencionada sin cita concreta (no pude comprobar el estudio del CLEK correspondiente).
+- Ptosis tras años de uso de lentes rígidas: asociación conocida, sin cita concreta.
+- Kanski: cito «edición vigente» (en la ficha de queratocono figura la 9.ª de 2020; en dudas previas se dio por confirmada una 10.ª de 2024).
+
+13 LENTES ESCLERALES
+- Koppen C et al. Am J Ophthalmol 2018;185:43-7: referencia de memoria; no doy cifras del estudio porque no las recuerdo con seguridad.
+- Michaud L et al. Cont Lens Anterior Eye 2012;35:266-71 y van der Worp E et al. CLAE 2014;37:240-50: de memoria (volumen y páginas sin comprobar).
+- Terminología de la Scleral Lens Education Society (corneoescleral, miniescleral hasta 6 mm por encima del DVIH, escleral grande): de memoria; rangos en mm orientativos. URL sclerallens.org supuesta.
+- Tiempo de asentamiento (30 min a varias horas): práctica habitual, sin fuente concreta.
+- Financiación en España (depende de la comunidad y del circuito hospitalario) y en el Reino Unido (clínicas de lentes de contacto del NHS): conocimiento general, no comprobado.
+- Historia (Fick, Müller, Kalt; PROSE de la Boston Foundation for Sight): de memoria.
+
+14 ORTOQUERATOLOGÍA
+- LORIC (Curr Eye Res 2005;30:71-80; ~45-46 %) y ROMIO (IOVS 2012;53:7077-85; 43 %): de memoria.
+- Hiraoka T et al. IOVS 2012;53:3913-9 (5 años): de memoria.
+- Bullimore MA et al. Optom Vis Sci 2013;90:937-44 (7,7 y 13,9 por 10.000 años de uso): de memoria; intento de verificación fallido por falta de cupo.
+- Lawrenson JG et al. Cochrane 2023;2:CD014758: referencia de memoria; la conclusión («reduce el alargamiento a 1 año con certeza moderada») de memoria, sin cifra.
+- Van Meter WS et al. Ophthalmology 2008;115:2301-13; Watt y Swarbrick, Eye Contact Lens 2005;31:201-8; Cho y Cheung DOEE, CLAE 2017;40:82-7; VanderVeen DK et al. (AAO), Ophthalmology 2019;126:623-36: de memoria.
+- Gifford KL et al. IMI Clinical management guidelines, IOVS 2019;60:M184-203: de memoria; no comprobé si los informes IMI de 2025 actualizan las recomendaciones sobre orto-K.
+- Aprobación FDA del primer sistema nocturno en 2002 (Paragon CRT): de memoria.
+- «Metaanálisis 2015-2023: 40-50 % en 2 años»: resumen general, sin metaanálisis concreto citado.
+- Límite de 4-5 D para corrección completa; revisiones y reposición anual: práctica habitual.
+- Versión inglesa: orto-K en el Reino Unido generalmente privada: conocimiento general.

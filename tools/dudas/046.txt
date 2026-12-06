@@ -1,0 +1,47 @@
+Dudas y datos no verificados del lote 046 (fichas 17-20 de sintomas/symptoms)
+Fecha: 6 de diciembre de 2026
+
+Aviso general: el cupo de búsquedas web estaba agotado (límite compartido de la sesión); no se pudo verificar NINGÚN dato con búsqueda. Todas las referencias, cifras, volúmenes y páginas están citados de memoria. No se han incluido DOI ni URL salvo la página general de Clinical Management Guidelines del College of Optometrists, ya usada en otras fichas del sitio. Conviene revisar todo lo que sigue.
+
+17 Mala visión nocturna / Poor night vision
+- OMS 2009 (Global prevalence of vitamin A deficiency 1995-2005): cifras de ceguera nocturna (~5,2 millones de preescolares y ~9,8 millones de embarazadas), redondeadas en el texto a "unos 5 millones" y "casi 10 millones". De memoria.
+- Prevalencia de retinosis pigmentaria 1/4.000 (Hartong, Berson, Dryja, Lancet 2006;368:1795-809): referencia de memoria.
+- Verbakel et al., Prog Retin Eye Res 2018;66:157-86; Zeitz, Robson, Audo, Prog Retin Eye Res 2015;45:58-110; Sommer, J Nutr 2008;138:1835-9: volúmenes y páginas de memoria.
+- Owsley et al., Ophthalmology 2001;108:1196-202 (retraso de la adaptación a la oscuridad en maculopatía precoz) y Owsley y McGwin, Vision Res 2010;50:2348-61: de memoria.
+- Hwang, Tuccar-Burak, Peli, JAMA Ophthalmol 2019;137:1147-53 (gafas amarillas de conducción nocturna): título, autores y páginas de memoria.
+- Reglamento General de Conductores (RD 818/2009, anexo IV): no verifiqué el texto vigente ni si prevé expresamente la limitación de conducción nocturna; se formula de manera general ("el centro de reconocimiento puede limitar la conducción nocturna").
+- Requisito del Reino Unido (leer una matrícula a 20 metros, notificar a la DVLA): de memoria.
+- Afirmación de que la cirugía de catarata se asocia a menos accidentes: estudios conocidos (Owsley 2002, Meuleners), no citados específicamente ni verificados.
+- Fármacos que empeoran la visión nocturna (isotretinoína, antipalúdicos, fenotiazinas): lista orientativa, no verificada en ficha técnica.
+- Kanski 10.ª ed. 2024: tomado de las fichas ya publicadas del sitio; no verificado de nuevo.
+
+18 Pupilas de distinto tamaño / Unequal pupils
+- Lam, Thompson, Corbett, Am J Ophthalmol 1987;104:69-73: "alrededor de una de cada cinco personas con >= 0,4 mm en un momento dado". Cifra y umbral de memoria.
+- Thompson y Pilley, Surv Ophthalmol 1976;21:45-8; Wilhelm, Handb Clin Neurol 2011;102:427-66: de memoria.
+- Fang et al., JAMA Ophthalmol 2017;135:23-8: incidencia ~4/100.000/año y aneurismas ~6 %: cifras de memoria.
+- Koc et al., Br J Ophthalmol 2005;89:1442-4 (apraclonidina 0,5 %): de memoria.
+- Concentración de pilocarpina diluida (~0,1 %) y umbral de midriasis farmacológica (>7-8 mm): valores clínicos habituales, no contrastados con una fuente concreta.
+- Epidemiología de la pupila de Adie (mujeres de 20-40 años): dato clásico, no verificado.
+- EyeWiki "Anisocoria" y BCSC sección 5: citados sin URL ni edición concreta.
+
+19 Ojos saltones / Bulging eyes
+- Bartley, Trans Am Ophthalmol Soc 1994;92:477-588: incidencia 16/100.000 mujeres y 2,9 (redondeado a 3)/100.000 hombres al año: de memoria.
+- EUGOGO 2021 (Bartalena et al., Eur J Endocrinol 2021;185:G43-G67) y consenso ATA/ETA (Burch et al., Thyroid 2022;32:1439-70): referencias de memoria. No se dan porcentajes de formas moderadas-graves ni de neuropatía óptica por no poder comprobarlos.
+- Valores normales de Hertel (< 20-21 mm en población europea) y asimetría > 2 mm: valores clínicos habituales, no verificados en una fuente concreta.
+- Shields, Shields, Scartozzi, Ophthalmology 2004;111:997-1008: la afirmación de que quistes, lesiones vasculares y linfomas están entre los más frecuentes es de memoria y general.
+- Marcocci et al., NEJM 2011;364:1920-31 (selenio) y Douglas et al., NEJM 2020;382:341-52 (teprotumumab, OPTIC): de memoria.
+- No se menciona la situación regulatoria del teprotumumab en la EMA/España por no poder verificarla.
+- Riesgo de empeoramiento con yodo radiactivo y profilaxis con corticoides: recomendación de EUGOGO de memoria.
+
+20 Derrame en el ojo / Subconjunctival haemorrhage
+- Tarlan y Kiratli, Clin Ophthalmol 2013;7:1163-70: factores asociados y "proporción importante sin causa" de memoria (se evitó dar un porcentaje).
+- Mimura et al., Ophthalmology 2009;116:1880-6 (conjuntivocalasia): autores y páginas de memoria.
+- Fukuyama et al., Ophthalmologica 1990;200:63-7: de memoria; no se citan cifras de él.
+- DeRidder et al., Pediatr Emerg Care 2013;29:222-6 (hiposfagma como signo de maltrato en lactantes): de memoria.
+- NICE CKS "Subconjunctival haemorrhage" y CMG del College of Optometrists: existencia de los documentos de memoria; no verificada la fecha de última revisión.
+- AAO Conjunctivitis PPP: citada sin año ni páginas (edición vigente no verificada).
+- Tiempo de resolución (1-2 semanas; 2-3 las grandes) y frecuencia en recién nacidos tras parto vaginal: datos clínicos habituales, sin fuente concreta verificada.
+- Mención a servicios de optometría comunitaria para afecciones oculares menores en el Reino Unido (MECS/CUES): general, no verificada.
+
+Otros
+- Por la guía (8-18 enlaces internos por ficha) se quitaron enlaces repetidos o secundarios; los textos siguen enlazando a 16-18 fichas del catálogo.

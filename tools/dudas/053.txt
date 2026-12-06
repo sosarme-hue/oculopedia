@@ -1,0 +1,59 @@
+Encargo 053 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Todo lo que sigue está citado de memoria; no hay ningún dato comprobado en línea en este encargo.
+
+GENERAL (las cuatro fichas)
+- AAO Preferred Practice Patterns (Pediatric Eye Evaluations, Amblyopia, Vision Rehabilitation): citados como «edición vigente», sin año ni paginación; URL general de la AAO.
+- College of Optometrists, Guidance for Professional Practice: URL general (guidance.college-optometrists.org), no comprobada la página concreta.
+- Se recortaron enlaces internos a 18 por ficha (guía: 8-18). Todos los slugs comprobados con CATALOGO.txt mediante check.py.
+
+23 FATIGA VISUAL DIGITAL / DIGITAL EYE STRAIN
+- Sheppard y Wolffsohn, BMJ Open Ophthalmol 2018;3:e000146 (prevalencia «50 % o más»): de memoria; la cifra se da de forma aproximada.
+- TFOS Lifestyle, entorno digital (Wolffsohn JS, Lingham G, Downie LE et al., Ocul Surf 2023;28:213-52): autores y paginación de memoria.
+- Rosenfield, Ophthalmic Physiol Opt 2011;31(5):502-15: de memoria.
+- Singh S et al., Ophthalmology 2022;129(10):1192-215 (revisión sobre CVS): volumen y páginas de memoria.
+- Singh S, Downie LE, Anderson AJ, Am J Ophthalmol 2021;226:243-51 (gafas de luz azul, ensayo doble ciego, 2 horas): de memoria.
+- Revisión Cochrane de filtros de luz azul (Singh S, Keller PR, Busija L et al., 2023;8:CD013244): autores y número de 2023 de memoria; la conclusión («probablemente no reducen la fatiga a corto plazo») recordada.
+- Seguí MM et al., J Clin Epidemiol 2015;68(6):662-73 (cuestionario CVS-Q) y «más de la mitad de la muestra cumplía criterios»: la prevalencia en su muestra no está comprobada.
+- Talens-Estarelles C et al., Cont Lens Anterior Eye 2023;46(2):101744 (regla 20-20-20; beneficio que no se mantuvo al retirar los recordatorios): autores, número de artículo y conclusión exacta de memoria. Es la cita menos segura de esta ficha.
+- Foreman J et al., Lancet Digit Health 2021;3(12):e806-18 (pantallas y miopía): de memoria.
+- Real Decreto 488/1997 y Guía técnica del INSST: existencia segura; no comprobé la edición vigente de la guía.
+- Recomendaciones ergonómicas (50-70 cm, mirada 15-20° hacia abajo): práctica habitual, no extraídas de un documento concreto.
+- Versión inglesa: Health and Safety (Display Screen Equipment) Regulations 1992 (prueba de vista a petición y gafas básicas pagadas por la empresa si se necesitan específicamente para pantalla): de memoria; URL de la HSE (hse.gov.uk/msd/dse/) supuesta.
+
+24 VISIÓN Y APRENDIZAJE ESCOLAR / VISION AND LEARNING AT SCHOOL
+- Declaración conjunta AAP/AAO/AAPOS/AACO: Pediatrics 2009;124(2):837-44 y reafirmación/informe técnico Pediatrics 2011;127(3):e818-56: volumen y páginas de memoria.
+- Creavin AL et al., Pediatrics 2015;135(6):1057-65 (ALSPAC; única asociación débil con la convergencia): el detalle del hallazgo sobre la convergencia está recordado de forma imprecisa.
+- Kulp MT et al., VIP-HIP, Ophthalmology 2016;123(4):681-9 (hipermetropía de 3 a 6 D y peor prelectura): de memoria.
+- Ma X et al., BMJ 2014;349:g5740 (gafas gratuitas en China, mejora en matemáticas): de memoria.
+- Neitzel AJ et al., JAMA Ophthalmol 2021;139(10) (Vision for Baltimore): sin páginas; «el beneficio no se mantuvo en los años siguientes» y el mayor efecto en alumnos con peor rendimiento y de educación especial, de memoria.
+- CITT-ART (Scheiman M et al., JAMA Ophthalmol 2019): «algo más de 300 niños» (creo que 310-311); volumen y páginas no citados.
+- CITT 2008 (Arch Ophthalmol 2008;126(10):1336-49): de memoria.
+- Griffiths PG et al., Ophthalmic Physiol Opt 2016;36(5):519-44 (lentes y láminas de colores): de memoria.
+- Frecuencias orientativas de la tabla (ambliopía 1-4 %, estrabismo 2-4 %, insuficiencia de convergencia de pocas unidades a >10 %): rangos generales, sin fuente concreta.
+- PrevInfad (agudeza con optotipos desde los 3-4 años): recomendación conocida; no comprobé la fecha de la última actualización.
+- Versión inglesa: cribado visual a los 4-5 años dirigido por ortoptistas (UK NSC) y revisión gratuita del NHS para menores de 16: conocimiento general; la cita del UK NSC va sin URL.
+
+25 TERAPIA VISUAL: QUÉ DICE LA EVIDENCIA / VISION THERAPY: WHAT THE EVIDENCE SAYS
+- CITT 2008: «en torno a tres de cada cuatro» curados o mejorados con terapia en consulta frente a «un tercio o algo más» en los demás grupos: cifras aproximadas de memoria (creo recordar 73 % frente a 33-43 %).
+- Esquema del CITT (12 semanas, sesión semanal de 60 minutos, 15 minutos en casa 5 días/semana): de memoria.
+- CITT 2009, Optom Vis Sci 2009;86(9):1096-103 (mantenimiento a un año): referencia de memoria.
+- Cochrane Scheiman M et al. 2020;12:CD006768 (metanálisis en red; prismas de base interna no mejores que placebo en niños): de memoria. La conclusión sobre los prismas procede sobre todo de un ensayo de 2005 (Br J Ophthalmol) que no cito.
+- «Hasta un tercio mejora con terapia placebo»: de memoria, coherente con CITT.
+- Holmes JM et al., JAMA Ophthalmol 2016;134(12):1391-400 (iPad frente a oclusión): de memoria.
+- Xiao S et al., Ophthalmology 2022;129(1):77-85 y autorización FDA del dispositivo en 2021: de memoria; no comprobé su disponibilidad en Europa (no se afirma).
+- Pollock A et al., Cochrane 2019;5:CD008388 (hemianopsia tras ictus): de memoria; conclusión resumida de forma prudente.
+- Scheiman M, Wick B, Clinical Management of Binocular Vision, 5.ª ed., Wolters Kluwer 2019: año de la 5.ª edición no comprobado (podría figurar como 2020).
+- «La terapia visual optométrica no está en la cartera de servicios del SNS»: conocimiento general, no comprobado en el texto de la cartera común.
+- Versión inglesa: papel de los ortoptistas del NHS: conocimiento general.
+
+26 BAJA VISIÓN: EVALUACIÓN FUNCIONAL / LOW VISION: FUNCTIONAL ASSESSMENT
+- VLEG/GBD 2020 (Lancet Glob Health 2021;9(2):e144-60): 43 millones de ciegos y 295 millones con discapacidad moderada-grave, de memoria (coinciden con lo usado en fichas anteriores del proyecto).
+- Categorías CIE-11 de la OMS y definición de discapacidad visual de cerca (N6/M0,8 a 40 cm): de memoria.
+- Criterios de afiliación a la ONCE (AV ≤ 0,1 o campo ≤ 10° en ambos ojos con la mejor corrección): de memoria, no comprobados en la web de la ONCE; URL general once.es.
+- Regla de Kestenbaum (ejemplo 6/60 → unas 10 D): conocimiento de manual.
+- LOVIT (Stelmack JA et al., Arch Ophthalmol 2008;126(5):608-17): de memoria.
+- Cochrane Virgili G et al. 2018;4:CD003303 (ayudas para la lectura) y van Nispen RM et al. 2020;1:CD006543 (rehabilitación y calidad de vida): números y conclusiones de memoria; la segunda es la menos segura.
+- Mangione CM et al., Arch Ophthalmol 2001;119(7):1050-8 (NEI VFQ-25); Pelli DG et al., Clin Vis Sci 1988;2(3):187-99; Legge GE 2007: de memoria.
+- Real Decreto 888/2022, de 18 de octubre (baremo de discapacidad; umbral del 33 %): fecha de memoria.
+- Versión inglesa: Certificate of Vision Impairment (CVI), Eye Clinic Liaison Officers, rehabilitation officers, obligación de informar a la DVLA: conocimiento general, no comprobado.
+- No se dan cifras de afiliados a la ONCE ni de personas con baja visión en España o el Reino Unido por no poder verificarlas.

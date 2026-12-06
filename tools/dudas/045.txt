@@ -1,0 +1,36 @@
+Encargo 045 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado (primer intento rechazado). Todo lo que sigue está citado de memoria o tomado de fichas ya escritas del proyecto (que a su vez lo marcaron en sus dudas).
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology, 10.ª ed. (Salmon, Elsevier 2024): confirmada en dudas de encargos anteriores.
+- Criterios y plazos de derivación (mismo día, preferente, «en pocos días», 4-6 semanas para un chalazión, 2-3 meses para la mioquimia): práctica clínica habitual, no extraídos de un protocolo español concreto (semFYC/SEMERGEN no consultados).
+- Versiones inglesas: menciones a servicios del Reino Unido (MECS de optometristas, derivación directa de DMAE húmeda por optometristas, vía de sospecha de cáncer NICE NG12, estándar de la DVLA, «999 in the UK»): conocimiento general, no comprobado en las fuentes.
+
+13 TIC O TEMBLOR DEL PÁRPADO / EYELID TWITCHING
+- Defazio y Livrea 2002 (16-133 por millón) y Auger y Whisnant 1990 (14,5/100.000 mujeres; 7,4/100.000 hombres): tomados de la ficha 122 (blefaroespasmo); no comprobados por mí.
+- Cochrane Duarte 2020 (CD004900.pub3) y Simpson 2016 (Neurology): referencias de la ficha 122; conclusión resumida de memoria.
+- Akpek EK et al., Dry Eye Syndrome PPP, Ophthalmology 2019;126(1):P286-P334: de memoria (volumen y páginas sin verificar). Podría haber una edición posterior (2023-2024) que no pude comprobar.
+- «Signo de Babinski de la cara» (other Babinski sign) en espasmo hemifacial; pérdida de audición como riesgo de la descompresión microvascular; ausencia de ensayos con magnesio: conocimiento general sin fuente concreta.
+- No se da ninguna cifra de prevalencia de la mioquimia (no hay estudio poblacional que conozca con seguridad).
+
+14 BULTO EN EL PÁRPADO / LUMP ON THE EYELID
+- Deprez y Uffer 2009 (5.504 tumores; 84 % benignos; 86 % basocelulares, 7 % epidermoides, 3 % sebáceos): tomado de la ficha 137; no comprobado por mí.
+- Shields 2004, Malhotra 2004, Lindsley Cochrane 2017, Goawalla 2007, Ben Simon 2011, Blepharitis PPP 2024: referencias de las fichas 115, 116 y 137; el resultado de Goawalla y Ben Simon (triamcinolona ≈ curetaje, ambos mejores que compresas) resumido de memoria.
+- Propranolol oral como primera opción del hemangioma infantil; vismodegib, sonidegib y cemiplimab: conocimiento general; no comprobada su situación de financiación en España (no se menciona).
+- URL de EyeWiki «Chalazion» (eyewiki.org/Chalazion): tomada de la ficha 116, no comprobada.
+
+15 HALOS ALREDEDOR DE LAS LUCES / HALOES AROUND LIGHTS
+- Primary Angle-Closure Disease PPP (Gedde, Ophthalmology 2021;128:P30-P70) y EGS 6.ª ed. 2025: referencias tomadas de la ficha 36.
+- GBD 2019/VLEG (Lancet Glob Health 2021): catarata como primera causa de ceguera en el mundo; dato de memoria y de la ficha 26.
+- de Silva SR et al., Cochrane 2016;12:CD003169 (más halos y deslumbramiento con multifocales, mejor visión de cerca): de memoria; año, número y autores sin verificar.
+- PROWL (Eydelman M et al., JAMA Ophthalmol 2017;135(1):13-22): de memoria; no doy porcentajes porque no los recuerdo con seguridad (solo «una proporción apreciable» con síntomas nuevos como halos). Comprobar la lista de autores.
+- Aiello 2022 (Fuchs, ≈7 %): tomado de la ficha 08.
+- Amiodarona (depósitos corneales en la mayoría; halos en algunos), halos por intoxicación digitálica, topiramato y cierre angular, gafas amarillas de conducción nocturna no recomendadas: conocimiento general sin fuente concreta citada.
+
+16 VISIÓN DISTORSIONADA / DISTORTED VISION
+- Xiao 2017 (≈9 % membrana epirretiniana), SEE 2011 (3,4 %, 1,9 % neovascular, 8,5 % ≥80 años), Kitzmann 2008 (9,9/100.000 hombres), PPP de membrana epirretiniana y agujero macular 2020, AMD PPP 2025, Feenstra 2024, DR PPP 2020: tomados de las fichas 44, 49, 50 y otras del proyecto.
+- Ensayo HOME del AREDS2 (Chew EY et al., Ophthalmology 2014;121(2):535-44): de memoria; resultado resumido sin cifras (diagnóstico con mejor agudeza visual en el grupo con monitor). Disponibilidad «escasa» en España y Reino Unido: no comprobada.
+- Sensibilidad limitada de la rejilla de Amsler: afirmación cualitativa; no cito el metaanálisis concreto (posible Faes L et al., Eye 2014) porque no pude verificarlo.
+- Versión inglesa: «la DMAE es la primera causa de certificación de discapacidad visual en mayores en el Reino Unido»: conocimiento general, no comprobado con un estudio concreto.
+- Retiré el plazo concreto de «dos semanas» para los circuitos rápidos de DMAE húmeda porque no pude comprobar lo que dicen NICE NG82 ni los protocolos españoles; queda como «en pocos días» / «circuitos de derivación rápida».
+- Síndrome de Alicia en el País de las Maravillas, macropsia en membranas y micropsia en CSC: conocimiento general (Kanski).

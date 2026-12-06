@@ -15,7 +15,7 @@ foreach ($L as $k => $url) {
     if (time() - $t0 > 40) break;
     $ch = curl_init($url);
     curl_setopt_array($ch, [CURLOPT_RETURNTRANSFER => true, CURLOPT_FOLLOWLOCATION => true, CURLOPT_TIMEOUT => 60,
-        CURLOPT_USERAGENT => 'PediatripediaImages/1.0 (https://pediatripedia.com/)']);
+        CURLOPT_USERAGENT => 'OculopediaImages/1.0 (https://oculopedia.com/)']);
     $b = curl_exec($ch); $code = curl_getinfo($ch, CURLINFO_HTTP_CODE); curl_close($ch);
     if ($code != 200 || !$b) { $fallos[] = "$k ($code)"; if ($code == 429) { sleep(20); } continue; }
     $im = @imagecreatefromstring($b);

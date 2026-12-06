@@ -1,0 +1,52 @@
+Encargo 049 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Todo lo que sigue está citado de memoria; ninguna referencia, cifra ni URL se ha comprobado en línea durante este encargo.
+
+GENERAL (las cuatro fichas)
+- Borish's Clinical Refraction, 2.ª ed. (Benjamin WJ, 2006) y Jalie M, Ophthalmic Lenses and Dispensing, 3.ª ed. (2008): ediciones de memoria; puede haber ediciones posteriores.
+- Kanski 10.ª ed. (Salmon, 2024): confirmada en dudas de encargos anteriores.
+- URL del College of Optometrists (guidance.college-optometrists.org; college-optometrists.org) y de los PPP de la AAO (aao.org/preferred-practice-pattern): supuestas por el patrón del sitio.
+- Criterios de derivación (urgente/preferente/normal): práctica clínica habitual, no extraídos de un protocolo español concreto.
+
+07 REFRACCIÓN OBJETIVA Y SUBJETIVA / OBJECTIVE AND SUBJECTIVE REFRACTION
+- AAO Refractive Errors PPP: cito «edición vigente (2022)» sin autores, volumen ni páginas; año no comprobado.
+- OMS, World Report on Vision 2019 (2.200 millones; ≥1.000 millones evitable o no atendida) y URL who.int/publications/i/item/9789241516570: de memoria.
+- Meta eREC de +40 puntos porcentuales para 2030 (Asamblea Mundial de la Salud 2021) e informe OMS «Report of the 2030 targets on effective coverage of eye care» (2022): de memoria; título exacto sin verificar.
+- Fricke 2018 (1.800 millones con presbicia en 2015) y Holden 2016 (casi la mitad miope en 2050): de memoria.
+- Bullimore MA, Fusaro RE, Adams CW, Optom Vis Sci 1998;75:617-22 y MacKenzie GE, Ophthalmic Physiol Opt 2008;28:143-50: referencias y la cifra de variabilidad «±0,25-0,50 D» de memoria (resumen aproximado de sus límites de concordancia).
+- Tabla de adiciones por edad: orientación de libro de texto, sin fuente concreta.
+- Distancias de trabajo de retinoscopia (−2,00 D a 50 cm; −1,50 D a 67 cm), diámetro del estenopeico (1-1,5 mm), umbral de ±4 D para la distancia al vértice: conocimiento general.
+- Ley 44/2003 (BOE n.º 280, 22-11-2003) como marco de la profesión de óptico-optometrista: de memoria.
+- Versión inglesa: papel de optometristas y dispensing opticians en el Reino Unido: conocimiento general.
+
+08 CICLOPLEJIA Y REFRACCIÓN EN NIÑOS / CYCLOPLEGIC REFRACTION IN CHILDREN
+- Tabla de umbrales de prescripción de la AAO (Pediatric Eye Evaluations PPP) por edad: valores de memoria de ediciones anteriores; confirmar que se mantienen en la edición vigente (cuyo año tampoco he comprobado). Amblyopia PPP citado sin año.
+- Gifford KL et al. IMI Clinical Management Guidelines, IOVS 2019;60:M184-M203 y Flitcroft DI et al. IMI Defining and classifying myopia, IOVS 2019;60:M20-M30 (incluida la definición de «premiopía»): de memoria. No he comprobado si los white papers IMI 2023/2025 cambian la recomendación de cicloplejia.
+- Morgan IG, Iribarren R, Fotouhi A, Grzybowski A. Acta Ophthalmol 2015;93:581-5 y Fotedar R et al. Am J Ophthalmol 2007;144:307-9: de memoria (autores y páginas sin verificar); la conclusión se resume sin cifras.
+- Chung K, Mohidin N, O'Leary DJ. Vision Res 2002;42:2555-9: de memoria.
+- Amplitud de acomodación 12-14 D a los 10 años (Donders/Duane): aproximación de libro de texto.
+- Tiempos de inicio y duración de ciclopentolato, atropina, tropicamida y fenilefrina; mayor sensibilidad en síndrome de Down, parálisis cerebral, epilepsia; neurotoxicidad del ciclopentolato: conocimiento general/fichas técnicas, no consultadas en CIMA.
+- Tabla de refracción normal por edad: valores orientativos aproximados, sin fuente concreta.
+- Uso de ciclopléjicos por ópticos-optometristas: en España no he podido confirmar el marco legal (redactado de forma genérica); en el Reino Unido, afirmación de que los optometristas pueden usarlos, de memoria.
+- PrevInfad «Cribado de alteraciones visuales en la infancia»: citado sin autores ni año. Programa de cribado del Reino Unido a los 4-5 años y gratuidad de la revisión NHS en menores de 16 (versión inglesa): conocimiento general.
+
+09 GAFAS: MONOFOCALES, BIFOCALES Y PROGRESIVAS / GLASSES
+- Lam CSY et al. Br J Ophthalmol 2020;104:363-8 (DIMS: −52 % progresión, −62 % longitud axial a 2 años): de memoria.
+- Bao J et al. JAMA Ophthalmol 2022;140:472-8 (HAL): referencia de memoria; la ficha solo dice «reducciones de magnitud similar».
+- Lord SR, Dayhew J, Howland A. J Am Geriatr Soc 2002;50:1760-6 y Haran MJ et al. BMJ 2010;340:c2265 (VISIBLE): referencias y resultados por subgrupos de memoria.
+- Meister DJ, Fisher SW. Clin Exp Optom 2008;91:240-50: de memoria.
+- Carta de Benjamin Franklin de 1784 y Varilux de Bernard Maitenaz (1959): datos históricos de memoria.
+- Regla de Prentice, teorema de Minkwitz: conocimiento de libro de texto.
+- Normas ISO de tolerancias (no cito número para no equivocarme; serían ISO 8980 e ISO 21987) y gafas graduadas como productos sanitarios a medida según el Reglamento (UE) 2017/745: de memoria.
+- Ayudas para gafas en comunidades autónomas/ayuntamientos y no financiación general por el SNS; vales ópticos del NHS (versión inglesa): conocimiento general, sin fuente.
+
+10 TRATAMIENTOS Y FILTROS DE LAS LENTES / LENS COATINGS AND FILTERS
+- Singh S et al. Cochrane 2023;(8):CD013244: referencia, número de ensayos (17) y conclusiones resumidas de memoria.
+- Tabla de materiales (índices y números de Abbe): valores habituales de libros de texto, aproximados.
+- Reflexión de Fresnel (4 % a 1,50; >7 % a 1,74): calculada con la fórmula, no tomada de una fuente.
+- Categorías de filtro ISO 12312-1 (transmisiones y categoría 4 no apta para conducir): de memoria; la edición vigente de la norma (2013/A1 2015 o 2022) no comprobada. ISO 12312-2 (2015) de memoria. EN 166 (protección ocular laboral) de memoria.
+- Hwang AD, Tuccar-Burak M, Peli E. JAMA Ophthalmol 2019;137:1147-53 (gafas amarillas): de memoria.
+- Handler SM, Fierson WM et al. Pediatrics 2011;127:e818-56 (dislexia y visión): de memoria; existe también una declaración conjunta de 2009 que no cito.
+- Tinte FL-41 y lentes de color en migraña; filtros de corte selectivo en baja visión: evidencia descrita de forma genérica («estudios pequeños»), sin citar estudios concretos.
+- URL de la nota descriptiva OMS sobre radiación ultravioleta y de la página EyeSmart de la AAO sobre luz azul: supuestas por el patrón del sitio.
+- Fotocromáticas que se activan con luz visible y comportamiento con la temperatura: conocimiento general.
+- Versión inglesa: marcado UKCA y adopción BS EN ISO: conocimiento general.

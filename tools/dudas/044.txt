@@ -1,0 +1,41 @@
+Encargo 044 — Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web: el cupo compartido de búsquedas estaba agotado desde la primera consulta. Las referencias marcadas como «tomadas de fichas del proyecto» proceden de fichas ya escritas (enfermedades 16, 17, 94, 114, 119, 72); todo lo demás está citado de memoria.
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology, 10.ª ed. (Salmon, Elsevier 2024): confirmada en dudas previas.
+- Rangos de derivación (mismo día, 24-48 horas, preferente, normal) y reparto de papeles profesionales: práctica clínica habitual, no extraídos de un protocolo español concreto (no pude consultar semFYC/SEMERGEN).
+- URL de EyeWiki: se enlaza a la portada o a rutas con el patrón del sitio (eyewiki.org/Photophobia), no comprobadas.
+- Las fichas superan ligeramente las 2.000 palabras en el recuento de check.py (que cuenta también los slugs de los enlaces); en prosa quedan en torno a 1.950-2.100, como las fichas 01-04 de síntomas.
+
+09 PICOR DE OJOS / ITCHY EYES
+- Varu 2024 (PPP conjuntivitis), Lin 2024 (PPP blefaritis), Leonardi 2012, Rosario y Bielory 2011, Ojeda/Alergológica 2015 (62 %), Castillo Cochrane 2015, Lemp y Nichols 2009, Trattler 2022, NICE CKS allergic: tomadas de fichas 17 y 114, no comprobadas por mí.
+- «Más de un tercio» de pacientes con blefaritis en la encuesta de Lemp y Nichols y «más de la mitad» con collaretes en Trattler 2022: de memoria.
+- Gomes JA et al., Global consensus on keratoconus, Cornea 2015;34:359-69: de memoria (autores, volumen y páginas).
+- Ojo seco 5-50 % (DEWS II 2017): cifra habitual del informe, de memoria.
+- Conclusión de la Cochrane de Castillo 2015 (sin diferencias claras entre fármacos): de memoria.
+- Versión inglesa: mención a servicios de afecciones oculares menores con optometristas en el Reino Unido: conocimiento general.
+
+10 LEGAÑAS Y SECRECIÓN OCULAR / STICKY EYES AND EYE DISCHARGE
+- Azari y Barney 2013 (6 millones/año en EE. UU.): de memoria, ya marcado así en dudas previas.
+- Rose 2005 (Lancet): «más del 80 % curado en una semana con cloranfenicol o placebo» (recuerdo 83 % frente a 86 %): de memoria; cito la cifra de forma redondeada.
+- Chen Cochrane 2023, Everitt 2006, Rietveld 2004: tomados de ficha 16; conclusiones resumidas de memoria (Rietveld: ojos pegados en ambos ojos a favor de bacteriana; picor y antecedentes en contra).
+- Stapleton 2008: título, volumen y páginas de memoria (Ophthalmology 2008;115:1655-62); en el texto solo digo «el riesgo se multiplica varias veces al dormir con ellas», sin cifra.
+- PEDIG, Arch Ophthalmol 2012;130(6):730-4 («Resolution of congenital nasolacrimal duct obstruction with nonsurgical management»): referencia de memoria, sin confirmar título ni páginas. En el texto evito dar porcentajes.
+- Tiempos de la conjuntivitis neonatal (gonococo primeros días, clamidia 1-2 semanas) y riesgo de perforación corneal por gonococo: conocimiento de libro de texto.
+- EyeWiki «Neonatal conjunctivitis»: enlace a la portada.
+
+11 SENSIBILIDAD A LA LUZ (FOTOFOBIA) / LIGHT SENSITIVITY (PHOTOPHOBIA)
+- Digre y Brennan, J Neuroophthalmol 2012;32(1):68-81; Katz y Digre, Surv Ophthalmol 2016;61(4):466-77; Noseda et al., Nat Neurosci 2010;13(2):239-45: de memoria (volumen y páginas sin confirmar).
+- Afirmación de que la fotofobia es frecuente tras conmoción y en el blefaroespasmo esencial, y de que las lentes FL-41 tienen evidencia limitada, atribuida a Katz y Digre 2016: de memoria.
+- «Evitar toda la luz de forma prolongada puede aumentar la sensibilidad» (recomendación de expertos en neuroftalmología): de memoria, sin fuente concreta citada.
+- Queratitis actínica: inicio 6-12 horas tras la exposición y curación en 1-2 días: libro de texto.
+- NICE NG240 (meningitis bacteriana, 2024): número y año de memoria; URL construida con el patrón del sitio.
+- PALM 12,6 % e ICHD-3: tomados de ficha 94.
+- Versión inglesa: 999 en el Reino Unido; servicios urgentes de optometristas en el Reino Unido: conocimiento general.
+
+12 PÁRPADO CAÍDO (PTOSIS) / DROOPING EYELID (PTOSIS)
+- Kim 2017 (13,5 %, 32,8 % en ≥70 años, n = 20.941), Griepentrog 2011 (1/842), Slonim 2020 y aprobación FDA de oximetazolina en julio de 2020: tomados de ficha 119, no comprobados por mí.
+- Golnik KC et al., «An ice test for the diagnosis of myasthenia gravis», Ophthalmology 1999;106(7):1282-6: referencia de memoria (título y páginas sin confirmar); no doy cifras de sensibilidad.
+- MRD1 normal 4-5 mm y umbral de 2 mm; 1-2 mm aportados por el músculo de Müller: libro de texto.
+- Proporción de miastenias que empiezan con síntomas oculares y que se generalizan: se dejó sin cifra por no poder verificarla.
+- Versión inglesa: financiación de la cirugía de párpados en el NHS según criterios funcionales locales: conocimiento general. Se retiró una referencia del Royal College of Ophthalmologists por no poder confirmar el título del documento.
