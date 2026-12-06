@@ -934,3 +934,8 @@ details.box p{font-size:14.5px;color:var(--mute);margin:0;padding-bottom:16px}
 .och .oeye-bg{background:#fff}
 .och .ofig.oeye .oeye-bg img{width:100%;height:auto;min-height:0;object-fit:contain;display:block}
 .och .ofig.oeye figcaption>a:last-child{font-size:11px;color:#9fb3c8;margin-top:6px}
+/* Esquema y texto en tarjetas separadas */
+.och .ofig.oeye{background:transparent;display:flex;flex-direction:column;gap:16px;overflow:visible;min-height:0}
+.och .ofig.oeye .oeye-bg{background:#e4f1fb;border:1px solid #cfe1f1;border-radius:12px;overflow:hidden;padding:12px 10px 6px;box-shadow:0 6px 18px rgba(23,50,77,.08)}
+.och .ofig.oeye figcaption{background:#132233;border-radius:12px;justify-content:start}
+:root[data-theme="dark"] .och .ofig.oeye .oeye-bg{background:#e4f1fb}
