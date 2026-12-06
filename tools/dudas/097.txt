@@ -1,0 +1,36 @@
+Encargo 097 — datos no verificados (el cupo de búsquedas web estaba agotado: todas las fichas se escribieron sin búsqueda web)
+
+03 ¿Las pantallas estropean la vista? / Do screens damage your eyes?
+- Foreman J et al., Lancet Digit Health 2021;3:e806-18: volumen y páginas citados de memoria.
+- Talens-Estarelles C et al., Cont Lens Anterior Eye 2023;46:101744 (ensayo de la regla 20-20-20): referencia de memoria.
+- Wolffsohn JS et al., TFOS Lifestyle digital, Ocul Surf 2023;28:213-52: páginas de memoria.
+- Singh S et al., Cochrane 2023 CD013244 (filtros de luz azul): número de entrega no comprobado.
+- He M et al., JAMA 2015 (30,4 % frente a 39,5 %): cifras de memoria.
+- URL de la AAO (computer-usage) no comprobada.
+- No se ha citado el posible metaanálisis dosis-respuesta de JAMA Netw Open 2025 sobre horas de pantalla y miopía por no poder confirmarlo.
+- Frase inglesa: obligación del empleador británico de facilitar exámenes visuales a usuarios de pantallas (DSE Regulations 1992), de memoria.
+
+04 ¿Leer con poca luz es malo para los ojos? / Is reading in dim light bad for your eyes?
+- Vreeman RC, Carroll AE. Medical myths. BMJ 2007;335:1288-9: que incluya el mito de la lectura con poca luz, de memoria.
+- Morgan IG et al., IMI risk factors for myopia, IOVS 2021;62(5):3: de memoria.
+- RD 486/1997, anexo IV: niveles de 200 lux (exigencia moderada) y 500 lux (alta) de memoria; el identificador BOE-A-1997-8669 de la URL no se ha comprobado.
+- Efecto protector de aulas mejor iluminadas: citado de forma genérica, sin estudio concreto.
+- Comparación de necesidad de luz 70 frente a 20 años: expresada sin cifra a propósito.
+
+05 ¿Puedo operarme de la vista para dejar las gafas? / Can I have surgery to stop wearing glasses?
+- AAO Refractive Errors PPP: año (2022/2023) y paginación sin confirmar; se cita solo Ophthalmology 2023;130(3).
+- Solomon KD et al., Ophthalmology 2009 (~95 % de satisfacción): de memoria.
+- Eydelman M et al., PROWL, JAMA Ophthalmol 2017;135:13-22: de memoria; no se dan porcentajes de síntomas nuevos.
+- Kim TI et al., Refractive surgery, Lancet 2019;393:2085-98: de memoria.
+- NICE IPG164 (2006): título y vigencia sin comprobar.
+- RCOphth «Standards for laser refractive surgery» y página de SECOIR para pacientes: enlazadas a la portada, sin URL concreta.
+- Financiación: que la sanidad pública española (y el NHS) no suele financiar la cirugía refractiva se afirma de forma prudente, sin norma citada.
+
+06 ¿Cuándo operar la catarata? / When should cataracts be operated on?
+- GBD 2019 VLEG, Lancet Glob Health 2021;9:e144-60: cifra de ~15 (15,2) millones de personas ciegas por catarata en 2020, de memoria.
+- Miller KM et al., Cataract in the Adult Eye PPP, Ophthalmology 2022;129:P1-P126: paginación de memoria.
+- Harwood RH et al., Br J Ophthalmol 2005;89:53-9: reducción del 34 % de la tasa de caídas, de memoria.
+- Lee CS et al., JAMA Intern Med 2022;182:134-41 (catarata y demencia): de memoria.
+- ESCRS Endophthalmitis Study Group, J Cataract Refract Surg 2007;33:978-88: de memoria.
+- Requisito para conducir en España (agudeza binocular 0,5, grupo 1) y en el Reino Unido (matrícula a 20 m y 6/12): de memoria.
+- Duración de la cirugía (15-30 min): aproximada. No se ha dado el número anual de cirugías de catarata en España por no poder verificarlo.

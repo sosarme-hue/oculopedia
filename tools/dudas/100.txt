@@ -1,0 +1,13 @@
+Dudas del encargo 100 (cupo de búsquedas web agotado: ninguna cifra se ha comprobado en línea en esta sesión)
+
+preguntas-frecuentes/15-se-puede-donar-la-cornea (ES) y faq/15-can-i-donate-my-corneas (EN)
+- Gain et al., JAMA Ophthalmol 2016;134(2):167-173: datos de 2012, «una córnea por cada 70 necesarias». Citado de memoria, sin DOI; comprobar volumen y páginas.
+- Mannis et al., Cornea Donor Study, Ophthalmology 2013;120(12):2419-2427: comprobar título exacto, volumen y páginas.
+- Córneas operadas con láser (LASIK/PRK/SMILE): pongo que no suelen servir para queratoplastia penetrante pero pueden valer para trasplante endotelial o investigación «según el banco». Confirmar con los estándares de la EEBA y la EBAA vigentes.
+- Criterios de exclusión (VIH, VHB, VHC, sífilis, rabia, HTLV, priones, demencia de causa desconocida, leucemia/linfoma, tumores intraoculares, sepsis): resumidos de la Directiva 2006/17/CE y de los estándares de los bancos de ojos, sin verificar la edición vigente. HTLV puede depender del país y del riesgo.
+- Tiempos: «primeras horas» para la extracción y «días o semanas» de conservación (frío frente a cultivo); he dejado a propósito la formulación general, sin horas ni días exactos.
+- España, «desde hace más de tres décadas entre los países con más donación por habitante» (ONT): no he comprobado la cifra de 2025. No doy el número anual de trasplantes de córnea en España (memoria de tejidos de la ONT sin consultar).
+- Instrucciones previas: se inscriben en el registro autonómico (y en el Registro Nacional de Instrucciones Previas); la tarjeta de donante de la ONT no tiene valor legal. Comprobar la redacción.
+- Reino Unido (solo EN): fechas de la exclusión voluntaria o «deemed consent»: Gales dic. 2015, Inglaterra mayo 2020, Escocia marzo 2021, Irlanda del Norte junio 2023; comprobar los nombres y años exactos de las leyes de la fuente 6 (sobre todo la de Irlanda del Norte, 2022). Que NHSBT gestiona los bancos de ojos del Reino Unido: comprobar. No he incluido cifras de necesidad de córneas en el Reino Unido.
+- Fuente 7/8 (guía EDQM del Consejo de Europa y Minimum Medical Standards de la EEBA): citadas sin número de edición; poner la edición vigente.
+- Membrana amniótica de donantes vivas tras cesárea programada: práctica habitual, sin referencia concreta.

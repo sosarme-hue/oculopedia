@@ -1,0 +1,34 @@
+Lote 090 - Personajes 01-04. El cupo de búsquedas web estaba agotado: las fichas se escribieron sin búsqueda web, a partir de conocimiento previo. Datos que no se pudieron verificar:
+
+01 alhacen / alhazen
+- Datación del Kitab al-Manazir (1011-1021): es la más citada, pero discutida.
+- Número de obras atribuidas (>90) y conservadas (~60): cifras aproximadas.
+- Fecha de la traducción latina (finales s. XII o comienzos s. XIII) y edición de Risner (Basilea, 1572, Opticae thesaurus).
+- Que la solución algebraica general del «problema de Alhacén» sea del siglo XX (se suele citar a Neumann, 1997/1998).
+- Conmemoración de la UNESCO en 2015 (Año Internacional de la Luz) ligada al milenario del Libro de la óptica.
+- Referencias: Smith AM 2001, Trans Am Philos Soc 91(4-5) (volumen/números); Rashed 2013 (título exacto y volumen); URL de Britannica.
+
+02 hunayn-ibn-ishaq
+- Año de muerte (873 vs. 877) y de nacimiento (808/809).
+- Viaje para aprender griego (lugar exacto) y anécdota de Homero.
+- Cifra de ~130 obras de Galeno en la Risala (otras fuentes dan 129).
+- Estructura exacta de los Diez tratados por grupos (I-III, IV-VI, VII-VIII, IX-X): reconstruida de memoria.
+- Transmisión latina como Liber de oculis atribuido a Galeno o a Constantino el Africano.
+- Exigencia de conocer a Hunayn en los manuales de hisba (tomada de la ficha de historia ya existente).
+- Referencia Savage-Smith (capítulo en la enciclopedia de Selin, Springer 2008): autoría y año no comprobados. Hirschberg vol. 2 (traducción Blodi, año 1985) sin confirmar. URL de Britannica.
+
+03 johannes-kepler-y-la-optica-del-ojo
+- Viruela a los ~3 años y la secuela visual (diplopía/poliopía): según su autobiografía, no contrastado.
+- Que Kepler citara a Felix Platter (1583) como antecedente de la retina.
+- Experimento de Scheiner en 1619 (ojo de animal, Oculus) y de Descartes en 1637.
+- Impresores de Ad Vitellionem (Marnius y herederos de Aubrius, Fráncfort) y de Dioptrice (David Franck, Augsburgo).
+- Referencia Wade NJ, Finger S. Perception 2001;30(10):1157-1177: datos bibliográficos no verificados. Caspar, Dover 1993 (edición).
+
+04 jacques-daviel
+- Año de nacimiento (1693 vs. 1696) y fecha exacta de muerte (30-9-1762).
+- Cronología: caso del ermitaño en 1745, primera extracción planificada en 1747, traslado a París (mediados de 1740), nombramiento como cirujano oculista del rey en 1749.
+- Cifras de su memoria: 206 extracciones y 182 éxitos (muy citadas; no comprobadas en el original).
+- Llegada a Marsella en 1720 durante la peste.
+- Cucharilla de Daviel y placa conmemorativa en Le Grand-Saconnex.
+- Ficha inglesa: «el NHS hace cientos de miles de cirugías de catarata al año» (cifra aproximada, sin fuente concreta).
+- Referencias: Mémoires de l'Académie Royale de Chirurgie 1753, tomo 2 (sin páginas); Hirschberg vol. 3 (año 1984); Leffler et al. Ann Transl Med 2020;8(22):1551; Davis G. Mo Med 2016;113(1):58-62: datos bibliográficos no verificados.

@@ -1,0 +1,40 @@
+Encargo 099. Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web: el cupo compartido estaba agotado en la primera consulta. Todo lo que sigue está citado de memoria. Algunas cifras coinciden con las que ya usan otras fichas de Oculopedia (Hollands 2009, Coffee 2007, Holmes y Clarke 2006, USPSTF 2017, Lim 2016, Channa 2016, Négrel y Thylefors 1998, Kuhn 1996, EYE-RISK 2019) y las reutilicé tal como aparecen allí, sin comprobarlas en línea.
+
+GENERAL (las cuatro fichas)
+- check.py: 0 errores. Recuento de check.py: ES 1.229-1.364 palabras y EN 1.281-1.330. Sin las fuentes ni las rutas de los enlaces, la prosa (tablas incluidas) queda en ES entre 1.019 y 1.060 y en EN entre 1.000 y 1.078, algo por encima del máximo de la guía para preguntas frecuentes (1.000).
+- Enlaces internos: entre 11 y 15 por ficha.
+- Paginación, volumen y número de las referencias: de memoria. No puse ningún DOI.
+- URL genéricas (aao.org/eye-health, eyewiki.org, previnfad.aepap.org, college-optometrists.org/clinical-guidance/clinical-management-guidelines, myopiainstitute.org, nei.nih.gov/.../floaters, nhs.uk/conditions/eye-injuries, nhs.uk/conditions/floaters-and-flashes-in-the-eyes, página del UK National Screening Committee en gov.uk): no comprobadas; pueden haber cambiado.
+
+11 LAS ZANAHORIAS MEJORAN LA VISTA
+- OMS 2009 (datos 1995-2005): 190 millones de preescolares con retinol bajo y unos 5 millones con ceguera nocturna (recuerdo 5,2 millones). De memoria.
+- Imdad et al., Cochrane: cito «2022 (actualización)» sin número de artículo; no recuerdo con seguridad si la última actualización es de 2022 ni la cifra exacta de reducción de mortalidad (en torno al 12 %, que no puse).
+- ATBC (NEJM 1994;330:1029-35) y CARET (NEJM 1996;334:1150-5): referencias de memoria.
+- Relato del radar y John «Cat's Eyes» Cunningham y campañas del Ministerio de Alimentación británico: es el relato más difundido; lo presento como tal y menciono que los historiadores discuten su peso. Fuente: artículo de Smithsonian Magazine (2013) citado sin autor ni URL porque no lo pude comprobar.
+- Sommer y West, «Vitamin A deficiency: health, survival, and vision», Oxford University Press, 1996: de memoria.
+- Uso de vitamina A en dosis altas en la retinosis pigmentaria «controvertido»: formulado de forma prudente, sin citar los ensayos de Berson.
+
+12 MI HIJO NECESITA GAFAS
+- Cotter et al., PEDIG, Ophthalmology 2006;113:895-903: «mejoría de al menos dos líneas en alrededor de tres de cada cuatro niños» (recuerdo 77 %). De memoria.
+- Ma et al., BMJ 2014;349:g5740 (gafas gratuitas en China rural y mejora en matemáticas): de memoria.
+- Chung, Mohidin y O'Leary, Vision Res 2002;42:2555-9 (la hipocorrección aumentó la progresión): de memoria.
+- He et al., JAMA 2015;314:1142-8 (tiempo al aire libre en Cantón): de memoria. La recomendación de «al menos dos horas al día al aire libre» procede de los documentos del IMI y de la literatura; no la atribuí a una guía concreta con año.
+- AAO PPP Pediatric Eye Evaluations y Amblyopia: cito «ediciones vigentes» sin año porque no pude confirmar si son de 2022 o posteriores.
+- IMI white papers 2025: lo incluyo porque lo menciona la guía; no comprobé su publicación.
+- Ficha EN: pruebas de vista del NHS gratuitas para menores de 16 años y menores de 19 en educación a tiempo completo, con vales para gafas; cribado del UK NSC dirigido por ortoptistas a los 4-5 años. De memoria (lo segundo coincide con la ficha de cribado visual infantil).
+
+13 QUÉ HAGO SI ME SALTA ALGO AL OJO
+- Lavado de 15-20 minutos en la quemadura química: es la cifra habitual de las guías de primeros auxilios; algunas fuentes dicen «al menos 20-30 minutos». No comprobada una guía concreta.
+- Norma de protección ocular: UNE-EN 166:2002 (versión española) y EN 166:2001 (europea). Años de memoria. Marcado UKCA en el Reino Unido: de memoria.
+- College of Optometrists, CMG «Foreign body (corneal and conjunctival)» y «Chemical injury»: no comprobé los títulos exactos.
+- «La mayoría de las lesiones oculares son evitables con protección»: formulado sin cifra (a menudo se cita un 90 %, que no puse).
+- Servicio de Información Toxicológica 91 562 04 20: lo da la guía.
+
+14 LAS MOSCAS VOLANTES SON PELIGROSAS
+- Mitry et al., Br J Ophthalmol 2010;94:678-84: incidencia de desprendimiento de retina regmatógeno de 6,3 a 17,9 por 100.000 al año (lo redondeé a 6-18). De memoria.
+- Shah y Heier, JAMA Ophthalmol 2017;135:918-23: 53 % frente a 0 % con mejoría importante. De memoria.
+- Edad típica del desprendimiento de vítreo posterior (50-70 años): coincide con la ficha de DVP, sin una fuente concreta.
+- AAO PPP «Posterior Vitreous Detachment, Retinal Breaks, and Lattice Degeneration»: cito «edición vigente» sin año (la ficha de síntomas dice 2025; no lo comprobé).
+- College of Optometrists, CMG «Posterior vitreous detachment» y «Retinal detachment»: títulos no comprobados.
+- Aura de migraña de unos 20-30 minutos: descripción clínica general (la ICHD-3 da de 5 a 60 minutos por síntoma).

@@ -1,0 +1,59 @@
+Encargo 095. Datos no verificados o verificados solo en parte (6 de diciembre de 2026)
+No pude hacer ninguna búsqueda web: el cupo compartido estaba agotado desde la primera consulta. Todo está escrito de memoria. Las cifras dudosas se han dejado en términos cualitativos o se han quitado.
+
+GENERAL
+- Recuento de check.py: ES 1.121-1.325 y EN 1.107-1.286 palabras. Sin fuentes ni rutas de enlaces, la prosa queda en ES entre 892 y 1.100 y en EN entre 870 y 1.047 (rango de la guía para personajes: 700-1.100).
+- grupo: puse «Personajes» / «People», que es lo que da CATALOGO.txt (el ejemplo de Pulmonopedia usa un siglo).
+- Añadí un recuadro «En resumen» con claves propias (Quién fue / Qué aportó / Por qué importa hoy), porque la guía no fija claves para personajes.
+- Paginación, volumen y número de las referencias: de memoria. No puse DOI.
+
+21 GOVINDAPPA VENKATASWAMY
+- Fecha y lugar de nacimiento (1-10-1918, Vadamalapuram) y de muerte (7-7-2006, Madurai): de memoria.
+- Licenciatura en Stanley Medical College en 1944, servicio en el cuerpo médico del ejército, artritis reumatoide hacia 1948 y abandono de la obstetricia: de memoria.
+- Padma Shri en 1973: de memoria.
+- Fundación en 1976 con 11 camas, jubilación obligatoria a los 58 años, nombre en honor de Sri Aurobindo, cofundadores G. Natchiar y P. Namperumalsamy: de memoria.
+- Aurolab en 1992 y LAICO: los años no están comprobados (LAICO, hacia 1992). No di el precio de las lentes (recuerdo que bajó de más de 100 dólares a menos de 10, sin comprobar).
+- Volumen actual de Aravind: lo dejé en «millones de consultas» y «cientos de miles de operaciones al año» porque no pude comprobar la memoria anual (recuerdo unos 5 millones de consultas y más de 500.000 cirugías al año).
+- Haripriya 2017 (unas 600.000 cirugías, moxifloxacino intracameral) y Thiel 2017 (huella de carbono de alrededor de 1/20 de la del Reino Unido): datos bibliográficos y conclusión de memoria.
+- Ruit 2007 (Am J Ophthalmol, Nepal, MSICS frente a faco): de memoria.
+- Premio Gates para la Salud Mundial 2008 y premio Hilton 2010: de memoria.
+- Caso de Harvard de Rangan, número 593-098 y año 1993: de memoria.
+- Meta de la OMS (WHA74, 2021): +30 puntos porcentuales en cobertura eficaz de la cirugía de catarata para 2030; de memoria, coincide con lo que dice la guía.
+- Ficha EN: la mención a NICE NG77 (no limitar la derivación solo por la agudeza visual) es de memoria.
+
+22 PATRICIA BATH
+- Fechas de nacimiento (4-11-1942, Harlem) y de muerte (30-5-2019, San Francisco, por complicaciones de un cáncer): de memoria.
+- Padre de Trinidad, conductor de metro; madre empleada doméstica; programa de verano de la NSF: de memoria.
+- Hunter College 1964, Howard 1968, residencia en la NYU terminada en 1973 como primera persona afroamericana: de memoria.
+- Primera mujer en el profesorado de Oftalmología del Jules Stein (1974) y primera mujer al frente de una residencia de oftalmología en EE. UU. (1983, King-Drew): de memoria. Las fuentes difieren en la formulación exacta.
+- Cofundación del American Institute for the Prevention of Blindness en 1976 y lema «eyesight is a basic human right»: de memoria.
+- Patente US 4.744.360 del 17-5-1988, título «Apparatus for ablating and removing cataract lenses» y la idea de que es la primera patente médica de una médica afroamericana: de memoria. «Varias patentes más» (se suele decir que eran cinco): sin comprobar.
+- Láser ultravioleta (excimer) en el Laserphaco y trabajo en laboratorios de Alemania y Francia: de memoria.
+- Retiro de la UCLA en 1993 e ingreso póstumo en el National Inventors Hall of Fame en 2022: de memoria.
+- Obituario del NYT (autor Genzlinger, junio de 2019): no comprobé el autor ni el titular exacto.
+- Baltimore Eye Survey (Tielsch, JAMA 1991): datos bibliográficos de memoria.
+- FEMCAT (Lancet 2020) y FACT (Ophthalmology 2020): referencias de memoria (volumen y páginas sin comprobar).
+- Ficha EN: pruebas gratuitas del NHS para familiares de primer grado de personas con glaucoma de 40 años o más: de memoria.
+
+23 LOUIS BRAILLE
+- Fechas de nacimiento (4-1-1809) y de muerte (6-1-1852), accidente hacia 1812 con una lezna y ceguera total hacia los cinco años: de memoria. Hay quien dice que el objeto fue un cuchillo de cuero.
+- La oftalmía simpática como causa probable es una interpretación retrospectiva y lo digo así en el texto.
+- Ingreso en 1819 y fundación de la escuela por Haüy en 1784-1785: de memoria.
+- Presentación de Barbier en 1821 y celdas de hasta 12 puntos; sistema listo en 1824; Procédé de 1829 y 2.ª ed. de 1837; decapunto en 1839; profesor desde 1828: de memoria.
+- Prohibición y quema de libros hacia 1840 y vuelta del braille a la escuela en 1844: de memoria. La fecha de 1844 (inauguración del nuevo edificio) es la más dudosa.
+- Tuberculosis hacia 1835; adopción oficial en Francia en 1854; congreso de París en 1878; traslado al Panteón en 1952 con las manos en Coupvray: de memoria.
+- Día Mundial del Braille: resolución A/RES/73/161 de 2018, primera celebración en 2019. No comprobé el número de la resolución.
+- Kilmartin 2000 (incidencia mínima de unos 0,03 por 100.000 y año): de memoria.
+- Jiménez y cols., Surv Ophthalmol 2009, y Mellor 2006: datos bibliográficos de memoria.
+- Ficha EN: papel de RNIB y de la Braille Authority of the United Kingdom: de memoria.
+
+24 SANTIAGO RAMÓN Y CAJAL Y LA RETINA
+- Fechas (1-5-1852, Petilla de Aragón; 17-10-1934, Madrid), licenciatura en 1873 en Zaragoza, Cuba y paludismo, cátedras en Valencia (1884), Barcelona (1887) y Madrid (1892): de memoria.
+- Anécdota del cañón y el calabozo, y de los huesos del cementerio: de Recuerdos de mi vida, de memoria.
+- Conoce el método de Golgi en 1887 en Madrid (por Simarro) y el «año cumbre» de 1888: de memoria.
+- La rétine des vertébrés: La Cellule 9:119-257, fechada 1892 o 1893 según la fuente. Puse «1892-1893» en el texto y 1893 en la referencia.
+- Ley de la polarización dinámica con van Gehuchten; teoría del quiasma de 1898; Degeneración y regeneración (1913-1914); retina de insectos con Domingo Sánchez (1915); libro de fotografía en color (1912); Reglas y consejos (1897): fechas de memoria.
+- Presidencia de la JAE desde 1907: de memoria.
+- Inclusión de los archivos de la escuela neurohistológica española en el registro Memoria del Mundo de la UNESCO en 2017: de memoria.
+- Traducción de Thorpe y Glickstein (1972); Piccolino y cols., Doc Ophthalmol 1989; The Beautiful Brain (2017); traducción inglesa de Recollections (MIT Press, 1989): datos bibliográficos de memoria.
+- URL del Nobel (nobelprize.org/prizes/medicine/1906/summary/): sigue el patrón habitual del sitio, sin comprobar.

@@ -1,0 +1,34 @@
+Lote 098 - Preguntas frecuentes 07-10 (ES/EN)
+Cupo de búsquedas web agotado desde el principio: no se pudo verificar nada en línea. Datos citados de memoria que conviene comprobar:
+
+07 ¿El glaucoma deja ciego? / Does glaucoma cause blindness?
+- Tham 2014 (Ophthalmology 121:2081-90): 76 millones con glaucoma en 2020 (proyección); "alrededor de la mitad sin diagnosticar en países ricos" (cifra aproximada, sin fuente concreta).
+- GBD/VLEG Lancet Glob Health 2021;9:e144-60: ~3,6 millones de ciegos por glaucoma en 2020; páginas y volumen.
+- Peters, Bengtsson, Heijl, Am J Ophthalmol 2013;156:724-30: se describe cualitativamente (ceguera sobre todo unilateral; bilateral menos frecuente). Recuerdo 42,2 % unilateral y 16,4 % bilateral, no incluidas por no poder confirmarlas.
+- Malihi et al., Ophthalmology 2014;121:134-41: "el riesgo a 20 años se redujo aproximadamente a la mitad" (recuerdo ~25,8 % -> 13,5 %); confirmar.
+- EMGT 2002 (Arch Ophthalmol 120:1268-79), UKGTS (Lancet 2015;385:1295-304; HR ~0,44), OHTS (Arch Ophthalmol 2002;120:701-13), LiGHT (Lancet 2019;393:1505-16): citas bibliográficas de memoria.
+- EN: NICE NG81 "updated 2022" y recomendación de SLT de primera línea; derecho a revisión gratuita NHS para familiares de primer grado de 40+ años.
+- EGS: no se cita número de edición (6.ª ed. 2025 sin confirmar); se pone "edición vigente".
+
+08 ¿La conjuntivitis es contagiosa? / Is conjunctivitis contagious?
+- Periodo de contagio del adenovirus 10-14 días y supervivencia en superficies "días o semanas" (cifras orientativas).
+- Recomendación UKHSA de no excluir del colegio salvo brotes (título exacto y vigencia del documento de UKHSA y su URL).
+- Práctica de guarderías españolas (24 h de antibiótico): orientativa, sin fuente normativa.
+- Cochrane: Chen YY et al. 2023 "Antibiotics versus placebo for acute bacterial conjunctivitis" (autores y año de la actualización sin confirmar; la versión anterior es Sheikh 2012).
+- Azari & Arabi, J Ophthalmic Vis Res 2020;15:372-95 (datos bibliográficos). URL del PPP de conjuntivitis de la AAO y de NICE CKS / CDC.
+
+09 ¿Puedo dormir o bañarme con lentillas? / Can I sleep or swim in contact lenses?
+- CDC: dormir con lentillas aumenta 6-8 veces el riesgo de infección (cifra recordada, sin verificar en la web de CDC).
+- Stapleton 2008 y Dart 2008 (Ophthalmology 115): referencias bibliográficas de memoria; descritos sin cifras concretas.
+- Carnt 2018 Br J Ophthalmol 102:1621-8 (ducharse con lentillas y higiene del estuche como factores de riesgo).
+- CLEAR - Contact lens complications, Cont Lens Anterior Eye 2021;44:330-67 (datos bibliográficos).
+- URLs de CDC, FDA y College of Optometrists (raíz del sitio o página aproximada).
+- EN: restricción legal en el Reino Unido a la venta de lentes sin especificación válida (Opticians Act) mencionada sin cita.
+
+10 ¿Son malas las gafas de sol baratas? / Are cheap sunglasses bad for your eyes?
+- Gafas de sol como EPI de categoría I bajo Reglamento (UE) 2016/425 y norma EN ISO 12312-1:2013/A1:2015; descripción de categorías 0-4 (resumida).
+- Afirmación de que análisis de laboratorio en varios países hallan que la mayoría de gafas baratas con marcado CE cumplen el filtro UV: genérica, sin estudio concreto citado.
+- OMS/INTERSUN (no se incluyó la cifra "hasta 20 % de cataratas por UV" por no poder verificarla).
+- Yam & Kwok, Int Ophthalmol 2014;34:383-400 y Sliney, J Photochem Photobiol B 2001;64:166-75: datos bibliográficos de memoria.
+- URLs de OMS, AAO y College of Optometrists.
+- EN: equivalencia UKCA en Gran Bretaña tras el Brexit.
