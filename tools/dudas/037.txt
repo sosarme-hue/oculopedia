@@ -1,0 +1,44 @@
+Encargo 037 — Datos no verificados o verificados solo parcialmente
+(Solo pude hacer 2 búsquedas web útiles: se agotó el cupo de búsquedas compartido del turno. Casi todo lo que sigue procede de memoria y conviene contrastarlo.)
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology: se cita la 9.ª ed. (Salmon, Elsevier, 2020); no he comprobado si hay una 10.ª edición vigente.
+- BCSC de la AAO, sección 6: citado como «edición vigente», sin año.
+- URL de EyeWiki, Orphanet, NEI y ERN-EYE: se enlaza la página principal de cada sitio, no la página concreta (no comprobadas).
+- Volúmenes, números y páginas de todas las referencias: de memoria, sin verificar uno a uno.
+
+96 RETINOPATÍA DEL PREMATURO
+- Verificado en búsqueda: aflibercept para ROP — opinión favorable del CHMP (EMA) en noviembre de 2022; aprobación de la FDA el 8 de febrero de 2023; FIREFLEYE (n=113) y BUTTERFLEYE (n=120) frente a láser, ~80 % sin ROP activa ni resultados estructurales desfavorables. NO pude confirmar la fecha de la decisión final de la Comisión Europea (la ficha dice «tras la opinión favorable de la EMA de noviembre de 2022» y que tiene indicación en la UE).
+- Verificado en búsqueda: recomendaciones españolas de 2009 (An Pediatr) con criterios ≤1.500 g o ≤32 semanas y curso inestable. No encontré una actualización española posterior (SEN) de 2024; existe un consenso de oftalmólogos en Arch Soc Esp Oftalmol 2013 que no cito. Autor principal (Castro Conde JR) y paginación (71(6):514-23) de memoria.
+- Ranibizumab con indicación UE para ROP «desde 2019»: de memoria.
+- Blencowe 2013 (184.700 casos; 20.000 ceguera/DV grave; 12.300 DV leve-moderada): de memoria.
+- RAINBOW 80 % frente a 66 % (no significativo); BEAT-ROP con menos recurrencias en zona I; CRYO-ROP «redujo a la mitad» los resultados desfavorables: de memoria.
+- FIREFLEYE en JAMA 2022;328:348-59: referencia de memoria.
+- NeOProM (Askie, JAMA 2018): de memoria; objetivo 90-95 % como práctica recomendada.
+- Criterios del Reino Unido (<31 semanas o <1.501 g, guía RCPCH/RCOphth/BAPM/BLISS 2022) y de EE. UU. (AAP 2018, ≤1.500 g o ≤30 semanas): de memoria.
+- Primera exploración a las 31 semanas de edad posmenstrual o 4 semanas de vida; vigilancia tras anti-VEGF hasta 60-70 semanas: práctica general, sin fuente concreta verificada.
+- No tengo cifras españolas de incidencia de ROP (SEN1500): la ficha habla en términos generales.
+
+97 OBSTRUCCIÓN CONGÉNITA DEL CONDUCTO LAGRIMAL
+- MacEwen y Young, Eye 1991 (≈20 % de lagrimeo en el primer año; >90 % de resolución antes de los 12 meses): de memoria.
+- PEDIG 2012 (Arch Ophthalmol 130:1525-33): 92 % frente a 82 % a los 18 meses y 2 de cada 3 resueltos sin cirugía en el grupo de espera: de memoria; no comprobado (la búsqueda no se llegó a hacer).
+- PEDIG 2008 (Ophthalmology 115:577-84), éxito del primer sondaje «en torno a 3 de cada 4 o más»: de memoria; la cifra exacta (≈78 %) no verificada.
+- PEDIG «Resolution of CNLDO with nonsurgical management» (Arch Ophthalmol 2012;130:730-4) y Cochrane Petris y Liu 2017 (CD011109): de memoria.
+- Asociación con anisometropía/ambliopía: formulada de forma prudente («algunos estudios»), sin cifra ni referencia concreta.
+- Práctica de esperar hasta los 12 meses en España y Reino Unido: práctica habitual, sin guía concreta citada.
+
+98 ANIRIDIA
+- Prevalencia 1/40.000-1/100.000 (Hingorani 2012): de memoria. La estimación de 500-1.200 personas en España es cálculo propio a partir de esa prevalencia (no un dato publicado).
+- Proporción familiar/esporádica (2/3 y 1/3), riesgo de Wilms en torno a la mitad en WAGR (Fischbach, Pediatrics 2005, 54 casos), glaucoma en un tercio a la mitad, queratopatía en la mayoría: de memoria, de revisiones.
+- Ecografía renal cada 3 meses hasta los 6-8 años: recomendación de expertos citada de memoria.
+- Agudeza visual típica 0,1-0,3: conocimiento general.
+- Ensayo STAR con ataluren sin alcanzar su objetivo principal: de memoria (no cito revista ni año).
+- Referencias Landsend 2021 (Surv Ophthalmol 66:1031-50), Daruich 2023 (Prog Retin Eye Res 95:101133), Lagali 2020 (Ocul Surf 18:130-40), Lee 2008 (Acta Ophthalmol 86:708-15): de memoria.
+- Existencia de Asociación Española de Aniridia y Aniridia Network UK: de memoria.
+
+99 COLOBOMA OCULAR
+- Morrison 2002 (MAC 19/100.000 en Escocia) y Shah 2011 (≈12/100.000 en el Reino Unido antes del año): de memoria; la cifra de Shah en concreto no la he confirmado.
+- Rango de riesgo de desprendimiento de retina a lo largo de la vida (<5 % a ≈40 %): rango aproximado de series publicadas, sin referencia concreta.
+- «El espectro MAC explica una parte relevante de la ceguera infantil»: formulado sin cifra porque no pude verificar el porcentaje.
+- Genes y síndromes (CHD7/CHARGE, PAX2/renal-coloboma, síndrome de ojo de gato, teratógenos como isotretinoína y micofenolato): conocimiento general.
+- Referencias Gregory-Evans 2004, Onwochei 2000, Skalicky 2013, Williamson y FitzPatrick 2014: de memoria.

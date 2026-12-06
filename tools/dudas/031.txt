@@ -1,0 +1,52 @@
+Encargo 031 — Datos no verificados o verificados solo de memoria
+(La búsqueda web no estuvo disponible en esta sesión: el cupo compartido de búsquedas estaba agotado. Ningún dato se ha comprobado en línea; todo procede de conocimiento previo y de la ficha 71 ya publicada.)
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology 9.ª ed. (Salmon, 2020): no comprobado si hay una edición posterior.
+- SUN 2005 (Jabs, Am J Ophthalmol 2005;140:509-16) y criterios SUN 2021 (Am J Ophthalmol 2021;228): volumen correcto según memoria; páginas de los artículos de 2021 no verificadas (por eso se citan sin páginas, salvo «Development of classification criteria», 96-105, también de memoria).
+- UveCAM (García-Aparicio, Ophthalmic Epidemiol 2021): cifras tomadas de la ficha 71 (allí verificadas en búsqueda); que la causa autoinmune predominase en niños, también de la ficha 71.
+- EyeWiki: se enlaza a la portada (https://eyewiki.org/), no a la página concreta.
+- VISUAL I/II, SYCAMORE, FAST, POINT, MUST (referencias bibliográficas): de memoria, igual que en la ficha 71.
+- Indicaciones de adalimumab en la UE (adultos: uveítis no infecciosa intermedia, posterior y panuveítis; niños desde 2 años: uveítis anterior crónica no infecciosa): de memoria; ficha técnica EMA no consultada.
+- Rango de enlaces internos: se dejaron 18 por ficha (máximo de la guía). Extensión por check.py: 2.698-2.900 palabras en castellano (algo por encima de 2.500, igual que la ficha 71, 2.951); el contador incluye las rutas de los enlaces y las tablas.
+
+72 UVEÍTIS ANTERIOR Y HLA-B27
+- HLA-B27 en el 6-9 % de la población blanca europea; ~50 % de las uveítis anteriores agudas son HLA-B27+: cifras clásicas (Chang, McCluskey y Wakefield, Surv Ophthalmol 2005;50:364-88), de memoria.
+- 33 % de uveítis en espondilitis anquilosante (Zeboulon, Dougados, Gossec, Ann Rheum Dis 2008;67:955-9): de memoria.
+- DUET (Haroon et al., Ann Rheum Dis 2015;74:1990-5): «cerca del 40 %» con espondiloartritis no diagnosticada; cifra exacta y páginas de memoria.
+- Benítez-del-Castillo JM et al., Br J Ophthalmol 2000;84:1003-6 (sulfasalazina): de memoria; no recuerdo con seguridad si fue ensayo aleatorizado o prospectivo, por eso se describe como «ensayo» sin cifras.
+- Ramiro S et al., ASAS-EULAR 2022, Ann Rheum Dis 2023;82:19-34: de memoria. La preferencia por anti-TNF monoclonales en uveítis recurrente y la menor eficacia del etanercept: conocimiento general.
+- Dick AD et al., Ophthalmology 2013;120:777-87 (secukinumab sin beneficio en uveítis): de memoria. Ausencia de beneficio de los anti-IL-17 frente a la uveítis: formulación general.
+- Duración típica de la crisis 4-8 semanas; inicio entre 20 y 50 años; algo más frecuente en hombres: conocimiento general.
+- Reino Unido (EN): «no hay cifra nacional única»: afirmación genérica.
+
+73 UVEÍTIS INTERMEDIA
+- 5-15 % de las uveítis en centros de referencia (Babu y Rathinam, Indian J Ophthalmol 2010;58:21-7): de memoria.
+- Incidencia de pars planitis ~2/100.000/año (Donaldson et al., Am J Ophthalmol 2007;144:812-7, Olmsted County): de memoria.
+- Nussenblatt RB et al., Ophthalmology 1985;92:467-71 (escala de turbidez vítrea): de memoria.
+- MERIT (Thorne JE et al., Ophthalmology 2023): resultado (implante de dexametasona superior a metotrexato y ranibizumab intravítreos a corto plazo) de memoria; volumen y páginas no verificados.
+- Asociación con HLA-DR15, edades pico (5-15 y 20-40 años), proporción de pacientes que desarrollan esclerosis múltiple («minoría»), uso de interferón beta, láser/crioterapia periférica: conocimiento general sin fuente concreta verificada.
+- NICE TA460 (2017) citado en la versión inglesa: de memoria.
+
+74 UVEÍTIS POSTERIOR Y PANUVEÍTIS
+- 15-30 % posterior y 10-20 % panuveítis (atribuido a Tsirouki et al., Ocul Immunol Inflamm 2018;26:2-16): rangos aproximados de memoria.
+- 10 % de ceguera en países occidentales (Suttorp-Schulten y Rothova 1996): de memoria (igual que la ficha 71).
+- Aumento de la sífilis en Europa (ECDC): tendencia conocida; no consulté el último informe; URL de ECDC supuesta por el patrón del sitio.
+- HURON (Lowder et al., Arch Ophthalmol 2011;129:545-53) y ensayo de fluocinolona 0,19 mg (Jaffe GJ et al., Ophthalmology 2019, sin páginas): de memoria; no se dan cifras.
+- FAST: «en las panuveítis el metotrexato pareció incluso más eficaz»: recuerdo de un análisis por subgrupos; no verificado.
+- MUST a 7 años: más catarata y glaucoma con el implante: de memoria.
+- NICE TA590 (2019, implante de fluocinolona) en la versión inglesa: de memoria.
+- HLA-A29 casi siempre positivo en birdshot; tratamientos de toxoplasmosis, NRA, CMV, sífilis como neurosífilis: conocimiento general.
+- Reino Unido (EN): mezcla de causas en clínicas urbanas: afirmación genérica.
+
+75 UVEÍTIS ASOCIADA A AIJ
+- Prevalencia de AIJ 16-150/100.000 (Ravelli y Martini, Lancet 2007;369:767-78): de memoria.
+- Uveítis en ~12 % (Heiligenhaus et al., Rheumatology 2007;46:1015-9, >3.000 niños): cifra y páginas de memoria; el «uno de cada ocho» de la entradilla deriva de ese 12 %.
+- Calendario ACR/AF 2019 (Angeles-Han et al., Arthritis Care Res 2019;71:703-16): resumido y simplificado de memoria (cada 3/6/12 meses según riesgo; revisiones más frecuentes tras retirar tratamiento). No verificado el detalle de cada categoría.
+- SHARE (Constantin et al., Ann Rheum Dis 2018;77:1107-17) y guía RCOphth/BSPAR 2006: de memoria; no comprobado si la guía británica tiene actualización.
+- SYCAMORE: 90 niños, fracaso 27 % frente a 60 %: de memoria (16/60 frente a 18/30).
+- ADJUVITE (Quartier et al., Arthritis Rheumatol 2018): de memoria, sin páginas ni cifras.
+- ADJUST (NEI, retirada de adalimumab): solo se menciona cualitativamente (más recaídas al suspender); no recuerdo con seguridad revista ni año, por eso no figura en Fuentes.
+- Thorne JE et al., Ophthalmology 2010;117:1436-41 (>3 gotas/día y catarata): de memoria.
+- Mantener el tratamiento ≥2 años inactivo antes de retirar; etanercept no eficaz; tocilizumab, abatacept y baricitinib en casos refractarios: conocimiento general.
+- Versión inglesa: «NHS England commissions adalimumab for children who meet set criteria»: de memoria (política de encargo clínico), sin documento concreto citado.

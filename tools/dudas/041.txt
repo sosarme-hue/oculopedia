@@ -1,0 +1,39 @@
+Encargo 041: datos no verificados o verificados solo en parte
+Solo pude hacer 2 búsquedas web: el cupo compartido de búsquedas de la sesión se agotó en la tercera. Muchas referencias son de memoria. Las que ya figuraban en fichas anteriores del proyecto (59 OACR, 65 DR regmatógeno, 70 endoftalmitis) se han reutilizado tal cual, con el grado de verificación que tuvieran allí.
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology: se cita la 9.ª ed. (Salmon, Elsevier, 2020). No he comprobado si hay una 10.ª edición.
+- No hay datos poblacionales españoles ni británicos de ninguno de los cuatro cuadros. Lo digo así en el texto, sin inventar cifras.
+
+13 PÉRDIDA BRUSCA DE VISIÓN: ACTUACIÓN INMEDIATA
+- TenCRAOS (NEJM 2026, PubMed 41604638), AAO PPP Retinal and Ophthalmic Artery Occlusions 2025 (PubMed 39918522), Mac Grory/AHA 2021, EAGLE 2010, Hayreh 2005, Mitry 2010: tomados de la ficha 59 y de la 65 ya publicadas. No los he vuelto a comprobar.
+- Incidencia de la OACR de 1-2/100.000/año: cifra clásica de revisiones, de memoria. La atribuyo a la declaración de la AHA sin haber comprobado esa cifra exacta en el texto.
+- La afirmación de que la arteritis de células gigantes es la vasculitis sistémica más frecuente después de los 50 años en Europa es conocimiento general. Se atribuye a EULAR/BSR sin haber comprobado la frase literal.
+- EMA/PRAC, junio de 2025: la semaglutida y la NAION como efecto adverso «muy raro». Es de memoria y la cito sin URL; conviene confirmarlo en la web de la EMA.
+- Referencias de memoria (volumen y páginas sin verificar): Hellmich, Ann Rheum Dis 2020;79:19-30 (EULAR 2018); Mackie, Rheumatology 2020;59:e1-e23 (BSR); Stone, NEJM 2017;377:317-28 (GiACTA); Biousse y Newman, Lancet Neurol 2016;15:1355-67; Beck/ONTT, NEJM 1992;326:581-8.
+- Resultado del ONTT (los corticoides intravenosos aceleran la recuperación pero no cambian la visión final): conocimiento general.
+
+14 VISIÓN DOBLE DE COMIENZO SÚBITO
+- Tamhankar et al., Ophthalmology 2013;120:2264-9. Cito «alrededor de 1 de cada 6» con causa no microvascular; mi recuerdo es 16,5 %, sin verificar.
+- Fang et al., JAMA Ophthalmol 2017;135:23-8: incidencia de unos 4/100.000/año y aneurismas como «minoría pequeña» (mi recuerdo es en torno al 6 %, que no cito). De memoria.
+- De Lott et al., JAMA Ophthalmol 2017;135:1339-44: lo cito solo de forma cualitativa, sin cifras. Título, volumen y páginas de memoria.
+- Referencias de memoria: Kattah (HINTS), Stroke 2009;40:3504-10; Powers (guía de ictus AHA/ASA 2019), Stroke 2019;50:e344-e418; Gilhus, NEJM 2016;375:2570-81; Bartalena (EUGOGO 2021), Eur J Endocrinol 2021;185:G43-G67.
+- Recuperación de las parálisis microvasculares en 3-6 meses y cirugía del estrabismo tras 6-12 meses de estabilidad: conocimiento general.
+- RD 818/2009, anexo IV: no he releído el texto sobre la diplopía. En la ficha solo digo que es incompatible con conducir mientras persista y que la aptitud la valora el centro de reconocimiento. Obligación de declarar la diplopía a la DVLA en el Reino Unido: de memoria.
+
+15 COMPLICACIONES URGENTES TRAS CIRUGÍA OCULAR
+- ESCRS 2007 (0,33 % frente a 0,07 %), guía ESCRS 2013/2018 (URL) y García-Sáenz 2010 (0,48 % frente a 0,056 %): tomados de la ficha 70, que los verificó en búsqueda.
+- La endoftalmitis tras inyección intravítrea se expresa de forma vaga a propósito («un caso cada varios miles»), como en la ficha 70. No he podido verificar una cifra concreta: la búsqueda no se hizo por falta de cupo.
+- Referencias de memoria: Mamalis (TASS), JCRS 2006;32:324-33; Daien (DR tras catarata en Francia), Ophthalmology 2015;122:2179-85, del que no cito cifras; Baumal (brolucizumab), Ophthalmology 2020;127:1345-59; Miller (AAO PPP Cataract), Ophthalmology 2022;129:P1-P126.
+- NICE NG77 (2017): la cito sin comprobar si ha tenido actualizaciones posteriores.
+- Plazos (TASS en 12-48 h, endoftalmitis en 2-7 días, EMQ en 4-12 semanas), regla RSVP del rechazo, gas y óxido nitroso o altitud, cantotomía en la hemorragia retrobulbar: conocimiento clínico general.
+- Afirmación de la versión inglesa de que en el Reino Unido muchas revisiones tras catarata se hacen en ópticas comunitarias: conocimiento general, sin fuente.
+
+16 OJOS Y ECLIPSE SOLAR
+- Verificado en búsqueda: nota de prensa de la SEO (junio de 2026, URL del PDF) y evaluación rápida de riesgo del Ministerio de Sanidad sobre el «trío de eclipses» 2026-2028 (18 de mayo de 2026, URL del PDF). Solo vi los resúmenes del buscador, no los textos completos.
+- No encontré series publicadas de casos en España tras el eclipse del 12 de agosto de 2026 (los resultados eran anteriores al eclipse). En la ficha digo que no las conocemos a diciembre de 2026.
+- Fechas de los próximos eclipses (total del 2 de agosto de 2027 por el sur peninsular; anular del 26 de enero de 2028) y que el eclipse de 2026 fue al atardecer con el Sol bajo: de memoria, compatibles con el «trío 2026-2028» del Ministerio. Que ambos se verán como parciales desde el Reino Unido (solo en la versión inglesa): sin verificar.
+- Wu CY et al., JAMA Ophthalmol 2018;136:82-5 (caso de 2017 con óptica adaptativa): la búsqueda confirmó un caso de 2017 en JAMA Ophthalmology (New York Eye and Ear Infirmary, lesión en media luna), pero el título exacto, el año, el volumen y las páginas son de memoria.
+- Michaelides et al., Eye 2001;15:148-51 (eclipse de 1999 en el Reino Unido) y Begaj y Schaal, Surv Ophthalmol 2018;63:174-92: de memoria.
+- URL de EyeWiki «Solar_Retinopathy»: supuesta por el patrón del sitio, no comprobada.
+- AV típica de 0,3-0,8 (6/9-6/18 en la versión inglesa), recuperación parcial en 3-6 meses, vidrio de soldador de grado 14, mecanismo fotoquímico: conocimiento general sin fuente concreta verificada.

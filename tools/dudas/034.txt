@@ -1,0 +1,51 @@
+Encargo 034 — Datos no verificados o verificados solo parcialmente
+(3 búsquedas web útiles; dos más fueron rechazadas porque se agotó el cupo compartido de búsquedas. Solo vi resúmenes de resultados, no textos completos.)
+
+VERIFICADO EN BÚSQUEDA
+- EMA/PRAC, junio de 2025: NOIA-NA efecto adverso muy raro de semaglutida (hasta 1/10.000; ~1 caso adicional por 10.000 años-persona; riesgo aproximadamente doble; suspender si aparece). URL de la nota en inglés supuesta por el patrón (/en/news/...); vi las versiones en otros idiomas.
+- Upadacitinib en ACG: opinión CHMP 28-02-2025, autorización de la Comisión Europea 08-04-2025, aprobación FDA abril de 2025; SELECT-GCA: 15 mg con reducción de corticoides en 26 semanas superior a placebo con reducción en 52 semanas (PubMed 40174237). No confirmé en la búsqueda que la revista sea NEJM ni el volumen/páginas (por eso se cita sin ellos).
+- Raxone (idebenona): existe EPAR vigente (raxone-0); la solicitud de 2013 se retiró. La autorización de 2015 «en circunstancias excepcionales» y la indicación (≥12 años) proceden de conocimiento previo, no de la búsqueda.
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology: se cita la 9.ª ed. (2020); no comprobé si hay una edición posterior.
+- Referencias bibliográficas (autores, revista, año, volumen y páginas) citadas de memoria, sin DOI; conviene revisarlas en PubMed.
+- URL de EyeWiki y de las CMG del College of Optometrists no comprobadas (se citan sin URL concreta).
+
+84 NEUROPATÍA ÓPTICA ISQUÉMICA
+- Incidencias 2,3/100.000 (Johnson y Arnold 1994) y 10,2/100.000 (Hattenhauer 1997) en ≥50 años: de memoria.
+- IONDT: 42,7 % vs 32,6 % mejoran ≥3 líneas; 12,4 % vs 23,9 % empeoran: de memoria.
+- Otro ojo 14,7 % a 5 años (Newman 2002): de memoria.
+- «Más del 90 %» NOIA-NA y «una de cada diez o menos» arterítica: estimación aproximada.
+- «Molestia leve en torno al 10 %»: aproximado.
+- Hathaway JT et al., JAMA Ophthalmol 2024;142:732-9: volumen y páginas no comprobados.
+- Postoperative Visual Loss Study Group, Anesthesiology 2012;116:15-24: no comprobado.
+- No hay datos de incidencia en España ni en el Reino Unido (se dice así).
+
+85 ARTERITIS DE CÉLULAS GIGANTES
+- Li KJ et al., Arthritis Res Ther 2021;23:82 (incidencia media ~10/100.000 ≥50 años): de memoria.
+- Lugo (González-Gay), ~10/100.000 ≥50 años: cifra aproximada; la referencia de 2009 (Arthritis Rheum 2009;61:1454-61) no comprobada.
+- Ficha EN: «UK primary care data show figures of the same order» y «NICE has appraised tocilizumab for GCA» (TA518, 2018): no comprobados.
+- Pérdida visual permanente 15-20 % en series clásicas y «ACG oculta» hasta 1 de cada 5 (Hayreh 1998): aproximado.
+- GiACTA 56 %/53 % vs 14 %/18 %: de memoria.
+- Recaídas «en torno a la mitad»: aproximado.
+- Dejaco 2024 (Ann Rheum Dis 83:741-51), Hellmich 2020, Mackie 2020, Maz 2021, Ponte 2022, Diamantopoulos 2016, Mahr 2007: citas de memoria.
+- Advertencias EMA sobre inhibidores de JAK (2023) citadas de forma general.
+
+86 PAPILEDEMA E HII
+- Incidencia 1-2/100.000 y 12-20/100.000 en mujeres obesas de 15-44 años: cifras clásicas de memoria.
+- Frecuencias de síntomas (cefalea >80 %, oscurecimientos ~68 %, acúfeno >50 %, diplopía ~1/5) del IIHTT (Wall 2014, JAMA Neurol 71:693-701): de memoria.
+- Pérdida de peso del 5-15 % asociada a remisión: horquilla aproximada.
+- Mollan, Eye 2019 (aumento de incidencia en el Reino Unido) y Adderley, JAMA Neurol 2019;76:1088-98: no comprobados.
+- Agonistas de GLP-1 en HII (IIH:Pressure, exenatida): no pude verificar los resultados (búsqueda rechazada); se mencionan solo como «en investigación».
+- Programa de prevención de embarazos del topiramato (EMA, 2023): de memoria; no comprobé la URL concreta.
+- «En España no hay registros poblacionales específicos»: no comprobado.
+
+87 NEUROPATÍAS ÓPTICAS HEREDITARIAS
+- Lenadogén nolparvovec (Lumevoq): la retirada de la solicitud a la EMA en 2023 no pude verificarla (búsqueda rechazada); de memoria.
+- Prevalencias (NOHL ≥1/31.000 y portadores 1/8.500; AOD 1/25.000-1/50.000; Wolfram 1/770.000): de memoria.
+- Penetrancia ~50 % varones / ~10 % mujeres; m.11778G>A ~70 % en Europa: cifras clásicas aproximadas.
+- Newman NJ et al., Lancet Neurol 2023;22:172-88: no comprobado.
+- Stenton SL et al., J Clin Invest 2021 (NOHL recesiva por DNAJC30): número de artículo no comprobado.
+- Financiación de la idebenona en España y en el NHS: no comprobada (se remite a CIMA/farmacia hospitalaria).
+- Criterios de afiliación a la ONCE (AV ≤0,1 o campo ≤10°): de memoria.
+- Ficha EN: técnicas de reemplazo mitocondrial autorizadas en el Reino Unido (HFEA): de memoria.

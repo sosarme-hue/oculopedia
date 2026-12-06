@@ -1,0 +1,37 @@
+Encargo 039 — Datos no verificados o verificados solo parcialmente
+(Solo pude hacer 3 búsquedas web: el cupo compartido de búsquedas se agotó. Solo vi resúmenes de resultados, no los textos completos.)
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology: se cita la 9.ª ed. (Salmon, Elsevier, 2020), como en las fichas anteriores. No he comprobado si hay una 10.ª edición vigente.
+- EyeWiki (Open globe injuries, Hyphema, Orbital floor fracture, Corneal abrasion): citadas sin URL; el título exacto de cada página no está comprobado.
+- AAO BCSC Sección 7 (Oculofacial Plastic and Orbital Surgery): citada como «edición vigente», sin año.
+- Ninguna ficha da cifras poblacionales de España ni del Reino Unido porque no encontré registros nacionales; las afirmaciones sobre series hospitalarias españolas (accidentes laborales, agresiones, pirotecnia en fiestas) son generales y no llevan cita concreta.
+
+05 HERIDA PERFORANTE DEL OJO
+- Kuhn 1996 (BETT, Ophthalmology 103:240-3), Pieramici 1997 (Am J Ophthalmol 123:820-31), Kuhn 2002 (OTS, Ophthalmol Clin North Am 15:163-5): citas de memoria; autores, volumen y páginas sin verificar.
+- Négrel y Thylefors 1998 (Ophthalmic Epidemiol 5:143-69): 55 millones de traumatismos al año, unos 200.000 globos abiertos y 1,6 millones de personas ciegas. Cifras de memoria.
+- Incidencia de globo abierto de 2-4/100.000/año en países de ingresos altos: estimación general a partir de varios estudios, de memoria y sin cita concreta.
+- Desai et al., Br J Ophthalmol 1996;80:592-6 (Escocia, unos 8 ingresos por traumatismo ocular/100.000/año): de memoria.
+- «Cuatro de cada cinco varones»; reparación en 24 h asociada a menos endoftalmitis; endoftalmitis «un pequeño porcentaje»: conocimiento general, sin fuente concreta verificada.
+- AAO: «la protección adecuada evitaría la gran mayoría de los traumatismos graves» (a menudo se cita como un 90 %): no di la cifra porque no la verifiqué.
+- RD 773/1997 (EPI) y norma EN 166: de memoria.
+
+06 HIFEMA
+- Verificado en búsqueda: la revisión Cochrane CD005431 se actualizó en 2023 (pub5; número 3), con 23 ECA y 7 cuasialeatorizados (2.969 participantes). El ácido tranexámico reduce el resangrado (RR 0,31; IC del 95 %: 0,17-0,55; 5 ensayos, 578 participantes). Ninguna intervención cambia la agudeza visual. El ácido aminocaproico da más náuseas y vómitos. Estas cifras proceden de un resumen secundario (Johns Hopkins), no del texto completo. No confirmé los autores de la versión de 2023, por eso la cito como «Cochrane Eyes and Vision».
+- Autores de la versión de 2013 (Gharaibeh, Savage, Scherer, Goldberg, Lindsley; pub3): de memoria.
+- Read y Goldberg 1974 (Trans Am Acad Ophthalmol Otolaryngol 78:799-815) y umbrales quirúrgicos (50 mmHg/5 días, 35 mmHg/7 días, 25 mmHg con hifema total, 24 mmHg >24 h en drepanocitosis): de memoria, tal como se suelen citar en la literatura secundaria.
+- Resangrado «hasta un tercio en series clásicas; por debajo del 10 % en series recientes» y proporción de 3 varones por cada mujer: de memoria.
+- Glaucoma por recesión angular «en una minoría»: no di la cifra porque no la verifiqué.
+
+07 FRACTURA DE LA ÓRBITA
+- Burnstine 2002 (Ophthalmology 109:1207-10), Jordan 1998 (Ophthal Plast Reconstr Surg 14:379-90), Levin 1999 (IONTS, Ophthalmology 106:1268-77), CRASH 2004 (Lancet 364:1321-8), Yu-Wai-Man y Griffiths (Cochrane 2013, CD006032): de memoria; autores, volúmenes y páginas sin verificar.
+- Criterios quirúrgicos (fractura de más o menos la mitad del suelo, enoftalmos ≥2 mm, cirugía en 24-48 h en trampilla): de memoria, tal como se suelen resumir.
+- «Una proporción relevante con lesión ocular asociada»: no di la cifra (en algunas series, de una quinta parte a un tercio) porque no la verifiqué.
+- Antibióticos profilácticos «con evidencia limitada» y corticoides orales «en algunos protocolos»: conocimiento general.
+
+08 ABRASIÓN CORNEAL
+- Verificado en búsqueda: Lim CHL, Turner A, Lim BX. Patching for corneal abrasion. Cochrane 2016, número 7, CD004764.pub3. El parche probablemente no acelera la cicatrización y quizá apenas cambie el dolor; la certeza es moderada o baja.
+- Calder et al., Acad Emerg Med 2005;12:467-73 (metaanálisis de AINE tópicos) y Waldman et al., Acad Emerg Med 2014;21:374-82 (tetracaína durante 24 h): de memoria; no pude verificarlos (búsqueda no realizada).
+- NICE CKS «Corneal superficial injury» (cloranfenicol) y College of Optometrists CMG «Corneal abrasion»: existencia y contenido de memoria; sin URL.
+- Ausencia de beneficio claro de los ciclopléjicos, curación en 24-48 h y epitelio de 5-7 capas: conocimiento general.
+- Servicios comunitarios de optometría del NHS para molestias oculares menores (MECS/CUES): de memoria, sin fuente citada.

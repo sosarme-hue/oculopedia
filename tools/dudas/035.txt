@@ -1,0 +1,38 @@
+Encargo 035 — Datos no verificados o verificados solo parcialmente
+IMPORTANTE: no pude hacer ninguna búsqueda web (el cupo compartido de búsquedas estaba agotado). Todas las cifras y referencias proceden de conocimiento previo y deben contrastarse antes de la revisión clínica. Se redactaron con prudencia (cifras redondeadas, sin DOI ni URL concretas).
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology: se cita la 9.ª ed. (Salmon, Elsevier, 2020). No comprobado si hay una edición posterior vigente.
+- AAO BCSC Section 5 (Neuro-Ophthalmology) y Section 6: citadas como «edición vigente», sin año.
+- Liu, Volpe y Galetta, Neuro-Ophthalmology, 3.ª ed. 2019: de memoria.
+- EyeWiki (Third Nerve Palsy, Fourth Nerve Palsy, Abducens Nerve Palsy, Horner Syndrome): títulos de página supuestos, citados sin URL.
+- Tamhankar MA et al., Ophthalmology 2013;120(11):2264-9: «alrededor de 1 de cada 6» (16,5 %) con causa no microvascular en mayores de 50 años, y mayor proporción en el III par: de memoria.
+- Richards BW, Jones FR, Younge BR, Am J Ophthalmol 1992;113:489-96 (4.278 casos): de memoria.
+- Brazis PW, Semin Neurol 2009;29:14-28: de memoria.
+- Conducción: «la diplopía es incompatible con la conducción mientras persista» (Reglamento General de Conductores, anexo IV) y obligación de notificar la diplopía a la DVLA en el Reino Unido: de memoria; no comprobé la redacción exacta ni las excepciones.
+- No hay datos poblacionales de España ni del Reino Unido para ninguna de las cuatro entidades (no los busqué; afirmo que no hay datos publicados según mi conocimiento).
+
+88 PARÁLISIS DEL III PAR
+- Fang C et al., JAMA Ophthalmol 2017;135(1):23-8: incidencia ~4/100.000/año, aumento marcado >60 años, ~40 % microvascular (creo que 42 %), ~6 % aneurismas: de memoria.
+- Jacobson DM, Arch Ophthalmol 1998;116:723-7; Trobe JD, J Neuroophthalmol 2009;29:171-3: de memoria (volumen y páginas sin verificar).
+- Recuperación microvascular «clara en 8-12 semanas, completa en unos 3 meses»; ausencia de regeneración aberrante en formas microvasculares; cirugía tras 6-12 meses de estabilidad: conocimiento general.
+
+89 PARÁLISIS DEL IV PAR
+- Dosunmu EO et al., Am J Ophthalmol 2018;185:110-4: incidencia 5,73/100.000/año y orden de causas (congénita, asociada a factores vasculares/hipertensión, traumática): de memoria; no recuerdo con seguridad los porcentajes, por eso no se dan.
+- Umbral de exciclotorsión >10° para sospechar bilateralidad, patrón en V: conocimiento clínico general.
+- Wright KW, Strube YNJ, Pediatric Ophthalmology and Strabismus, 3.ª ed., Oxford University Press 2012: de memoria.
+
+90 PARÁLISIS DEL VI PAR
+- Patel SV et al., Ophthalmology 2004;111:369-75: incidencia 11,3/100.000; reparto de causas (indeterminada ~26 %, HTA ~19 %, DM+HTA ~12 %, trauma ~12 %, EM ~7 %, neoplasia ~5 %, DM sola ~4 %), expresado en el texto de forma aproximada: de memoria.
+- Holmes JM, Droste PJ, Beck RW, J AAPOS 1998;2:265-8 (historia natural de la parálisis traumática del VI par): de memoria; la afirmación sobre recuperación más frecuente en las parciales procede de ese trabajo según recuerdo.
+- Efecto de la toxina botulínica sobre la recuperación final «no demostrado»: conocimiento general (revisión Cochrane sobre toxina en estrabismo no consultada).
+
+91 SÍNDROME DE HORNER
+- Smith SJ et al., Arch Ophthalmol 2010;128:324-9: incidencia pediátrica 1,42/100.000 menores de 19 años; «casi la mitad congénitos» y «pequeña proporción por neuroblastoma»: de memoria, proporciones no verificadas.
+- Kardon RH et al., Arch Ophthalmol 1990;108:384-7: umbral de anisocoria ≥0,8 mm tras cocaína: de memoria.
+- Lam BL, Thompson HS, Corbett JJ, Am J Ophthalmol 1987;104:69-73: anisocoria fisiológica ≥0,4 mm en ~1 de cada 5 personas: de memoria.
+- Davagnanam I et al., Eye 2013;27:291-8; Mahoney NR et al., Am J Ophthalmol 2006;142:651-9; Debette S, Leys D, Lancet Neurol 2009;8:668-78: de memoria.
+- CADISS, Lancet Neurol 2015;14:361-7 (sin diferencias entre antiagregación y anticoagulación; riesgo de ictus bajo): de memoria.
+- Descripción de Horner en 1869: de memoria.
+- Falsos negativos de la apraclonidina en los primeros días y contraindicación relativa en lactantes: conocimiento general, sin fuente concreta verificada.
+- Incidencia de la disección carotídea expresada como «unos pocos casos por 100.000» (sin cifra exacta) por no poder verificarla.

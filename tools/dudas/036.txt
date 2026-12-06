@@ -1,0 +1,53 @@
+Encargo 036 — Datos no verificados o verificados solo parcialmente
+(3 búsquedas web útiles; el cupo compartido de búsquedas se agotó antes de poder comprobar las fichas 93 y 94. Solo vi resúmenes de resultados, no los textos completos.)
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology: se cita la 9.ª ed. (Salmon, Elsevier, 2020); no comprobado si hay una edición posterior.
+- URL de EyeWiki (Myasthenia_Gravis, Homonymous_Hemianopia, Migraine): supuestas por el patrón del sitio, no comprobadas.
+- Volúmenes y páginas de casi todos los artículos citados: de memoria, salvo los indicados como verificados.
+
+92 MIASTENIA GRAVIS OCULAR
+- Verificado en búsqueda: EPITOME (Muscle Nerve 2016; NCT00995722): 11 aleatorizados (88 previstos), fracaso 100 % placebo (n=5) frente a 17 % prednisona (n=6), p=0,02. Páginas 53:363-9 de memoria.
+- Verificado en búsqueda: Osona, prevalencia 32,89/100.000 (estandarizada 35,47), Neurología (ed. inglesa 2017). Primer autor «Aragonès JM» y páginas 32:1-5: de memoria.
+- Verificado en búsqueda (solo resumen): Ourense, 80 casos, 260/millón, incidencia 15,4/millón-año (2009-2018), Neurología 2022 (PubMed 35249845); no vi autores ni título exacto, por eso se cita de forma descriptiva. La asignación del PMID a ese estudio no está totalmente confirmada.
+- Verificado en búsqueda: incidencia nórdica 1,34/1,68/1,62 por 100.000 (Dinamarca, Finlandia, Suecia), PubMed 38538059 (2024); revista y autores no comprobados.
+- Una cohorte de 435 pacientes (54,5 % generalización, mediana 1,1 años) apareció en la búsqueda, pero no la cité por no poder identificar autores y revista.
+- Grob D et al., Muscle Nerve 2008;37:141-9 (más de 1.900 pacientes; >50 % generalización, sobre todo en 2 años): de memoria.
+- Kupersmith 2003 Arch Neurol 60:243-8; Wolfe (MGTX) NEJM 2016;375:511-22; Narayanaswami Neurology 2021;96:114-22; Sanders Neurology 2016;87:419-25: de memoria.
+- Sensibilidad de la prueba del hielo (~80 %), anti-RACh positivos ~50 % en forma ocular y 80-90 % en generalizada, EMGFA >90 %, timoma 10-15 %, 80-90 % con afectación ocular en algún momento, rango europeo 5-24/100.000: cifras clásicas, de memoria.
+- Biológicos (eculizumab, ravulizumab, zilucoplán, efgartigimod, rozanolixizumab) autorizados para MG generalizada con anticuerpos: conocimiento general; situación de financiación en España no comprobada (no se afirma).
+- Ficha inglesa: obligación de informar a la DVLA de la diplopía: conocimiento general.
+
+93 DEFECTOS DEL CAMPO VISUAL POR LESIÓN CEREBRAL
+- Sin búsqueda (cupo agotado).
+- Zhang X et al., Neurology 2006;66:906-10 (904 casos: ictus 69,6 %, trauma 13,6 %, tumor 11,3 %; occipital 45 %, radiaciones 32 %, cintilla 10 %) y Neurology 2006;66:901-5 (mejoría espontánea ~38-40 %, sobre todo en 3 meses): de memoria.
+- «Uno de cada cinco supervivientes de ictus con defecto de campo» y «más de la mitad con algún problema visual en fase aguda» (grupo de Rowe): aproximación de memoria; Rowe FJ et al., Biomed Res Int 2013;2013:719096: cita de memoria.
+- Pollock A et al., Cochrane 2019;5:CD008388 (evidencia limitada, baja certeza; scanning podría mejorar calidad de vida): de memoria.
+- «Más de 100.000 ictus al año en España» (SEN) y «unos 100.000 en Reino Unido» (Stroke Association): cifras divulgativas de memoria.
+- Requisitos de campo visual (120° horizontal, 50° a cada lado, 20° arriba/abajo, sin defectos en los 20° centrales): Directiva 2009/113/CE, de memoria; URL de EUR-Lex construida con el número CELEX, no comprobada. Real Decreto 818/2009 (BOE-A-2009-9481): identificador de memoria.
+- Royal College of Physicians, National Clinical Guideline for Stroke 2023: edición de memoria.
+- Velocidad de recuperación, «pasados seis meses la mejoría es poco probable»: conocimiento general.
+
+94 MIGRAÑA CON AURA VISUAL
+- Sin búsqueda (cupo agotado).
+- Estudio PALM (Matías-Guiu J et al., Neurología 2011;26:195-204), prevalencia 12,6 %: cifra y páginas de memoria.
+- «Más de 1.000 millones de personas con migraña» (GBD) y GBD 2016 Headache Collaborators, Lancet Neurol 2018;17:954-76: de memoria.
+- Aura en 25-30 % de las personas con migraña, visual en >90 %: cifras clásicas de memoria.
+- Schürks M et al., BMJ 2009;339:b3914 (riesgo de ictus ~doble): de memoria.
+- Sacco S et al., J Headache Pain 2022;23:67 (guía EHF anti-CGRP): número de artículo de memoria.
+- Lashley 1941 (Arch Neurol Psychiatry 46:331-9) y Leão 1944 (J Neurophysiol 7:359-90): de memoria. Velocidad ~3 mm/min: de memoria.
+- OMS Medical eligibility criteria 5.ª ed. 2015 (puede existir una edición posterior); UKMEC: «edición vigente», sin año.
+- Manual de práctica clínica en cefaleas de la SEN: no comprobé la edición vigente; se cita sin año y con enlace a la página general de la SEN.
+- Umbrales de uso excesivo de medicación (≥15 días analgésicos, ≥10 días triptanes) según ICHD-3: de memoria.
+- «Uno de cada siete en Reino Unido» (The Migraine Trust): de memoria.
+- Disponibilidad/financiación en España de gepantes, lasmiditán, atogepant: no comprobada (se remite a CIMA).
+
+95 AMBLIOPÍA
+- Verificado en búsqueda: Fu Z et al., Br J Ophthalmol 2020;104:1164-70: 60 estudios, 1.859.327 sujetos, 1,44 % (IC 1,17-1,78); Europa 2,90 %, Norteamérica 2,41 %, Asia 1,09 %, África 0,72 %; 99,2 millones en 2019, 175,2 en 2030, 221,9 en 2040.
+- PEDIG ATS1 (Arch Ophthalmol 2002;120:268-78), Repka 2003 (121:603-11), Cotter 2006 (Ophthalmology 113:895-903; ~3/4 mejoran ≥2 líneas, ~1/4 resolución, mejoría hasta 16-18 semanas), Scheiman 2005 (123:437-47), Holmes 2004 J AAPOS 8:420-8 (recaída ~1/4), Holmes 2016 JAMA Ophthalmol 134:1391-400, Xiao 2022 Ophthalmology 129:77-85, Rahi 2002 Lancet 360:597-602, USPSTF JAMA 2017;318:836-44: de memoria.
+- Autorización FDA de Luminopia en 2021 (4-7 años): de memoria.
+- Ensayo PEDIG de levodopa sin beneficio: de memoria (no se cita en fuentes).
+- AAO Amblyopia PPP 2022 (publicado en Ophthalmology 2023): año y revista de memoria; sin URL.
+- Prevalencia en Reino Unido «2-3 de cada 100 niños» y cribado ortóptico a los 4-5 años (UK NSC): de memoria; URL del UK NSC genérica.
+- PrevInfad: se cita la recomendación vigente sin año (la última actualización que recuerdo es de 2016).
+- Definición de ambliopía (diferencia ≥2 líneas) y umbrales de anisometropía (1-1,5 D): conocimiento general.

@@ -1,0 +1,48 @@
+Encargo 038 — Datos no verificados (urgencias 01-04)
+
+AVISO GENERAL: no pude hacer ninguna búsqueda web (el cupo de búsquedas compartido estaba agotado al empezar). Todo lo que sigue procede de conocimiento previo; ninguna cifra, referencia, volumen/página ni URL se ha comprobado en esta sesión. No he puesto DOI.
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology 10.ª ed. (Salmon, Elsevier 2024): no comprobado por mí; lo tomo de tools/dudas anteriores, donde consta como confirmado.
+- URL de EyeWiki: se enlaza a la portada https://eyewiki.org/ con el título de la entrada; los títulos exactos de las entradas no están comprobados.
+- College of Optometrists CMG: enlace a la página general de CMG; los títulos de cada guía («Foreign body, corneal», «Abrasion, corneal», «Trauma, chemical», «Trauma, blunt») son de memoria.
+- RCOphth «Ophthalmic Services Guidance: Emergency eye care»: título de memoria; enlace a la portada de rcophth.ac.uk.
+- Real Decreto 773/1997 (EPI) y norma EN 166: de memoria (confianza alta).
+- Servicios MECS/CUES del NHS en Inglaterra (mencionados en 01 y 02): existencia de conocimiento general, sin cifras.
+- Négrel y Thylefors, Ophthalmic Epidemiol 1998;5:143-69 (55 millones de lesiones/año, 1,6 millones de ciegos, ~200.000 globos abiertos, ~19 millones con ceguera o baja visión monocular): de memoria; coincide con lo citado en fichas anteriores del proyecto.
+- Channa R et al., JAMA Ophthalmol 2016;134:312-9: solo uso conclusiones cualitativas (conjuntivitis, abrasión y cuerpo extraño entre los diagnósticos más frecuentes; muchas visitas no urgentes). Volumen/páginas y conclusiones no verificados.
+- No encontré (ni busqué) datos de España ni del Reino Unido sobre urgencias oftalmológicas o traumatismos oculares; las fichas lo dicen expresamente sin dar cifras.
+
+01 URGENCIAS OCULARES: CUÁNDO IR YA
+- GBD 2019 / Vision Loss Expert Group, Lancet Glob Health 2021;9:e144-60: 43 millones de ciegos y 295 millones con discapacidad visual moderada-grave en 2020 (de memoria).
+- Ocular Trauma Score (Kuhn et al., Ophthalmol Clin North Am 2002;15:163-5): de memoria.
+- Cirugía de globo abierto «idealmente en las primeras 24 horas»: recomendación habitual en revisiones, sin fuente concreta verificada.
+- En la versión inglesa se añade 999 (Reino Unido) y NHS 111.
+
+02 CUERPO EXTRAÑO EN EL OJO
+- Lim CHL et al., Cochrane 2016 CD004764 (parche sin beneficio en abrasiones): de memoria.
+- Ahmed Y et al., Eye 2012;26:212-7 (endoftalmitis tras globo abierto): de memoria; en el texto solo digo «unos pocos de cada cien» sin cifra exacta.
+- Momento de retirada del anillo de óxido (24-48 h) y curación en 24-72 h: conocimiento clínico general.
+- Pelos de procesionaria del pino como causa de oftalmía nodosa: conocimiento general.
+
+03 QUEMADURA QUÍMICA OCULAR
+- Wagoner MD, Surv Ophthalmol 1997;41:275-313: proporción del 11-22 % de traumatismos oculares (cifra de memoria; en la revisión original creo que es 11,5-22,1 %).
+- Haring RS et al., JAMA Ophthalmol 2016;134:1119-24: mayor incidencia en niños de 1-2 años y predominio de hombres en edad laboral (de memoria; no cito el número total de casos).
+- Martin GC et al., JAMA Ophthalmol 2021;139:348-51 (lesiones oculares por gel hidroalcohólico en niños, Francia): autores, volumen y páginas de memoria.
+- Aumento de ataques con ácido en el Reino Unido a mediados de 2010 y cambios legales (Offensive Weapons Act 2019): conocimiento general; no cito cifras ni el nombre de la ley.
+- Roper-Hall 1965 (Trans Ophthalmol Soc UK 85:631-53) y Dua 2001 (Br J Ophthalmol 85:1379-83): de memoria; descripción de grados simplificada.
+- Tandon R et al., Br J Ophthalmol 2011;95:199-204 (ensayo de membrana amniótica): resultado resumido de memoria.
+- Clare G et al., Cochrane 2012 CD009379: no comprobé si hay una actualización posterior (posible actualización 2022).
+- Rama P et al., NEJM 2010;363:147-55: éxito en «alrededor de tres cuartas partes» (recuerdo 76,6 %).
+- Holoclar: autorización condicional de la EMA en febrero de 2015 (de memoria); URL del EPAR supuesta por el patrón del sitio de la EMA.
+- pH objetivo 7-7,5, espera de unos 5 minutos antes de medir, 1-2 litros de irrigación: conocimiento clínico habitual (RCOphth/College of Optometrists), no comprobado en la guía vigente.
+- Uso de vitamina C y doxiciclina: sin ensayos grandes (lo digo así en el texto).
+- COSHH (Reino Unido) en la versión inglesa: conocimiento general.
+
+04 TRAUMATISMO OCULAR CONTUSO
+- Beaver Dam Eye Study (Wong TY et al., Ophthalmology 2000;107:2196-202): «cerca de una de cada cinco» adultos con antecedente de lesión ocular (recuerdo 19,8 %), no verificado.
+- Blanton FM, Arch Ophthalmol 1964;72:39-43: riesgo de glaucoma según extensión de la recesión; no cito porcentajes.
+- Gharaibeh A et al., Cochrane 2019 CD005431 (intervenciones en hifema traumático): año de la última actualización no comprobado.
+- IONTS (Levin LA et al., Ophthalmology 1999;106:1268-77) y CRASH (Roberts I et al., Lancet 2004;364:1321-8): de memoria.
+- Pieramici DJ et al., Am J Ophthalmol 1997;123:820-31: de memoria.
+- Tiempo de tolerancia de la retina a la isquemia en la hemorragia retrobulbar: no doy cifra (en la literatura se suele citar ~90-100 minutos, Hayreh).

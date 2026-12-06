@@ -1,0 +1,51 @@
+Encargo 040 — Datos no verificados o verificados solo parcialmente
+(Sólo pude hacer 2 búsquedas web útiles; el cupo compartido de búsquedas se agotó en la tercera. Solo vi resúmenes de resultados, no los textos completos.)
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology: se cita la 9.ª ed. (Salmon, Elsevier, 2020). No he comprobado si hay una edición posterior.
+- URL de College of Optometrists: se enlaza la página general de Clinical Management Guidelines; el título exacto de cada CMG (p. ej. «Keratitis, photo- (UV keratitis)») no está comprobado.
+- EyeWiki (Laser pointer maculopathy / Laser-induced retinal injury; Open globe injuries): títulos de las páginas citados de memoria, sin URL.
+- Enlaces internos: recortados a un máximo de 18 por ficha, como pide la guía.
+
+09 QUERATITIS ACTÍNICA
+- Datos de la OMS (Global Solar UV Index, 2002): nieve fresca refleja hasta el 80 %, arena seca ~15 %, espuma de mar ~25 %; UV +10 % por cada 1.000 m. De memoria (son las cifras clásicas de la guía); no comprobadas en esta sesión. URL de la OMS (who.int/publications/i/item/9241590076) supuesta.
+- ICNIRP 2004 (Health Phys 2004;87:171-86): referencia de memoria; pico de sensibilidad corneal en ~270 nm y umbral alcanzable en segundos ante un arco: conocimiento general. No cito cifras en J/m².
+- Lucas R et al., OMS 2006 (Environmental Burden of Disease Series n.º 13): de memoria.
+- Lim CHL, Turner A, Lim BX. Cochrane 2016;CD004764 (oclusión en abrasión corneal): de memoria (autores y año).
+- Willmann G. High Alt Med Biol 2015;16:277-82: de memoria (volumen y páginas sin verificar).
+- Casos de fotoqueratitis por lámparas UV-C durante la COVID-19: conocimiento general, sin referencia concreta citada.
+- Normas EN 169 y EN 175, Real Decreto 486/2010 (transpone Directiva 2006/25/CE), Real Decreto 773/1997, Control of Artificial Optical Radiation at Work Regulations 2010: de memoria. Quité la URL del BOE porque no pude comprobar el identificador.
+- Guía técnica del INSST sobre radiaciones ópticas artificiales: existencia de memoria; edición no comprobada.
+- «La fotoqueratitis es, con los cuerpos extraños, la lesión más frecuente en soldadores»: conocimiento general, sin fuente concreta.
+
+10 LESIONES POR LÁSER Y PUNTEROS
+- Verificado en búsqueda: Decisión 2014/59/UE de la Comisión (5 de febrero de 2014), adoptada bajo la Directiva 2001/95/CE; considera seguras para consumidores las clases 1, 1M, 2 y 2M (1M y 2M sin instrumentos ópticos). No comprobé si las normas EN se actualizaron después. URL de EUR-Lex (eli/dec/2014/59/oj) construida por el patrón ELI, no abierta.
+- Tabla de clases (1 mW clase 2, 5 mW 3R, 500 mW 3B) y reflejo de parpadeo ~0,25 s: conocimiento general de IEC 60825-1; edición vigente no comprobada.
+- Límite FDA de 5 mW para punteros: de memoria. URL de la FDA supuesta.
+- Birtel J et al., Dtsch Arztebl Int 2017;114:831-7 y Raoof N et al., Am J Ophthalmol 2016;171:88-94: de memoria (autores, volumen y páginas sin verificar). Lo que se les atribuye (predominio de varones jóvenes, juego; lesiones en niños que imitan distrofias) es general y no detallado.
+- ICNIRP 2013 (Health Phys 2013;105:271-95), guía de láser: de memoria.
+- «AESA y la CAA registran cientos o miles de incidentes de deslumbramiento al año»: orden de magnitud de memoria, sin cifra concreta verificada.
+- Fuga infrarroja de punteros verdes baratos y potencias reales superiores a las declaradas: conocimiento general (estudios de laboratorio que no cito con cifras).
+- Ficha inglesa: Laser Misuse (Vehicles) Act 2018 (Reino Unido) y la recomendación británica (OPSS/UKHSA) de no superar la clase 2 en punteros de venta al público: de memoria.
+
+11 LESIONES POR PIROTECNIA
+- Verificado en búsqueda (solo resúmenes): estudio prospectivo nacional de la BOSU sobre lesiones oculares graves por fuegos artificiales en el Reino Unido (PubMed 17347678): causa importante de discapacidad visual evitable, sobre todo en varones jóvenes, mayoría de casos en octubre-noviembre. No vi autores, año ni volumen; por eso se cita por el PMID.
+- Verificado en búsqueda: estudio multicéntrico retrospectivo suizo 2009-2020 (PMC9260982), con roturas del globo. No vi autores ni revista; cito por el PMC.
+- Verificado en búsqueda: serie india de 96 pacientes en dos años (PMC10924514): 59,4 % durante Diwali, 53,8 % espectadores. No vi autores ni revista.
+- No encontré ningún estudio español (ni sobre Fallas, San Juan o Nochevieja); la frase sobre la concentración de casos en esas fiestas es genérica.
+- Wisse RPL, Bijlsma WR, Stilma JS. Br J Ophthalmol 2010;94:1586-91: de memoria; lo que se le atribuye (proporción considerable de espectadores y niños; menos lesiones con restricciones legales) no está verificado al detalle.
+- Kuhn F et al. BETT (Ophthalmology 1996;103:240-3) y Ocular Trauma Score (Ophthalmol Clin North Am 2002;15:163-5): de memoria (lista de autores incluida).
+- Real Decreto 989/2015 (categorías F1-F4, Directiva 2013/29/UE): de memoria; no cito edades mínimas concretas porque no las comprobé.
+- Ficha inglesa: Fireworks Act 2003 y Fireworks Regulations 2004 (restricción de venta a menores de 18 y temporadas de venta): de memoria.
+
+12 OJO ROJO DOLOROSO CON PÉRDIDA DE VISIÓN
+- UveCAM (García-Aparicio et al., Ophthalmic Epidemiol 2021): prevalencia 58,7/100.000, edad media 47 años, predominio anterior: tomado de lo verificado en el encargo 030 (dudas/030.txt); sin volumen ni páginas.
+- Stapleton F et al. Ophthalmology 2008;115:1655-62 (2/10.000 uso diario; ~20/10.000 dormir con lentes): citado como en la ficha ya publicada de queratitis bacteriana; cifras de memoria.
+- ESCRS 2007 (J Cataract Refract Surg 2007;33:978-88): 0,33 % frente a 0,07 % verificado en el encargo 030; volumen y páginas de memoria. «Tasas europeas actuales por debajo del 0,1 %» resume las cifras de la guía ESCRS (0,014-0,08 %) verificadas en 030.
+- Gedde SJ et al. PPP Primary Angle-Closure Disease (Ophthalmology 2021;128:P30-P70): de memoria.
+- EGS: se cita la 5.ª ed. (2020) porque no pude confirmar la 6.ª ed. (2025).
+- Lin A et al. PPP Bacterial Keratitis (Ophthalmology 2024;131:P87-P133) y SCUT (Arch Ophthalmol 2012;130:143-50): citados como en la ficha ya publicada de queratitis bacteriana.
+- Leibowitz HM, NEJM 2000;343:345-51 y Jabs DA et al. SUN 2005 (Am J Ophthalmol 2005;140:509-16): de memoria.
+- NICE CKS «Red eye» (URL cks.nice.org.uk/topics/red-eye/): URL supuesta, fecha de revisión no comprobada.
+- Factores de riesgo del cierre angular (mujeres, edad, hipermetropía, origen asiático oriental) y no dar cifra de incidencia en Europa: conocimiento general; omití la cifra por no poder verificarla.
+- No cito el porcentaje de consultas de atención primaria por ojo rojo (la cifra habitual del 2-3 % no la pude verificar).

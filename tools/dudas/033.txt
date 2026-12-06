@@ -1,0 +1,46 @@
+Encargo 033: datos que no he verificado o que solo he verificado en parte
+(3 búsquedas web hechas. El cupo de búsquedas compartido se agotó al empezar la cuarta, así que no pude hacer más. Solo vi resúmenes y fichas de los resultados, nunca el texto completo de los artículos.)
+
+GENERAL (las cuatro fichas)
+- Kanski's Clinical Ophthalmology: cito la 9.ª ed. (Salmon, Elsevier, 2020). No he comprobado si ya hay una 10.ª edición.
+- EyeWiki (Acute Retinal Necrosis, Cytomegalovirus Retinitis, Scleritis, Episcleritis, Optic Neuritis): los cito sin URL concreta.
+- College of Optometrists, Clinical Management Guidelines (Scleritis, Episcleritis): enlazo la página general de las CMG. No he comprobado la URL de cada guía ni su fecha de revisión.
+- Recorté los enlaces internos a 18 por ficha para cumplir la guía (8-18).
+- Extensión: según check.py, las fichas 80 y 83 pasan de 2.500 palabras (ES 80: 3.289; ES 83: 3.100). Las fichas vecinas de la sección también pasan de ese límite. No las he recortado.
+
+80 RETINITIS POR CMV Y NECROSIS RETINIANA AGUDA
+- Verificado en búsqueda: Muthiah MN et al., Br J Ophthalmol 2007;91:1452-5 (BOSU, 31 casos, 1 caso por 1,6-2,0 millones/año). Cochrane TF et al., Eye 2012 (BOSU prospectivo, 45 casos en 14 meses, mínimo de 0,63/millón/año). Las páginas de Cochrane (26:370-7) las cito de memoria.
+- De memoria, sin verificar: retinitis por CMV en ~30 % de los pacientes con sida antes del TARGA y caída del 75-80 % después (Jabs, Am J Ophthalmol 2011;151:198-216; LSOCA, Ophthalmology 2007;114:780-6). También de memoria los volúmenes y las páginas.
+- Criterios de clasificación SUN 2021 para NRA y retinitis por CMV (Am J Ophthalmol 2021;228: 237-44 y 245-54): las páginas exactas no las he comprobado.
+- Holland GN, Am J Ophthalmol 1994;117:663-7 (criterios de la American Uveitis Society): de memoria.
+- Schoenberger SD et al., Ophthalmology 2017;124:382-92 (AAO Ophthalmic Technology Assessment sobre NRA): de memoria.
+- Marty FM et al., NEJM 2017;377:2433-44 (letermovir): de memoria. Maribavir aprobado para el CMV refractario en trasplantados (FDA 2021, UE 2022): de memoria; en el texto no pongo fechas.
+- ONUSIDA, «unos 40 millones de personas con VIH (informe 2024)»: cifra aproximada de memoria.
+- España, «cerca de la mitad de los nuevos diagnósticos de VIH son tardíos» (SINIVIH, Ministerio de Sanidad): de memoria, sin año concreto. Para el Reino Unido (ficha inglesa) solo digo, de forma genérica, que una minoría importante de diagnósticos es tardía (UKHSA), sin cifra.
+- Desprendimiento de retina en más de la mitad de los ojos con NRA, afectación del otro ojo en un tercio de los casos no tratados, picos de edad (jóvenes y en torno a los 50) y umbral de CD4 de 100-150 células/µL para suspender el mantenimiento: cifras clásicas de revisiones, de memoria.
+- URL de la guía NIH/CDC/IDSA sobre CMV (clinicalinfo.hiv.gov): la saqué del patrón del sitio, no la he comprobado.
+
+81 ESCLERITIS
+- Verificado en búsqueda: Honik G, Wong IG, Gritz DC, «Incidence and prevalence of episcleritis and scleritis in Northern California», Cornea 2013: incidencia de escleritis 3,4/100.000 personas-año y prevalencia 5,2/100.000; más frecuente en mujeres y en mayores. Volumen y páginas (32:1562-6) de memoria.
+- Verificado en búsqueda: cohorte de Hawái con escleritis 4,1 y epiescleritis 21,7 por 100.000 personas-año. No sé los autores, así que no la cito con nombre ni la incluyo en las fuentes.
+- Sainz de la Maza M et al., Ophthalmology 2012;119:43-50 (cohorte de Barcelona): no la pude comprobar (búsqueda bloqueada). Por eso la describo sin cifras («varios centenares de pacientes», «una proporción importante con enfermedad sistémica»).
+- «Aproximadamente la mitad idiopática», «alrededor de dos tercios mujeres», «bilateral en un tercio a la mitad», «infecciosa en un 5-10 %»: cifras clásicas de revisiones, de memoria.
+- Watson PG, Hayreh SS, Br J Ophthalmol 1976;60:163-91; Foster CS et al., Ophthalmology 1984;91:1253-63; Suhler EB et al., Ophthalmology 2014;121:1885-91; Okhravi N et al., Surv Ophthalmol 2005;50:351-63: todo de memoria (volúmenes y páginas sin verificar). Del estudio de Foster no doy cifras de mortalidad.
+
+82 EPIESCLERITIS
+- Verificado en búsqueda: Honik 2013 (Cornea), con incidencia de 41,0/100.000 personas-año y prevalencia anual de 52,6/100.000. Hawái: 21,7/100.000 personas-año (sin autor).
+- Williams CPR et al., Eye 2005;19:739-42 (ensayo de ketorolaco tópico frente a lágrimas artificiales, sin diferencias): de memoria. Conviene confirmar la cita y el resultado.
+- «En torno a tres de cada cuatro casos son simples», «asociación sistémica en una minoría», recurrencias frecuentes: de memoria, sin cifra concreta de Sainz de la Maza.
+- NICE CKS: cito el tema «Red eye» (https://cks.nice.org.uk/topics/red-eye/). No he comprobado si existe un tema propio de escleritis y epiescleritis.
+- «Minor eye conditions services» de los optometristas en el Reino Unido (solo en la ficha inglesa): conocimiento general.
+
+83 NEURITIS ÓPTICA
+- Verificado en búsqueda: criterios de McDonald 2024 (Montalban X et al., Lancet Neurol 2025;24(10):850-65, doi:10.1016/S1474-4422(25)00270-4). El nervio óptico es la quinta localización y puede demostrarse por RM, PEV u OCT. Compañero: Saidha S et al., Lancet Neurol 2025;24(10):880-92, doi:10.1016/S1474-4422(25)00275-3, con diferencia entre ojos ≥6 µm en la CFNR peripapilar o ≥4 µm en la capa de células ganglionares y plexiforme interna. El título exacto de Saidha lo he completado yo («... for multiple sclerosis»); confirmarlo.
+- ONTT (Beck RW et al., NEJM 1992;326:581-8): 457 pacientes, 77 % mujeres, edad media 32 años, dolor en el 92 %, más del 90 % con AV ≥20/40 al año, casi el doble de recurrencias con prednisona oral sola. Datos clásicos citados de memoria.
+- Seguimiento a 15 años del ONTT (Arch Neurol 2008;65:727-32): riesgo de EM del 50 % global, 25 % sin lesiones y 72 % con al menos una lesión. De memoria.
+- «Alrededor de un tercio con recurrencia a los 10 años» (ONTT): de memoria.
+- Incidencia de 1-5/100.000/año; neuritis como primera manifestación de la EM en una de cada cinco personas y presente en la mitad a lo largo de la enfermedad; NMOSD 1-10/100.000: rangos de revisiones, de memoria.
+- Petzold A et al., Lancet Neurol 2022;21:1120-34; Toosy AT et al., Lancet Neurol 2014;13:83-99; Bennett JL et al., Lancet Neurol 2023;22:89-100: de memoria (volúmenes y páginas sin verificar; el título de Bennett, sobre todo, conviene confirmarlo).
+- España: SEN, «unas 55.000 personas con EM y unos 2.000 diagnósticos al año». Cifra divulgativa habitual de la SEN, sin verificar ni fechar. Enlazo la portada de sen.es.
+- Reino Unido (ficha inglesa): MS Society, «más de 150.000 personas con EM». De memoria.
+- Fármacos para la NMOSD con aprobación en la UE (eculizumab, ravulizumab, inebilizumab, satralizumab): de memoria. No he comprobado su financiación en España.
