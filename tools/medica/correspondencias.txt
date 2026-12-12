@@ -1,0 +1,119 @@
+sintomas/moscas-volantes-y-destellos miodesopsias
+sintomas/parpado-caido ptosis-palpebral
+sintomas/vision-distorsionada metamorfopsia
+sintomas/ojos-saltones exoftalmia
+sintomas/pupila-blanca leucocoria
+sintomas/tic-o-temblor-del-parpado blefaroespasmo
+enfermedades/queratocono queratocono
+enfermedades/queratitis-bacteriana queratitis ulcera-corneal
+enfermedades/queratitis-herpetica queratitis-herpetica
+enfermedades/herpes-zoster-oftalmico herpes-zoster-oftalmico
+enfermedades/queratitis-por-acanthamoeba queratitis-por-acanthamoeba
+enfermedades/queratitis-fungica queratitis
+enfermedades/distrofia-endotelial-de-fuchs distrofia-endotelial-de-fuchs
+enfermedades/distrofias-corneales distrofia-corneal distrofia-de-meesmann
+enfermedades/ojo-seco queratoconjuntivitis-seca
+enfermedades/conjuntivitis-virica conjuntivitis
+enfermedades/conjuntivitis-bacteriana conjuntivitis
+enfermedades/conjuntivitis-alergica conjuntivitis-alergica
+enfermedades/queratoconjuntivitis-vernal-y-atopica queratoconjuntivitis-vernal
+enfermedades/conjuntivitis-neonatal conjuntivitis-neonatal
+enfermedades/conjuntivitis-por-clamidia-y-tracoma tracoma infeccion-por-clamidia
+enfermedades/pterigion pterigion
+enfermedades/pinguecula pinguecula
+enfermedades/sindrome-de-sjogren-y-el-ojo sindrome-de-sjogren
+enfermedades/catarata-relacionada-con-la-edad catarata
+enfermedades/catarata-congenita-e-infantil catarata-congenita
+enfermedades/catarata-traumatica catarata
+enfermedades/catarata-por-farmacos-y-otras-causas-secundarias catarata
+enfermedades/subluxacion-y-luxacion-del-cristalino ectopia-lentis
+enfermedades/glaucoma-vision-general glaucoma
+enfermedades/glaucoma-primario-de-angulo-abierto glaucoma
+enfermedades/glaucoma-agudo-de-angulo-cerrado glaucoma
+enfermedades/glaucoma-pseudoexfoliativo sindrome-de-pseudoexfoliacion glaucoma
+enfermedades/glaucoma-congenito glaucoma-congenito
+enfermedades/degeneracion-macular-asociada-a-la-edad degeneracion-macular
+enfermedades/dmae-no-neovascular degeneracion-macular
+enfermedades/dmae-neovascular degeneracion-macular corneal-neovascularization
+enfermedades/agujero-macular agujero-macular
+enfermedades/membrana-epirretiniana membrana-epirretiniana
+enfermedades/coriorretinopatia-serosa-central coriorretinopatia-serosa-central
+enfermedades/edema-macular-quistico edema-macular
+enfermedades/miopia-magna-y-maculopatia-miopica miopia
+enfermedades/distrofias-maculares-y-enfermedad-de-stargardt stargardt distrofia-macular-viteliforme-de-best
+enfermedades/retinopatia-diabetica retinopatia-diabetica
+enfermedades/retinopatia-diabetica-proliferativa retinopatia-diabetica
+enfermedades/edema-macular-diabetico edema-macular retinopatia-diabetica
+enfermedades/oclusion-de-la-vena-central-de-la-retina obstruccion-de-la-vena-central-de-la-retina
+enfermedades/oclusion-de-la-arteria-central-de-la-retina oclusion-de-la-arteria-central-de-la-retina
+enfermedades/retinopatia-hipertensiva retinopatia-hipertensiva
+enfermedades/desprendimiento-de-vitreo-posterior desprendimiento-de-vitreo-posterior
+enfermedades/desgarro-de-retina desprendimiento-de-retina
+enfermedades/desprendimiento-de-retina-regmatogeno desprendimiento-de-retina
+enfermedades/desprendimiento-de-retina-traccional-y-exudativo desprendimiento-de-retina
+enfermedades/hemorragia-vitrea hemorragia-vitrea
+enfermedades/retinosquisis retinosquisis
+enfermedades/endoftalmitis endoftalmitis
+enfermedades/uveitis-vision-general uveitis
+enfermedades/uveitis-anterior-y-hla-b27 uveitis
+enfermedades/uveitis-intermedia uveitis
+enfermedades/uveitis-posterior-y-panuveitis uveitis coriorretinitis
+enfermedades/uveitis-asociada-a-artritis-idiopatica-juvenil uveitis artritis-juvenil-idiopatica
+enfermedades/toxoplasmosis-ocular toxoplasmosis coriorretinitis
+enfermedades/enfermedad-de-behcet-ocular sindrome-de-behcet
+enfermedades/enfermedad-de-vogt-koyanagi-harada sindrome-de-vogt-koyanagi-harada
+enfermedades/sarcoidosis-ocular sarcoidosis
+enfermedades/retinitis-por-citomegalovirus-y-necrosis-retiniana-aguda retinitis-por-citomegalovirus
+enfermedades/escleritis escleritis
+enfermedades/epiescleritis epiescleritis
+enfermedades/neuritis-optica neuritis-optica neuromielitis-optica
+enfermedades/neuropatia-optica-isquemica neuropatia-optica
+enfermedades/arteritis-de-celulas-gigantes-y-el-ojo arteritis-de-celulas-gigantes
+enfermedades/papiledema-e-hipertension-intracraneal-idiopatica seudotumor-cerebral
+enfermedades/neuropatias-opticas-hereditarias neuropatia-optica-hereditaria-de-leber
+enfermedades/sindrome-de-horner sindrome-de-claude-bernard-horner
+enfermedades/miastenia-gravis-ocular miastenia-grave
+enfermedades/migrana-con-aura-visual migrana migrana-retiniana
+enfermedades/ambliopia-u-ojo-vago ambliopia
+enfermedades/retinopatia-del-prematuro retinopatia-del-prematuro
+enfermedades/obstruccion-congenita-del-conducto-lagrimal dacrioestenosis
+enfermedades/aniridia aniridia
+enfermedades/coloboma-ocular coloboma
+enfermedades/albinismo-ocular albinismo
+enfermedades/retinosis-pigmentaria retinosis-pigmentaria
+enfermedades/amaurosis-congenita-de-leber-y-otras-distrofias-hereditarias-de-retina amaurosis-congenita-de-leber coroideremia
+enfermedades/daltonismo daltonismo
+enfermedades/estrabismo-infantil estrabismo
+enfermedades/endotropia-acomodativa esotropia
+enfermedades/endotropia-infantil esotropia
+enfermedades/estrabismo-en-el-adulto estrabismo
+enfermedades/estrabismo-restrictivo estrabismo
+enfermedades/sindrome-de-duane sindrome-de-duane
+enfermedades/blefaritis blefaritis
+enfermedades/orzuelo orzuelo
+enfermedades/chalazion chalazion
+enfermedades/entropion entropion
+enfermedades/ectropion ectropion
+enfermedades/ptosis-palpebral ptosis-palpebral
+enfermedades/triquiasis triquiasis
+enfermedades/dermatocalasia-y-bolsas-palpebrales dermatochalasis
+enfermedades/blefaroespasmo-y-espasmo-hemifacial blefaroespasmo
+enfermedades/dacriocistitis dacriocistitis
+enfermedades/obstruccion-de-la-via-lagrimal-del-adulto dacrioestenosis
+enfermedades/orbitopatia-tiroidea enfermedad-de-graves-basedow
+enfermedades/celulitis-preseptal celulitis-periorbitaria
+enfermedades/celulitis-orbitaria celulitis-orbitaria
+enfermedades/enfermedad-orbitaria-relacionada-con-igg4 enfermedad-relacionada-con-igg4
+enfermedades/proptosis-causas-y-estudio exoftalmia
+enfermedades/malformaciones-vasculares-orbitarias malformacion-vascular
+enfermedades/melanoma-de-uvea melanoma-uveal
+enfermedades/retinoblastoma retinoblastoma
+enfermedades/diabetes-y-ojos retinopatia-diabetica
+enfermedades/esclerosis-multiple-y-vision esclerosis-multiple neuritis-optica
+enfermedades/sindrome-de-marfan-y-el-ojo sindrome-de-marfan ectopia-lentis
+enfermedades/sindrome-de-charles-bonnet sindrome-de-charles-bonnet
+urgencias/traumatismo-ocular-contuso traumatismo-ocular ojo-morado
+urgencias/herida-perforante-del-ojo traumatismo-ocular
+urgencias/fractura-de-la-orbita fractura-orbitaria-por-estallido
+urgencias/abrasion-corneal abrasion-corneal
+urgencias/perdida-brusca-de-vision-actuacion-inmediata oclusion-de-la-arteria-central-de-la-retina desprendimiento-de-retina
