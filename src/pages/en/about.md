@@ -21,4 +21,4 @@ Oculopedia is an educational encyclopedia. **It does not diagnose, does not meas
 
 ## Contact
 
-[partenopides@gmail.com](mailto:partenopides@gmail.com)
+[info@medpedia.net](mailto:info@medpedia.net)

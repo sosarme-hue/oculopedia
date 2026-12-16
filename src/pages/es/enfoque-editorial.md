@@ -45,4 +45,4 @@ Separamos lo demostrado de lo que se investiga y de lo falso: que leer con poca 
 
 ## Correcciones
 
-Si ves un error, escríbenos a [partenopides@gmail.com](mailto:partenopides@gmail.com). Corregimos y actualizamos la fecha de la ficha.
+Si ves un error, escríbenos a [info@medpedia.net](mailto:info@medpedia.net). Corregimos y actualizamos la fecha de la ficha.
