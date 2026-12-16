@@ -21,4 +21,4 @@ Oculopedia es una enciclopedia divulgativa. **No diagnostica, no gradúa la vist
 
 ## Contacto
 
-[partenopides@gmail.com](mailto:partenopides@gmail.com)
+[info@medpedia.net](mailto:info@medpedia.net)
